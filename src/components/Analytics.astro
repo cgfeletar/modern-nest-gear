@@ -1,0 +1,23 @@
+---
+// Privacy-friendly by default: Plausible needs no cookie banner.
+// Set PUBLIC_PLAUSIBLE_DOMAIN in the host's environment to turn it on.
+// Every link or button with data-track="<event>" is sent as a named event,
+// so calls, directions and form sends show up as conversions, not just page views.
+const domain = import.meta.env.PUBLIC_PLAUSIBLE_DOMAIN;
+---
+{domain && (
+  <>
+    <script defer data-domain={domain} src="https://plausible.io/js/script.tagged-events.js" is:inline></script>
+    <script is:inline>
+      window.plausible = window.plausible || function () { (window.plausible.q = window.plausible.q || []).push(arguments); };
+      document.addEventListener('click', function (e) {
+        var el = e.target instanceof Element ? e.target.closest('[data-track]') : null;
+        if (el) window.plausible(el.getAttribute('data-track'));
+      });
+      document.addEventListener('submit', function (e) {
+        var f = e.target;
+        if (f instanceof HTMLFormElement && f.dataset.track) window.plausible(f.dataset.track);
+      });
+    </script>
+  </>
+)}

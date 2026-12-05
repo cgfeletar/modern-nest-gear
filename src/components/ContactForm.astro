@@ -1,0 +1,36 @@
+---
+// Default: Netlify Forms. Netlify finds this form in the built HTML at deploy
+// (turn on form detection in the Netlify dashboard) and sends submissions to the
+// notification email you set there.
+// If business.formAction is set (Formspree, Basin...), it posts there instead.
+// Both send people to /thanks afterwards. The honeypot field uses the name each
+// provider filters on, so bots that fill it are dropped before anyone sees them.
+// Before launch: send a test message and confirm it lands in the client's inbox.
+import type { Business } from '../lib/content';
+interface Props { business: Business }
+const { business: b } = Astro.props;
+const external = Boolean(b.formAction);
+const honeypot = external ? '_gotcha' : 'bot-field';
+const thanks = new URL('/thanks', Astro.site).toString();
+const formAttrs = external
+  ? { action: b.formAction }
+  : { action: '/thanks', name: 'contact', 'data-netlify': 'true', 'netlify-honeypot': honeypot };
+---
+<form method="POST" class="form" data-track="form_submit" {...formAttrs}>
+  {external
+    ? <input type="hidden" name="_next" value={thanks} />
+    : <input type="hidden" name="form-name" value="contact" />}
+  <p class="visually-hidden" aria-hidden="true"><label>Leave this empty <input name={honeypot} tabindex="-1" autocomplete="off" /></label></p>
+  <p><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required /></p>
+  <p><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required /></p>
+  <p><label for="f-phone">Phone <span>(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" /></p>
+  <p><label for="f-message">How can we help?</label><textarea id="f-message" name="message" rows="5" required></textarea></p>
+  <button type="submit" class="button">Send message</button>
+</form>
+<style>
+  .form { display: grid; gap: var(--space-2); max-width: 36rem; }
+  .form p { margin: 0; display: grid; gap: 0.25rem; }
+  label { font-weight: 600; }
+  label span { font-weight: 400; color: var(--color-muted); }
+  input, textarea { font: inherit; padding: 0.75rem; border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-bg); color: var(--color-ink); min-height: 44px; }
+</style>

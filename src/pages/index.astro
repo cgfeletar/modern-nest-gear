@@ -1,0 +1,52 @@
+---
+// Page skeleton only. The design comes from DESIGN.md, references/ and the
+// design-taste-frontend skill during the build. Replace these sections.
+import Base from '../layouts/Base.astro';
+import LocalBusinessSchema from '../components/LocalBusinessSchema.astro';
+import Hours from '../components/Hours.astro';
+import { getBusiness, getHome, getServices } from '../lib/content';
+
+const business = await getBusiness();
+const home = await getHome();
+const services = await getServices();
+---
+<Base title={home.seoTitle} description={home.seoDescription}>
+  <LocalBusinessSchema slot="head" business={business} faqs={home.faqs} />
+
+  <section class="section">
+    <div class="wrap">
+      <h1>{home.headline}</h1>
+      <p>{home.intro}</p>
+      <a href={business.primaryAction.href} class="button" data-track="primary_action">{business.primaryAction.label}</a>
+    </div>
+  </section>
+
+  {services.length > 0 && (
+    <section class="section" aria-labelledby="offer">
+      <div class="wrap">
+        <h2 id="offer">What we offer</h2>
+        <ul>
+          {services.map((s) => <li><strong>{s.title}</strong>{s.price && <> &middot; {s.price}</>}<br />{s.summary}</li>)}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  <section class="section" aria-labelledby="visit">
+    <div class="wrap">
+      <h2 id="visit">Visit</h2>
+      {business.address && <p>{business.address}</p>}
+      <Hours business={business} />
+      {business.mapsUrl && <p><a href={business.mapsUrl} data-track="directions">Get directions</a></p>}
+    </div>
+  </section>
+
+  {home.faqs.length > 0 && (
+    <section class="section" aria-labelledby="faq">
+      <div class="wrap">
+        <h2 id="faq">Questions</h2>
+        {home.faqs.map((f) => <details><summary>{f.question}</summary><p>{f.answer}</p></details>)}
+      </div>
+    </section>
+  )}
+</Base>

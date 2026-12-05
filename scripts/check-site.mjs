@@ -1,0 +1,125 @@
+// Checks the built site in dist/ for the basics every client site needs.
+// Run after `astro build`. Exits 1 on any FAIL so it can gate the pipeline.
+//   node scripts/check-site.mjs            during the build
+//   node scripts/check-site.mjs --launch   before going live: launch blockers become FAILs
+//
+// These are structural checks (does it build, do links and forms work, are the
+// SEO basics there). They never assert specific copy or images; see CLAUDE.md.
+import { readdirSync, readFileSync, existsSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+
+const launch = process.argv.includes('--launch');
+const dist = 'dist';
+const results = [];
+const fail = (page, msg) => results.push(['FAIL', page, msg]);
+const warn = (page, msg) => results.push(['WARN', page, msg]);
+// Fine while building, blocks launch.
+const blocker = (page, msg) => (launch ? fail : warn)(page, msg);
+
+const walk = (dir) => readdirSync(dir).flatMap((f) => {
+  const p = join(dir, f);
+  return statSync(p).isDirectory() ? walk(p) : p.endsWith('.html') ? [p] : [];
+});
+
+if (!existsSync(dist)) { console.error('No dist/ folder. Run `npm run build` first.'); process.exit(1); }
+
+// Does an internal link point at something that exists in dist/?
+const resolves = (href) => {
+  const path = decodeURI(href.split(/[?#]/)[0]).replace(/\/$/, '');
+  if (!path) return true; // "/" or "#..."
+  return [path, `${path}.html`, `${path}/index.html`].some((p) => existsSync(join(dist, p)) && statSync(join(dist, p)).isFile());
+};
+
+// Phrases that make copy read as generated. Warnings only: a human decides.
+const copyTells = [
+  'nestled', 'elevate', 'elevated', 'seamless', 'seamlessly', 'unlock', 'unleash', 'welcome to',
+  "whether you're", 'whether you are', 'one-stop', 'look no further', "in today's", 'delve',
+  'embark', 'tapestry', 'testament to', 'passionate about', 'we pride ourselves', 'game-changer',
+  'cutting-edge', 'state-of-the-art', 'world-class', 'best-in-class', 'second to none', 'top-notch',
+  'experience the difference', 'discover the', 'your trusted partner', 'look and feel your best',
+  'crafted with care', 'curated', 'elevating', 'next level', 'take it to the next',
+];
+const tellPattern = new RegExp(`\\b(${copyTells.map((t) => t.replace(/[-']/g, (c) => `\\${c}`)).join('|')})\\b`, 'gi');
+const visibleText = (html) => html
+  .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+  .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+  .replace(/<head[\s\S]*?<\/head>/i, ' ')
+  .replace(/<[^>]+>/g, ' ')
+  .replace(/&#39;|&rsquo;/g, "'")
+  .replace(/\s+/g, ' ');
+
+const pages = walk(dist);
+const titles = new Map();
+for (const file of pages) {
+  const page = file.replace(dist, '') || '/';
+  const html = readFileSync(file, 'utf8');
+  const noindex = /<meta name="robots" content="[^"]*noindex/.test(html);
+  const title = html.match(/<title>([^<]*)<\/title>/)?.[1]?.trim();
+  const desc = html.match(/<meta name="description" content="([^"]*)"/)?.[1]?.trim();
+
+  // SEO basics
+  if (!title) fail(page, 'missing <title>');
+  else {
+    if (title.length > 60) warn(page, `title is ${title.length} chars (aim for 60 or less)`);
+    if (titles.has(title)) fail(page, `duplicate title with ${titles.get(title)}`);
+    titles.set(title, page);
+  }
+  if (!desc) fail(page, 'missing meta description');
+  else if (desc.length > 160) warn(page, `description is ${desc.length} chars (aim for 160 or less)`);
+  if (!noindex && !html.includes('rel="canonical"')) fail(page, 'missing canonical');
+  const h1s = (html.match(/<h1[\s>]/g) || []).length;
+  if (h1s !== 1) fail(page, `has ${h1s} <h1> elements (need exactly 1)`);
+  for (const img of html.match(/<img\b[^>]*>/g) || []) {
+    if (!/\balt=/.test(img)) fail(page, `image without alt: ${img.slice(0, 80)}`);
+    if (!/\bwidth=/.test(img) || !/\bheight=/.test(img)) warn(page, `image without width/height (layout shift): ${img.slice(0, 80)}`);
+  }
+  if (page === '/index.html' && !html.includes('application/ld+json')) fail(page, 'home page has no JSON-LD');
+
+  // Unfinished content
+  if (/\[NEED[:\]]/.test(html)) fail(page, 'placeholder content left: [NEED ...]');
+  if (/lorem ipsum/i.test(html)) fail(page, 'lorem ipsum left in');
+  if (/example\.com/.test(html)) blocker(page, 'example.com still in the page (set `site` in astro.config.mjs)');
+
+  // Links work
+  for (const [, href] of html.matchAll(/\s(?:href|src)="(\/(?!\/)[^"]*)"/g)) {
+    if (!resolves(href)) fail(page, `broken internal link: ${href}`);
+  }
+  for (const [, href] of html.matchAll(/href="(tel:[^"]*)"/g)) {
+    if (!/^tel:\+\d{8,15}$/.test(href)) fail(page, `malformed phone link: ${href}`);
+  }
+
+  // Forms can submit somewhere
+  for (const [form] of html.matchAll(/<form\b[^>]*>[\s\S]*?<\/form>/g)) {
+    const action = form.match(/\baction="([^"]*)"/)?.[1];
+    if (!action) fail(page, 'form has no action, so it sends nowhere');
+    else if (action.startsWith('mailto:')) fail(page, 'form posts to mailto:, which fails on most phones');
+    else if (action.startsWith('/') && !resolves(action)) fail(page, `form redirects to a missing page: ${action}`);
+    if (/data-netlify="true"/.test(form) && !/name="form-name"/.test(form)) fail(page, 'Netlify form is missing its hidden form-name field');
+  }
+
+  // Copy that reads as generated
+  const text = visibleText(html);
+  const tells = [...new Set([...text.matchAll(tellPattern)].map((m) => m[0].toLowerCase()))];
+  if (tells.length) warn(page, `generic copy: ${tells.map((t) => `"${t}"`).join(', ')}`);
+  const dashes = (text.match(/—/g) || []).length;
+  if (dashes > 3) warn(page, `${dashes} em dashes (reads as generated; rewrite most of them)`);
+}
+
+if (!existsSync(join(dist, '404.html'))) fail('/', 'no 404 page');
+if (!existsSync(join(dist, 'robots.txt'))) fail('/', 'no robots.txt');
+if (!existsSync(join(dist, 'sitemap-index.xml'))) fail('/', 'no sitemap');
+
+// Launch blockers: fine during the build, must be done before going live.
+if (!existsSync('public/og.jpg')) blocker('public/', 'no og.jpg social share image (1200x630)');
+const starterFavicon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#1a1a1a"/></svg>';
+if (readFileSync('public/favicon.svg', 'utf8').trim() === starterFavicon) blocker('public/', 'favicon.svg and apple-touch-icon.png are still the starter placeholders');
+const business = JSON.parse(readFileSync('src/data/business.json', 'utf8'));
+const required = ['phone', 'city'];
+if (!business.serviceArea) required.push('street', 'mapsUrl');
+for (const key of required) if (!business[key]) blocker('business.json', `${key} is empty`);
+if (!business.hours?.length) blocker('business.json', 'no hours set');
+
+for (const [level, page, msg] of results) console.log(`${level}  ${page}  ${msg}`);
+const fails = results.filter((r) => r[0] === 'FAIL').length;
+console.log(`\n${pages.length} pages checked${launch ? ' (launch mode)' : ''}: ${fails} fail, ${results.length - fails} warn`);
+process.exit(fails ? 1 : 0);

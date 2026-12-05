@@ -1,0 +1,42 @@
+/*
+  Design tokens. Fill these from DESIGN.md at the start of every client build.
+  The starter values are deliberately plain: this file is a slot, not a style.
+*/
+:root {
+  /* Fallbacks until DESIGN.md's fonts are registered in astro.config.mjs (fonts: [...]).
+     Astro then self-hosts them and sets these two variables itself; delete these lines. */
+  --font-display: Georgia, serif;
+  --font-body: system-ui, sans-serif;
+
+  /* From DESIGN.md (Modern Nest Gear) */
+  --color-bg: #F7F3EC;
+  --color-surface: #FFFDF9;
+  --color-surface-soft: #EFEDE6;
+  --color-ink: #0F2C3D;
+  --color-muted: #5A6B63;
+  --color-primary: #476055;
+  --color-sage: #9BA99A;
+  --color-accent: #B15F2D;
+  --color-accent-hover: #9A4F22;
+  --color-on-accent: #ffffff;
+  --color-match: #F6E9DC;
+  --color-tan: #D89E6D;
+  --color-line: #E3E1D8;
+  --color-alert: #A4423A;
+  --color-alert-bg: #F8E5E1;
+
+  --radius: 12px;
+  --radius-card: 16px;
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+  --space-6: 6rem;
+
+  --content-width: 76rem;
+  --measure: 65ch;
+
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --dur: 160ms;
+}

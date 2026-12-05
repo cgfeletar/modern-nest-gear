@@ -1,0 +1,48 @@
+@import './tokens.css';
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; margin: 0 0 var(--space-2); text-wrap: balance; }
+p { margin: 0 0 var(--space-2); max-width: var(--measure); text-wrap: pretty; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-underline-offset: 0.2em; }
+
+:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; }
+
+.wrap { width: min(100% - 2 * var(--space-3), var(--content-width)); margin-inline: auto; }
+.section { padding-block: var(--space-5); }
+
+.button {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-1);
+  min-height: 44px; padding: 0.75rem 1.25rem;
+  background: var(--color-accent); color: var(--color-on-accent);
+  border: 0; border-radius: var(--radius);
+  font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
+  transition: transform var(--dur) var(--ease);
+}
+.button:hover { transform: translateY(-1px); }
+.button:active { transform: translateY(0); }
+
+.skip-link { position: absolute; left: -9999px; }
+.skip-link:focus { left: var(--space-2); top: var(--space-2); z-index: 100; background: var(--color-bg); padding: var(--space-1) var(--space-2); }
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/*
+  Reduced motion: remove movement, keep feedback. Colour and opacity changes
+  still show state; transforms and entrances stop. Add a rule here for every
+  new motion the build introduces.
+*/
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .button:hover, .button:active { transform: none; }
+  [data-enter] { animation: none !important; opacity: 1 !important; transform: none !important; }
+}

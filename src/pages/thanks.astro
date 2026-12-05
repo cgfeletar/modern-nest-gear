@@ -1,0 +1,16 @@
+---
+// Where the contact form lands after a successful send. Not indexed.
+import Base from '../layouts/Base.astro';
+import { getBusiness } from '../lib/content';
+const b = await getBusiness();
+---
+<Base title={`Message sent | ${b.name}`} description={`Your message to ${b.name} was sent.`} noindex>
+  <section class="section">
+    <div class="wrap">
+      <h1>Thanks, your message is on its way</h1>
+      <p>[NEED: when they reply, e.g. "We reply within one business day."]</p>
+      {b.telHref && <p>Need us sooner? Call <a href={b.telHref} data-track="call">{b.phone}</a>.</p>}
+      <p><a href="/" class="button">Back to the home page</a></p>
+    </div>
+  </section>
+</Base>

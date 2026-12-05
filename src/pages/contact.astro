@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import ContactForm from '../components/ContactForm.astro';
+import Hours from '../components/Hours.astro';
+import { getBusiness } from '../lib/content';
+const business = await getBusiness();
+---
+<Base title={`Contact | ${business.name}`} description={`Get in touch with ${business.name}${business.city ? ` in ${business.city}` : ''}.`}>
+  <section class="section">
+    <div class="wrap grid">
+      <div>
+        <h1>Get in touch</h1>
+        <ContactForm business={business} />
+      </div>
+      <div>
+        {business.telHref && <p><a href={business.telHref} data-track="call">{business.phone}</a></p>}
+        {business.address && <p>{business.mapsUrl ? <a href={business.mapsUrl} data-track="directions">{business.address}</a> : business.address}</p>}
+        <Hours business={business} />
+      </div>
+    </div>
+  </section>
+</Base>
+<style>
+  .grid { display: grid; gap: var(--space-5); grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
+</style>

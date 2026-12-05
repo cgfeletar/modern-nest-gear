@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+!.env.example
+.DS_Store
+.claude/pipeline/screenshots/
+
+# Third-party skills, installed from site-starter/skills.lock.json
+.claude/skills/design-taste-frontend/
+.claude/skills/impeccable/
+.claude/skills/copywriting/
+.claude/skills/copy-editing/
+.claude/skills/cro/
+.claude/skills/product-marketing/
+.claude/skills/web-quality-audit/
+.claude/skills/core-web-vitals/
+.claude/skills/performance/
+.claude/skills/best-practices/
+.taste-skill/

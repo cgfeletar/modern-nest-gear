@@ -1,0 +1,94 @@
+# Modern Nest Gear
+
+A baby gear spec-comparison site (modernnestgear.com) built from Caitlyn's site-starter. It earns from affiliate links. The goal: parents compare real numbers, with a source for every one, in a design that feels soft and calm rather than like a spreadsheet.
+
+The site-starter was written for local businesses. **Read "Project rules" below first: they replace the house rules that only make sense for a local business.**
+
+## Read first, every session
+
+1. `.agents/product-marketing.md` (also `PRODUCT.md`): the client brief. Business facts, audience, voice, main action.
+2. `DESIGN.md`: the design system for this client.
+3. `references/`: screenshots and URLs of sites the client and Caitlyn chose. Open each file and each URL, then study what they share before designing.
+4. `docs/lessons.md`: what went wrong on past builds.
+5. `.claude/pipeline/plan.md`: the build plan, data schema and "best for" rules.
+
+If the brief or DESIGN.md is still the empty template, stop and fill them first (`/build-site` stage 0 does this).
+
+## How to build
+
+Run `/build-site`. It walks the pipeline in `.claude/skills/build-site/SKILL.md` with two approval gates. For small changes after launch, edit directly and run `npm run verify`.
+
+
+## Project rules (win over the house rules below where they conflict)
+
+The house rules were written for local businesses. For this site:
+
+A. **Every spec has a source.** Each product's specs live in `src/content/products/<category>/<slug>.json`. Every spec value carries a source URL (manufacturer spec page or manual first, then a major retailer listing). A spec with no source isn't shipped; `check-site` fails the build. Where two sources disagree, keep the manufacturer's value, record the other in `conflicts`, and the page shows a "sources disagree" note. This is house rule 6 made strict: never estimate, convert loosely, or fill a gap from memory. A missing value shows as an en dash.
+
+B. **Every product has a `lastChecked` date and a recall check.** Before a product ships, check CPSC recalls (cpsc.gov/Recalls) for that brand and model. A product under an open recall is shown with a recall badge and link, and is excluded from every "best for" list.
+
+C. **We don't test products and never say we do.** No star ratings, no "our pick", no "tested", no fake reviews or testimonials, no aggregateRating in schema. A "best for" page means "these products meet this measurable rule", and the page states the rule.
+
+D. **No safety advice beyond the label.** Repeat the manufacturer's limits (weight, height, age, use) exactly. Link to the manual. Never write that something is "safe" or "safer". Safe-sleep and car seat installation questions point to AAP and NHTSA resources.
+
+E. **Affiliate disclosure on every page with a retailer link**, above the first link, plus a full disclosure page. Amazon's required line ("As an Amazon Associate I earn from qualifying purchases") goes in the footer and on the disclosure page once the account is approved. Retailer links use `rel="sponsored noopener"`.
+
+F. **No scraped product photos.** Use the category line drawings until images come through an approved retailer image API.
+
+G. **"Best for" pages are generated from data, with guardrails.** Each is a saved filter defined in `src/content/best/<slug>.json` with a measurable rule. A page only builds if at least 5 non-recalled products match. Never create a page per possible filter combination.
+
+H. **What doesn't apply here:** house rules 1 (business facts and Google Business Profile), 5 (phone on first screen, contact form), 7 as written (no client editor; content still lives in data files), the local SEO step in the seo agent, and `LocalBusinessSchema`. Use `Organization` + `WebSite` sitewide, `BreadcrumbList` everywhere, `ItemList` on category and "best for" pages, and `Product` (name, brand, model, gtin when sourced, no ratings or prices we can't keep current) on product pages.
+
+I. **Copy voice** follows the brief: warm, a bit funny, straight to the point, like a friend who knows everything about baby gear. No cutesy baby talk. Humor never touches safety info, spec labels or disclosures.
+
+J. **Prices aren't stored.** Prices change daily, so buttons say "Check price" and link out. Don't show a price unless it comes from a live retailer API.
+
+## House rules
+
+These win over any installed skill. Third-party skills are written for general use; this file is written for these clients.
+
+1. **Real business facts, from one place.** Name, address, phone and hours come only from `src/data/business.json` and must match the client's Google Business Profile exactly. Taste Skill's stand-ins (`.example` emails, no house numbers, OpenStreetMap links, no phone) are for demos and never ship. A missing fact becomes `[NEED: ...]`, which fails `npm run check:site` so it can't go live by accident.
+2. **DESIGN.md and references win** over any palette, font pairing or layout a skill deals. If a skill's gate disagrees, follow DESIGN.md and note the override in the report.
+3. **Quiet motion only.** Allowed: hover and press feedback, focus states, one hero entrance. Not allowed: video, autoplay, parallax, scroll-jacking, carousels, looping animation, shader or WebGL effects. Every motion has a `prefers-reduced-motion` rule in `global.css`. A local business is never classified as a tech site to unlock effects.
+4. **Depth without motion.** Get layers from overlapping images and type, a real photography grid, a contrasting brand band, texture in color, and confident typography. This is where the effort goes.
+5. **Practical first.** On a phone, the main action and the phone number are on the first screen. Address, hours and phone are on the home page and in the footer of every page. The contact form is short.
+6. **Never invent claims.** No made-up prices, awards, years in business, reviews, testimonials or stats. Use only what the brief gives; ask for the rest.
+7. **Content in data, not markup.** Anything the client might change (hours, services, FAQs, copy) lives in `src/data/` so the Keystatic editor can reach it.
+8. **Real photos first.** The client's own photos beat any stand-in. Stand-ins get listed in the report as "client to replace". Images use `astro:assets` with width, height and real alt text.
+9. **Copy sounds like this business, not like AI.** Write from the brief's customer language (phrases from reviews, DMs and the client's own words) and use some of it nearly verbatim. Concrete beats grand: say what they make, where, when and for whom. Never use these: nestled, elevate, seamless, unlock, unleash, "Welcome to...", "Whether you're X or Y", one-stop, look no further, delve, embark, tapestry, testament to, passionate about, we pride ourselves, cutting-edge, state-of-the-art, world-class, top-notch, curated, "Discover the...", "Experience the difference", your trusted partner. Also avoid reflex lists of three, stacked em dashes, rhetorical questions as headings, and headings that could sit on any competitor's site. `check-site` warns on these; rewrite rather than swap synonyms.
+10. **Test core functionality, not content.** Checks exist to catch real breakage: the build fails, a page errors or scrolls sideways, a link or form goes nowhere, SEO basics go missing, a placeholder ships. Never write tests that assert specific copy, headings, prices or images. Those change all the time and are reviewed by eye in the screenshots. Don't add a test per bug or per page. Add a check only when a real break could come back silently, and make it structural (in `scripts/check-site.mjs`, fast, no browser) when you can.
+
+## Which skill does what
+
+| Job | Skill or agent |
+| --- | --- |
+| Fill the client brief | `product-marketing` |
+| Write and polish page copy | `copywriting`, then `copy-editing` |
+| Build pages and visual system | `design-taste-frontend` (Taste Skill), following DESIGN.md |
+| Design critique and slop detection | `impeccable` (`critique`, `audit`, `detect`) |
+| Interface rules (forms, focus, touch targets) | `web-design-guidelines` |
+| Accessibility (WCAG 2.2 AA) | `accessibility` |
+| What every small-business site needs | `site-essentials` |
+| Conversion review | `cro` |
+| Speed and quality | `web-quality-audit`, `core-web-vitals`, `performance`, `best-practices` |
+| On-page, technical and local SEO, JSON-LD, GEO | `seo` agent |
+| Read-only review with a ship verdict | `site-reviewer` agent |
+| Something broke | `bug-fixer` agent |
+| After launch, on the live URL | claude-seo: `/seo local`, `/seo maps`, `/seo audit` |
+
+## Checks
+
+`npm run verify` = type check + build + screenshots at 390, 768 and 1440 into `.claude/pipeline/screenshots/` (fails on sideways scroll and console errors) + `check-site` (titles, one h1, alt text, JSON-LD, placeholders, broken internal links, phone links, forms that send nowhere, sitemap, robots, generic-copy warnings). Look at the screenshots, not just the code. Nothing goes to an approval gate unless verify passes.
+
+`npm run check:launch` runs the same checks with launch blockers (example.com, no og.jpg, starter favicon, missing phone, address or hours) as failures. It must pass before going live.
+
+## Stack (Astro)
+
+- Pages and components are `.astro` files and ship as plain HTML. Use a React component (`client:visible`) only for something truly interactive.
+- Shared styles: `src/styles/tokens.css` (from DESIGN.md) and `global.css`. Component styles stay scoped in the component.
+- Content: `src/data/*.json`, read through `src/lib/content.ts`. Editor at `/keystatic` in dev.
+- Fonts: register DESIGN.md's fonts in `astro.config.mjs` (`fonts: [...]`, example there) and add `<Font cssVariable="..." preload />` in `Base.astro`. Astro self-hosts them; no runtime requests to Google.
+- URLs have no trailing slash and pages build as `page.html`. Link to `/contact`, never `/contact/`.
+- Contact form: Netlify Forms by default (submissions land in `/thanks`). Set `formAction` in business.json only to use another provider.
+- Hosting: GitHub repo deployed by Netlify (`netlify.toml`: build, security headers, caching, 301 redirects for an old site's URLs).
+- Set `site` in `astro.config.mjs` to the real domain before launch.

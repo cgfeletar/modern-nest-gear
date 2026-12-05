@@ -1,0 +1,36 @@
+---
+// JSON-LD for the business. Every value here must also be visible on the page
+// (footer and contact page), or Google treats it as schema drift.
+import { ogImagePath, type Business } from '../lib/content';
+interface Props { business: Business; faqs?: readonly { question: string; answer: string }[] }
+const { business: b, faqs = [] } = Astro.props;
+const site = Astro.site?.toString().replace(/\/$/, '') ?? '';
+
+const schema: Record<string, unknown> = {
+  '@context': 'https://schema.org',
+  '@type': b.schemaType,
+  '@id': `${site}/#business`,
+  name: b.name,
+  description: b.description || undefined,
+  url: site,
+  telephone: b.phone || undefined,
+  email: b.email || undefined,
+  priceRange: b.priceRange || undefined,
+  image: ogImagePath ? `${site}${ogImagePath}` : undefined,
+  hasMap: b.mapsUrl || undefined,
+  areaServed: b.serviceArea || undefined,
+  sameAs: b.socials.length ? b.socials : undefined,
+  address: b.street
+    ? { '@type': 'PostalAddress', streetAddress: b.street, addressLocality: b.city, addressRegion: b.region, postalCode: b.postalCode, addressCountry: b.country }
+    : undefined,
+  openingHoursSpecification: b.hours.length
+    ? b.hours.map((h) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: h.days, opens: h.opens, closes: h.closes }))
+    : undefined,
+};
+
+const faqSchema = faqs.length
+  ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }
+  : null;
+---
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />
+{faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}

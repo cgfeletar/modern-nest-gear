@@ -1,0 +1,42 @@
+---
+import type { Business } from '../lib/content';
+import Hours from './Hours.astro';
+interface Props { business: Business }
+const { business: b } = Astro.props;
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div>
+      <p class="name">{b.name}</p>
+      {b.address && (
+        <address>
+          {b.mapsUrl ? <a href={b.mapsUrl} data-track="directions">{b.address}</a> : b.address}
+          {b.serviceArea && <><br />Serving {b.serviceArea}</>}
+        </address>
+      )}
+      {b.telHref && <p><a href={b.telHref} data-track="call">{b.phone}</a></p>}
+      {b.email && <p><a href={`mailto:${b.email}`} data-track="email">{b.email}</a></p>}
+    </div>
+    <div>
+      <p class="name">Hours</p>
+      <Hours business={b} />
+    </div>
+    {b.socials.length > 0 && (
+      <ul class="socials">
+        {b.socials.map((s) => <li><a href={s} rel="me">{new URL(s).hostname.replace('www.', '')}</a></li>)}
+      </ul>
+    )}
+  </div>
+  <div class="wrap legal">
+    <p>&copy; {year} {b.name} &middot; <a href="/privacy">Privacy</a></p>
+  </div>
+</footer>
+<style>
+  .site-footer { border-top: 1px solid var(--color-line); padding-block: var(--space-4) var(--space-2); margin-top: var(--space-5); }
+  .grid { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+  .name { font-weight: 700; }
+  address { font-style: normal; margin-bottom: var(--space-2); }
+  .socials { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.25rem; }
+  .legal { color: var(--color-muted); font-size: 0.875rem; margin-top: var(--space-3); }
+</style>

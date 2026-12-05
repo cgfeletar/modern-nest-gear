@@ -1,0 +1,32 @@
+---
+import type { Business } from '../lib/content';
+interface Props { business: Business }
+const { business: b } = Astro.props;
+const nav = [
+  { href: '/', label: 'Home' },
+  { href: '/contact', label: 'Contact' },
+];
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+---
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="/" class="brand">{b.name}</a>
+    <nav aria-label="Main">
+      <ul>
+        {nav.map((n) => <li><a href={n.href} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a></li>)}
+      </ul>
+    </nav>
+    <div class="actions">
+      {b.telHref && <a href={b.telHref} class="phone" data-track="call">{b.phone}</a>}
+      <a href={b.primaryAction.href} class="button" data-track="primary_action">{b.primaryAction.label}</a>
+    </div>
+  </div>
+</header>
+<style>
+  .site-header { border-bottom: 1px solid var(--color-line); }
+  .bar { display: flex; align-items: center; gap: var(--space-3); min-height: 4.5rem; flex-wrap: wrap; }
+  .brand { font-family: var(--font-display); font-weight: 700; text-decoration: none; margin-right: auto; }
+  ul { display: flex; gap: var(--space-2); list-style: none; margin: 0; padding: 0; }
+  .actions { display: flex; align-items: center; gap: var(--space-2); }
+  [aria-current='page'] { text-decoration-thickness: 2px; }
+</style>

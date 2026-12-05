@@ -1,0 +1,23 @@
+---
+// Template only. Have the client confirm it matches what they actually collect.
+// Not legal advice.
+import Base from '../layouts/Base.astro';
+import { getBusiness } from '../lib/content';
+const b = await getBusiness();
+---
+<Base title={`Privacy policy | ${b.name}`} description={`How ${b.name} handles information you share through this website.`}>
+  <section class="section">
+    <div class="wrap">
+      <h1>Privacy policy</h1>
+      <p>[NEED: last updated date]</p>
+      <h2>What we collect</h2>
+      <p>When you use our contact form, we receive the name, email, phone number and message you send. We use it only to reply to you.</p>
+      <h2>Analytics</h2>
+      <p>We use privacy-friendly analytics that do not use cookies or collect personal information. They count visits and actions like calls or form sends so we can improve the site.</p>
+      <h2>Sharing</h2>
+      <p>We do not sell your information. Our form provider and website host process it on our behalf.</p>
+      <h2>Contact</h2>
+      <p>Questions about this policy: {b.email || '[NEED: email]'}</p>
+    </div>
+  </section>
+</Base>

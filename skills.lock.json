@@ -1,0 +1,52 @@
+{
+  "_note": "Third-party skills, pinned to exact commits. scripts/install-skills.sh installs these into a site's .claude/skills/. To upgrade: read the new version's changes, then bump the commit here.",
+  "skills": [
+    {
+      "name": "design-taste-frontend",
+      "repo": "https://github.com/Leonxlnx/taste-skill",
+      "commit": "f6b76575f949707b4e3c37cd86cb44b0b98643e8",
+      "path": "skills/taste-skill",
+      "version": "2.5.1",
+      "license": "MIT",
+      "role": "Builds the pages: layout, type, photography, copy tells, finish gate in a real browser"
+    },
+    {
+      "name": "impeccable",
+      "repo": "https://github.com/pbakaus/impeccable",
+      "commit": "2b86d9c07b97d4bed7de23583e1bd1e58dd2baae",
+      "path": ".claude/skills/impeccable",
+      "version": "4.9.1",
+      "license": "Apache-2.0",
+      "role": "Design audit and critique; 59-rule slop detector. Its launcher downloads a checksum-verified binary on first run."
+    },
+    { "name": "copywriting", "repo": "https://github.com/coreyhaines31/marketingskills", "commit": "1f837447b20bb6f0e72d87b80ece1c221c362c7d", "path": "skills/copywriting", "license": "MIT", "role": "Page copy from the client brief" },
+    { "name": "copy-editing", "repo": "https://github.com/coreyhaines31/marketingskills", "commit": "1f837447b20bb6f0e72d87b80ece1c221c362c7d", "path": "skills/copy-editing", "license": "MIT", "role": "Polish pass on drafted copy" },
+    { "name": "cro", "repo": "https://github.com/coreyhaines31/marketingskills", "commit": "1f837447b20bb6f0e72d87b80ece1c221c362c7d", "path": "skills/cro", "license": "MIT", "role": "Conversion review of each page and the contact form" },
+    { "name": "product-marketing", "repo": "https://github.com/coreyhaines31/marketingskills", "commit": "1f837447b20bb6f0e72d87b80ece1c221c362c7d", "path": "skills/product-marketing", "license": "MIT", "role": "Fills in the client brief (.agents/product-marketing.md)" },
+    { "name": "web-quality-audit", "repo": "https://github.com/addyosmani/web-quality-skills", "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00", "path": "skills/web-quality-audit", "license": "MIT", "role": "Performance, accessibility, best practices audit" },
+    { "name": "core-web-vitals", "repo": "https://github.com/addyosmani/web-quality-skills", "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00", "path": "skills/core-web-vitals", "license": "MIT", "role": "LCP, INP, CLS fixes" },
+    { "name": "performance", "repo": "https://github.com/addyosmani/web-quality-skills", "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00", "path": "skills/performance", "license": "MIT", "role": "Images, fonts, loading" },
+    { "name": "best-practices", "repo": "https://github.com/addyosmani/web-quality-skills", "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00", "path": "skills/best-practices", "license": "MIT", "role": "Security headers, HTTPS, console errors" }
+  ],
+  "user_level": [
+    {
+      "name": "claude-seo",
+      "repo": "https://github.com/AgriciDaniel/claude-seo",
+      "tag": "v2.6.2",
+      "commit": "468ed5b0d9e3249394783710e54abb02837e326b",
+      "license": "MIT",
+      "role": "Live-site SEO audits after launch: /seo local, /seo maps, /seo audit. Installed once for your user, not per site.",
+      "install": "git clone --depth 1 --branch v2.6.2 https://github.com/AgriciDaniel/claude-seo /tmp/claude-seo && bash /tmp/claude-seo/install.sh (read install.sh first; it pins v2.6.2 itself)"
+    }
+  ],
+  "vendored": [
+    {
+      "name": "web-design-guidelines",
+      "repo": "https://github.com/vercel-labs/web-interface-guidelines",
+      "commit": "434b7f91364665f2f733b310ec54809bf8f37937",
+      "file": "command.md",
+      "license": "MIT",
+      "note": "Copied into core/.claude/skills/web-design-guidelines/guidelines.md. Vercel's skill fetches this file live on every run; a local copy keeps reviews repeatable."
+    }
+  ]
+}
