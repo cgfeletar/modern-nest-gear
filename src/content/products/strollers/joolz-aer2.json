@@ -1,0 +1,61 @@
+{
+  "name": "Joolz Aer2",
+  "brand": "Joolz",
+  "model": "Aer2",
+  "category": "strollers",
+  "subtype": "Travel",
+  "summary": "A 14.3 lb travel stroller that folds to carry-on size and comes with a baby nest so the reclined seat works from birth.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 14.3,
+      "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383"
+    },
+    "foldedIn": {
+      "value": [
+        20.9,
+        17.3,
+        9.2
+      ],
+      "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383",
+      "note": "Listed as 9.2 H × 17.3 W × 20.9 D"
+    },
+    "unfoldedIn": {
+      "value": [
+        33.5,
+        17.7,
+        41.9
+      ],
+      "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383",
+      "note": "Listed as 41.9 H × 17.7 W × 33.5 D"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383"
+    },
+    "flatForNewborn": {
+      "value": "Yes, fully reclined seat with included baby nest",
+      "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383"
+    },
+    "wheels": {
+      "value": "5.7 in front, 6.1 in rear",
+      "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383"
+    }
+  },
+  "conflicts": []
+}

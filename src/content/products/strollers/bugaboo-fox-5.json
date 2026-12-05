@@ -1,0 +1,81 @@
+{
+  "name": "Bugaboo Fox 5",
+  "brand": "Bugaboo",
+  "model": "Fox 5",
+  "category": "strollers",
+  "subtype": "All-terrain",
+  "summary": "An all-terrain stroller with big 11.8 in rear wheels and a handlebar that reaches 42.5 in. The bassinet-and-seat bundle folds in one piece with the bassinet attached.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://bugaboo.com/us-en/support/bugaboo-fox/",
+  "retailers": [
+    {
+      "name": "Bugaboo",
+      "url": "https://bugaboo.com/us-en/support/bugaboo-fox/"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 26.9,
+      "source": "https://www.bugaboo.com/jp-en/strollers/bugaboo-fox-5/refurbished-bugaboo-fox-5-RB100051MI.html",
+      "note": "With seat"
+    },
+    "foldedIn": {
+      "value": [
+        17.3,
+        23.6,
+        35.4
+      ],
+      "source": "https://www.bugaboo.com/us-en/refurbished-parts/bugaboo-fox-5-base-PP100052MI.html",
+      "note": "One-piece self-standing fold"
+    },
+    "unfoldedIn": {
+      "value": [
+        36.6,
+        23.6,
+        41.3
+      ],
+      "source": "https://www.bugaboo.com/us-en/refurbished-parts/bugaboo-fox-5-base-PP100052MI.html"
+    },
+    "handlebarMinIn": {
+      "value": 36.2,
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-fox-5/bugaboo-fox-5-base-100052MI.html"
+    },
+    "handlebarMaxIn": {
+      "value": 42.5,
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-fox-5/bugaboo-fox-5-base-100052MI.html"
+    },
+    "seatLimitLb": {
+      "value": 48.5,
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-fox-5/bugaboo-fox-5-base-100052MI.html"
+    },
+    "basketLimitLb": {
+      "value": 22,
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-fox-5/bugaboo-fox-5-base-100052MI.html"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://bugaboo.com/us-en/support/bugaboo-fox/"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://bugaboo.com/us-en/support/bugaboo-fox/"
+    },
+    "flatForNewborn": {
+      "value": "With bassinet (included in the bassinet and seat bundle)",
+      "source": "https://bugaboo.com/us-en/support/bugaboo-fox/"
+    },
+    "wheels": {
+      "value": "8.7 in front, 11.8 in rear",
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-fox-5/bugaboo-fox-5-base-100052MI.html"
+    },
+    "carSeatCompat": {
+      "value": "Bugaboo Turtle Air by Nuna and others, adapters needed",
+      "source": "https://www.bugaboo.com/jp-en/strollers/bugaboo-fox-5/refurbished-bugaboo-fox-5-RB100051MI.html"
+    }
+  },
+  "conflicts": []
+}

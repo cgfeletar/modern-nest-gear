@@ -46,8 +46,8 @@ const products = defineCollection({
       if (!cat.subtypes.includes(p.subtype)) {
         ctx.addIssue({ code: 'custom', path: ['subtype'], message: `"${p.subtype}" is not a ${cat.singular} subtype (${cat.subtypes.join(', ')})` });
       }
-      if (p.recall.status === 'open' && !p.recall.url) {
-        ctx.addIssue({ code: 'custom', path: ['recall', 'url'], message: 'an open recall needs the CPSC link' });
+      if (p.recall.status !== 'none' && (!p.recall.url || !p.recall.note)) {
+        ctx.addIssue({ code: 'custom', path: ['recall'], message: 'a recall needs the CPSC link and a note on which units it covers' });
       }
       const fields = Object.fromEntries(cat.fields.map((f) => [f.key, f]));
       for (const [key, s] of Object.entries(p.specs)) {

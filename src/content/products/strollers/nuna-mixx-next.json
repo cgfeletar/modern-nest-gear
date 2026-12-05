@@ -1,0 +1,76 @@
+{
+  "name": "Nuna MIXX next",
+  "brand": "Nuna",
+  "model": "MIXX next",
+  "category": "strollers",
+  "subtype": "Full-size",
+  "summary": "A full-size stroller with a true-flat recline, so no bassinet needed, and a fold that stands on its own. At 28.3 lb before the arm bar, it's one of the heavier ones.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.babylist.com/gp/nuna-mixx-next/21607/2210168",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/nuna-mixx-next/21607/2210168"
+    },
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://www.potterybarnkids.com/products/nuna-mixx-next-stroller/?pkey=cnuna"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 28.3,
+      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/2210168",
+      "note": "Without arm bar and insert"
+    },
+    "foldedIn": {
+      "value": [
+        19,
+        23.6,
+        27.5
+      ],
+      "source": "https://www.bloomingdales.com/shop/product/?ID=3946391"
+    },
+    "unfoldedIn": {
+      "value": [
+        32.7,
+        23.6,
+        45.3
+      ],
+      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/2210168"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/2210168"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.potterybarnkids.com/products/nuna-mixx-next-stroller/?pkey=cnuna"
+    },
+    "reclinePositions": {
+      "value": 5,
+      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/731997"
+    },
+    "flatForNewborn": {
+      "value": "Yes, true-flat recline",
+      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/731997"
+    },
+    "wheels": {
+      "value": "Rubber foam-filled tires",
+      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/2210168"
+    },
+    "suspension": {
+      "value": "All-wheel",
+      "source": "https://www.potterybarnkids.com/products/nuna-mixx-next-stroller/?pkey=cnuna"
+    },
+    "carSeatCompat": {
+      "value": "Nuna PIPA series, ring adapter included",
+      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/731998.md"
+    }
+  },
+  "conflicts": []
+}

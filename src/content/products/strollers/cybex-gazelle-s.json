@@ -1,0 +1,83 @@
+{
+  "name": "Cybex Gazelle S",
+  "brand": "Cybex",
+  "model": "Gazelle S",
+  "category": "strollers",
+  "subtype": "Single to double",
+  "summary": "A single-to-double that takes a second seat, cot or infant seat in place of its removable shopping basket. At 25.4 in wide it's built for sidewalks, not narrow aisles.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.cybex-online.com/en/us/p/10077350.html",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/cybex-gazelle-s-stroller-1795221201/38515/2847008"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 27.7,
+      "source": "https://www.cybex-online.com/en/us/p/10077350.html"
+    },
+    "foldedIn": {
+      "value": [
+        12,
+        25.4,
+        32.5
+      ],
+      "source": "https://www.cybex-online.com/en/us/p/10077350.html"
+    },
+    "unfoldedIn": {
+      "value": [
+        41.3,
+        25.4,
+        43.1
+      ],
+      "source": "https://www.cybex-online.com/en/us/p/10077350.html"
+    },
+    "handlebarMaxIn": {
+      "value": 43.1,
+      "source": "https://www.cybex-online.com/en/us/p/10077350.html",
+      "note": "Listed as handle height, assembled"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s.html"
+    },
+    "basketLimitLb": {
+      "value": 25,
+      "source": "https://www.cybex-online.com/en/us/p/10077350.html",
+      "note": "Removable shopping basket"
+    },
+    "flatForNewborn": {
+      "value": "With Gazelle S Cot or an infant car seat (sold separately)",
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s.html"
+    },
+    "suspension": {
+      "value": "All-wheel",
+      "source": "https://www.babylist.com/gp/cybex-gazelle-s-stroller-1795221201/38515/2847008"
+    },
+    "wheels": {
+      "value": "Foam (never-flat)",
+      "source": "https://www.babylist.com/gp/cybex-gazelle-s-stroller-1795221201/38515/2847008"
+    },
+    "carSeatCompat": {
+      "value": "Any CYBEX infant car seat, adapters included",
+      "source": "https://www.babylist.com/gp/cybex-gazelle-s-stroller-1795221201/38515/3045840"
+    },
+    "convertsToDouble": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/10077350.html"
+    }
+  },
+  "conflicts": [
+    {
+      "spec": "weightLb",
+      "otherValue": 28.4,
+      "source": "https://www.babylist.com/gp/cybex-gazelle-s-stroller-1795221201/38515/2847008"
+    }
+  ]
+}

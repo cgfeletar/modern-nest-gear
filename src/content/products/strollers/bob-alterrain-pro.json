@@ -1,0 +1,88 @@
+{
+  "name": "BOB Gear Alterrain Pro",
+  "brand": "BOB Gear",
+  "model": "Alterrain Pro",
+  "category": "strollers",
+  "subtype": "Jogging",
+  "summary": "A jogging stroller with air-filled 16 in rear tires, a hand brake and the tallest handlebar range we list: 31 to 48 in. It's also heavy, at 32.3 lb.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://bobgear.com/alterrain-pro",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-81607638"
+    },
+    {
+      "name": "REI",
+      "url": "https://rei.com/product/174791/bob-gear-alterrain-pro-jogging-stroller-black"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 32.3,
+      "source": "https://www.albeebaby.com/collections/jogging-strollers/products/bob-alterrain-pro-single-jogging-stroller-black"
+    },
+    "foldedIn": {
+      "value": [
+        39.3,
+        25.5,
+        16
+      ],
+      "source": "https://www.albeebaby.com/collections/jogging-strollers/products/bob-alterrain-pro-single-jogging-stroller-black",
+      "note": "Wheels on; 33 × 21.5 × 13 in with wheels off"
+    },
+    "unfoldedIn": {
+      "value": [
+        46,
+        25.5,
+        45.5
+      ],
+      "source": "https://www.locally.com/product/794151/bob-gear-alterrain-pro-jogging-stroller"
+    },
+    "handlebarMinIn": {
+      "value": 31,
+      "source": "https://www.albeebaby.com/collections/jogging-strollers/products/bob-alterrain-pro-single-jogging-stroller-black"
+    },
+    "handlebarMaxIn": {
+      "value": 48,
+      "source": "https://www.albeebaby.com/collections/jogging-strollers/products/bob-alterrain-pro-single-jogging-stroller-black"
+    },
+    "seatLimitLb": {
+      "value": 75,
+      "source": "https://www.albeebaby.com/collections/sale/products/bob-alterrain-pro-single-jogging-stroller-black"
+    },
+    "childHeightMaxIn": {
+      "value": 44,
+      "source": "https://www.albeebaby.com/collections/sale/products/bob-alterrain-pro-single-jogging-stroller-black"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://www.potterybarnkids.com/products/bob-gear-alterrain-pro-jogging-stroller/"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.potterybarnkids.com/products/bob-gear-alterrain-pro-jogging-stroller/"
+    },
+    "suspension": {
+      "value": "SmoothShox",
+      "source": "https://bobgear.com/alterrain-pro"
+    },
+    "wheels": {
+      "value": "Air-filled: 12 in front, 16 in rear",
+      "source": "https://www.albeebaby.com/collections/sale/products/bob-alterrain-pro-single-jogging-stroller-black"
+    },
+    "flatForNewborn": {
+      "value": "No. Seat from 8 weeks for walking and 8 months for jogging; from birth with an adapter and infant car seat",
+      "source": "https://bobgear.com/s/2019_BOB_Sellsheets_AlterrainPro_US.pdf"
+    },
+    "carSeatCompat": {
+      "value": "Britax, Chicco, Graco and others, with BOB adapter (sold separately)",
+      "source": "https://www.pumpstation.com/collections/strollers-1/products/bobgear-alterrainpro"
+    }
+  },
+  "conflicts": []
+}

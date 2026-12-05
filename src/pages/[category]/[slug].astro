@@ -52,6 +52,8 @@ const productLd = {
           <span class="badge">Specs checked {fullDate(p.lastChecked)}</span>
           {p.recall.status === 'open' ? (
             <a class="badge badge-alert" href={p.recall.url}>Open recall: read the CPSC notice</a>
+          ) : p.recall.status === 'resolved' ? (
+            <a class="badge badge-disagree" href={p.recall.url}>Past recall on some units: check yours</a>
           ) : (
             <span class="badge badge-ok">No open CPSC recalls as of {fullDate(p.recall.checkedAt)}</span>
           )}
@@ -76,6 +78,13 @@ const productLd = {
         )}
       </div>
     </section>
+
+    {p.recall.status === 'resolved' && (
+      <div class="card notice disagree">
+        <p class="notice-title">A past recall covered some units</p>
+        <p>{p.recall.note} <a href={p.recall.url}>Read the CPSC recall notice</a></p>
+      </div>
+    )}
 
     {p.recall.status === 'open' && (
       <div class="card notice alert">

@@ -1,0 +1,47 @@
+{
+  "name": "Graco Modes Nest",
+  "brand": "Graco",
+  "model": "Modes Nest",
+  "category": "strollers",
+  "subtype": "Full-size",
+  "summary": "A 23 lb full-size stroller whose seat flattens into a pramette, so no separate bassinet. The seat sits at three heights. We haven't found folded dimensions with a clear orientation yet.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.babylist.com/gp/graco-modes-nest-stroller/17815/1317036",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/graco-modes-nest-stroller/17815/1317036"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 23,
+      "source": "https://www.babylist.com/gp/graco-modes-nest-stroller/17815/1317036"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://babylist.com/gp/graco-modes-nest-travel-system/16765/2260528"
+    },
+    "childHeightMaxIn": {
+      "value": 45,
+      "source": "https://babylist.com/gp/graco-modes-nest-travel-system/16765/2260528"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/graco-modes-nest-stroller/17815/1317036"
+    },
+    "flatForNewborn": {
+      "value": "Yes, seat converts to a pramette",
+      "source": "https://www.babylist.com/gp/graco-modes-nest-travel-system-and-carry-cot-bundle/87446/3718782"
+    },
+    "carSeatCompat": {
+      "value": "Graco click-connect seats such as SnugRide and GoMax, no adapter",
+      "source": "https://www.babylist.com/gp/graco-modes-nest-stroller-and-gomax-baseless-infant-car-seat-bundle/87440/3704901"
+    }
+  },
+  "conflicts": []
+}

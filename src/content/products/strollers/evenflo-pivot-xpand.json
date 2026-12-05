@@ -1,0 +1,83 @@
+{
+  "name": "Evenflo Pivot Xpand",
+  "brand": "Evenflo",
+  "model": "Pivot Xpand",
+  "category": "strollers",
+  "subtype": "Single to double",
+  "summary": "A budget single-to-double that adds a second seat without tools or adapters. It's the widest and heaviest here: 26.5 in across and 30.2 lb.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/evenflo-pivot-xpand-modular-stroller-sabino-gray/-/A-89036224"
+    },
+    {
+      "name": "Evenflo",
+      "url": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 30.2,
+      "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers"
+    },
+    "foldedIn": {
+      "value": [
+        23.75,
+        26.5,
+        33.75
+      ],
+      "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers",
+      "note": "Listed as 26.5 W × 23.75 D × 33.75 H"
+    },
+    "unfoldedIn": {
+      "value": [
+        39,
+        26.5,
+        39.25
+      ],
+      "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers",
+      "note": "Listed as 26.5 W × 39.25 H × 39 D"
+    },
+    "seatLimitLb": {
+      "value": 55,
+      "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers"
+    },
+    "childHeightMaxIn": {
+      "value": 43,
+      "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers",
+      "note": "With toddler seat attached"
+    },
+    "flatForNewborn": {
+      "value": "Yes, lay-flat carriage mode",
+      "source": "https://evenflo.com/products/pivot-xpand-single-double-strollers"
+    },
+    "suspension": {
+      "value": "Rear-wheel",
+      "source": "https://evenflo.com/products/pivot-xpand-single-double-strollers"
+    },
+    "wheels": {
+      "value": "Large cruiser tires (EVA)",
+      "source": "https://evenflo.com/products/pivot-xpand-single-double-strollers"
+    },
+    "carSeatCompat": {
+      "value": "Evenflo LiteMax and SafeMax, no adapter needed",
+      "source": "https://www.babylist.com/gp/evenflo-pivot-xpand-modular-stroller/25509/1465364"
+    },
+    "convertsToDouble": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://evenflo.com/products/pivot-xpand-modular-stroller-support-1"
+}

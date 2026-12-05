@@ -1,0 +1,67 @@
+{
+  "name": "Thule Shine",
+  "brand": "Thule",
+  "model": "Shine",
+  "category": "strollers",
+  "subtype": "Compact",
+  "summary": "A compact city stroller at 21.6 lb with a one-hand fold, all-wheel suspension and a basket rated to 22 lb, which is generous for its size.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.thule.com/en-us/strollers/compact-strollers/thule-shine-_-11400204",
+  "retailers": [
+    {
+      "name": "Thule",
+      "url": "https://www.thule.com/en-us/strollers/compact-strollers/thule-shine-_-11400204"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 21.6,
+      "source": "https://babylist.com/gp/thule-shine-stroller/25844/1216621"
+    },
+    "foldedIn": {
+      "value": [
+        27,
+        20.5,
+        13.8
+      ],
+      "source": "https://www.altitude-sports.com/p/thule-shine-stroller-thu-11400204"
+    },
+    "unfoldedIn": {
+      "value": [
+        35.4,
+        20.5,
+        38
+      ],
+      "source": "https://www.altitude-sports.com/p/thule-shine-stroller-thu-11400204"
+    },
+    "seatLimitLb": {
+      "value": 48.5,
+      "source": "https://babylist.com/gp/thule-shine-stroller/25844/1216621"
+    },
+    "basketLimitLb": {
+      "value": 22,
+      "source": "https://babylist.com/gp/thule-shine-stroller/25844/1216621"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://babylist.com/gp/thule-shine-stroller/25844/1216621"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://babylist.com/gp/thule-shine-stroller/25844/1216621"
+    },
+    "suspension": {
+      "value": "All-wheel",
+      "source": "https://babylist.com/gp/thule-shine-stroller/25844/1216621"
+    },
+    "flatForNewborn": {
+      "value": "With Thule accessories (sold separately)",
+      "source": "https://babylist.com/gp/thule-shine-stroller/25844/1216621"
+    }
+  },
+  "conflicts": []
+}

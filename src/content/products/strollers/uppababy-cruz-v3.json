@@ -1,0 +1,81 @@
+{
+  "name": "UPPAbaby Cruz V3",
+  "brand": "UPPAbaby",
+  "model": "Cruz V3",
+  "category": "strollers",
+  "subtype": "Full-size",
+  "summary": "A full-size stroller that's about 3 in narrower than the Vista and usable from birth without buying a bassinet. It doesn't expand to a double.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.target.com/p/-/A-95019212",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-95019212"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/uppababy-cruz-v3-stroller/74891"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 26.5,
+      "source": "https://www.babylist.com/gp/uppababy-cruz-v3-stroller/74891/2597102",
+      "note": "Frame and seat"
+    },
+    "foldedIn": {
+      "value": [
+        17,
+        22.5,
+        32.4
+      ],
+      "source": "https://www.bloomingdales.com/shop/product/p?ID=5664009",
+      "note": "With seat attached"
+    },
+    "unfoldedIn": {
+      "value": [
+        37.5,
+        22.5,
+        41.8
+      ],
+      "source": "https://www.bloomingdales.com/shop/product/p?ID=5664009"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.bloomingdales.com/shop/product/p?ID=5664009"
+    },
+    "childHeightMaxIn": {
+      "value": 40,
+      "source": "https://www.bloomingdales.com/shop/product/p?ID=5664009"
+    },
+    "basketLimitLb": {
+      "value": 30,
+      "source": "https://www.bloomingdales.com/shop/product/p?ID=5664009"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.bloomingdales.com/shop/product/p?ID=5664009"
+    },
+    "flatForNewborn": {
+      "value": "Yes, seat converts to carriage mode",
+      "source": "https://www.bloomingdales.com/shop/product/p?ID=5664009"
+    },
+    "wheels": {
+      "value": "Never-flat tires",
+      "source": "https://www.babylist.com/gp/uppababy-cruz-v3-stroller/74891/2597103"
+    },
+    "carSeatCompat": {
+      "value": "UPPAbaby Mesa and Aria attach without adapters",
+      "source": "https://www.zola.com/shop/product/uppababy_cruz_v3_stroller_meadowgreen"
+    },
+    "convertsToDouble": {
+      "value": false,
+      "source": "https://www.babylist.com/gp/uppababy-cruz-v3-stroller/74891/2597103"
+    }
+  },
+  "conflicts": []
+}

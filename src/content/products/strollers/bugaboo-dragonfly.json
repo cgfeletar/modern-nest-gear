@@ -1,0 +1,83 @@
+{
+  "name": "Bugaboo Dragonfly",
+  "brand": "Bugaboo",
+  "model": "Dragonfly",
+  "category": "strollers",
+  "subtype": "Compact",
+  "summary": "A city stroller that folds with one hand without taking the seat off, then stands on its own. It's 21.8 lb and 20.5 in wide, narrow for a stroller with a full-size seat.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-05",
+    "url": "https://www.cpsc.gov/Recalls/2024/Bugaboo-Recalls-Dragonfly-Seat-Strollers-Due-to-Injury-Hazard-Recall-Alert",
+    "note": "In December 2023, Bugaboo recalled Dragonfly seats sold May to June 2023 with certain serial numbers. Check the serial label under your seat against the notice."
+  },
+  "productUrl": "https://www.target.com/p/product/-/A-89285444",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/product/-/A-89285444"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 21.8,
+      "source": "https://www.bugaboo.com/es-es/carritos/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html",
+      "note": "With seat"
+    },
+    "foldedIn": {
+      "value": [
+        14.2,
+        20.5,
+        35.4
+      ],
+      "source": "https://www.bugaboo.com/au-en/prams/bugaboo-dragonfly/pretty-perfect-bugaboo-dragonfly-stroller-PP100176MI.html",
+      "note": "Listed as 36 × 52 × 90 cm, one-piece fold with seat"
+    },
+    "unfoldedIn": {
+      "value": [
+        42,
+        20.5,
+        41
+      ],
+      "source": "https://www.bugaboo.com/es-es/carritos/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "handlebarMinIn": {
+      "value": 39,
+      "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "handlebarMaxIn": {
+      "value": 41.3,
+      "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "basketLimitLb": {
+      "value": 22,
+      "source": "https://www.bugaboo.com/fr-fr/poussettes/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://www.bugaboo.com/it-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.bugaboo.com/it-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "suspension": {
+      "value": "Full suspension",
+      "source": "https://www.bugaboo.com/fr-fr/poussettes/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "wheels": {
+      "value": "7 in front, 8.5 in rear",
+      "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "carSeatCompat": {
+      "value": "Bugaboo Turtle One and Turtle Air by Nuna, adapters included",
+      "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    }
+  },
+  "conflicts": []
+}

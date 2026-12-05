@@ -1,0 +1,85 @@
+{
+  "name": "UPPAbaby Vista V3",
+  "brand": "UPPAbaby",
+  "model": "Vista V3",
+  "category": "strollers",
+  "subtype": "Single to double",
+  "summary": "The big, expandable one: a full-size stroller that takes a second seat when you need it. The trade-off is bulk, at 27.6 lb and nearly 26 in wide.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.target.com/p/uppababy-vista-v3-full-size-stroller/-/A-95053982",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/uppababy-vista-v3-full-size-stroller/-/A-95053982"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/uppababy-vista-v3-stroller/54909"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 27.6,
+      "source": "https://babylist.com/gp/uppababy-vista-v3-stroller/54909",
+      "note": "Frame and seat"
+    },
+    "foldedIn": {
+      "value": [
+        16.3,
+        25.7,
+        33.8
+      ],
+      "source": "https://bloomingdales.com/shop/product/uppababy-vista-v3-stroller?ID=5209811",
+      "note": "With seat attached"
+    },
+    "unfoldedIn": {
+      "value": [
+        36.5,
+        25.7,
+        39.5
+      ],
+      "source": "https://bloomingdales.com/shop/product/uppababy-vista-v3-stroller?ID=5209811"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.rei.com/product/2475800001"
+    },
+    "childHeightMaxIn": {
+      "value": 40,
+      "source": "https://www.rei.com/product/2475800001"
+    },
+    "basketLimitLb": {
+      "value": 30,
+      "source": "https://www.babylist.com/gp/uppababy-vista-v3-stroller/54909/2848472.md"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.target.com/p/uppababy-vista-v3-full-size-stroller/-/A-95053982"
+    },
+    "flatForNewborn": {
+      "value": "With UPPAbaby bassinet (sold separately)",
+      "source": "https://bloomingdales.com/shop/product/uppababy-vista-v3-stroller?ID=5209811"
+    },
+    "suspension": {
+      "value": "All-wheel",
+      "source": "https://www.target.com/p/-/A-94810056"
+    },
+    "wheels": {
+      "value": "Never-flat tires",
+      "source": "https://www.babylist.com/gp/uppababy-vista-v3-stroller/54909/2848472.md"
+    },
+    "carSeatCompat": {
+      "value": "UPPAbaby Mesa and Aria attach without adapters",
+      "source": "https://bloomingdales.com/shop/product/uppababy-vista-v3-stroller?ID=5209811"
+    },
+    "convertsToDouble": {
+      "value": true,
+      "source": "https://bloomingdales.com/shop/product/uppababy-vista-v3-stroller?ID=5209811"
+    }
+  },
+  "conflicts": []
+}

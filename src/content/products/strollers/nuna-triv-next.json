@@ -1,0 +1,86 @@
+{
+  "name": "Nuna TRIV next",
+  "brand": "Nuna",
+  "model": "TRIV next",
+  "category": "strollers",
+  "subtype": "Compact",
+  "summary": "An 18.4 lb stroller with a full-size feel and a fold that stands up. Nuna recommends a PIPA car seat until about 6 months, since the seat doesn't lie flat.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693",
+  "retailers": [
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://www.potterybarnkids.com/products/nuna-triv-next-stroller/"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/nuna-triv-next/35739/2903041"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 18.4,
+      "source": "https://www.potterybarnkids.com/products/nuna-triv-next-stroller/",
+      "note": "Without insert, arm bar and canopy (about 2.6 lb more with them)"
+    },
+    "foldedIn": {
+      "value": [
+        24,
+        22.5,
+        15
+      ],
+      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
+    },
+    "unfoldedIn": {
+      "value": [
+        33.5,
+        22.5,
+        42.25
+      ],
+      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.potterybarnkids.com/products/nuna-triv-next-stroller/"
+    },
+    "basketLimitLb": {
+      "value": 10,
+      "source": "https://www.potterybarnkids.com/products/nuna-triv-next-stroller/"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
+    },
+    "suspension": {
+      "value": "All-wheel",
+      "source": "https://babylist.com/gp/nuna-triv-next-stroller/35739/2127167"
+    },
+    "wheels": {
+      "value": "Rubber, foam-filled",
+      "source": "https://www.potterybarnkids.com/products/nuna-triv-next-stroller/"
+    },
+    "flatForNewborn": {
+      "value": "No. Nuna recommends a PIPA car seat until about 6 months",
+      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
+    },
+    "carSeatCompat": {
+      "value": "Nuna PIPA series, ring adapter included",
+      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
+    }
+  },
+  "conflicts": [
+    {
+      "spec": "unfoldedIn",
+      "otherValue": [
+        37,
+        22.5,
+        42.25
+      ],
+      "source": "https://www.potterybarnkids.com/products/nuna-triv-next-stroller/"
+    }
+  ]
+}

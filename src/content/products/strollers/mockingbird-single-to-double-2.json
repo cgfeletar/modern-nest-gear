@@ -1,0 +1,88 @@
+{
+  "name": "Mockingbird Single-to-Double 2.0",
+  "brand": "Mockingbird",
+  "model": "Single-to-Double 2.0",
+  "category": "strollers",
+  "subtype": "Single to double",
+  "summary": "An expandable stroller that's a lot cheaper than most single-to-doubles. It's 25.5 in wide and 27 lb as a single, and the handlebar rotates rather than telescopes.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-05",
+    "url": "https://www.cpsc.gov/Recalls/2023/Mockingbird-Recalls-Single-to-Double-Strollers-Due-to-Fall-Hazard",
+    "note": "In November 2022, Mockingbird recalled Single-to-Double strollers with lot numbers 20091 to 22602, sold March 2020 to September 2022. The lot number is on the white label inside the left side of the frame."
+  },
+  "productUrl": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
+    },
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/mockingbird-single-to-double-stroller-2-0-sea-windowpane/-/A-89526142"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 27,
+      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982",
+      "note": "Single seat"
+    },
+    "foldedIn": {
+      "value": [
+        34,
+        25.5,
+        18
+      ],
+      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
+    },
+    "unfoldedIn": {
+      "value": [
+        33,
+        25.5,
+        40
+      ],
+      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
+    },
+    "childHeightMaxIn": {
+      "value": 42,
+      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://babylist.com/gp/mockingbird-mockingbird-single-to-double-stroller/19982"
+    },
+    "flatForNewborn": {
+      "value": "With Mockingbird bassinet or infant accessories (sold separately)",
+      "source": "https://babylist.com/gp/mockingbird-mockingbird-single-to-double-stroller/19982"
+    },
+    "suspension": {
+      "value": "All-wheel",
+      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0-and-bassinet-bundle/72177/2394435"
+    },
+    "wheels": {
+      "value": "Never-flat",
+      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0-and-bassinet-bundle/72177/2394435"
+    },
+    "carSeatCompat": {
+      "value": "Select Nuna, Chicco, Britax, Graco, Cybex and Maxi-Cosi seats, with Mockingbird adapter",
+      "source": "https://www.babylist.com/hello-baby/mockingbird-single-to-double-stroller"
+    },
+    "convertsToDouble": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
+    }
+  },
+  "conflicts": [
+    {
+      "spec": "weightLb",
+      "otherValue": 26.5,
+      "source": "https://www.target.com/p/mockingbird-single-to-double-stroller-2-0-sea-windowpane/-/A-89526142"
+    }
+  ]
+}

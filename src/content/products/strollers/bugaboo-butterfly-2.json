@@ -1,0 +1,79 @@
+{
+  "name": "Bugaboo Butterfly 2",
+  "brand": "Bugaboo",
+  "model": "Butterfly 2",
+  "category": "strollers",
+  "subtype": "Travel",
+  "summary": "A 16 lb travel stroller that folds small enough for most overhead bins. The seat doesn't recline flat and the handlebar is fixed at 40.3 in.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.target.com/p/-/A-94630867",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-94630867"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/bugaboo-butterfly-2-complete-stroller/74320/2491085"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 16,
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
+    },
+    "foldedIn": {
+      "value": [
+        9.6,
+        17.6,
+        21.8
+      ],
+      "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html",
+      "note": "Listed as 17.6 × 9.6 × 21.8 in (width first)"
+    },
+    "unfoldedIn": {
+      "value": [
+        37.2,
+        17.6,
+        40.5
+      ],
+      "source": "https://www.bugaboo.com/be-fr/poussettes/bugaboo-butterfly-2/bugaboo-butterfly-2-poussette-de-voyage-PM007649.html",
+      "note": "Listed as 17.6 × 37.2 × 40.5 in (width first)"
+    },
+    "handlebarMinIn": {
+      "value": 40.3,
+      "source": "https://www.bugaboo.com/it-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html",
+      "note": "Single height listed"
+    },
+    "handlebarMaxIn": {
+      "value": 40.3,
+      "source": "https://www.bugaboo.com/it-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html",
+      "note": "Single height listed"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.bugaboo.com/it-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
+    },
+    "basketLimitLb": {
+      "value": 17.6,
+      "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
+    },
+    "flatForNewborn": {
+      "value": "No. Usable from birth in the most reclined position, which is not flat",
+      "source": "https://www.babylist.com/gp/bugaboo-butterfly-2-complete-stroller/74320/2491085"
+    },
+    "wheels": {
+      "value": "5.5 in front, 6 in rear",
+      "source": "https://www.bugaboo.com/it-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
+    },
+    "carSeatCompat": {
+      "value": "Bugaboo Turtle Air by Nuna, with Butterfly 2 adapters",
+      "source": "https://www.babylist.com/gp/bugaboo-butterfly-2-complete-stroller/74320/2491085"
+    }
+  },
+  "conflicts": []
+}

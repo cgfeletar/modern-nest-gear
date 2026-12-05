@@ -1,0 +1,83 @@
+{
+  "name": "UPPAbaby Minu V3",
+  "brand": "UPPAbaby",
+  "model": "Minu V3",
+  "category": "strollers",
+  "subtype": "Travel",
+  "summary": "A 16.7 lb travel stroller that folds to 10 × 18 × 21.5 in and works from birth without extra parts. The handlebar doesn't adjust.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.target.com/p/-/A-95019207",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-95019207"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/uppababy-minu-v3-stroller/70504"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 16.7,
+      "source": "https://www.albeebaby.com/collections/dc_oos/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
+    },
+    "foldedIn": {
+      "value": [
+        10,
+        18,
+        21.5
+      ],
+      "source": "https://www.albeebaby.com/collections/dc_oos/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
+    },
+    "unfoldedIn": {
+      "value": [
+        34.5,
+        18,
+        41
+      ],
+      "source": "https://www.albeebaby.com/collections/dc_oos/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.albeebaby.com/collections/dc_oos/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
+    },
+    "childHeightMaxIn": {
+      "value": 40,
+      "source": "https://www.albeebaby.com/collections/dc_oos/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
+    },
+    "basketLimitLb": {
+      "value": 20,
+      "source": "https://www.albeebaby.com/collections/uppababy/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://www.albeebaby.com/collections/uppababy/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.albeebaby.com/collections/uppababy/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
+    },
+    "flatForNewborn": {
+      "value": "Usable from birth without accessories (deep recline, foot barrier)",
+      "source": "https://www.babylist.com/gp/uppababy-minu-v3-stroller/70504/2348685"
+    },
+    "suspension": {
+      "value": "All-wheel",
+      "source": "https://www.albeebaby.com/collections/uppababy/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
+    },
+    "carSeatCompat": {
+      "value": "UPPAbaby Mesa and Aria, with adapters",
+      "source": "https://www.albeebaby.com/collections/uppababy/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
+    },
+    "convertsToDouble": {
+      "value": false,
+      "source": "https://www.albeebaby.com/collections/dc_oos/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
+    }
+  },
+  "conflicts": []
+}

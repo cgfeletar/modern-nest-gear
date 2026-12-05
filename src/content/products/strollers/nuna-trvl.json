@@ -1,0 +1,77 @@
+{
+  "name": "Nuna TRVL",
+  "brand": "Nuna",
+  "model": "TRVL",
+  "category": "strollers",
+  "subtype": "Travel",
+  "summary": "A 13.6 lb travel stroller that folds itself at the push of a button and takes Nuna PIPA car seats with no adapters. The seat itself is for babies who can sit up.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://potterybarnkids.com/products/nuna-trvl-stroller",
+  "retailers": [
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://potterybarnkids.com/products/nuna-trvl-stroller"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/nuna-trvl-easy-fold-compact-stroller-carry-bag/24317/1152292"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 13.6,
+      "source": "https://potterybarnkids.com/products/nuna-trvl-stroller",
+      "note": "Without canopy and arm bar (about 1 lb more with them)"
+    },
+    "foldedIn": {
+      "value": [
+        24,
+        20.25,
+        11
+      ],
+      "source": "https://www.dillards.com/p/nuna-trvl-self-folding-sterling-compact-stroller/521403226",
+      "note": "Arm bar removed"
+    },
+    "unfoldedIn": {
+      "value": [
+        32.5,
+        20.25,
+        44
+      ],
+      "source": "https://www.dillards.com/p/nuna-trvl-self-folding-sterling-compact-stroller/521403226"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://potterybarnkids.com/products/nuna-trvl-stroller"
+    },
+    "basketLimitLb": {
+      "value": 10,
+      "source": "https://potterybarnkids.com/products/nuna-trvl-stroller"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/nuna-trvl-easy-fold-compact-stroller-carry-bag/24317/1433822"
+    },
+    "suspension": {
+      "value": "Front and rear",
+      "source": "https://babylist.com/gp/nuna-trvl-easy-fold-compact-stroller-carry-bag/24317/1211155"
+    },
+    "flatForNewborn": {
+      "value": "No. Seat from when baby can sit up; from birth with a Nuna PIPA car seat",
+      "source": "https://babylist.com/hello-baby/nuna-trvl-strollers-comparison-video-flowchart"
+    },
+    "wheels": {
+      "value": "6 in front, 6.75 in rear",
+      "source": "https://potterybarnkids.com/products/nuna-trvl-stroller"
+    },
+    "carSeatCompat": {
+      "value": "Nuna PIPA series, no adapters",
+      "source": "https://babylist.com/hello-baby/nuna-trvl-strollers-comparison-video-flowchart"
+    }
+  },
+  "conflicts": []
+}
