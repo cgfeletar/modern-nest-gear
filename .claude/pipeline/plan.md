@@ -128,5 +128,5 @@ About 30 at launch, only for pairs people actually search ("[product] vs [produc
 
 - Approved 2026-12-05: the plan, Plausible for analytics, removing Keystatic.
 - Contact email: cgfeletar@gmail.com
-- Logo: round 1 options on the design canvas, waiting on a pick.
-- [NEED: Pinterest profile username to confirm the pin.it link]
+- Logo: option A (pram) picked; distinctive variations in progress.
+- Pinterest: @modernnestgear

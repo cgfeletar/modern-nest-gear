@@ -12,7 +12,7 @@ This is not a local business. It's a spec-comparison site for baby gear that ear
 - Domain: modernnestgear.com
 - What it is, in one sentence: Side-by-side specs for baby gear, down to the folded dimensions, so parents can compare without opening 14 tabs.
 - Owner: Caitlyn Feletar (Portland, Oregon)
-- Social: Pinterest is the main channel. Short link from Caitlyn: https://pin.it/3uXQnm8sy [NEED: confirm the profile username, so the full pinterest.com URL goes in sameAs]
+- Social: Pinterest is the main channel. https://www.pinterest.com/modernnestgear (@modernnestgear)
 - Contact: cgfeletar@gmail.com (corrections and brand inquiries)
 - Money: affiliate links (Amazon Associates first, applied for with the Pinterest account). Display ads later, only if traffic justifies them.
 
@@ -61,7 +61,7 @@ This is not a local business. It's a spec-comparison site for baby gear that ear
 - Pages: home, a hub per category, a page per product, "best for" lists, a small set of head-to-head comparisons, How we get our numbers, affiliate disclosure, privacy, corrections.
 - Must-have features: sortable and filterable spec tables, "best for" lists generated from measurable rules, source link on every spec, "last checked" dates, recall flags, Pinterest-friendly share images.
 - Who edits after launch: Claude (and Claude Duet for upkeep), with Caitlyn reviewing. Keystatic is removed (approved 2026-12-05).
-- Assets: palette chosen (see DESIGN.md). Logo: round 1 options drawn (pram, bassinet, measured pram, crib badge), waiting on Caitlyn's pick.
+- Assets: palette chosen (see DESIGN.md). Logo: Caitlyn picked option A (the pram), with variations being explored to make it more distinctive.
 - Analytics: Plausible (no cookie banner).
 - Budget for Caitlyn's time before launch: under 10 hours.
 
