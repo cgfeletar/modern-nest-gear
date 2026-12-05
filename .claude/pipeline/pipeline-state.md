@@ -1,7 +1,7 @@
 # Pipeline state
 
-- Stage: User gate 1 (plan approval)
+- Stage: 2 (design mockups), gate 1 passed 2026-12-05
 - Fix round: 0
 - Last updated: 2026-12-05
-- Done: stage 0 intake (brief, DESIGN.md, references, project rules in CLAUDE.md), plan.md drafted
-- Next: Caitlyn approves plan.md, then design mockups (category hub, product, best-for), then build
+- Done: intake, plan approved, logo round 1 drawn (canvas: https://claude.ai/artifact/KJGdwEPFpVa3Z9RmND55Sw)
+- Next: Caitlyn picks a logo; mock up category hub, product page and "best for" page; then build (remove Keystatic, Plausible, content collections)

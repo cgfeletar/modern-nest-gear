@@ -1,6 +1,6 @@
 # Build plan: Modern Nest Gear
 
-Status: draft for Caitlyn's approval (user gate 1). Last updated 2026-12-05.
+Status: approved by Caitlyn 2026-12-05 (user gate 1). Last updated 2026-12-05.
 
 ## 1. Sitemap
 
@@ -124,10 +124,9 @@ About 30 at launch, only for pairs people actually search ("[product] vs [produc
 - Weekly: 3 to 5 Pinterest pins from "best for" lists and product stats.
 - Monthly: short report from Associates and analytics.
 
-## 9. Open items
+## 9. Decisions and open items
 
-- [NEED: Pinterest profile URL]
-- [NEED: email for corrections and brand inquiries]
-- [NEED: logo, or OK to use a typeset wordmark at launch]
-- [NEED: analytics choice. Suggest Plausible or Netlify Analytics (no cookie banner needed)]
-- Decision: no Keystatic editor on this site (content is edited in the repo). OK to remove it?
+- Approved 2026-12-05: the plan, Plausible for analytics, removing Keystatic.
+- Contact email: cgfeletar@gmail.com
+- Logo: round 1 options on the design canvas, waiting on a pick.
+- [NEED: Pinterest profile username to confirm the pin.it link]

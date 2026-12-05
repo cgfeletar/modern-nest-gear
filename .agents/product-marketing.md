@@ -1,6 +1,6 @@
 # Brief: Modern Nest Gear
 
-Document version: 0.1 · Last updated: 2026-12-05
+Document version: 0.2 · Last updated: 2026-12-05
 
 The shared context every skill and agent reads before writing or designing. Impeccable reads the same file as `PRODUCT.md`.
 
@@ -12,8 +12,8 @@ This is not a local business. It's a spec-comparison site for baby gear that ear
 - Domain: modernnestgear.com
 - What it is, in one sentence: Side-by-side specs for baby gear, down to the folded dimensions, so parents can compare without opening 14 tabs.
 - Owner: Caitlyn Feletar (Portland, Oregon)
-- Social: Pinterest is the main channel. [NEED: Pinterest profile URL]
-- Contact: [NEED: email for corrections and brand inquiries]
+- Social: Pinterest is the main channel. Short link from Caitlyn: https://pin.it/3uXQnm8sy [NEED: confirm the profile username, so the full pinterest.com URL goes in sameAs]
+- Contact: cgfeletar@gmail.com (corrections and brand inquiries)
 - Money: affiliate links (Amazon Associates first, applied for with the Pinterest account). Display ads later, only if traffic justifies them.
 
 ## The main action
@@ -60,10 +60,12 @@ This is not a local business. It's a spec-comparison site for baby gear that ear
 - Launch size: 200+ products, roughly 25 to 40 per category.
 - Pages: home, a hub per category, a page per product, "best for" lists, a small set of head-to-head comparisons, How we get our numbers, affiliate disclosure, privacy, corrections.
 - Must-have features: sortable and filterable spec tables, "best for" lists generated from measurable rules, source link on every spec, "last checked" dates, recall flags, Pinterest-friendly share images.
-- Who edits after launch: Claude (and Claude Duet for upkeep), with Caitlyn reviewing. No client editor needed, so Keystatic isn't required.
-- Assets: palette chosen (see DESIGN.md). [NEED: logo, or OK to set the name in type for launch]
+- Who edits after launch: Claude (and Claude Duet for upkeep), with Caitlyn reviewing. Keystatic is removed (approved 2026-12-05).
+- Assets: palette chosen (see DESIGN.md). Logo: round 1 options drawn (pram, bassinet, measured pram, crib badge), waiting on Caitlyn's pick.
+- Analytics: Plausible (no cookie banner).
 - Budget for Caitlyn's time before launch: under 10 hours.
 
 ## Changelog
 
 - 2026-12-05: v0.1 written from kickoff answers (categories, audience, tone, palette).
+- 2026-12-05: v0.2 contact email, Pinterest link, Plausible, Keystatic removal, plan approved.
