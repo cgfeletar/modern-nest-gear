@@ -1,0 +1,54 @@
+{
+ "name": "Example Car Seat F",
+ "brand": "Example",
+ "model": "Car Seat F",
+ "category": "car-seats",
+ "subtype": "Convertible",
+ "summary": "Layout fixture with made-up numbers. Never shipped: only builds with MNG_FIXTURES=1.",
+ "lastChecked": "2026-12-01",
+ "recall": {
+  "status": "none",
+  "checkedAt": "2026-12-01"
+ },
+ "productUrl": "https://example.com/fixture-source",
+ "retailers": [
+  {
+   "name": "Amazon",
+   "url": "https://example.com/fixture-source"
+  },
+  {
+   "name": "Target",
+   "url": "https://example.com/fixture-source"
+  }
+ ],
+ "specs": {
+  "widthIn": {
+   "value": 16.7,
+   "source": "https://example.com/fixture-source"
+  },
+  "weightLb": {
+   "value": 19.8,
+   "source": "https://example.com/fixture-source"
+  },
+  "rearFacingLb": {
+   "value": [
+    5,
+    50
+   ],
+   "source": "https://example.com/fixture-source"
+  },
+  "faaApproved": {
+   "value": true,
+   "source": "https://example.com/fixture-source"
+  },
+  "expirationYears": {
+   "value": 8,
+   "source": "https://example.com/fixture-source"
+  },
+  "latch": {
+   "value": true,
+   "source": "https://example.com/fixture-source"
+  }
+ },
+ "conflicts": []
+}

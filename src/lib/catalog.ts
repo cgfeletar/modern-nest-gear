@@ -1,0 +1,112 @@
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { categories, categoryBySlug, type Filter, type SpecField } from './categories';
+
+export type Product = CollectionEntry<'products'>;
+export type BestList = CollectionEntry<'best'>;
+type Value = number | boolean | string | number[];
+
+/** A "best for" list only builds when at least this many products match (project rule G). */
+export const MIN_LIST_SIZE = 5;
+
+export const productSlug = (p: Product) => p.id.split('/').pop()!;
+export const productHref = (p: Product) => `/${p.data.category}/${productSlug(p)}`;
+export const bestHref = (b: BestList) => `/best/${b.id}`;
+
+export async function getProducts(category?: string) {
+  const all = await getCollection('products');
+  return all
+    .filter((p) => !category || p.data.category === category)
+    .sort((a, b) => a.data.name.localeCompare(b.data.name));
+}
+
+const num = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(1).replace(/\.0$/, ''));
+const metricOf: Record<string, (n: number) => string> = {
+  in: (n) => `${Math.round(n * 2.54)} cm`,
+  lb: (n) => `${(n * 0.4536).toFixed(1)} kg`,
+};
+
+/** The value as text, without its unit. */
+export function formatValue(field: SpecField, v: Value | undefined): string {
+  if (v === undefined) return '–';
+  if (field.type === 'bool') return v ? 'Yes' : 'No';
+  if (field.type === 'range' && Array.isArray(v)) return `${num(v[0])} to ${num(v[1])}`;
+  if (field.type === 'dims' && Array.isArray(v)) return v.map(num).join(' × ');
+  if (typeof v === 'number') return num(v);
+  return String(v);
+}
+
+/** The value with its unit, for prose and the spec sheet. */
+export function formatWithUnit(field: SpecField, v: Value | undefined): string {
+  const text = formatValue(field, v);
+  if (v === undefined || !field.unit) return text;
+  if (field.unit === 'years') return `${text} years`;
+  return `${text} ${field.unit}`;
+}
+
+/** Metric equivalent for single numbers in inches or pounds, shown small. */
+export function metric(field: SpecField, v: Value | undefined): string | undefined {
+  if (typeof v !== 'number' || !field.unit || !metricOf[field.unit]) return undefined;
+  return metricOf[field.unit](v);
+}
+
+/** A number to sort and filter on: volume for dims, the top of a range, 1/0 for yes/no. */
+export function sortValue(field: SpecField | undefined, v: Value | undefined): number | string | undefined {
+  if (v === undefined || !field) return undefined;
+  if (Array.isArray(v)) return field.type === 'range' ? v[1] : v.reduce((a, b) => a * b, 1);
+  if (typeof v === 'boolean') return v ? 1 : 0;
+  return v;
+}
+
+export function fieldOf(category: string, key: string) {
+  return categoryBySlug[category].fields.find((f) => f.key === key);
+}
+
+export function meets(p: Product, rule: Pick<Filter, 'spec' | 'op' | 'value'>): boolean {
+  const field = fieldOf(p.data.category, rule.spec);
+  const v = sortValue(field, p.data.specs[rule.spec]?.value);
+  if (v === undefined) return false;
+  const target = typeof rule.value === 'boolean' ? (rule.value ? 1 : 0) : rule.value;
+  if (rule.op === 'eq') return v === target;
+  if (typeof v !== 'number' || typeof target !== 'number') return false;
+  return rule.op === 'gte' ? v >= target : v <= target;
+}
+
+export function sortProducts(list: Product[], category: string, spec: string, dir: 'asc' | 'desc') {
+  const field = fieldOf(category, spec);
+  return [...list].sort((a, b) => {
+    const av = sortValue(field, a.data.specs[spec]?.value);
+    const bv = sortValue(field, b.data.specs[spec]?.value);
+    if (av === undefined) return 1;
+    if (bv === undefined) return -1;
+    const c = typeof av === 'number' && typeof bv === 'number' ? av - bv : String(av).localeCompare(String(bv));
+    return dir === 'asc' ? c : -c;
+  });
+}
+
+/** Products on a "best for" list: every rule met, no open recall, sorted. */
+export async function listProducts(list: BestList) {
+  const pool = (await getProducts(list.data.category)).filter((p) => p.data.recall.status !== 'open');
+  const matching = pool.filter((p) => list.data.rules.every((r) => meets(p, r)));
+  return sortProducts(matching, list.data.category, list.data.sort.spec, list.data.sort.dir);
+}
+
+/** The "best for" lists that have enough products to publish. */
+export async function getPublishedLists(category?: string) {
+  const lists = await getCollection('best');
+  const out: { list: BestList; products: Product[] }[] = [];
+  for (const list of lists) {
+    if (category && list.data.category !== category) continue;
+    const products = await listProducts(list);
+    if (products.length >= MIN_LIST_SIZE) out.push({ list, products });
+  }
+  return out;
+}
+
+export const monthYear = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+export const fullDate = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+
+/** Categories that have at least one product, so navigation never links to a missing page. */
+export async function getLiveCategories() {
+  const all = await getCollection('products');
+  return categories.filter((c) => all.some((p) => p.data.category === c.slug));
+}

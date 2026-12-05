@@ -1,0 +1,91 @@
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+import { categoryBySlug, categorySlugs } from './lib/categories';
+
+// A spec value always travels with the page it came from (project rule A).
+const spec = z.object({
+  value: z.union([z.number(), z.boolean(), z.string().min(1), z.array(z.number()).min(2).max(3)]),
+  source: z.url(),
+  note: z.string().optional(),
+});
+
+// Layout fixtures (made-up "Example" products) only load with MNG_FIXTURES=1,
+// for checking templates before real data exists. They never ship.
+const withFixtures = process.env.MNG_FIXTURES === '1';
+
+const products = defineCollection({
+  loader: glob({ pattern: withFixtures ? ['products/**/*.json', 'fixtures/products/**/*.json'] : 'products/**/*.json', base: './src/content' }),
+  schema: z
+    .object({
+      name: z.string(),
+      brand: z.string(),
+      model: z.string(),
+      category: z.enum(categorySlugs),
+      subtype: z.string(),
+      modelYear: z.number().int().optional(),
+      gtin: z.string().optional(),
+      summary: z.string().min(20),
+      lastChecked: z.coerce.date(),
+      recall: z.object({
+        status: z.enum(['none', 'open', 'resolved']),
+        checkedAt: z.coerce.date(),
+        url: z.url().optional(),
+        note: z.string().optional(),
+      }),
+      manualUrl: z.url().optional(),
+      productUrl: z.url(),
+      retailers: z.array(z.object({ name: z.string(), url: z.url() })).min(1),
+      specs: z.record(z.string(), spec),
+      conflicts: z
+        .array(z.object({ spec: z.string(), otherValue: z.union([z.number(), z.boolean(), z.string(), z.array(z.number())]), source: z.url() }))
+        .default([]),
+    })
+    .superRefine((p, ctx) => {
+      const cat = categoryBySlug[p.category];
+      if (!cat.subtypes.includes(p.subtype)) {
+        ctx.addIssue({ code: 'custom', path: ['subtype'], message: `"${p.subtype}" is not a ${cat.singular} subtype (${cat.subtypes.join(', ')})` });
+      }
+      if (p.recall.status === 'open' && !p.recall.url) {
+        ctx.addIssue({ code: 'custom', path: ['recall', 'url'], message: 'an open recall needs the CPSC link' });
+      }
+      const fields = Object.fromEntries(cat.fields.map((f) => [f.key, f]));
+      for (const [key, s] of Object.entries(p.specs)) {
+        const field = fields[key];
+        if (!field) {
+          ctx.addIssue({ code: 'custom', path: ['specs', key], message: `unknown ${cat.singular} spec "${key}"` });
+          continue;
+        }
+        const v = s.value;
+        const ok =
+          (field.type === 'number' && typeof v === 'number') ||
+          (field.type === 'bool' && typeof v === 'boolean') ||
+          (field.type === 'text' && typeof v === 'string') ||
+          (field.type === 'range' && Array.isArray(v) && v.length === 2 && v[0] <= v[1]) ||
+          (field.type === 'dims' && Array.isArray(v) && v.length === (field.dims?.split('×').length ?? 3));
+        if (!ok) ctx.addIssue({ code: 'custom', path: ['specs', key, 'value'], message: `"${key}" should be a ${field.type}${field.dims ? ` (${field.dims})` : ''}` });
+      }
+      for (const c of p.conflicts) {
+        if (!p.specs[c.spec]) ctx.addIssue({ code: 'custom', path: ['conflicts'], message: `conflict for "${c.spec}", which has no value` });
+      }
+    }),
+});
+
+// A "best for" list is a saved filter with a measurable rule (project rule G).
+const best = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/best' }),
+  schema: z.object({
+    category: z.enum(categorySlugs),
+    title: z.string(),
+    short: z.string(),
+    intro: z.string(),
+    rules: z.array(z.object({ spec: z.string(), op: z.enum(['gte', 'lte', 'eq']), value: z.union([z.number(), z.boolean(), z.string()]) })).min(1),
+    ruleText: z.string(),
+    why: z.object({ text: z.string(), source: z.url() }).optional(),
+    sort: z.object({ spec: z.string(), dir: z.enum(['asc', 'desc']) }),
+    highlight: z.array(z.string()).min(1),
+    related: z.array(z.string()).default([]),
+  }),
+});
+
+export const collections = { products, best };

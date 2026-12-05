@@ -1,52 +1,65 @@
 ---
 import '../styles/global.css';
+import { Font } from 'astro:assets';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Analytics from '../components/Analytics.astro';
-import { getBusiness, ogImagePath } from '../lib/content';
+import JsonLd from '../components/JsonLd.astro';
+import site from '../data/site.json';
 
 interface Props {
   title: string;
   description: string;
   image?: string;
   noindex?: boolean;
+  /** Full title as-is; otherwise " | Modern Nest Gear" is added. */
+  rawTitle?: boolean;
 }
-const { title, description, image = ogImagePath, noindex = false } = Astro.props;
-const business = await getBusiness();
+const { title, description, image = '/og.jpg', noindex = false, rawTitle = false } = Astro.props;
+const fullTitle = rawTitle ? title : `${title} | ${site.name}`;
 const canonical = new URL(Astro.url.pathname.replace(/(\.html)?\/?$/, '').replace(/\/index$/, '') || '/', Astro.site).toString();
-const ogImage = image ? new URL(image, Astro.site).toString() : undefined;
+const ogImage = new URL(image, Astro.site).toString();
+const org = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'Organization', '@id': new URL('/#org', Astro.site).toString(), name: site.name, url: Astro.site?.toString(), logo: new URL('/apple-touch-icon.png', Astro.site).toString(), email: site.email, sameAs: [site.pinterest] },
+    { '@type': 'WebSite', '@id': new URL('/#site', Astro.site).toString(), name: site.name, url: Astro.site?.toString(), publisher: { '@id': new URL('/#org', Astro.site).toString() } },
+  ],
+};
 ---
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
+    <title>{fullTitle}</title>
     <meta name="description" content={description} />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="sitemap" href="/sitemap-index.xml" />
-    {/* Self-hosted fonts: register them in astro.config.mjs, then uncomment.
-        <Font cssVariable="--font-display" preload />  (import { Font } from 'astro:assets') */}
+    <meta name="theme-color" content="#F7F3EC" />
+    <Font cssVariable="--font-display" preload />
+    <Font cssVariable="--font-body" preload />
 
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content={business.name} />
-    <meta property="og:title" content={title} />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     {!noindex && <meta property="og:url" content={canonical} />}
-    {ogImage && <meta property="og:image" content={ogImage} />}
-    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
 
+    <JsonLd data={org} />
     <slot name="head" />
     <Analytics />
   </head>
   <body>
     <a href="#main" class="skip-link">Skip to content</a>
-    <Header business={business} />
+    <Header />
     <main id="main">
       <slot />
     </main>
-    <Footer business={business} />
+    <Footer />
   </body>
 </html>

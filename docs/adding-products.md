@@ -1,0 +1,12 @@
+# Adding or updating a product
+
+Read project rules A to D in `CLAUDE.md` first. The short version: every value has a source, nothing is estimated, and every product has a recall check.
+
+1. **Find the sources.** Manufacturer spec page or manual first. A major retailer listing only for values the manufacturer doesn't publish. If a source lists metric only, store the value converted to inches or pounds to one decimal and add `"note": "Listed as 88 cm"` so the original stays traceable.
+2. **Check recalls.** Search cpsc.gov/Recalls for the brand and model. Record the date in `recall.checkedAt`. An open recall needs `recall.url`.
+3. **Create the file** at `src/content/products/<category>/<brand-model>.json` (lowercase, dashes). Copy `src/content/products/strollers/thule-urban-glide-3.json` as a template. Spec keys must match the category's fields in `src/lib/categories.ts`; the build fails on an unknown key, a wrong type, or a missing source.
+4. **Leave out anything you can't source.** A missing spec shows as a dash. Never fill a gap from memory or a review site.
+5. **Disagreements.** Keep the manufacturer's value in `specs` and add the other one to `conflicts` with its source.
+6. **Summary.** One or two sentences in the brief's voice, from the specs only: no claims about how it rides, feels or holds up.
+7. **Retailers.** The first retailer is the main "Check price" button. Once Amazon Associates is approved, use tagged links.
+8. **Run** `npm run verify` and look at the product page screenshot.

@@ -1,0 +1,11 @@
+{
+  "category": "car-seats",
+  "title": "Narrow car seats for three across",
+  "short": "Three across",
+  "intro": "Three kids, one back seat, and a lot of measuring. These seats are the narrowest we list. Whether three fit depends on your car, so measure your back seat too.",
+  "rules": [{ "spec": "widthIn", "op": "lte", "value": 17 }],
+  "ruleText": "17 in wide or narrower",
+  "sort": { "spec": "widthIn", "dir": "asc" },
+  "highlight": ["widthIn"],
+  "related": []
+}

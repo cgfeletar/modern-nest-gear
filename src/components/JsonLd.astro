@@ -1,0 +1,6 @@
+---
+// Structured data, server-rendered. Every claim must match what the page shows.
+interface Props { data: object }
+const json = JSON.stringify(Astro.props.data).replace(/</g, '\\u003c');
+---
+<script type="application/ld+json" set:html={json} />

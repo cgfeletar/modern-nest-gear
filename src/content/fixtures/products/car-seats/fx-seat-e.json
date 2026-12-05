@@ -1,0 +1,54 @@
+{
+ "name": "Example Car Seat E",
+ "brand": "Example",
+ "model": "Car Seat E",
+ "category": "car-seats",
+ "subtype": "Infant",
+ "summary": "Layout fixture with made-up numbers. Never shipped: only builds with MNG_FIXTURES=1.",
+ "lastChecked": "2026-12-01",
+ "recall": {
+  "status": "none",
+  "checkedAt": "2026-12-01"
+ },
+ "productUrl": "https://example.com/fixture-source",
+ "retailers": [
+  {
+   "name": "Amazon",
+   "url": "https://example.com/fixture-source"
+  },
+  {
+   "name": "Target",
+   "url": "https://example.com/fixture-source"
+  }
+ ],
+ "specs": {
+  "widthIn": {
+   "value": 16.9,
+   "source": "https://example.com/fixture-source"
+  },
+  "weightLb": {
+   "value": 8.0,
+   "source": "https://example.com/fixture-source"
+  },
+  "rearFacingLb": {
+   "value": [
+    4,
+    30
+   ],
+   "source": "https://example.com/fixture-source"
+  },
+  "faaApproved": {
+   "value": true,
+   "source": "https://example.com/fixture-source"
+  },
+  "expirationYears": {
+   "value": 6,
+   "source": "https://example.com/fixture-source"
+  },
+  "latch": {
+   "value": true,
+   "source": "https://example.com/fixture-source"
+  }
+ },
+ "conflicts": []
+}

@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import site from '../data/site.json';
+const mail = `mailto:${site.email}?subject=${encodeURIComponent('Spec correction')}&body=${encodeURIComponent('Product:\nWhich number is wrong:\nWhere you found the right one (link):\n')}`;
+---
+<Base title="Report a wrong number" description="Spotted a spec that's wrong or out of date on Modern Nest Gear? Here's how to tell us and what we do with it.">
+  <div class="wrap stack page">
+    <Breadcrumbs items={[{ label: 'Report a wrong number' }]} />
+    <article class="prose">
+      <h1>Report a wrong number</h1>
+      <p class="lede">Models change between years and sources slip. If a number looks off, we want to know.</p>
+      <p>Send us the product, the number that's wrong, and a link to where you found the right one. A manufacturer page or manual is best.</p>
+      <p><a class="btn" href={mail} data-track="correction_email">Email a correction</a></p>
+      <p class="muted">Or write to <a href={`mailto:${site.email}`}>{site.email}</a>. We check the source, update the page, and change its "last checked" date.</p>
+      <p class="muted">Brands: send updated spec sheets the same way. We list what you publish, not what you send privately.</p>
+    </article>
+  </div>
+</Base>
+<style>.page { padding-top: 0.5rem; }</style>

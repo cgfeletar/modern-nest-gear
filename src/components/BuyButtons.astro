@@ -1,0 +1,15 @@
+---
+interface Props { retailers: { name: string; url: string }[]; compact?: boolean; label?: string }
+const { retailers, compact = false, label } = Astro.props;
+const list = compact ? retailers.slice(0, 1) : retailers;
+---
+<div class="buy">
+  {list.map((r, i) => (
+    <a href={r.url} class={i === 0 ? 'btn' : 'btn btn-outline'} rel="sponsored noopener" target="_blank" data-track="check_price" aria-label={label ? `Check price for ${label} at ${r.name}` : undefined}>
+      {compact ? 'Check price' : `Check price at ${r.name}`}
+    </a>
+  ))}
+</div>
+<style>
+  .buy { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+</style>

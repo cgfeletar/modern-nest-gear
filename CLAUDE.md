@@ -80,15 +80,16 @@ These win over any installed skill. Third-party skills are written for general u
 
 `npm run verify` = type check + build + screenshots at 390, 768 and 1440 into `.claude/pipeline/screenshots/` (fails on sideways scroll and console errors) + `check-site` (titles, one h1, alt text, JSON-LD, placeholders, broken internal links, phone links, forms that send nowhere, sitemap, robots, generic-copy warnings). Look at the screenshots, not just the code. Nothing goes to an approval gate unless verify passes.
 
-`npm run check:launch` runs the same checks with launch blockers (example.com, no og.jpg, starter favicon, missing phone, address or hours) as failures. It must pass before going live.
+`npm run check:launch` runs the same checks with launch blockers (example.com, which also catches fixtures; no og.jpg; starter favicon) as failures. It must pass before going live. `check-site` also fails a page whose retailer link isn't `rel="sponsored"` or comes before the affiliate disclosure.
 
 ## Stack (Astro)
 
-- Pages and components are `.astro` files and ship as plain HTML. Use a React component (`client:visible`) only for something truly interactive.
+- Pages and components are `.astro` files and ship as plain HTML. The one interactive piece is `src/components/CategoryTable.tsx` (React, `client:visible`), which is server-rendered first.
 - Shared styles: `src/styles/tokens.css` (from DESIGN.md) and `global.css`. Component styles stay scoped in the component.
-- Content: `src/data/*.json`, read through `src/lib/content.ts`. Editor at `/keystatic` in dev.
-- Fonts: register DESIGN.md's fonts in `astro.config.mjs` (`fonts: [...]`, example there) and add `<Font cssVariable="..." preload />` in `Base.astro`. Astro self-hosts them; no runtime requests to Google.
-- URLs have no trailing slash and pages build as `page.html`. Link to `/contact`, never `/contact/`.
-- Contact form: Netlify Forms by default (submissions land in `/thanks`). Set `formAction` in business.json only to use another provider.
-- Hosting: GitHub repo deployed by Netlify (`netlify.toml`: build, security headers, caching, 301 redirects for an old site's URLs).
-- Set `site` in `astro.config.mjs` to the real domain before launch.
+- Data: products in `src/content/products/<category>/<slug>.json`, "best for" lists in `src/content/best/<slug>.json`, both validated by `src/content.config.ts`. Spec fields per category live in `src/lib/categories.ts`; helpers in `src/lib/catalog.ts`. Site facts in `src/data/site.json`. How to add a product: `docs/adding-products.md`.
+- Layout fixtures: `src/content/fixtures/` holds made-up "Example" products. They load only with `MNG_FIXTURES=1` (e.g. `MNG_FIXTURES=1 npm run verify`) and never ship; `check:launch` fails on them.
+- Navigation only links categories that have products, and a "best for" list only builds with 5+ non-recalled matches.
+- Fonts: Fraunces and DM Sans from `@fontsource` packages, registered with Astro's local font provider in `astro.config.mjs`. No font CDN.
+- URLs have no trailing slash and pages build as `page.html`. Link to `/strollers`, never `/strollers/`.
+- Analytics: Plausible, on when `PUBLIC_PLAUSIBLE_DOMAIN` is set in Netlify. "Check price" clicks are tracked as `check_price`.
+- Hosting: GitHub repo deployed by Netlify (`netlify.toml`).

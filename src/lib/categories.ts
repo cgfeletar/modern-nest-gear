@@ -1,0 +1,251 @@
+// Every category's spec fields, in one place. The product schema, the spec
+// sheet, the category table, filters and "best for" rules all read from here.
+
+export type SpecType = 'number' | 'range' | 'dims' | 'bool' | 'text';
+export type Unit = 'lb' | 'in' | 'years' | 'min';
+
+export interface SpecField {
+  key: string;
+  label: string;
+  group: string;
+  type: SpecType;
+  unit?: Unit;
+  /** For dims: what the three numbers are, e.g. "L × W × H". */
+  dims?: string;
+  /** Shown as a column in the category table (in this order). */
+  table?: boolean;
+  /** Short column label for the table. */
+  short?: string;
+  /** For a stat card on the product page. */
+  stat?: boolean;
+}
+
+export interface Filter {
+  id: string;
+  label: string;
+  spec: string;
+  op: 'gte' | 'lte' | 'eq';
+  value: number | boolean | string;
+}
+
+export interface Category {
+  slug: string;
+  name: string;
+  singular: string;
+  plural: string;
+  intro: string;
+  subtypes: string[];
+  fields: SpecField[];
+  filters: Filter[];
+  defaultSort: { spec: string; dir: 'asc' | 'desc' };
+  glossary: { term: string; text: string }[];
+}
+
+const f = (key: string, label: string, group: string, type: SpecType, extra: Partial<SpecField> = {}): SpecField => ({ key, label, group, type, ...extra });
+
+export const categories: Category[] = [
+  {
+    slug: 'strollers',
+    name: 'Strollers',
+    singular: 'stroller',
+    plural: 'strollers',
+    intro: 'Every spec we could source, and a link to where each number came from. Filter by what actually limits you: your trunk, your height, your stairs.',
+    subtypes: ['Full-size', 'Compact', 'Travel', 'Jogging', 'All-terrain', 'Single to double', 'Double'],
+    fields: [
+      f('weightLb', 'Stroller weight', 'Weight and limits', 'number', { unit: 'lb', table: true, short: 'Weight', stat: true }),
+      f('foldedIn', 'Folded size', 'Size and fit', 'dims', { unit: 'in', dims: 'L × W × H', table: true, short: 'Folded', stat: true }),
+      f('unfoldedIn', 'Unfolded size', 'Size and fit', 'dims', { unit: 'in', dims: 'L × W × H' }),
+      f('handlebarMinIn', 'Handlebar height, lowest', 'Size and fit', 'number', { unit: 'in' }),
+      f('handlebarMaxIn', 'Handlebar height, highest', 'Size and fit', 'number', { unit: 'in', table: true, short: 'Handlebar max', stat: true }),
+      f('seatLimitLb', 'Seat weight limit', 'Weight and limits', 'number', { unit: 'lb', table: true, short: 'Seat limit', stat: true }),
+      f('childHeightMaxIn', 'Child height limit', 'Weight and limits', 'number', { unit: 'in' }),
+      f('basketLimitLb', 'Basket weight limit', 'Weight and limits', 'number', { unit: 'lb' }),
+      f('oneHandFold', 'One-hand fold', 'Fold and features', 'bool', { table: true, short: 'One-hand fold' }),
+      f('selfStanding', 'Stands when folded', 'Fold and features', 'bool'),
+      f('reclinePositions', 'Recline positions', 'Fold and features', 'number'),
+      f('flatForNewborn', 'Flat for newborns', 'Fold and features', 'text'),
+      f('wheels', 'Wheels', 'Wheels and add-ons', 'text'),
+      f('suspension', 'Suspension', 'Wheels and add-ons', 'text'),
+      f('carSeatCompat', 'Infant car seats', 'Wheels and add-ons', 'text'),
+      f('convertsToDouble', 'Converts to a double', 'Wheels and add-ons', 'bool'),
+    ],
+    filters: [
+      { id: 'tall', label: 'Handlebar 42 in+', spec: 'handlebarMaxIn', op: 'gte', value: 42 },
+      { id: 'light', label: 'Under 20 lb', spec: 'weightLb', op: 'lte', value: 20 },
+      { id: 'onehand', label: 'One-hand fold', spec: 'oneHandFold', op: 'eq', value: true },
+      { id: 'double', label: 'Converts to a double', spec: 'convertsToDouble', op: 'eq', value: true },
+    ],
+    defaultSort: { spec: 'weightLb', dir: 'asc' },
+    glossary: [
+      { term: 'Folded size', text: 'Length, width and height with the stroller folded, as the manufacturer measures it. Compare it to your trunk with a tape measure, not a guess.' },
+      { term: 'Handlebar height', text: 'Measured from the ground to the top of the handlebar at its lowest and highest settings.' },
+      { term: 'Seat weight limit', text: 'The most a child can weigh in the main seat, from the manual. Check your label too.' },
+    ],
+  },
+  {
+    slug: 'car-seats',
+    name: 'Car seats',
+    singular: 'car seat',
+    plural: 'car seats',
+    intro: 'Widths, weights and every limit from the label, side by side. Handy when you need three across, or a seat you can actually carry.',
+    subtypes: ['Infant', 'Convertible', 'All-in-one', 'Booster'],
+    fields: [
+      f('widthIn', 'Width at widest point', 'Size and fit', 'number', { unit: 'in', table: true, short: 'Width', stat: true }),
+      f('weightLb', 'Seat weight', 'Size and fit', 'number', { unit: 'lb', table: true, short: 'Weight', stat: true }),
+      f('carrierWeightLb', 'Carrier weight (without base)', 'Size and fit', 'number', { unit: 'lb' }),
+      f('rearFacingLb', 'Rear-facing weight range', 'Limits from the label', 'range', { unit: 'lb', table: true, short: 'Rear-facing', stat: true }),
+      f('rearFacingMaxHeightIn', 'Rear-facing height limit', 'Limits from the label', 'number', { unit: 'in' }),
+      f('forwardFacingLb', 'Forward-facing weight range', 'Limits from the label', 'range', { unit: 'lb' }),
+      f('boosterLb', 'Booster weight range', 'Limits from the label', 'range', { unit: 'lb' }),
+      f('expirationYears', 'Expires after', 'Limits from the label', 'number', { unit: 'years', table: true, short: 'Expires' }),
+      f('faaApproved', 'FAA approved for aircraft', 'Install and travel', 'bool', { table: true, short: 'FAA approved' }),
+      f('baseIncluded', 'Base included', 'Install and travel', 'bool'),
+      f('latch', 'LATCH install', 'Install and travel', 'bool'),
+      f('harnessPositions', 'Harness height positions', 'Comfort and adjustments', 'number'),
+      f('reclinePositions', 'Recline positions', 'Comfort and adjustments', 'number'),
+    ],
+    filters: [
+      { id: 'narrow', label: 'Under 17 in wide', spec: 'widthIn', op: 'lte', value: 17 },
+      { id: 'faa', label: 'FAA approved', spec: 'faaApproved', op: 'eq', value: true },
+      { id: 'light', label: 'Under 10 lb', spec: 'weightLb', op: 'lte', value: 10 },
+    ],
+    defaultSort: { spec: 'widthIn', dir: 'asc' },
+    glossary: [
+      { term: 'Width', text: 'The widest point of the seat, as the manufacturer lists it. Cup holders and side-impact pods can add to it.' },
+      { term: 'Limits from the label', text: 'Weight and height limits are copied from the manufacturer. Your seat\'s own label and manual always win.' },
+    ],
+  },
+  {
+    slug: 'carriers',
+    name: 'Carriers',
+    singular: 'carrier',
+    plural: 'carriers',
+    intro: 'Weight ranges, waist sizes and carry positions for every carrier, so you can tell what fits your baby and your body before it arrives.',
+    subtypes: ['Structured', 'Wrap', 'Hybrid', 'Hip seat', 'Sling'],
+    fields: [
+      f('childWeightLb', 'Child weight range', 'Fit', 'range', { unit: 'lb', table: true, short: 'Child weight', stat: true }),
+      f('newbornNoInsert', 'Newborns without an insert', 'Fit', 'bool', { table: true, short: 'No insert needed' }),
+      f('waistIn', 'Waist belt range', 'Fit', 'range', { unit: 'in', table: true, short: 'Waist', stat: true }),
+      f('carryPositions', 'Carry positions', 'Positions', 'number', { table: true, short: 'Positions', stat: true }),
+      f('backCarry', 'Back carry', 'Positions', 'bool'),
+      f('weightLb', 'Carrier weight', 'Build', 'number', { unit: 'lb', stat: true }),
+      f('fabric', 'Fabric', 'Build', 'text'),
+      f('meshPanel', 'Mesh panel', 'Build', 'bool', { table: true, short: 'Mesh' }),
+      f('hipHealthy', 'Acknowledged as hip-healthy (IHDI)', 'Build', 'bool'),
+    ],
+    filters: [
+      { id: 'newborn', label: 'No insert needed', spec: 'newbornNoInsert', op: 'eq', value: true },
+      { id: 'mesh', label: 'Mesh panel', spec: 'meshPanel', op: 'eq', value: true },
+      { id: 'back', label: 'Back carry', spec: 'backCarry', op: 'eq', value: true },
+    ],
+    defaultSort: { spec: 'weightLb', dir: 'asc' },
+    glossary: [
+      { term: 'Waist belt range', text: 'The smallest and largest waist the belt fits, from the manufacturer. Some brands sell extenders separately.' },
+    ],
+  },
+  {
+    slug: 'bassinets',
+    name: 'Bassinets',
+    singular: 'bassinet',
+    plural: 'bassinets',
+    intro: 'Footprints, limits and mattress sizes for every bassinet, so you know what fits next to your bed and when your baby will outgrow it.',
+    subtypes: ['Standalone', 'Bedside', 'Travel', 'Smart'],
+    fields: [
+      f('footprintIn', 'Footprint', 'Size', 'dims', { unit: 'in', dims: 'L × W', table: true, short: 'Footprint', stat: true }),
+      f('mattressIn', 'Mattress size', 'Size', 'dims', { unit: 'in', dims: 'L × W' }),
+      f('weightLimitLb', 'Weight limit', 'Limits from the manual', 'number', { unit: 'lb', table: true, short: 'Weight limit', stat: true }),
+      f('useLimit', 'Stop using when', 'Limits from the manual', 'text', { stat: true }),
+      f('heightAdjustable', 'Height adjustable', 'Features', 'bool'),
+      f('bedside', 'Attaches to the bed', 'Features', 'bool', { table: true, short: 'Bedside' }),
+      f('foldsForTravel', 'Folds for travel', 'Features', 'bool', { table: true, short: 'Folds' }),
+      f('mattressIncluded', 'Mattress included', 'Features', 'bool'),
+      f('jpma', 'JPMA certified', 'Certifications', 'bool'),
+    ],
+    filters: [
+      { id: 'bedside', label: 'Attaches to the bed', spec: 'bedside', op: 'eq', value: true },
+      { id: 'travel', label: 'Folds for travel', spec: 'foldsForTravel', op: 'eq', value: true },
+    ],
+    defaultSort: { spec: 'weightLimitLb', dir: 'desc' },
+    glossary: [
+      { term: 'Stop using when', text: 'The manufacturer\'s developmental limit, such as when a baby can roll over or push up. It often comes before the weight limit.' },
+    ],
+  },
+  {
+    slug: 'cribs',
+    name: 'Cribs',
+    singular: 'crib',
+    plural: 'cribs',
+    intro: 'Footprints, materials, certifications and what each crib converts into, so you can plan the nursery and the years after it.',
+    subtypes: ['Standard', 'Convertible', 'Mini'],
+    fields: [
+      f('footprintIn', 'Footprint', 'Size', 'dims', { unit: 'in', dims: 'L × W × H', table: true, short: 'Size', stat: true }),
+      f('mattressSize', 'Mattress size', 'Size', 'text', { table: true, short: 'Mattress' }),
+      f('mattressPositions', 'Mattress heights', 'Size', 'number'),
+      f('convertsTo', 'Converts to', 'Converts', 'text', { table: true, short: 'Converts to', stat: true }),
+      f('material', 'Material', 'Build', 'text', { table: true, short: 'Material', stat: true }),
+      f('greenguardGold', 'GREENGUARD Gold certified', 'Certifications', 'bool', { table: true, short: 'GREENGUARD Gold' }),
+      f('assemblyMin', 'Assembly time (manufacturer estimate)', 'Build', 'number', { unit: 'min' }),
+    ],
+    filters: [
+      { id: 'greenguard', label: 'GREENGUARD Gold', spec: 'greenguardGold', op: 'eq', value: true },
+    ],
+    defaultSort: { spec: 'footprintIn', dir: 'asc' },
+    glossary: [
+      { term: 'GREENGUARD Gold', text: 'A third-party certification for low chemical emissions. We only mark it when the manufacturer lists it.' },
+    ],
+  },
+  {
+    slug: 'high-chairs',
+    name: 'High chairs',
+    singular: 'high chair',
+    plural: 'high chairs',
+    intro: 'Footprints, folds, limits and how each chair cleans up, for the stage when every meal ends on the floor.',
+    subtypes: ['Full-size', 'Convertible', 'Compact', 'Hook-on', 'Booster'],
+    fields: [
+      f('footprintIn', 'Footprint', 'Size', 'dims', { unit: 'in', dims: 'L × W', table: true, short: 'Footprint', stat: true }),
+      f('foldedIn', 'Folded size', 'Size', 'dims', { unit: 'in', dims: 'L × W × H' }),
+      f('weightLb', 'Chair weight', 'Size', 'number', { unit: 'lb', table: true, short: 'Weight', stat: true }),
+      f('weightLimitLb', 'Child weight limit', 'Limits from the manual', 'number', { unit: 'lb', table: true, short: 'Limit', stat: true }),
+      f('ageRange', 'Age range', 'Limits from the manual', 'text'),
+      f('heightPositions', 'Height positions', 'Adjustments', 'number'),
+      f('recline', 'Reclines', 'Adjustments', 'bool'),
+      f('harnessPoints', 'Harness points', 'Adjustments', 'number'),
+      f('trayDishwasher', 'Dishwasher-safe tray', 'Cleaning', 'bool', { table: true, short: 'Dishwasher tray' }),
+      f('convertsToToddler', 'Converts to a toddler chair', 'Converts', 'bool', { table: true, short: 'Grows with child' }),
+    ],
+    filters: [
+      { id: 'grows', label: 'Grows with child', spec: 'convertsToToddler', op: 'eq', value: true },
+      { id: 'dishwasher', label: 'Dishwasher-safe tray', spec: 'trayDishwasher', op: 'eq', value: true },
+    ],
+    defaultSort: { spec: 'weightLb', dir: 'asc' },
+    glossary: [],
+  },
+  {
+    slug: 'nursery-chairs',
+    name: 'Nursery chairs',
+    singular: 'nursery chair',
+    plural: 'nursery chairs',
+    intro: 'Widths, seat heights and how each chair moves, so you can find one that fits the corner you have and the 3 a.m. feeds ahead.',
+    subtypes: ['Glider', 'Recliner', 'Rocker', 'Swivel glider'],
+    fields: [
+      f('dimsIn', 'Size', 'Size', 'dims', { unit: 'in', dims: 'W × D × H', table: true, short: 'Size', stat: true }),
+      f('seatHeightIn', 'Seat height', 'Size', 'number', { unit: 'in' }),
+      f('swivel', 'Swivels', 'Motion', 'bool', { table: true, short: 'Swivels' }),
+      f('glide', 'Glides or rocks', 'Motion', 'bool', { table: true, short: 'Glides' }),
+      f('recline', 'Recline', 'Motion', 'text', { table: true, short: 'Recline', stat: true }),
+      f('fabric', 'Fabric', 'Fabric', 'text'),
+      f('performanceFabric', 'Performance fabric', 'Fabric', 'bool', { table: true, short: 'Performance fabric' }),
+      f('removableCovers', 'Removable covers', 'Fabric', 'bool'),
+      f('weightCapacityLb', 'Weight capacity', 'Build', 'number', { unit: 'lb', stat: true }),
+    ],
+    filters: [
+      { id: 'swivel', label: 'Swivels', spec: 'swivel', op: 'eq', value: true },
+      { id: 'performance', label: 'Performance fabric', spec: 'performanceFabric', op: 'eq', value: true },
+    ],
+    defaultSort: { spec: 'dimsIn', dir: 'asc' },
+    glossary: [],
+  },
+];
+
+export const categoryBySlug = Object.fromEntries(categories.map((c) => [c.slug, c])) as Record<string, Category>;
+export const categorySlugs = categories.map((c) => c.slug) as [string, ...string[]];

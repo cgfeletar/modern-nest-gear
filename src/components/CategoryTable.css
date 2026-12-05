@@ -1,0 +1,37 @@
+.ct { display: flex; flex-direction: column; gap: 1rem; }
+.ct-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 0.625rem; padding: 1rem 1.25rem; background: var(--color-surface-soft); border-radius: var(--radius-card); }
+.ct-filter-label { font-size: 0.875rem; font-weight: 500; color: var(--color-muted); margin-right: 0.25rem; }
+.ct-clear { min-height: 44px; padding: 0 0.75rem; border: 0; background: transparent; color: var(--color-primary); font: inherit; font-size: 0.875rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.ct-count { margin-left: auto; font-size: 0.875rem; color: var(--color-muted); }
+.ct-scroll { overflow-x: auto; position: relative; }
+.ct-table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+.ct-table th, .ct-table td { padding: 0.875rem 1rem; text-align: left; border-bottom: 1px solid #EEEBE3; white-space: nowrap; }
+.ct-table tbody tr:last-child > * { border-bottom: 0; }
+.ct-table thead th { font-size: 0.8125rem; font-weight: 500; color: var(--color-muted); border-bottom-color: var(--color-line); padding: 0.25rem 0.5rem; }
+.ct-table thead button { min-height: 44px; padding: 0 0.5rem; border: 0; background: transparent; font: inherit; color: inherit; cursor: pointer; border-radius: 8px; text-align: left; }
+.ct-table thead button:hover { background: var(--color-surface-soft); color: var(--color-ink); }
+.ct-arrow { margin-left: 0.25rem; color: var(--color-primary); }
+.ct-table tbody tr { transition: background-color var(--dur) var(--ease); }
+.ct-table tbody tr:hover { background: #FAF7F1; }
+.ct-name { font-weight: 400; min-width: 13rem; white-space: normal !important; }
+.ct-name a { color: var(--color-ink); font-weight: 500; text-decoration: none; }
+.ct-name a:hover { color: var(--color-primary); text-decoration: underline; }
+.ct-sub { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; font-size: 0.8125rem; color: var(--color-muted); }
+.ct-match { background: var(--color-match); }
+.ct-buy { text-align: right !important; }
+.ct-empty { margin: 0; padding: 2rem 1rem; text-align: center; color: var(--color-muted); max-width: none; }
+.ct-note { margin: 0; }
+
+/* Phones: each row becomes a card with labelled values. */
+@media (max-width: 47.99rem) {
+  .ct-scroll { overflow: visible; background: transparent; border: 0; }
+  .ct-table, .ct-table tbody, .ct-table tr, .ct-table th, .ct-table td { display: block; width: 100%; }
+  .ct-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .ct-table tbody tr { background: var(--color-surface); border: 1px solid var(--color-line); border-radius: var(--radius-card); margin-bottom: 0.75rem; padding: 0.5rem 0; }
+  .ct-table th, .ct-table td { border: 0; padding: 0.375rem 1.125rem; white-space: normal; }
+  .ct-table td[data-label] { display: flex; justify-content: space-between; gap: 1rem; }
+  .ct-table td[data-label]::before { content: attr(data-label); color: var(--color-muted); }
+  .ct-buy { text-align: left !important; padding-top: 0.75rem !important; }
+  .ct-buy .btn { width: 100%; }
+  .ct-count { margin-left: 0; width: 100%; }
+}

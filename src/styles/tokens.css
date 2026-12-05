@@ -3,11 +3,6 @@
   The starter values are deliberately plain: this file is a slot, not a style.
 */
 :root {
-  /* Fallbacks until DESIGN.md's fonts are registered in astro.config.mjs (fonts: [...]).
-     Astro then self-hosts them and sets these two variables itself; delete these lines. */
-  --font-display: Georgia, serif;
-  --font-body: system-ui, sans-serif;
-
   /* From DESIGN.md (Modern Nest Gear) */
   --color-bg: #F7F3EC;
   --color-surface: #FFFDF9;

@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import site from '../data/site.json';
+---
+<Base title="Affiliate disclosure" description="How Modern Nest Gear makes money: affiliate links to retailers, which never change a spec or a shortlist.">
+  <div class="wrap stack page">
+    <Breadcrumbs items={[{ label: 'Affiliate disclosure' }]} />
+    <article class="prose">
+      <h1>Affiliate disclosure</h1>
+      <p class="lede">Some of our links to retailers are affiliate links. If you buy something through one, we may earn a commission. You pay the same price.</p>
+      {site.amazonAssociate && <p><strong>As an Amazon Associate we earn from qualifying purchases.</strong></p>}
+      <h2>What it changes</h2>
+      <p>Nothing about the numbers. Specs come from manufacturers and retailers, and shortlists are built from measurable rules. A product doesn't get on a list, or a better spot on one, because of a commission.</p>
+      <h2>Which links</h2>
+      <p>"Check price" buttons and other retailer links may be affiliate links. Links to manufacturer spec pages, manuals and safety sources are not.</p>
+      <h2>Ads</h2>
+      <p>We don't run display ads right now. If that changes, this page will say so.</p>
+      <p class="muted">Questions: <a href={`mailto:${site.email}`}>{site.email}</a></p>
+    </article>
+  </div>
+</Base>
+<style>.page { padding-top: 0.5rem; } .prose h2 { margin-top: 2.5rem; }</style>

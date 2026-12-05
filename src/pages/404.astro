@@ -1,15 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
-import { getBusiness } from '../lib/content';
-const b = await getBusiness();
+import { getLiveCategories } from '../lib/catalog';
+const categories = await getLiveCategories();
 ---
-<Base title={`Page not found | ${b.name}`} description="This page could not be found." noindex>
-  <section class="section">
-    <div class="wrap">
-      <h1>We couldn't find that page</h1>
-      <p>It may have moved. These should help:</p>
-      <p><a href="/" class="button">Go to the home page</a></p>
-      {b.telHref && <p>Or call us at <a href={b.telHref} data-track="call">{b.phone}</a>.</p>}
-    </div>
-  </section>
+<Base title="Page not found" description="This page could not be found." noindex>
+  <div class="wrap stack page">
+    <section class="prose">
+      <h1>That page folded up and rolled away</h1>
+      <p class="lede">It may have moved. Try a category instead:</p>
+      <div class="chips">{categories.map((c) => <a class="chip" href={`/${c.slug}`}>{c.name}</a>)}</div>
+    </section>
+  </div>
 </Base>
+<style>.page { padding-top: 2rem; } .chips { display: flex; flex-wrap: wrap; gap: 0.625rem; }</style>

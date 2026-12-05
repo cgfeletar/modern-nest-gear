@@ -1,0 +1,130 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Disclosure from '../../components/Disclosure.astro';
+import BuyButtons from '../../components/BuyButtons.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import { categoryBySlug } from '../../lib/categories';
+import { getPublishedLists, productHref, bestHref, formatValue, type BestList, type Product } from '../../lib/catalog';
+
+export async function getStaticPaths() {
+  const published = await getPublishedLists();
+  return published.map(({ list, products }) => ({ params: { slug: list.id }, props: { list, products, all: published.map((x) => x.list) } }));
+}
+
+const { list, products, all } = Astro.props as { list: BestList; products: Product[]; all: BestList[] };
+const l = list.data;
+const cat = categoryBySlug[l.category];
+const highlight = new Set(l.highlight);
+const cols = [...l.highlight, ...cat.fields.filter((f) => f.table && !highlight.has(f.key)).map((f) => f.key)]
+  .slice(0, 4)
+  .map((k) => cat.fields.find((f) => f.key === k)!);
+const related = [...l.related.map((id) => all.find((x) => x.id === id)).filter(Boolean), ...all.filter((x) => x.data.category === l.category && x.id !== list.id)]
+  .filter((x, i, arr) => x && x.id !== list.id && arr.indexOf(x) === i)
+  .slice(0, 4) as BestList[];
+const description = `${products.length} ${cat.plural} that meet one rule: ${l.ruleText.toLowerCase()}. Specs side by side, each with its source.`;
+const itemList = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: l.title,
+  numberOfItems: products.length,
+  itemListElement: products.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(productHref(p), Astro.site).toString(), name: p.data.name })),
+};
+---
+<Base title={l.title} description={description}>
+  <JsonLd slot="head" data={itemList} />
+  <div class="wrap stack page">
+    <Breadcrumbs items={[{ label: cat.name, href: `/${cat.slug}` }, { label: l.short }]} />
+
+    <section class="intro">
+      <h1>{l.title}</h1>
+      <p class="lede">{l.intro}</p>
+    </section>
+
+    <section class="cards">
+      <div class="card rule">
+        <p class="rule-label">The rule</p>
+        <p class="rule-text">{l.ruleText}</p>
+      </div>
+      {l.why && (
+        <div class="card info">
+          <p class="info-title">Why this cutoff</p>
+          <p>{l.why.text} <a href={l.why.source} rel="noopener" target="_blank">Source</a></p>
+        </div>
+      )}
+      <div class="card info">
+        <p class="info-title">How this list works</p>
+        <p>Built straight from our spec data and re-checked whenever specs change. Recalled products are left off. <a href="/how-we-get-our-numbers">How we get our numbers</a></p>
+      </div>
+    </section>
+
+    <section aria-labelledby="list-h" class="stack-sm">
+      <div class="section-head">
+        <h2 id="list-h">{products.length} {cat.plural} make the cut</h2>
+        <Disclosure />
+      </div>
+      <ol class="list">
+        {products.map((p, i) => (
+          <li class="card item">
+            <span class="rank" aria-hidden="true">{i + 1}</span>
+            <div class="name">
+              <a href={productHref(p)}>{p.data.name}</a>
+              <span class="small muted">{p.data.subtype}</span>
+            </div>
+            <dl class="vals num">
+              {cols.map((f) => (
+                <div class={highlight.has(f.key) ? 'hl' : undefined}>
+                  <dt>{f.short ?? f.label}</dt>
+                  <dd>{formatValue(f, p.data.specs[f.key]?.value)}{p.data.specs[f.key] && f.unit && f.type !== 'bool' && <span class="unit">{f.unit === 'years' ? 'yr' : f.unit}</span>}</dd>
+                </div>
+              ))}
+            </dl>
+            <BuyButtons retailers={p.data.retailers} compact label={p.data.name} />
+          </li>
+        ))}
+      </ol>
+      <p class="small muted">Tinted values are the ones this list is built on. Open any {cat.singular} for every spec and its sources.</p>
+    </section>
+
+    {related.length > 0 && (
+      <section aria-labelledby="rel-h" class="stack-sm">
+        <h2 id="rel-h">Other shortlists</h2>
+        <div class="chips">
+          {related.map((r) => <a class="chip" href={bestHref(r)}>{r.data.title}</a>)}
+          <a class="chip" href={`/${cat.slug}`}>All {cat.plural}</a>
+        </div>
+      </section>
+    )}
+  </div>
+</Base>
+<style>
+  .page { padding-top: 0.5rem; }
+  .stack-sm { display: flex; flex-direction: column; gap: 1rem; }
+  .intro { max-width: 42rem; }
+  .intro .lede { margin: 0; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
+  .rule { background: var(--color-primary); border-color: var(--color-primary); color: var(--color-bg); padding: 1.5rem 1.75rem; }
+  .rule-label { margin: 0 0 0.375rem; font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #D9E0D6; }
+  .rule-text { margin: 0; font-family: var(--font-display); font-size: 1.75rem; line-height: 1.2; }
+  .info { padding: 1.5rem 1.75rem; }
+  .info p { margin: 0; font-size: 0.9375rem; }
+  .info-title { font-weight: 500; margin-bottom: 0.375rem !important; font-size: 1rem !important; }
+  .section-head { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: baseline; justify-content: space-between; }
+  .section-head h2 { margin: 0; }
+  .list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.75rem; }
+  .item { display: grid; grid-template-columns: 2.5rem minmax(12rem, 1.4fr) minmax(0, 3fr) auto; align-items: center; gap: 1rem 1.5rem; padding: 1rem 1.5rem; }
+  .rank { font-family: var(--font-display); font-size: 1.5rem; color: var(--color-primary); }
+  .name { display: flex; flex-direction: column; }
+  .name a { color: var(--color-ink); font-weight: 500; text-decoration: none; }
+  .name a:hover { color: var(--color-primary); text-decoration: underline; }
+  .vals { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: 0.5rem; }
+  .vals div { padding: 0.375rem 0.75rem; border-radius: 10px; }
+  .vals dt { font-size: 0.75rem; color: var(--color-muted); }
+  .vals dd { margin: 0; }
+  .hl { background: var(--color-match); }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.625rem; }
+  @media (max-width: 52rem) {
+    .item { grid-template-columns: 2rem 1fr; }
+    .vals, .item :global(.buy) { grid-column: 1 / -1; }
+  }
+</style>

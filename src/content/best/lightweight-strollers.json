@@ -1,0 +1,11 @@
+{
+  "category": "strollers",
+  "title": "Strollers under 20 lb",
+  "short": "Walk-ups and stairs",
+  "intro": "For third-floor walk-ups, trunk lifts and anyone who has carried a stroller up subway stairs once and vowed never again.",
+  "rules": [{ "spec": "weightLb", "op": "lte", "value": 20 }],
+  "ruleText": "Weighs 20 lb or less",
+  "sort": { "spec": "weightLb", "dir": "asc" },
+  "highlight": ["weightLb"],
+  "related": ["strollers-for-tall-parents"]
+}

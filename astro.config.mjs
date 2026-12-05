@@ -1,38 +1,34 @@
 // @ts-check
-import { defineConfig } from 'astro/config';
+import { defineConfig, fontProviders } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import react from '@astrojs/react';
-import markdoc from '@astrojs/markdoc';
-import keystatic from '@keystatic/astro';
-
-// Keystatic's editor needs a server, so it only loads in `astro dev`.
-// The production site stays fully static. See docs/client-editing.md to turn on
-// editing for the client after launch.
-const isDev = process.argv.includes('dev');
 
 export default defineConfig({
-  // Set to the client's real domain before launch. Canonicals, the sitemap and
-  // JSON-LD all read from this.
-  site: 'https://www.example.com',
-  // URLs have no trailing slash, and pages build as contact.html (not
-  // contact/index.html), so Netlify serves /contact directly instead of
-  // redirecting to /contact/. Canonicals and the sitemap match what's served.
+  site: 'https://modernnestgear.com',
+  // URLs have no trailing slash, and pages build as strollers.html (not
+  // strollers/index.html), so Netlify serves /strollers directly.
   trailingSlash: 'never',
   build: { format: 'file' },
-  // Self-hosted web fonts (downloaded at build, no Google request at runtime).
-  // Fill from DESIGN.md, then add <Font cssVariable="--font-display" preload />
-  // (and the body one) in src/layouts/Base.astro and delete the matching
-  // fallback lines in src/styles/tokens.css. Example:
-  //   import { fontProviders } from 'astro/config';
-  //   fonts: [
-  //     { provider: fontProviders.google(), name: 'Fraunces', cssVariable: '--font-display', weights: [400, 700], fallbacks: ['Georgia', 'serif'] },
-  //     { provider: fontProviders.google(), name: 'Source Sans 3', cssVariable: '--font-body', weights: [400, 600], fallbacks: ['system-ui', 'sans-serif'] },
-  //   ],
+  // Fonts come from npm (@fontsource), so builds never depend on a font CDN.
+  // Astro self-hosts them; no runtime requests to Google.
+  fonts: [
+    {
+      provider: fontProviders.local(), name: 'Fraunces', cssVariable: '--font-display', fallbacks: ['Georgia', 'serif'],
+      options: { variants: [
+        { src: ['./node_modules/@fontsource/fraunces/files/fraunces-latin-400-normal.woff2'], weight: 400, style: 'normal' },
+        { src: ['./node_modules/@fontsource/fraunces/files/fraunces-latin-500-normal.woff2'], weight: 500, style: 'normal' },
+      ] },
+    },
+    {
+      provider: fontProviders.local(), name: 'DM Sans', cssVariable: '--font-body', fallbacks: ['system-ui', 'sans-serif'],
+      options: { variants: [
+        { src: ['./node_modules/@fontsource/dm-sans/files/dm-sans-latin-400-normal.woff2'], weight: 400, style: 'normal' },
+        { src: ['./node_modules/@fontsource/dm-sans/files/dm-sans-latin-500-normal.woff2'], weight: 500, style: 'normal' },
+      ] },
+    },
+  ],
   integrations: [
-    // The thank-you page is noindex, so keep it out of the sitemap too.
-    sitemap({ filter: (page) => !/\/(thanks|404)$/.test(page) }),
+    sitemap({ filter: (page) => !/\/404$/.test(page) }),
     react(),
-    markdoc(),
-    ...(isDev ? [keystatic()] : []),
   ],
 });

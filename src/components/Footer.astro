@@ -1,42 +1,44 @@
 ---
-import type { Business } from '../lib/content';
-import Hours from './Hours.astro';
-interface Props { business: Business }
-const { business: b } = Astro.props;
+import { getLiveCategories } from '../lib/catalog';
+const categories = await getLiveCategories();
+import site from '../data/site.json';
 const year = new Date().getFullYear();
 ---
 <footer class="site-footer">
   <div class="wrap grid">
-    <div>
-      <p class="name">{b.name}</p>
-      {b.address && (
-        <address>
-          {b.mapsUrl ? <a href={b.mapsUrl} data-track="directions">{b.address}</a> : b.address}
-          {b.serviceArea && <><br />Serving {b.serviceArea}</>}
-        </address>
-      )}
-      {b.telHref && <p><a href={b.telHref} data-track="call">{b.phone}</a></p>}
-      {b.email && <p><a href={`mailto:${b.email}`} data-track="email">{b.email}</a></p>}
+    <div class="about">
+      <p class="name">{site.name}</p>
+      <p class="muted">{site.tagline}. We compile manufacturer specs and link every number to its source. We don't test products.</p>
     </div>
-    <div>
-      <p class="name">Hours</p>
-      <Hours business={b} />
-    </div>
-    {b.socials.length > 0 && (
-      <ul class="socials">
-        {b.socials.map((s) => <li><a href={s} rel="me">{new URL(s).hostname.replace('www.', '')}</a></li>)}
+    <nav aria-label="Categories in footer">
+      <p class="label">Categories</p>
+      <ul>{categories.map((c) => <li><a href={`/${c.slug}`}>{c.name}</a></li>)}</ul>
+    </nav>
+    <nav aria-label="About this site">
+      <p class="label">About</p>
+      <ul>
+        <li><a href="/how-we-get-our-numbers">How we get our numbers</a></li>
+        <li><a href="/disclosure">Affiliate disclosure</a></li>
+        <li><a href="/corrections">Report a wrong number</a></li>
+        <li><a href="/privacy">Privacy</a></li>
+        <li><a href={site.pinterest} rel="me">Pinterest</a></li>
       </ul>
-    )}
+    </nav>
   </div>
   <div class="wrap legal">
-    <p>&copy; {year} {b.name} &middot; <a href="/privacy">Privacy</a></p>
+    {site.amazonAssociate && <p>As an Amazon Associate we earn from qualifying purchases.</p>}
+    <p>Specs come from manufacturers and retailers and can change. Always check your product's label and manual. &copy; {year} {site.name}</p>
   </div>
 </footer>
 <style>
-  .site-footer { border-top: 1px solid var(--color-line); padding-block: var(--space-4) var(--space-2); margin-top: var(--space-5); }
-  .grid { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
-  .name { font-weight: 700; }
-  address { font-style: normal; margin-bottom: var(--space-2); }
-  .socials { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.25rem; }
-  .legal { color: var(--color-muted); font-size: 0.875rem; margin-top: var(--space-3); }
+  .site-footer { background: var(--color-surface-soft); border-top: 1px solid var(--color-line); margin-top: var(--space-6); padding-block: var(--space-4) var(--space-3); font-size: 0.9375rem; }
+  .grid { display: grid; gap: var(--space-3) var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+  .about { grid-column: span 2; }
+  @media (max-width: 40rem) { .about { grid-column: auto; } }
+  .name { font-family: var(--font-display); font-size: 1.375rem; margin-bottom: 0.5rem; }
+  .label { font-weight: 500; margin-bottom: 0.25rem; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li a { display: inline-block; padding: 0.3rem 0; }
+  .legal { margin-top: var(--space-3); font-size: 0.8125rem; color: var(--color-muted); }
+  .legal p { max-width: none; margin-bottom: 0.25rem; }
 </style>

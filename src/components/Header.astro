@@ -1,32 +1,38 @@
 ---
-import type { Business } from '../lib/content';
-interface Props { business: Business }
-const { business: b } = Astro.props;
-const nav = [
-  { href: '/', label: 'Home' },
-  { href: '/contact', label: 'Contact' },
-];
-const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+import Mark from '../assets/brand/mark.svg';
+import { getLiveCategories } from '../lib/catalog';
+const categories = await getLiveCategories();
+import site from '../data/site.json';
+const path = Astro.url.pathname.replace(/(\.html)?\/?$/, '');
 ---
 <header class="site-header">
   <div class="wrap bar">
-    <a href="/" class="brand">{b.name}</a>
-    <nav aria-label="Main">
+    <a href="/" class="brand" aria-label={`${site.name} home`}>
+      <Mark width={40} height={40} aria-hidden="true" />
+      <span>{site.name}</span>
+    </a>
+    <nav aria-label="Categories">
       <ul>
-        {nav.map((n) => <li><a href={n.href} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a></li>)}
+        {categories.map((c) => {
+          const here = path === `/${c.slug}` || path.startsWith(`/${c.slug}/`);
+          return <li><a href={`/${c.slug}`} aria-current={here ? 'page' : undefined}>{c.name}</a></li>;
+        })}
       </ul>
     </nav>
-    <div class="actions">
-      {b.telHref && <a href={b.telHref} class="phone" data-track="call">{b.phone}</a>}
-      <a href={b.primaryAction.href} class="button" data-track="primary_action">{b.primaryAction.label}</a>
-    </div>
   </div>
 </header>
 <style>
-  .site-header { border-bottom: 1px solid var(--color-line); }
-  .bar { display: flex; align-items: center; gap: var(--space-3); min-height: 4.5rem; flex-wrap: wrap; }
-  .brand { font-family: var(--font-display); font-weight: 700; text-decoration: none; margin-right: auto; }
-  ul { display: flex; gap: var(--space-2); list-style: none; margin: 0; padding: 0; }
-  .actions { display: flex; align-items: center; gap: var(--space-2); }
-  [aria-current='page'] { text-decoration-thickness: 2px; }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 2rem; padding-block: 1rem; }
+  .brand { display: flex; align-items: center; gap: 0.625rem; color: var(--color-ink); text-decoration: none; font-family: var(--font-display); font-size: 1.5rem; min-height: 44px; }
+  .brand:hover { color: var(--color-primary); }
+  nav { min-width: 0; }
+  ul { display: flex; gap: 0 1.375rem; list-style: none; margin: 0; padding: 0; font-size: 0.9375rem; }
+  a:not(.brand) { display: inline-block; padding: 0.625rem 0; color: var(--color-ink); text-decoration: none; white-space: nowrap; }
+  a:not(.brand):hover { color: var(--color-primary); text-decoration: underline; }
+  [aria-current='page'] { color: var(--color-primary) !important; text-decoration: underline; text-decoration-thickness: 2px; }
+  @media (max-width: 60rem) {
+    nav { width: 100%; overflow-x: auto; scrollbar-width: none; mask-image: linear-gradient(to right, #000 85%, transparent); }
+    nav::-webkit-scrollbar { display: none; }
+    ul { padding-right: 2rem; }
+  }
 </style>

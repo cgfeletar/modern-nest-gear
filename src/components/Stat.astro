@@ -1,0 +1,9 @@
+---
+interface Props { label: string; value: string; unit?: string }
+const { label, value, unit } = Astro.props;
+const long = value.length > 7;
+---
+<div class="card stat">
+  <p class="stat-label">{label}</p>
+  <p class:list={["stat-value", { long }]}>{value}{unit && <span class="unit"> {unit}</span>}</p>
+</div>

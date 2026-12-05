@@ -10,39 +10,71 @@ body {
   font-size: 1.0625rem;
   line-height: 1.6;
 }
-h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; margin: 0 0 var(--space-2); text-wrap: balance; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.1; margin: 0 0 var(--space-2); text-wrap: balance; }
+h1 { font-size: clamp(2.25rem, 1.5rem + 3vw, 3.25rem); }
+h2 { font-size: clamp(1.6rem, 1.3rem + 1vw, 1.875rem); }
+h3 { font-size: 1.375rem; }
 p { margin: 0 0 var(--space-2); max-width: var(--measure); text-wrap: pretty; }
-img { max-width: 100%; height: auto; display: block; }
-a { color: inherit; text-underline-offset: 0.2em; }
+img, svg { max-width: 100%; height: auto; }
+a { color: var(--color-primary); text-underline-offset: 0.2em; }
+a:hover { color: var(--color-ink); text-decoration-thickness: 2px; }
 
-:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 3px; border-radius: 4px; }
 
 .wrap { width: min(100% - 2 * var(--space-3), var(--content-width)); margin-inline: auto; }
-.section { padding-block: var(--space-5); }
+.prose { max-width: 42rem; }
+.stack { display: flex; flex-direction: column; gap: var(--space-4); }
+.lede { font-size: 1.1875rem; color: #2E4450; }
+.muted { color: var(--color-muted); }
+.small { font-size: 0.875rem; }
+.eyebrow { font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-primary); margin: 0 0 var(--space-1); }
+.unit { font-size: 0.8em; color: var(--color-muted); margin-left: 0.15em; }
+.num { font-variant-numeric: tabular-nums; }
 
-.button {
-  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-1);
-  min-height: 44px; padding: 0.75rem 1.25rem;
+.card { background: var(--color-surface); border: 1px solid var(--color-line); border-radius: var(--radius-card); }
+a.card { color: var(--color-ink); text-decoration: none; transition: box-shadow var(--dur) var(--ease), border-color var(--dur) var(--ease); }
+a.card:hover { border-color: var(--color-sage); box-shadow: 0 1px 3px rgb(15 44 61 / 0.08); }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  min-height: 44px; padding: 0 1.125rem; border-radius: var(--radius);
   background: var(--color-accent); color: var(--color-on-accent);
-  border: 0; border-radius: var(--radius);
-  font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
-  transition: transform var(--dur) var(--ease);
+  font: inherit; font-size: 0.875rem; font-weight: 500; white-space: nowrap; text-decoration: none; border: 0; cursor: pointer;
+  transition: background-color var(--dur) var(--ease), transform var(--dur) var(--ease);
 }
-.button:hover { transform: translateY(-1px); }
-.button:active { transform: translateY(0); }
+.btn:hover { background: var(--color-accent-hover); color: var(--color-on-accent); }
+.btn:active { transform: scale(0.98); }
+.btn-outline { background: transparent; color: var(--color-primary); border: 1px solid var(--color-sage); }
+.btn-outline:hover { background: var(--color-surface-soft); color: var(--color-ink); }
+
+.chip {
+  display: inline-flex; align-items: center; gap: 0.375rem; min-height: 44px; padding: 0 1.125rem;
+  border-radius: 999px; border: 1px solid var(--color-sage); background: var(--color-surface);
+  color: var(--color-primary); font: inherit; font-size: 0.875rem; text-decoration: none; cursor: pointer;
+}
+.chip:hover { background: var(--color-surface-soft); color: var(--color-ink); }
+.chip[aria-pressed='true'] { background: var(--color-primary); border-color: var(--color-primary); color: var(--color-bg); }
+
+.badge { display: inline-flex; align-items: center; padding: 0.125rem 0.75rem; border-radius: 999px; font-size: 0.8125rem; background: var(--color-surface-soft); color: var(--color-muted); }
+.badge-ok { background: #E6ECE6; color: #3B5247; }
+.badge-alert { background: var(--color-alert-bg); color: var(--color-alert); }
+.badge-disagree { background: transparent; border: 1px solid var(--color-tan); color: #7A5232; }
+
+.stat { padding: 1rem 1.25rem; }
+.stat-label { margin: 0; font-size: 0.8125rem; color: var(--color-muted); }
+.stat-value { margin: 0; font-family: var(--font-display); font-size: 2rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.stat-value.long { font-size: 1.375rem; line-height: 1.45; }
+.stat-value .unit { font-family: var(--font-body); font-size: 0.9375rem; }
+
+.grid-auto { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
 
 .skip-link { position: absolute; left: -9999px; }
 .skip-link:focus { left: var(--space-2); top: var(--space-2); z-index: 100; background: var(--color-bg); padding: var(--space-1) var(--space-2); }
-
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-/*
-  Reduced motion: remove movement, keep feedback. Colour and opacity changes
-  still show state; transforms and entrances stop. Add a rule here for every
-  new motion the build introduces.
-*/
+/* Reduced motion: movement stops; colour changes still show state. */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .button:hover, .button:active { transform: none; }
-  [data-enter] { animation: none !important; opacity: 1 !important; transform: none !important; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; }
+  .btn:active { transform: none; }
 }

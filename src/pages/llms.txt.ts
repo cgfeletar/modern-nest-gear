@@ -1,28 +1,20 @@
 import type { APIRoute } from 'astro';
-import { getBusiness, getHome, getServices } from '../lib/content';
+import { categories } from '../lib/categories';
+import { getProducts, getPublishedLists, bestHref } from '../lib/catalog';
+import site from '../data/site.json';
 
-// A plain-text summary for AI answer engines. Facts only, matching the page.
-export const GET: APIRoute = async ({ site }) => {
-  const b = await getBusiness();
-  const home = await getHome();
-  const services = await getServices();
-  const lines = [
-    `# ${b.name}`,
-    '',
-    `> ${b.description}`,
-    '',
-    '## Details',
-    b.address ? `- Address: ${b.address}` : undefined,
-    b.phone ? `- Phone: ${b.phone}` : undefined,
-    b.serviceArea ? `- Service area: ${b.serviceArea}` : undefined,
-    ...b.hours.map((h) => `- Hours: ${h.days.join(', ')} ${h.opens}-${h.closes}`),
-    '',
-    services.length > 0 ? '## Offer' : undefined,
-    ...services.map((s) => `- ${s.title}${s.price ? ` (${s.price})` : ''}: ${s.summary}`),
-    '',
-    '## Pages',
-    `- [Home](${new URL('/', site)}): ${home.seoDescription}`,
-    `- [Contact](${new URL('/contact', site)})`,
-  ].filter((l): l is string => typeof l === 'string');
+// A plain-text map of the site for AI answer engines. Facts only.
+export const GET: APIRoute = async ({ site: url }) => {
+  const lines = [`# ${site.name}`, '', `> ${site.description}`, '', 'Specs are compiled from manufacturer pages, manuals and major retailers, each linked to its source. Products are not tested by us.', '', '## Categories'];
+  for (const c of categories) {
+    const n = (await getProducts(c.slug)).length;
+    if (n) lines.push(`- [${c.name}](${new URL(`/${c.slug}`, url)}): ${n} ${c.plural} compared`);
+  }
+  const lists = await getPublishedLists();
+  if (lists.length) {
+    lines.push('', '## Shortlists (each built from one measurable rule)');
+    for (const { list } of lists) lines.push(`- [${list.data.title}](${new URL(bestHref(list), url)}): ${list.data.ruleText}`);
+  }
+  lines.push('', '## About', `- [How we get our numbers](${new URL('/how-we-get-our-numbers', url)})`, `- [Affiliate disclosure](${new URL('/disclosure', url)})`);
   return new Response(lines.join('\n') + '\n', { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 };

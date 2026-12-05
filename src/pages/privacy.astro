@@ -1,23 +1,24 @@
 ---
-// Template only. Have the client confirm it matches what they actually collect.
-// Not legal advice.
+// Not legal advice. Have Caitlyn confirm it matches what the site actually does.
 import Base from '../layouts/Base.astro';
-import { getBusiness } from '../lib/content';
-const b = await getBusiness();
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import site from '../data/site.json';
 ---
-<Base title={`Privacy policy | ${b.name}`} description={`How ${b.name} handles information you share through this website.`}>
-  <section class="section">
-    <div class="wrap">
-      <h1>Privacy policy</h1>
-      <p>[NEED: last updated date]</p>
+<Base title="Privacy" description="What Modern Nest Gear collects (very little), the analytics we use, and how affiliate links work.">
+  <div class="wrap stack page">
+    <Breadcrumbs items={[{ label: 'Privacy' }]} />
+    <article class="prose">
+      <h1>Privacy</h1>
+      <p class="muted">Last updated December 2026</p>
       <h2>What we collect</h2>
-      <p>When you use our contact form, we receive the name, email, phone number and message you send. We use it only to reply to you.</p>
+      <p>No accounts, no forms, no newsletter. If you email us, we use your email only to reply.</p>
       <h2>Analytics</h2>
-      <p>We use privacy-friendly analytics that do not use cookies or collect personal information. They count visits and actions like calls or form sends so we can improve the site.</p>
-      <h2>Sharing</h2>
-      <p>We do not sell your information. Our form provider and website host process it on our behalf.</p>
+      <p>We use Plausible, a privacy-friendly analytics tool that doesn't use cookies or collect personal information. It counts page views and clicks on "Check price" buttons so we know which pages help.</p>
+      <h2>Affiliate links</h2>
+      <p>When you click a retailer link, that retailer may set its own cookies to credit us for a sale. Their privacy policy applies on their site.</p>
       <h2>Contact</h2>
-      <p>Questions about this policy: {b.email || '[NEED: email]'}</p>
-    </div>
-  </section>
+      <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
+    </article>
+  </div>
 </Base>
+<style>.page { padding-top: 0.5rem; } .prose h2 { margin-top: 2.5rem; }</style>

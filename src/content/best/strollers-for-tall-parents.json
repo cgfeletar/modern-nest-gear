@@ -1,0 +1,11 @@
+{
+  "category": "strollers",
+  "title": "Strollers for tall parents",
+  "short": "Tall parents",
+  "intro": "If you push a stroller hunched over like you're looking for a dropped earring, start here. Every stroller on this list clears one rule, and the rule is right there.",
+  "rules": [{ "spec": "handlebarMaxIn", "op": "gte", "value": 42 }],
+  "ruleText": "Handlebar reaches 42 in or higher",
+  "sort": { "spec": "handlebarMaxIn", "dir": "desc" },
+  "highlight": ["handlebarMaxIn"],
+  "related": ["lightweight-strollers"]
+}

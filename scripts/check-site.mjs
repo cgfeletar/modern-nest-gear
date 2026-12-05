@@ -97,6 +97,18 @@ for (const file of pages) {
     if (/data-netlify="true"/.test(form) && !/name="form-name"/.test(form)) fail(page, 'Netlify form is missing its hidden form-name field');
   }
 
+  // Affiliate links (project rule E): marked sponsored, with the disclosure above the first one.
+  const sponsored = [...html.matchAll(/<a\b[^>]*rel="[^"]*sponsored[^"]*"[^>]*>/g)];
+  if (sponsored.length) {
+    const disclosureAt = html.indexOf('data-disclosure');
+    if (disclosureAt === -1 || disclosureAt > sponsored[0].index) fail(page, 'retailer link appears before the affiliate disclosure');
+  }
+  for (const [a] of html.matchAll(/<a\b[^>]*data-track="check_price"[^>]*>/g)) {
+    if (!/rel="[^"]*sponsored/.test(a)) fail(page, `retailer link without rel="sponsored": ${a.slice(0, 80)}`);
+  }
+  // Placeholder spec claims never ship.
+  if (/\[(?:A short, sourced|TODO|TBD)/.test(html)) fail(page, 'placeholder copy left in');
+
   // Copy that reads as generated
   const text = visibleText(html);
   const tells = [...new Set([...text.matchAll(tellPattern)].map((m) => m[0].toLowerCase()))];
@@ -113,12 +125,6 @@ if (!existsSync(join(dist, 'sitemap-index.xml'))) fail('/', 'no sitemap');
 if (!existsSync('public/og.jpg')) blocker('public/', 'no og.jpg social share image (1200x630)');
 const starterFavicon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#1a1a1a"/></svg>';
 if (readFileSync('public/favicon.svg', 'utf8').trim() === starterFavicon) blocker('public/', 'favicon.svg and apple-touch-icon.png are still the starter placeholders');
-const business = JSON.parse(readFileSync('src/data/business.json', 'utf8'));
-const required = ['phone', 'city'];
-if (!business.serviceArea) required.push('street', 'mapsUrl');
-for (const key of required) if (!business[key]) blocker('business.json', `${key} is empty`);
-if (!business.hours?.length) blocker('business.json', 'no hours set');
-
 for (const [level, page, msg] of results) console.log(`${level}  ${page}  ${msg}`);
 const fails = results.filter((r) => r[0] === 'FAIL').length;
 console.log(`\n${pages.length} pages checked${launch ? ' (launch mode)' : ''}: ${fails} fail, ${results.length - fails} warn`);

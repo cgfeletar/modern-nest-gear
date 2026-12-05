@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import site from '../data/site.json';
+---
+<Base title="How we get our numbers" description="Where Modern Nest Gear's specs come from, how we handle sources that disagree, how often we re-check, and what we don't do.">
+  <div class="wrap stack page">
+    <Breadcrumbs items={[{ label: 'How we get our numbers' }]} />
+    <article class="prose">
+      <h1>How we get our numbers</h1>
+      <p class="lede">Short version: we copy specs from the people who make the product, link every one, and tell you when the numbers don't agree.</p>
+
+      <h2>Where specs come from</h2>
+      <p>In order of trust: the manufacturer's own spec page, then the manual, then a major retailer's listing. Every value on the site links to the exact page it came from, so you can check us.</p>
+
+      <h2>When sources disagree</h2>
+      <p>We show the manufacturer's number and flag the disagreement on the product page, with a link to the other source. Weights and folded sizes disagree more often than you'd think, usually because one source includes the canopy or wheels and another doesn't.</p>
+
+      <h2>What we don't do</h2>
+      <p>We don't test products, give star ratings, or pick an overall "best." A shortlist like "strollers for tall parents" means every product on it meets one measurable rule, and the page tells you the rule. We don't give safety advice beyond what's on the label. For safe sleep, see the <a href="https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx" rel="noopener">AAP's safe sleep guide</a>. For car seats, see <a href="https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats" rel="noopener">NHTSA's car seat resources</a>.</p>
+
+      <h2>Recalls</h2>
+      <p>Before a product goes on the site we check it against the <a href="https://www.cpsc.gov/Recalls" rel="noopener">CPSC recall database</a>, and we re-check regularly. A product with an open recall gets a clear warning and is left off every shortlist.</p>
+
+      <h2>How often we re-check</h2>
+      <p>Every product shows the date its specs were last checked. Models change quietly between years, so if you spot something out of date, <a href="/corrections">tell us</a> and we'll fix it.</p>
+
+      <h2>Units</h2>
+      <p>Specs are shown the way most US manufacturers list them, in inches and pounds, with centimeters and kilograms alongside single measurements.</p>
+
+      <h2>How we make money</h2>
+      <p>Some links are affiliate links: if you buy through them, we may earn a commission at no extra cost to you. It never changes a number or who makes a shortlist. <a href="/disclosure">Read the full disclosure</a>.</p>
+
+      <p class="muted">Questions: <a href={`mailto:${site.email}`}>{site.email}</a></p>
+    </article>
+  </div>
+</Base>
+<style>
+  .page { padding-top: 0.5rem; }
+  .prose h2 { margin-top: 2.5rem; }
+</style>
