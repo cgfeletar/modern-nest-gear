@@ -61,7 +61,7 @@ This is not a local business. It's a spec-comparison site for baby gear that ear
 - Pages: home, a hub per category, a page per product, "best for" lists, a small set of head-to-head comparisons, How we get our numbers, affiliate disclosure, privacy, corrections.
 - Must-have features: sortable and filterable spec tables, "best for" lists generated from measurable rules, source link on every spec, "last checked" dates, recall flags, Pinterest-friendly share images.
 - Who edits after launch: Claude (and Claude Duet for upkeep), with Caitlyn reviewing. Keystatic is removed (approved 2026-12-05).
-- Assets: palette chosen (see DESIGN.md). Logo: Caitlyn picked option A (the pram), with variations being explored to make it more distinctive.
+- Assets: palette chosen (see DESIGN.md). Logo: M2, a pram on a ruler (see DESIGN.md). Tagline option: "Baby gear, by the numbers."
 - Analytics: Plausible (no cookie banner).
 - Budget for Caitlyn's time before launch: under 10 hours.
 

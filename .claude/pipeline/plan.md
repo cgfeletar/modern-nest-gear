@@ -128,5 +128,5 @@ About 30 at launch, only for pairs people actually search ("[product] vs [produc
 
 - Approved 2026-12-05: the plan, Plausible for analytics, removing Keystatic.
 - Contact email: cgfeletar@gmail.com
-- Logo: option A (pram) picked; distinctive variations in progress.
+- Logo: M2, pram on a ruler (files in src/assets/brand/).
 - Pinterest: @modernnestgear

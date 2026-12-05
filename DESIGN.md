@@ -10,6 +10,16 @@ Calm, warm and organized, like a well-kept notebook from your most organized fri
 - It should never feel like: a spreadsheet, a big-box baby store (primary colors, sale banners), or a cutesy nursery (pastel clouds, storks, script fonts).
 - Closest reference and what to take from it: `01-soft-dashboard-vibe.png`. Take the cream ground, rounded hairline cards, sage, serif headings over a clean sans, small outline icons, calm rings and mini charts. Leave the script type, motivational copy and stock decor photos.
 
+## Logo
+
+Chosen 2026-12-05: **M2, the pram on a ruler.** A pram (sage outline, tan hood) rolling along a ruler in tan, so it reads as "baby gear, measured."
+
+- `src/assets/brand/mark.svg`: full mark for light backgrounds (header, footer, print). Ruler ticks every 12 units, long and short.
+- `src/assets/brand/badge.svg` (also `public/favicon.svg`): cream mark on a deep green circle, simplified ruler with 5 ticks so it holds up at 16 to 64px. Used for the favicon, apple touch icon and Pinterest avatar.
+- Wordmark: "Modern Nest Gear" set in Fraunces 400, live text next to the mark in the header (not outlined in the SVG). Optional tagline in DM Sans: "Baby gear, by the numbers."
+- Clear space: at least half the mark's height on every side. Minimum size: mark 32px, badge 16px.
+- Don't recolor the hood or ruler, add shadows, or put the full mark on deep green (use the badge there).
+
 ## 2. Color
 
 From the kiwi palette, with navy from the ginkgo palette for text. Contrast checked (WCAG AA).
