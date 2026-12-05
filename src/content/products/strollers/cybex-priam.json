@@ -1,0 +1,80 @@
+{
+  "name": "Cybex Priam",
+  "brand": "Cybex",
+  "model": "Priam",
+  "category": "strollers",
+  "subtype": "Full-size",
+  "summary": "A premium full-size stroller with big 12.25 in rear wheels and a handle that reaches 45 in. The seat is for 6 months and up, so newborns ride in the cot or a Cybex car seat.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html",
+  "retailers": [
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://www.potterybarnkids.com/products/cybex-priam-stroller/"
+    },
+    {
+      "name": "Bloomingdale's",
+      "url": "https://www.bloomingdales.com/shop/product/p?ID=6046924"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 28.4,
+      "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html"
+    },
+    "foldedIn": {
+      "value": [
+        15,
+        23.6,
+        37.4
+      ],
+      "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html"
+    },
+    "unfoldedIn": {
+      "value": [
+        36.2,
+        23.6,
+        44.9
+      ],
+      "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html",
+      "note": "Length 32.6 to 36.2 in and height 39.1 to 44.9 in, depending on settings"
+    },
+    "handlebarMaxIn": {
+      "value": 45,
+      "source": "https://www.potterybarnkids.com/products/cybex-priam-stroller/"
+    },
+    "seatLimitLb": {
+      "value": 55,
+      "source": "https://www.cybex-online.com/en/us/p/10108372.html"
+    },
+    "basketLimitLb": {
+      "value": 11,
+      "source": "https://www.potterybarnkids.com/products/cybex-priam-stroller/"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/10090626.html"
+    },
+    "suspension": {
+      "value": "All-wheel",
+      "source": "https://www.cybex-online.com/en/us/p/10090628.html"
+    },
+    "wheels": {
+      "value": "7.25 in front, 12.25 in rear",
+      "source": "https://www.potterybarnkids.com/products/cybex-priam-stroller/"
+    },
+    "flatForNewborn": {
+      "value": "With Priam carry cot or a CYBEX infant car seat; seat from 6 months",
+      "source": "https://www.cybex-online.com/en/us/p/10108372.html"
+    },
+    "carSeatCompat": {
+      "value": "Any CYBEX infant car seat, adapters included",
+      "source": "https://www.potterybarnkids.com/products/cybex-priam-stroller/"
+    }
+  },
+  "conflicts": []
+}

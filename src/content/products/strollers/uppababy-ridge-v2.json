@@ -1,0 +1,94 @@
+{
+  "name": "UPPAbaby Ridge V2",
+  "brand": "UPPAbaby",
+  "model": "Ridge V2",
+  "category": "strollers",
+  "subtype": "Jogging",
+  "summary": "UPPAbaby's three-wheel jogger, with foam-filled tires that can't go flat, a hand brake and a 55 lb seat limit. Seat from 3 months, or from birth with the bassinet or an infant car seat.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.target.com/p/uppababy-ridge-v2-jogging-stroller-charcoal/-/A-95126958",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/uppababy-ridge-v2-jogging-stroller-charcoal/-/A-95126958"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/uppababy-ridge-v2-stroller/79450/2839938"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 29.1,
+      "source": "https://de.uppababy.com/en/products/kinderwagen-ridge-v2-buggy-sport-gelaende-james",
+      "note": "Listed as 13.2 kg"
+    },
+    "foldedIn": {
+      "value": [
+        19.5,
+        25.6,
+        36
+      ],
+      "source": "https://de.uppababy.com/en/products/kinderwagen-ridge-v2-buggy-sport-gelaende-james",
+      "note": "Listed as 49.5 × 65.0 × 91.4 cm"
+    },
+    "unfoldedIn": {
+      "value": [
+        46.3,
+        25.6,
+        43
+      ],
+      "source": "https://de.uppababy.com/en/products/kinderwagen-ridge-v2-buggy-sport-gelaende-james",
+      "note": "Listed as 117.6 × 65.0 × 109.2 cm"
+    },
+    "seatLimitLb": {
+      "value": 55,
+      "source": "https://www.target.com/p/-/A-95126968"
+    },
+    "basketLimitLb": {
+      "value": 20,
+      "source": "https://www.babylist.com/gp/uppababy-ridge-v2-stroller/79450/2839938.md"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/uppababy-ridge-v2-stroller/79450/2839938.md"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/uppababy-ridge-v2-stroller/79450/2839938.md"
+    },
+    "suspension": {
+      "value": "All-wheel",
+      "source": "https://www.babylist.com/gp/uppababy-ridge-v2-stroller/79450/2839938.md"
+    },
+    "wheels": {
+      "value": "Foam-filled, puncture-proof: 12 in front, 16 in rear",
+      "source": "https://de.uppababy.com/en/products/kinderwagen-ridge-v2-buggy-sport-gelaende-james",
+      "note": "Listed as 30.5 cm and 40.6 cm"
+    },
+    "flatForNewborn": {
+      "value": "No. Seat from 3 months; from birth with UPPAbaby bassinet or an infant car seat",
+      "source": "https://www.babylist.com/gp/uppababy-ridge-v2-stroller/79450/2839938.md"
+    },
+    "carSeatCompat": {
+      "value": "UPPAbaby MESA with RIDGE adapter; select Nuna, Maxi-Cosi and CYBEX with adapters",
+      "source": "https://www.babylist.com/gp/uppababy-ridge-v2-stroller/79450/2839940.md"
+    }
+  },
+  "conflicts": [
+    {
+      "spec": "weightLb",
+      "otherValue": 30,
+      "source": "https://www.babylist.com/gp/uppababy-ridge-v2-stroller/79450/2839938.md"
+    },
+    {
+      "spec": "weightLb",
+      "otherValue": 29.2,
+      "source": "https://www.target.com/p/uppababy-ridge-v2-jogging-stroller-charcoal/-/A-95126958"
+    }
+  ]
+}

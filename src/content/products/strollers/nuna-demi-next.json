@@ -1,0 +1,64 @@
+{
+  "name": "Nuna DEMI next",
+  "brand": "Nuna",
+  "model": "DEMI next",
+  "category": "strollers",
+  "subtype": "Single to double",
+  "summary": "A single-to-double that ships with a rider board and takes a sibling seat later. It's 26 lb before the insert, canopy and arm bar, and 24 in wide.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.potterybarnkids.com/products/nuna-demi-grow-next-stroller/",
+  "retailers": [
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://www.potterybarnkids.com/products/nuna-demi-grow-next-stroller/"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/nuna-demi-next-stroller-1730394523/45001/1741073"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 26,
+      "source": "https://www.potterybarnkids.com/products/nuna-demi-grow-next-stroller/",
+      "note": "Without insert, canopy and arm bar (about 3.4 lb more with them)"
+    },
+    "foldedIn": {
+      "value": [
+        23.5,
+        24,
+        35
+      ],
+      "source": "https://www.potterybarnkids.com/products/nuna-demi-grow-next-stroller/"
+    },
+    "unfoldedIn": {
+      "value": [
+        39.5,
+        24,
+        43.5
+      ],
+      "source": "https://www.potterybarnkids.com/products/nuna-demi-grow-next-stroller/"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.potterybarnkids.com/products/nuna-demi-grow-next-stroller/"
+    },
+    "basketLimitLb": {
+      "value": 22,
+      "source": "https://www.potterybarnkids.com/products/nuna-demi-grow-next-stroller/"
+    },
+    "carSeatCompat": {
+      "value": "Nuna PIPA series, ring and post adapters included",
+      "source": "https://www.potterybarnkids.com/products/nuna-demi-grow-next-stroller/"
+    },
+    "convertsToDouble": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/nuna-demi-next-stroller/45001/1741072"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,73 @@
+{
+  "name": "Joovy Zoom 360 Ultralight",
+  "brand": "Joovy",
+  "model": "Zoom 360 Ultralight",
+  "category": "strollers",
+  "subtype": "Jogging",
+  "summary": "A budget jogger with a 75 lb seat limit and air-filled tires. The handlebar is fixed at 41 in, which tall runners tend to notice.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-05",
+    "url": "https://www.cpsc.gov/Recalls/2022/Joovy-Recalls-Zoom-360-Ultralight-Jogging-Strollers-Due-to-Fall-Hazard-Recall-Alert",
+    "note": "In October 2021, Joovy recalled Zoom 360 Ultralight strollers with SKU 8060, 8061, 8067 or 8069 and a batch date from March to October 2020 (front wheel bearing). The SKU and batch are on the label inside the leg."
+  },
+  "productUrl": "https://www.target.com/p/joovy-zoom-360-ultralight-jogging-single-stroller-red/-/A-84793382",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/joovy-zoom-360-ultralight-jogging-single-stroller-red/-/A-84793382"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 25.7,
+      "source": "https://www.albeebaby.com/joovy-zoom-360-ultralight-jogging-stroller-black.html"
+    },
+    "foldedIn": {
+      "value": [
+        34,
+        25,
+        19
+      ],
+      "source": "https://www.albeebaby.com/joovy-zoom-360-ultralight-jogging-stroller-black.html"
+    },
+    "unfoldedIn": {
+      "value": [
+        54,
+        25,
+        46
+      ],
+      "source": "https://www.albeebaby.com/joovy-zoom-360-ultralight-jogging-stroller-black.html",
+      "note": "Front wheel locked; 49 in long unlocked"
+    },
+    "handlebarMinIn": {
+      "value": 41,
+      "source": "https://babylist.com/gp/joovy-zoom360-ultralight-jogger/15819/79442",
+      "note": "Fixed height"
+    },
+    "handlebarMaxIn": {
+      "value": 41,
+      "source": "https://babylist.com/gp/joovy-zoom360-ultralight-jogger/15819/79442",
+      "note": "Fixed height"
+    },
+    "seatLimitLb": {
+      "value": 75,
+      "source": "https://www.target.com/p/joovy-zoom-360-ultralight-jogging-single-stroller-red/-/A-84793382"
+    },
+    "childHeightMaxIn": {
+      "value": 44,
+      "source": "https://www.target.com/p/-/A-84930709",
+      "note": "Answered by Joovy customer support"
+    },
+    "flatForNewborn": {
+      "value": "No. Seat from 3 months; from birth with a car seat adapter",
+      "source": "https://www.target.com/p/-/A-84930709"
+    },
+    "wheels": {
+      "value": "Air-filled, 12 in front",
+      "source": "https://www.target.com/p/joovy-zoom-360-ultralight-jogging-single-stroller-red/-/A-84793382"
+    }
+  },
+  "conflicts": []
+}

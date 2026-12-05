@@ -1,0 +1,66 @@
+{
+  "name": "Baby Jogger City Tour 2",
+  "brand": "Baby Jogger",
+  "model": "City Tour 2",
+  "category": "strollers",
+  "subtype": "Travel",
+  "summary": "A 14.3 lb travel stroller that folds to carry-on size with one step. The seat limit is 45 lb, lower than most, and it's for babies 6 months and up without a car seat.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://target.com/p/baby-jogger-city-tour-2-ultra-compact-single-stroller-jet/-/A-76612665",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://target.com/p/baby-jogger-city-tour-2-ultra-compact-single-stroller-jet/-/A-76612665"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 14.3,
+      "source": "https://albeebaby.com/baby-jogger-city-tour-2-stroller-jet.html"
+    },
+    "foldedIn": {
+      "value": [
+        21.6,
+        16.9,
+        6.8
+      ],
+      "source": "https://albeebaby.com/baby-jogger-city-tour-2-stroller-jet.html",
+      "note": "Listed as 6.8 H × 16.9 W × 21.6 L"
+    },
+    "unfoldedIn": {
+      "value": [
+        33,
+        23,
+        40
+      ],
+      "source": "https://www.albeebaby.com/collections/strollers/products/baby-jogger-city-tour-2-ultra-compact-travel-stroller-belly-bar-bundle-jet"
+    },
+    "seatLimitLb": {
+      "value": 45,
+      "source": "https://target.com/p/baby-jogger-city-tour-2-ultra-compact-single-stroller-jet/-/A-76612665"
+    },
+    "flatForNewborn": {
+      "value": "No. Seat from 6 months; from birth with an infant car seat",
+      "source": "https://www.albeebaby.com/collections/strollers/products/baby-jogger-city-tour-2-ultra-compact-travel-stroller-belly-bar-bundle-jet"
+    },
+    "carSeatCompat": {
+      "value": "Baby Jogger City GO and Graco click-connect, with adapter",
+      "source": "https://babylist.com/gp/baby-jogger-city-tour-2-single-stroller/15019/184740"
+    }
+  },
+  "conflicts": [
+    {
+      "spec": "foldedIn",
+      "otherValue": [
+        23,
+        19.4,
+        7.4
+      ],
+      "source": "https://www.snugglebugz.ca/learning_centre/baby-jogger-city-tour-2-stroller-review"
+    }
+  ]
+}

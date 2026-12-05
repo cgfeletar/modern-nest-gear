@@ -1,0 +1,86 @@
+{
+  "name": "BOB Gear Revolution Flex 3.0",
+  "brand": "BOB Gear",
+  "model": "Revolution Flex 3.0",
+  "category": "strollers",
+  "subtype": "Jogging",
+  "summary": "A jogging stroller with mountain-bike-style suspension, a 75 lb seat limit and a 9-position handlebar from 34.5 to 48 in.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.bobgear.com/revolution-flex-30",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/bob-gear-revolution-flex-3-0-jogging-stroller---graphite-black/-/A-75568320"
+    },
+    {
+      "name": "REI",
+      "url": "https://rei.com/product/178726/bob-gear-revolution-flex-30-jogging-stroller"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 28.5,
+      "source": "https://bobgear.com/s/2019_BOB_Sellsheets_Flex30_US.pdf"
+    },
+    "foldedIn": {
+      "value": [
+        38,
+        25,
+        16
+      ],
+      "source": "https://www.bobgear.com/revolution-flex-30",
+      "note": "Wheels on; 35 × 20 × 10 in with wheels off"
+    },
+    "unfoldedIn": {
+      "value": [
+        46,
+        25,
+        45
+      ],
+      "source": "https://www.costco.com/p/-/4000409212"
+    },
+    "handlebarMinIn": {
+      "value": 34.5,
+      "source": "https://www.bobgear.com/revolution-flex-30"
+    },
+    "handlebarMaxIn": {
+      "value": 48,
+      "source": "https://www.bobgear.com/revolution-flex-30"
+    },
+    "seatLimitLb": {
+      "value": 75,
+      "source": "https://www.bobgear.com/revolution-flex-30"
+    },
+    "childHeightMaxIn": {
+      "value": 44,
+      "source": "https://www.bobgear.com/revolution-flex-30"
+    },
+    "suspension": {
+      "value": "Mountain bike-style",
+      "source": "https://bobgear.com/revolution-flex-30-1"
+    },
+    "wheels": {
+      "value": "Air-filled: 12 in front, 16 in rear",
+      "source": "https://babylist.com/gp/bob-gear-revo-flex-3-0/16195/312124"
+    },
+    "flatForNewborn": {
+      "value": "No. Seat from 8 weeks for walking and 8 months for jogging; from birth with an adapter and infant car seat",
+      "source": "https://www.bobgear.com/revolution-flex-30"
+    },
+    "carSeatCompat": {
+      "value": "Most major brands, with BOB adapter (sold separately)",
+      "source": "https://rei.com/product/178726/bob-gear-revolution-flex-30-jogging-stroller"
+    }
+  },
+  "conflicts": [
+    {
+      "spec": "weightLb",
+      "otherValue": 28,
+      "source": "https://rei.com/product/178726/bob-gear-revolution-flex-30-jogging-stroller"
+    }
+  ]
+}

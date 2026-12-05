@@ -1,0 +1,103 @@
+{
+  "name": "Bugaboo Kangaroo",
+  "brand": "Bugaboo",
+  "model": "Kangaroo",
+  "category": "strollers",
+  "subtype": "Single to double",
+  "summary": "An inline single-to-double: the sibling seat goes in front rather than below. Sources disagree on its weight by almost 9 lb, so check what's included in each number.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-95240267"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/bugaboo-kangaroo-stroller/80467/2927292"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 28.76,
+      "source": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/"
+    },
+    "foldedIn": {
+      "value": [
+        19.75,
+        24.5,
+        38
+      ],
+      "source": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/",
+      "note": "One-piece fold; two-piece fold is 36.25 × 21 × 14.25 in"
+    },
+    "unfoldedIn": {
+      "value": [
+        39.25,
+        24.5,
+        44.5
+      ],
+      "source": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/"
+    },
+    "handlebarMinIn": {
+      "value": 39,
+      "source": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/"
+    },
+    "handlebarMaxIn": {
+      "value": 42.5,
+      "source": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/"
+    },
+    "childHeightMaxIn": {
+      "value": 42,
+      "source": "https://canary.babylist.com/gp/bugaboo-kangaroo-stroller/80467/2927288"
+    },
+    "basketLimitLb": {
+      "value": 28.75,
+      "source": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/bugaboo-kangaroo-stroller/80467/2927292"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/bugaboo-kangaroo-stroller/80467/2927292"
+    },
+    "wheels": {
+      "value": "Puncture-proof: 8.5 in front, 12 in rear",
+      "source": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/"
+    },
+    "flatForNewborn": {
+      "value": "With bassinet (included per Target listing)",
+      "source": "https://www.target.com/p/-/A-93643359"
+    },
+    "carSeatCompat": {
+      "value": "Bugaboo and other brands, adapters included",
+      "source": "https://canary.babylist.com/gp/bugaboo-kangaroo-stroller/80467/2927288"
+    },
+    "convertsToDouble": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/bugaboo-kangaroo-stroller/80467/2927292"
+    }
+  },
+  "conflicts": [
+    {
+      "spec": "weightLb",
+      "otherValue": 20,
+      "source": "https://www.babylist.com/gp/bugaboo-kangaroo-stroller/80467/2927289.md"
+    },
+    {
+      "spec": "weightLb",
+      "otherValue": 24.47,
+      "source": "https://www.target.com/p/-/A-93643359"
+    }
+  ]
+}

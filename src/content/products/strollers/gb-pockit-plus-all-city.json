@@ -1,0 +1,74 @@
+{
+  "name": "gb Pockit+ All-City",
+  "brand": "gb",
+  "model": "Pockit+ All-City",
+  "category": "strollers",
+  "subtype": "Travel",
+  "summary": "One of the smallest folds around: about the size of a big handbag. It's for 6 months and up (or from birth on a Cybex car seat), and it rides best on smooth sidewalks.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://potterybarnkids.com/products/gb-pockit-plus-all-city-stroller",
+  "retailers": [
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://potterybarnkids.com/products/gb-pockit-plus-all-city-stroller"
+    },
+    {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/products/gb-pockit-all-city-ultra-compact-lightweight-stroller-velvet-black"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 13.5,
+      "source": "https://potterybarnkids.com/products/gb-pockit-plus-all-city-stroller"
+    },
+    "foldedIn": {
+      "value": [
+        8,
+        12.5,
+        19
+      ],
+      "source": "https://potterybarnkids.com/products/gb-pockit-plus-all-city-stroller",
+      "note": "Listed as 12.5 W × 8 D × 19 H"
+    },
+    "unfoldedIn": {
+      "value": [
+        28.75,
+        20.5,
+        41
+      ],
+      "source": "https://potterybarnkids.com/products/gb-pockit-plus-all-city-stroller"
+    },
+    "seatLimitLb": {
+      "value": 55,
+      "source": "https://potterybarnkids.com/products/gb-pockit-plus-all-city-stroller"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.albeebaby.com/products/gb-pockit-all-city-ultra-compact-lightweight-stroller-velvet-black"
+    },
+    "suspension": {
+      "value": "Front wheel",
+      "source": "https://www.albeebaby.com/products/gb-pockit-all-city-ultra-compact-lightweight-stroller-velvet-black"
+    },
+    "flatForNewborn": {
+      "value": "No. Seat from 6 months",
+      "source": "https://potterybarnkids.com/products/gb-pockit-plus-all-city-stroller"
+    },
+    "carSeatCompat": {
+      "value": "Cybex infant car seats (sold separately)",
+      "source": "https://potterybarnkids.com/products/gb-pockit-plus-all-city-stroller"
+    }
+  },
+  "conflicts": [
+    {
+      "spec": "weightLb",
+      "otherValue": 13,
+      "source": "https://snugglebugz.ca/blogs/learning-centre/goodbaby-pockit-all-city-stroller-review"
+    }
+  ]
+}

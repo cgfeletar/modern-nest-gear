@@ -1,0 +1,58 @@
+{
+  "name": "Graco Ready2Grow 2.0",
+  "brand": "Graco",
+  "model": "Ready2Grow 2.0",
+  "category": "strollers",
+  "subtype": "Double",
+  "summary": "A budget sit-and-stand double: two seats, a bench and a standing platform. It takes two Graco infant car seats at once, which makes it a common pick for twins.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.gracobaby.com/strollers/double-strollers/ready2grow-2.0-double-stroller/SAP_2140042.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/graco-ready2grow-2-0-double-stroller-rafa/-/A-88374320"
+    },
+    {
+      "name": "Zola",
+      "url": "https://www.zola.com/shop/product/graco_ready2grow_2.0_double_stroller"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 32,
+      "source": "https://www.gracobaby.com/strollers/double-strollers/ready2grow-2.0-double-stroller/SAP_2140042.html"
+    },
+    "unfoldedIn": {
+      "value": [
+        48,
+        25.63,
+        47.38
+      ],
+      "source": "https://www.target.com/p/graco-ready2grow-2-0-double-stroller-rafa/-/A-88374320"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.gracobaby.com/strollers/double-strollers/ready2grow-2.0-double-stroller/SAP_2140042.html",
+      "note": "Front seat; rear seat holds 40 lb"
+    },
+    "flatForNewborn": {
+      "value": "No. From birth with a Graco infant car seat",
+      "source": "https://www.target.com/p/graco-ready2grow-2-0-double-stroller-rafa/-/A-88374320"
+    },
+    "carSeatCompat": {
+      "value": "All Graco infant car seats, two at once",
+      "source": "https://www.gracobaby.com/strollers/double-strollers/ready2grow-2.0-double-stroller/SAP_2140042.html"
+    }
+  },
+  "conflicts": [
+    {
+      "spec": "weightLb",
+      "otherValue": 26,
+      "source": "https://www.target.com/p/product/-/A-80179074"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Stokke YOYO3",
+  "brand": "Stokke",
+  "model": "YOYO3",
+  "category": "strollers",
+  "subtype": "Travel",
+  "summary": "A 13.7 lb travel stroller that folds to 20.5 × 17.3 × 7.1 in, small enough for most cabin baggage limits. The 6+ seat is for babies 6 months and up.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-05",
+    "url": "https://www.cpsc.gov/Recalls/2025/Stokke-Recalls-YOYO3-Strollers-Due-to-Injury-Hazard",
+    "note": "In November 2024, Stokke recalled about 2,890 YOYO3 strollers sold September to October 2024 with serial numbers starting 142AA and below 0062239 (parking brake). The serial is on the label under the seat."
+  },
+  "productUrl": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2073006",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2073006"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 13.7,
+      "source": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2073006",
+      "note": "6+ version"
+    },
+    "foldedIn": {
+      "value": [
+        20.5,
+        17.3,
+        7.1
+      ],
+      "source": "https://stokke.com/en-ca/customer-service/faq/faq-yoyo/faq-yoyo.html",
+      "note": "Listed as 52 × 44 × 18 cm"
+    },
+    "seatLimitLb": {
+      "value": 48.5,
+      "source": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2073006"
+    },
+    "basketLimitLb": {
+      "value": 22,
+      "source": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2073006"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://stokke.com/en-ca/customer-service/faq/faq-yoyo/faq-yoyo.html"
+    },
+    "suspension": {
+      "value": "Hytrel elastomer",
+      "source": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2073006"
+    },
+    "flatForNewborn": {
+      "value": "No. The 6+ seat is from 6 months; from birth with the Newborn Pack, bassinet or a car seat",
+      "source": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2072994"
+    },
+    "carSeatCompat": {
+      "value": "Clek Liing, Maxi-Cosi, Nuna PIPA, Cybex Aton, with Stokke adapters (sold separately)",
+      "source": "https://www.babylist.com/gp/stokke-yoyo-stroller-frame/55556/2072992.md"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Chicco Corso LE",
+  "brand": "Chicco",
+  "model": "Corso LE",
+  "category": "strollers",
+  "subtype": "Full-size",
+  "summary": "A modular stroller whose seat faces you or the world, and the seat comes off to leave a 18.7 lb car seat frame. Works with any Chicco infant car seat.",
+  "lastChecked": "2026-12-05",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.chiccousa.com/shop-our-products/strollers/full-size/corso-le-modular-stroller/79557.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-94685766"
+    },
+    {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/collections/hatch-baby/products/chicco-corso-le-modular-stroller-studio"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 24.8,
+      "source": "https://chiccousa.com/on/demandware.store/Sites-Chicco-Site/default/Product-Variation?pid=79557",
+      "note": "Toddler stroller; 18.7 lb as a frame stroller"
+    },
+    "foldedIn": {
+      "value": [
+        15.5,
+        24.8,
+        32
+      ],
+      "source": "https://chiccousa.com/on/demandware.store/Sites-Chicco-Site/default/Product-Variation?pid=79557"
+    },
+    "unfoldedIn": {
+      "value": [
+        34.5,
+        24.8,
+        42.8
+      ],
+      "source": "https://chiccousa.com/shop-our-products/travel-systems/corso-le-modular-travel-system/79563.html"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.target.com/p/-/A-89291632"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-89291632"
+    },
+    "wheels": {
+      "value": "8.3 in front, 10.3 in rear",
+      "source": "https://www.target.com/p/-/A-94685766",
+      "note": "Rear from Target listing A-89291632"
+    },
+    "flatForNewborn": {
+      "value": "No. Seat from 6 months; from birth with a Chicco infant car seat",
+      "source": "https://www.babylist.com/gp/chicco/20869/615521"
+    },
+    "carSeatCompat": {
+      "value": "All Chicco infant car seats, adapter included",
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/full-size/corso-le-modular-stroller/79557.html"
+    }
+  },
+  "conflicts": []
+}
