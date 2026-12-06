@@ -36,6 +36,12 @@ Last updated: Dec 6, 2026
   - Folded size: Albee says 21.6 × 16.9 × 6.8 in. Snuggle Bugz says 23 × 19.4 × 7.4 in. Shown as "sources disagree".
   - Handlebar height (John Lewis lists 99 cm, about 39 in, but that's a UK store).
 
+## Baby Jogger (double)
+
+### City Mini GT2 Double (`baby-jogger-city-mini-gt2-double`)
+- [ ] **Weight.** Babylist and Bloomingdale's say 36.5 lb, Target 35.9 lb, Snuggle Bugz 35.3 lb. Baby Jogger's page didn't show a weight. Shown as "sources disagree".
+- [ ] Handlebar height: Pottery Barn Kids says 43 in, John Lewis says adjustable. Left blank until Baby Jogger confirms.
+
 ## Bugaboo
 
 Bugaboo's US pages block our research tool, so most Bugaboo specs come from Bugaboo's European pages. Worth a look on the US pages to confirm they match.
@@ -50,6 +56,10 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 ### Fox 5 (`bugaboo-fox-5`)
 - [ ] Bugaboo US lists 8.5 in and 12 in wheels and a 50 lb seat limit. Bugaboo's European pages say 8.7 in, 11.81 in and 48.5 lb. We use the US numbers.
 - [ ] The brand link is Bugaboo's US support page for the Fox 5. Swap in the shop page if there's a better one.
+
+### Donkey 6 (`bugaboo-donkey-6`)
+- [ ] **Brand link is Bugaboo's Japan (English) page**, the only Bugaboo page with Donkey 6 specs we could reach. Swap in the US page.
+- [ ] **Sizes left blank.** Babylist lists folded 22 × 24.2 × 35.4 in and unfolded 34.2 × 23.6 × 43.7 in without saying which number is which. Bugaboo says 23.6 in wide as a single and 29.1 in as a double. Weight (33.7 lb with seat) is from Babylist.
 
 ### Kangaroo (`bugaboo-kangaroo`)
 - [ ] **Weight.** Pottery Barn Kids says 28.76 lb, Target 24.47 lb, Babylist 20 lb. Shown as "sources disagree". Find Bugaboo's number and whether it includes the seat.

@@ -1,0 +1,117 @@
+{
+  "name": "BOB Gear Revolution Flex 3.0 Duallie",
+  "brand": "BOB Gear",
+  "model": "Revolution Flex 3.0 Duallie",
+  "category": "strollers",
+  "subtype": "Double",
+  "summary": "The side-by-side version of BOB's jogger: 50 lb per seat, the same 9-position handlebar (34.5 to 48 in), and 30.5 in wide, so measure your doorways.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.bobgear.com/revolution-flex-30-duallie",
+  "retailers": [
+    {
+      "name": "REI",
+      "url": "https://rei.com/product/178727/bob-gear-revolution-flex-30-duallie-jogging-stroller"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/bob-gear-revolution-flex-3-0-duallie-double-jogging-stroller/16605/338315"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 33.1,
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie",
+      "note": "Per seat; 100 lb total"
+    },
+    "childHeightMaxIn": {
+      "value": 44,
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "ageRange": {
+      "value": "8 weeks (walking) or 8 months (jogging) to 50 lb per seat; from birth with a car seat (walk only)",
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "foldedIn": {
+      "value": [
+        40,
+        30.5,
+        17.5
+      ],
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie",
+      "note": "Wheels on; 33 × 30.5 × 12 in with wheels off"
+    },
+    "unfoldedIn": {
+      "value": [
+        48,
+        30.5,
+        45
+      ],
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "handlebarMinIn": {
+      "value": 34.5,
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "handlebarMaxIn": {
+      "value": 48,
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "seatWidthIn": {
+      "value": 12.5,
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "seatBackIn": {
+      "value": 20,
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "frontWheelIn": {
+      "value": 12,
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "rearWheelIn": {
+      "value": 16,
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "wheels": {
+      "value": "Air-filled, all-terrain; rear wheels remove",
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "suspension": {
+      "value": "Mountain bike-style",
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "brakes": {
+      "value": "Foot parking brake",
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "recline": {
+      "value": "Near-flat to upright, one hand",
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "harness": {
+      "value": "5-point, no-rethread",
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "canopy": {
+      "value": "UPF 50+, reflective, magnetic peekaboo windows",
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "carSeatCompat": {
+      "value": "BOB Gear, Britax, Chicco and Graco, with adapter (sold separately)",
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    "materials": {
+      "value": "Aluminum frame, water-resistant canvas fabric",
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    }
+  },
+  "conflicts": []
+}

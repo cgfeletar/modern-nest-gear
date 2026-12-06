@@ -1,0 +1,100 @@
+{
+  "name": "Baby Jogger City Mini GT2 Double",
+  "brand": "Baby Jogger",
+  "model": "City Mini GT2 Double",
+  "category": "strollers",
+  "subtype": "Double",
+  "summary": "A side-by-side double with never-flat rubber tires and Baby Jogger's pull-strap fold. 50 lb per seat, and 29.25 in wide.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.babyjogger.com/strollers/city-mini-gt2-double-stroller/SAP_2104205.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/baby-jogger-city-mini-gt2-double-stroller-jet-black/-/A-79811251"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/baby-jogger-city-mini-gt2-double-stroller/17846/352733"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 36.5,
+      "source": "https://www.babylist.com/gp/baby-jogger-city-mini-gt2-double-stroller/17846/352733"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.babylist.com/gp/baby-jogger-city-mini-gt2-double-stroller/17846/352733",
+      "note": "Per seat; 100 lb total"
+    },
+    "ageRange": {
+      "value": "Birth to 5 years; 50 lb per seat",
+      "source": "https://www.target.com/p/baby-jogger-city-mini-gt2-double-stroller-jet-black/-/A-79811251"
+    },
+    "foldedIn": {
+      "value": [
+        14.75,
+        29.25,
+        31.75
+      ],
+      "source": "https://babylist.com/gp/baby-jogger-city-mini-gt2-double-stroller/17846/352734",
+      "note": "Listed as 31.75 H × 29.25 W × 14.75 L"
+    },
+    "unfoldedIn": {
+      "value": [
+        40.7,
+        29.25,
+        42.25
+      ],
+      "source": "https://babylist.com/gp/baby-jogger-city-mini-gt2-double-stroller/17846/352734",
+      "note": "Listed as 42.25 H × 29.25 W × 40.7 L"
+    },
+    "frontWheelIn": {
+      "value": 8.5,
+      "source": "https://www.potterybarnkids.com/products/baby-jogger-city-mini-gt2-double-stroller/"
+    },
+    "rearWheelIn": {
+      "value": 8.5,
+      "source": "https://www.potterybarnkids.com/products/baby-jogger-city-mini-gt2-double-stroller/"
+    },
+    "wheels": {
+      "value": "Forever-air rubber, never go flat",
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/double-strollers/baby-jogger-city-mini-gt2-all-terrain-double-stroller/SAP_2104205.html"
+    },
+    "suspension": {
+      "value": "All-wheel",
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/double-strollers/baby-jogger-city-mini-gt2-all-terrain-double-stroller/SAP_2104205.html"
+    },
+    "canopy": {
+      "value": "UV 50+, full coverage, magnetic peekaboo windows",
+      "source": "https://www.babylist.com/gp/baby-jogger-city-mini-gt2-double-stroller/17846/352733.md"
+    },
+    "foldType": {
+      "value": "One step: pull the straps in the seats",
+      "source": "https://www.babylist.com/gp/baby-jogger-city-mini-gt2-double-stroller/17846/352733"
+    },
+    "carSeatCompat": {
+      "value": "Most Britax, Cybex, Graco and Maxi-Cosi, with adapters (sold separately)",
+      "source": "https://www.babylist.com/gp/baby-jogger-city-mini-gt2-double-stroller/17846/352733"
+    },
+    "materials": {
+      "value": "Polyester, metal",
+      "source": "https://www.kohls.com/product/prd-6495396/baby-jogger-city-mini-gt2-all-terrain-double-stroller.jsp?prdPV=42"
+    },
+    "warranty": {
+      "value": "Limited lifetime on the frame",
+      "source": "https://www.bloomingdales.com/shop/product/p?ID=4607456"
+    }
+  },
+  "conflicts": [
+    {
+      "spec": "weightLb",
+      "otherValue": 35.9,
+      "source": "https://www.target.com/p/baby-jogger-city-mini-gt2-double-stroller-jet-black/-/A-79811251"
+    }
+  ]
+}

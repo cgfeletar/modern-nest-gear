@@ -1,0 +1,75 @@
+{
+  "name": "Bugaboo Donkey 6",
+  "brand": "Bugaboo",
+  "model": "Donkey 6",
+  "category": "strollers",
+  "subtype": "Single to double",
+  "summary": "A single that widens into a side-by-side double in three clicks. It's 23.6 in wide as a single and 29.1 in as a double, with a 33 lb basket.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.bugaboo.com/jp-en/strollers/bugaboo-donkey-6-double/bugaboo-donkey-6-double-stroller-black-base-moon-grey-fabrics-moon-grey-sun-canopy-PV007876.html",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/bugaboo-donkey-6-stroller/80444/2903103"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 33.7,
+      "source": "https://www.babylist.com/gp/bugaboo-donkey-6-stroller/80444/2903103",
+      "note": "With seat"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.babylist.com/gp/bugaboo-donkey-6-stroller/80444/2903103",
+      "note": "Per seat"
+    },
+    "basketLimitLb": {
+      "value": 33,
+      "source": "https://www.bugaboo.com/jp-en/strollers/bugaboo-donkey-6-double/bugaboo-donkey-6-double-stroller-black-base-moon-grey-fabrics-moon-grey-sun-canopy-PV007876.html",
+      "note": "Listed as 15 kg"
+    },
+    "reversibleSeat": {
+      "value": true,
+      "source": "https://www.bugaboo.com/jp-en/strollers/bugaboo-donkey-6-double/bugaboo-donkey-6-double-stroller-black-base-moon-grey-fabrics-moon-grey-sun-canopy-PV007876.html"
+    },
+    "recline": {
+      "value": "Reclinable, each seat",
+      "source": "https://www.bugaboo.com/jp-en/strollers/bugaboo-donkey-6-double/bugaboo-donkey-6-double-stroller-black-base-moon-grey-fabrics-moon-grey-sun-canopy-PV007876.html"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/bugaboo-donkey-6-stroller/80444/2903102"
+    },
+    "convertsToDouble": {
+      "value": true,
+      "source": "https://www.bugaboo.com/jp-en/strollers/bugaboo-donkey-6-single/bugaboo-donkey-6-2-in-1--stroller-black-base-cocoa-brown-fabrics-cocoa-brown-sun-canopy-PV007843.html",
+      "note": "Side by side, with sibling seat (sold separately)"
+    },
+    "wheels": {
+      "value": "Extra large, all-terrain",
+      "source": "https://www.bugaboo.com/jp-en/strollers/bugaboo-donkey-6-single/bugaboo-donkey-6-2-in-1--stroller-black-base-cocoa-brown-fabrics-cocoa-brown-sun-canopy-PV007843.html"
+    },
+    "bassinet": {
+      "value": "Included",
+      "source": "https://www.babylist.com/gp/bugaboo-donkey-6-stroller/80444/2903102"
+    },
+    "includes": {
+      "value": "Seat, bassinet with mattress, sun canopy, bumper bar, basket, side bag",
+      "source": "https://www.babylist.com/gp/bugaboo-donkey-6-stroller/80444/2903102"
+    },
+    "materials": {
+      "value": "60% recycled aluminum, organic cotton lining, vegan leather grips",
+      "source": "https://www.bugaboo.com/jp-en/strollers/bugaboo-donkey-6-double/bugaboo-donkey-6-double-stroller-black-base-cocoa-brown-fabrics-cocoa-brown-sun-canopy-PV007859.html"
+    },
+    "carSeatCompat": {
+      "value": "Yes, with adapters (sold separately)",
+      "source": "https://www.babylist.com/gp/bugaboo-donkey-6-stroller/80444/2903108"
+    }
+  },
+  "conflicts": []
+}

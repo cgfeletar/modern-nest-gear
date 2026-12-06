@@ -1,0 +1,80 @@
+{
+  "name": "Thule Urban Glide 3 Double",
+  "brand": "Thule",
+  "model": "Urban Glide 3 Double",
+  "category": "strollers",
+  "subtype": "Double",
+  "summary": "A side-by-side all-terrain double with air-filled tires and a twist hand brake. Thule says it fits through a 31.5 in doorway.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.thule.com/en-us/strollers/double-jogging-strollers/thule-urban-glide-3-double-_-10101998",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/thule-urban-glide-3-double/47017/2687778"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 35.3,
+      "source": "https://www.thule.com/en-us/strollers/double-jogging-strollers/thule-urban-glide-3-double-_-10101978"
+    },
+    "seatLimitLb": {
+      "value": 49,
+      "source": "https://www.thule.com/en-us/strollers/double-jogging-strollers/thule-urban-glide-3-double-_-10101978",
+      "note": "Per seat; 100 lb total"
+    },
+    "foldedIn": {
+      "value": [
+        34.6,
+        31.1,
+        13.4
+      ],
+      "source": "https://www.thule.com/en-us/strollers/double-jogging-strollers/thule-urban-glide-3-double-_-10101978"
+    },
+    "ageRange": {
+      "value": "Birth with Thule bassinet or car seat adapter (sold separately); 49 lb per seat",
+      "source": "https://www.thule.com/en-nz/strollers/double-jogging-strollers/thule-urban-glide-3-double-_-10101998"
+    },
+    "wheels": {
+      "value": "Air-filled; swivel front wheel locks",
+      "source": "https://www.thule.com/en-nz/strollers/double-jogging-strollers/thule-urban-glide-3-double-_-10101998"
+    },
+    "brakes": {
+      "value": "Twist hand brake",
+      "source": "https://www.thule.com/en-ae/strollers/double-jogging-strollers/thule-urban-glide-3-double-_-10101998"
+    },
+    "recline": {
+      "value": "Stepless, each seat on its own",
+      "source": "https://www.thule.com/en-nz/strollers/double-jogging-strollers/thule-urban-glide-3-double-_-10101998"
+    },
+    "harness": {
+      "value": "Padded 5-point, magnetic buckle",
+      "source": "https://www.thule.com/en-us/strollers/double-jogging-strollers/thule-urban-glide-3-double-_-10101998"
+    },
+    "canopy": {
+      "value": "Separate full-coverage canopies, ventilated, peekaboo window",
+      "source": "https://www.thule.com/en-tr/strollers/double-jogging-strollers/thule-urban-glide-3-double-_-10101998"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://www.thule.com/en-tr/strollers/double-jogging-strollers/thule-urban-glide-3-double-_-10101998"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.thule.com/en-tr/strollers/double-jogging-strollers/thule-urban-glide-3-double-_-10101998"
+    },
+    "bassinet": {
+      "value": "Sold separately",
+      "source": "https://www.thule.com/en-nz/strollers/double-jogging-strollers/thule-urban-glide-3-double-_-10101998"
+    },
+    "materials": {
+      "value": "Aluminum frame, steel and nylon parts, polyester cover",
+      "source": "https://www.thule.com/en-us/strollers/double-jogging-strollers/thule-urban-glide-3-double-_-10101978"
+    }
+  },
+  "conflicts": []
+}
