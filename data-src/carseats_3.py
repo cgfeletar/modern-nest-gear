@@ -1,0 +1,52 @@
+CATEGORY = 'car-seats'
+PRODUCTS = {
+ 'uppababy-mesa-v3': dict(
+  name='UPPAbaby Mesa V3', brand='UPPAbaby', model='Mesa V3', subtype='Infant',
+  summary="A 9.9 lb carrier that clicks straight onto a Vista or Cruz. The base has SmartSecure, a red-to-green tightness window.",
+  productUrl='https://uppababy.com/car-seats/infant/mesa-v3/james/',
+  retailers=[{'name':'Target','url':'https://www.target.com/p/uppababy-mesa-v3-infant-car-seat/-/A-95053971'},{'name':'Albee Baby','url':'https://www.albeebaby.com/collections/uppababy-mesa-infant-car-seats/products/uppababy-mesa-v3-infant-car-seat-james-black'}],
+  sources=dict(um='https://uppababy.com/car-seats/infant/mesa-v3/james/'),
+  specs=dict(widthIn=(17,'um'), dimsIn=([25.8,17,23],'um','Carrier; 28 × 17 × 25 in on the base'), carrierWeightLb=(9.9,'um'), baseWeightLb=(9,'um'),
+   rearFacingLb=([4,30],'um'), rearFacingMaxHeightIn=(32,'um'), ageRange=('From birth, about 0 to 1 year','um'),
+   installMethods=('SmartSecure base with auto-retracting LATCH or seat belt lock-off; carrier alone with a European belt path','um'), latch=(True,'um'),
+   antiRebound=(True,'um','Carry handle has an anti-rebound position'), baseIncluded=(True,'um'), faaApproved=(True,'um'), noRethread=(True,'um'),
+   harnessPositions=(25,'um','Headrest positions'), sideImpact=('Large adjustable headrest; meets FMVSS 213a side-impact standard','um'),
+   strollerCompat=('Clicks onto Vista and Cruz; adapters for Minu and Ridge','um'),
+   materials=('SafeTech fire-retardant-free fabric, GREENGUARD Gold; UPF 50+ canopy','um'), warranty=('Product lifetime warranty','um'), includes=('Base, infant insert','um'))),
+ 'cybex-aton-g2': dict(
+  name='Cybex Aton G2', brand='Cybex', model='Aton G2', subtype='Infant',
+  summary="A 9 lb carrier on a load leg base, with linear side-impact protection and an 11-position headrest.",
+  productUrl='https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html',
+  retailers=[{'name':'Babylist','url':'https://www.babylist.com/gp/cybex-aton-g2-infant-car-seat-with-load-leg-base/78438/2797217'},{'name':'Albee Baby','url':'https://www.albeebaby.com/collections/cash-back-products/products/cybex-aton-g2-infant-car-seat-with-load-leg-base-moon-black'}],
+  sources=dict(ca='https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html', blca='https://www.babylist.com/gp/cybex-aton-g2-infant-car-seat-with-load-leg-base/78438/2797218'),
+  specs=dict(widthIn=(17.5,'ca'), dimsIn=([26.1,17.5,22.8],'ca','Height 14.7 to 22.8 in'), carrierWeightLb=(9,'blca','Cybex lists 9 lb without saying carrier or base'),
+   rearFacingLb=([4,30],'ca'), rearFacingMaxHeightIn=(32,'ca'), ageRange=('Newborn to about 18 months','ca'), expirationYears=(6,'ca','From the date of manufacture'),
+   installMethods=('Load leg base with LATCH or SafeLock belt tensioner; carrier alone with a lap and shoulder belt','ca'), latch=(True,'ca'), loadLeg=(True,'ca'),
+   baseIncluded=(True,'ca'), faaApproved=(True,'ca'), harnessPositions=(11,'ca','Headrest positions'), sideImpact=('Linear Side-Impact Protection','ca'),
+   strollerCompat=('Any Cybex stroller, with the adapters that come with it','ca'), materials=('Perforated shell, mesh fabrics; UPF 50+ canopy','ca'), includes=('Load leg base, SensorSafe, infant insert','ca'))),
+ 'graco-4ever-dlx': dict(
+  name='Graco 4Ever DLX', brand='Graco', model='4Ever DLX 4-in-1', subtype='All-in-one',
+  summary="The one-seat-for-10-years option: rear-facing from 4 lb, then forward-facing, then a highback and backless booster to 120 lb. It's 21.5 in wide.",
+  productUrl='https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html',
+  retailers=[{'name':'Target','url':'https://www.target.com/p/product/-/A-75662939'},{'name':'Babylist','url':'https://www.babylist.com/gp/graco-4ever-dlx-4-in-1-car-seat-1742568911/38649/2428282'}],
+  sources=dict(g4='https://gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html', g4l='https://www.gracobaby.com/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2074607.html', g4y='https://www.gracobaby.com/car-seats/all-in-one-car-seats/4ever-4-in-1-car-seat/SP_92202.html', tg4='https://www.target.com/p/product/-/A-75662939', kg4='https://Kohls.Com/product/prd-3704829/graco-4ever-dlx-4-in-1-convertible-car-seat.jsp?prdPV=29'),
+  specs=dict(widthIn=(21.5,'g4'), dimsIn=([20,21.5,24],'g4','Listed as depth 20, width 21.5, height 24 in'), weightLb=(23,'g4'),
+   rearFacingLb=([4,40],'g4l'), forwardFacingLb=([26.5,65],'g4l'), forwardFacingMaxHeightIn=(49,'g4l'), boosterLb=([40,100],'g4l','Highback; backless 40 to 120 lb'), boosterMaxHeightIn=(57,'g4l','From 43 in'),
+   ageRange=('Booster modes at least 4 years old','g4l'), expirationYears=(10,'g4y','"10 years of use"'),
+   installMethods=('InRight LATCH or seat belt','kg4'), latch=(True,'kg4'), reclinePositions=(6,'tg4'), harnessPositions=(10,'tg4','Headrest positions'))),
+ 'nuna-rava': dict(
+  name='Nuna RAVA', brand='Nuna', model='RAVA', subtype='Convertible',
+  summary="A steel-frame convertible that rear-faces to 50 lb, with a belt-tensioning plate that makes seat belt installs simple. Heavy at 27.9 lb.",
+  recall='resolved', recallUrl='https://static.nhtsa.gov/odi/rcl/2024/RCAK-24C002-1856.pdf',
+  recallNote='NHTSA recall 24C002 (November 2024) covers RAVA seats with a plastic harness adjuster button made July 16, 2016 to October 25, 2023: debris can stop the harness from staying tight. Nuna sends a free remedy kit. Seats made after October 25, 2023 have a fabric cover there and are not affected. The model number and date are on the bottom of the seat.',
+  productUrl='https://nunababy.com/usa/rava-convertible-car-seat',
+  retailers=[{'name':'Babylist','url':'https://babylist.com/gp/nuna-rava-convertible-car-seat/14782/121425'},{'name':"Bloomingdale's",'url':'https://bloomingdales.com/shop/product/nuna-rava-convertible-car-seat?ID=4479741'}],
+  sources=dict(nr='https://nunababy.com/usa/rava-convertible-car-seat?color_ref=16867', nrz='https://nunababy.com/nz/rava-convertible-car-seat', blr='https://www.babylist.com/gp/nuna-rava-convertible-car-seat/14782/1847018', bdr='https://bloomingdales.com/shop/product/nuna-rava-convertible-car-seat?ID=4479741'),
+  specs=dict(dimsIn=([16,19,25],'nrz'), widthIn=(19,'nrz'), weightLb=(27.9,'nrz'),
+   rearFacingLb=([5,50],'nr'), rearFacingMaxHeightIn=(49,'bdr'), forwardFacingLb=([30,65],'nr'), forwardFacingMaxHeightIn=(49,'blr','From 34 in'),
+   ageRange=('Forward-facing at least 2 years old','nr'), installMethods=('Simply Secure belt-tensioning plate for seat belt installs','blr'),
+   noRethread=(True,'nr'), reclinePositions=(10,'blr'), harnessPositions=(10,'nr','Headrest positions'), frame=('All-steel frame, reinforced belt path','nr'),
+   sideImpact=('Energy-absorbing foam and side impact pods','nrz'), warranty=('2 years limited, from purchase','bdr'), includes=('Infant head and body inserts, two cup holders','nr'))),
+}
+for _v in PRODUCTS.values():
+    _v.setdefault('recallChecked', '2026-12-06')

@@ -1,0 +1,49 @@
+"""Writes product JSON files from compact research entries.
+Each spec: key -> (value, source_key) or (value, source_key, note). Sources are named per product."""
+import json, os, sys
+import os
+REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'src', 'content', 'products')
+TODAY = '2026-12-06'
+RECALL_CHECKED = '2026-12-05'
+
+def write(slug, cat, d):
+    src = d['sources']
+    specs = {}
+    for k, v in d['specs'].items():
+        val, s = v[0], v[1]
+        e = {'value': val, 'source': src[s]}
+        if len(v) > 2: e['note'] = v[2]
+        specs[k] = e
+    out = {
+        'name': d['name'], 'brand': d['brand'], 'model': d['model'], 'category': cat, 'subtype': d['subtype'],
+        'summary': d['summary'], 'lastChecked': TODAY,
+        'recall': {'status': d.get('recall', 'none'), 'checkedAt': d.get('recallChecked', RECALL_CHECKED), **({'url': d['recallUrl']} if d.get('recallUrl') else {}), **({'note': d['recallNote']} if d.get('recallNote') else {})},
+        'productUrl': d['productUrl'],
+        'retailers': d['retailers'],
+        'specs': specs,
+        'conflicts': [{'spec': c[0], 'otherValue': c[1], 'source': src[c[2]]} for c in d.get('conflicts', [])],
+    }
+    if d.get('manualUrl'): out['manualUrl'] = d['manualUrl']
+    os.makedirs(f'{REPO}/{cat}', exist_ok=True)
+    with open(f'{REPO}/{cat}/{slug}.json', 'w') as f:
+        json.dump(out, f, indent=2, ensure_ascii=False); f.write('\n')
+
+if __name__ == '__main__':
+    import importlib.util
+    allp = {}
+    for path in sys.argv[1:]:
+        spec = importlib.util.spec_from_file_location('m', path); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+        for slug, d in getattr(m, 'PRODUCTS', {}).items():
+            allp[slug] = (m.CATEGORY, d)
+        # EXTRA entries enrich products defined earlier: new sources and specs, overrides, removals.
+        for slug, e in getattr(m, 'EXTRA', {}).items():
+            cat, d = allp[slug]
+            d['sources'] = {**d['sources'], **e.get('sources', {})}
+            d['specs'] = {k: v for k, v in {**d['specs'], **e.get('specs', {})}.items() if k not in e.get('drop', [])}
+            d['conflicts'] = [c for c in d.get('conflicts', []) if c[0] not in e.get('drop', []) and c[0] not in e.get('dropConflicts', [])] + e.get('conflicts', [])
+            for k in ('productUrl', 'manualUrl', 'summary', 'retailers'):
+                if k in e: d[k] = e[k]
+        print(path)
+    for slug, (cat, d) in allp.items():
+        write(slug, cat, d)
+    print(len(allp), 'products written')

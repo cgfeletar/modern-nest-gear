@@ -19,3 +19,4 @@ dist/
 .claude/skills/performance/
 .claude/skills/best-practices/
 .taste-skill/
+__pycache__/

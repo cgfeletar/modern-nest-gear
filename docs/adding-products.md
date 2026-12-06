@@ -10,3 +10,14 @@ Read project rules A to D in `CLAUDE.md` first. The short version: every value h
 6. **Summary.** One or two sentences in the brief's voice, from the specs only: no claims about how it rides, feels or holds up.
 7. **Retailers.** The first retailer is the main "Check price" button. Once Amazon Associates is approved, use tagged links.
 8. **Run** `npm run verify` and look at the product page screenshot.
+
+## Where the product data is written
+
+Products are written as Python files in `data-src/` (one per batch, e.g. `bassinets_1.py`), then turned into the JSON files with:
+
+```
+cd data-src
+python3 build.py strollers_[0-9].py strollers_x*.py carseats_*.py carriers_*.py bassinets_*.py
+```
+
+Each spec is `(value, sourceKey[, note])`. Edit the Python file, not the JSON, or the next build overwrites your change. `build.py` doesn't delete JSON for a product you remove; delete that file by hand.
