@@ -1,0 +1,46 @@
+{
+  "name": "Baby K'tan Original",
+  "brand": "Baby K'tan",
+  "model": "Original",
+  "category": "carriers",
+  "subtype": "Wrap",
+  "summary": "A wrap with no wrapping: two cotton loops you pull on like a T-shirt. Sized like clothing, 8 to 35 lb, five ways to hold baby.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://babyktan.com/hip",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/baby-k-tan-baby-carrier/329/994"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        8,
+        35
+      ],
+      "source": "https://babyktan.com/hip"
+    },
+    "carryPositions": {
+      "value": 5,
+      "source": "https://babyktan.com/hip"
+    },
+    "wearerSizes": {
+      "value": "Sized like clothing, XS to XL",
+      "source": "https://www.albeebaby.com/collections/on-the-go/products/baby-ktan-baby-carrier-in-heather-gray-extra-large"
+    },
+    "fabric": {
+      "value": "100% cotton jersey knit with one-way stretch",
+      "source": "https://babyktan.com/hip"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.albeebaby.com/collections/on-the-go/products/baby-ktan-baby-carrier-in-heather-gray-extra-large"
+    }
+  },
+  "conflicts": []
+}

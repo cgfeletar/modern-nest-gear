@@ -1,0 +1,82 @@
+{
+  "name": "BabyBjörn Mini",
+  "brand": "BabyBjörn",
+  "model": "Baby Carrier Mini",
+  "category": "carriers",
+  "subtype": "Structured",
+  "summary": "A small, simple newborn carrier, 7 to 24 lb. The whole front unclips, so you can lift a sleeping baby out without unbuckling everything.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/babybjorn-baby-carrier-mini/14379/1788095"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        7,
+        24
+      ],
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/"
+    },
+    "childHeightIn": {
+      "value": [
+        21,
+        30
+      ],
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/"
+    },
+    "ageRange": {
+      "value": "0 to 12 months",
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/"
+    },
+    "wearerSizes": {
+      "value": "XS to XL",
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/"
+    },
+    "carryPositions": {
+      "value": 3,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/"
+    },
+    "positions": {
+      "value": "Newborn, facing in, facing out",
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/"
+    },
+    "facingOut": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/"
+    },
+    "hipCarry": {
+      "value": false,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/"
+    },
+    "backCarry": {
+      "value": false,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/"
+    },
+    "weightLb": {
+      "value": 1.74,
+      "source": "https://www.babylist.com/gp/babybjorn-baby-carrier-mini/14379/30642"
+    },
+    "fabric": {
+      "value": "Woven: 65% recycled polyester, 35% cotton; 3D mesh: 100% polyester; 3D jersey: 80% polyester, 16% cotton, 4% elastane",
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/"
+    },
+    "hipHealthy": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/",
+      "note": "Warm, 104°F"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,92 @@
+{
+  "name": "Tula Original (Free-to-Grow)",
+  "brand": "Tula",
+  "model": "Original (formerly Free-to-Grow)",
+  "category": "carriers",
+  "subtype": "Structured",
+  "summary": "Tula's newborn-to-toddler carrier, 7 to 45 lb with no insert. Front facing in and back carry only, plus a hood and a phone pocket.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://babytula.com/products/original-carrier-mesh-dolly",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/tula-free-to-grow/75198/2561235"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        7,
+        45
+      ],
+      "source": "https://babytula.com/products/original-carrier-mesh-dolly"
+    },
+    "ageRange": {
+      "value": "0 to 48 months",
+      "source": "https://babytula.com/products/original-carrier-mesh-dolly"
+    },
+    "newbornNoInsert": {
+      "value": true,
+      "source": "https://babytula.com/collections/free-to-grow-baby-carriers?page=12"
+    },
+    "waistIn": {
+      "value": [
+        27,
+        57
+      ],
+      "source": "https://www.mightyape.co.nz/product/baby-tula-free-to-grow-carrier-tempo/33885244",
+      "note": "Belt with its extra webbing"
+    },
+    "wearerSizes": {
+      "value": "Petite to 4XL",
+      "source": "https://babytula.com/products/original-carrier-mesh-dolly"
+    },
+    "carryPositions": {
+      "value": 2,
+      "source": "https://babytula.com/products/original-carrier-mesh-dolly"
+    },
+    "positions": {
+      "value": "Front facing in, back",
+      "source": "https://babytula.com/products/original-carrier-mesh-dolly"
+    },
+    "facingOut": {
+      "value": false,
+      "source": "https://babytula.com/products/original-carrier-mesh-dolly"
+    },
+    "backCarry": {
+      "value": true,
+      "source": "https://babytula.com/products/original-carrier-mesh-dolly"
+    },
+    "weightLb": {
+      "value": 1.7,
+      "source": "https://www.babylist.com/gp/tula-free-to-grow/75198/2561235"
+    },
+    "fabric": {
+      "value": "Main fabric and hood 100% polyester, with a mesh panel",
+      "source": "https://babytula.com/products/original-carrier-mesh-dolly"
+    },
+    "meshPanel": {
+      "value": true,
+      "source": "https://babytula.com/products/original-carrier-mesh-dolly",
+      "note": "Mesh version"
+    },
+    "hood": {
+      "value": true,
+      "source": "https://babytula.com/products/original-carrier-mesh-dolly"
+    },
+    "pockets": {
+      "value": "Phone pocket",
+      "source": "https://babytula.com/products/original-carrier-mesh-dolly"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://babytula.com/products/original-carrier-mesh-dolly",
+      "note": "Cold"
+    }
+  },
+  "conflicts": []
+}

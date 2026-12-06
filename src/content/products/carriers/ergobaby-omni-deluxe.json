@@ -1,0 +1,92 @@
+{
+  "name": "Ergobaby Omni Deluxe",
+  "brand": "Ergobaby",
+  "model": "Omni Deluxe",
+  "category": "carriers",
+  "subtype": "Structured",
+  "summary": "The do-everything Ergo: four positions, including back and hip, from 7 to 45 lb. Comes in mesh or cotton, with a hood and lots of pockets.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://ergobaby.com/products/omni-deluxe-baby-carrier",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/ergobaby-omni-breeze-baby-carrier/22179/1738467"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        7,
+        45
+      ],
+      "source": "https://ergobaby.com/products/omni-deluxe-baby-carrier"
+    },
+    "ageRange": {
+      "value": "0 to 48 months",
+      "source": "https://ergobaby.com/products/omni-deluxe-baby-carrier"
+    },
+    "waistIn": {
+      "value": [
+        25.5,
+        55.25
+      ],
+      "source": "https://www.babylist.com/gp/ergobaby-omni-breeze-baby-carrier/22179/1738467"
+    },
+    "wearerSizes": {
+      "value": "Petite to 4XL",
+      "source": "https://ergobaby.com/products/omni-deluxe-baby-carrier"
+    },
+    "carryPositions": {
+      "value": 4,
+      "source": "https://ergobaby.com/products/omni-deluxe-baby-carrier"
+    },
+    "positions": {
+      "value": "Front facing in, front facing out, back, hip",
+      "source": "https://ergobaby.com/products/omni-deluxe-baby-carrier",
+      "note": "Facing in from 20 in tall; facing out once taller than 25 in"
+    },
+    "facingOut": {
+      "value": true,
+      "source": "https://ergobaby.com/products/omni-deluxe-baby-carrier"
+    },
+    "hipCarry": {
+      "value": true,
+      "source": "https://ergobaby.com/products/omni-deluxe-baby-carrier"
+    },
+    "backCarry": {
+      "value": true,
+      "source": "https://ergobaby.com/products/omni-deluxe-baby-carrier"
+    },
+    "fabric": {
+      "value": "Mesh version 100% polyester; cotton version 100% cotton",
+      "source": "https://ergobaby.com/products/omni-deluxe-baby-carrier"
+    },
+    "meshPanel": {
+      "value": true,
+      "source": "https://ergobaby.com/products/omni-deluxe-baby-carrier",
+      "note": "Mesh version"
+    },
+    "hood": {
+      "value": true,
+      "source": "https://ergobaby.com/products/omni-deluxe-baby-carrier",
+      "note": "Privacy hood"
+    },
+    "pockets": {
+      "value": "Four built-in storage spots plus a detachable pouch",
+      "source": "https://ergobaby.com/products/omni-deluxe-baby-carrier"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://ergobaby.com/products/omni-deluxe-baby-carrier"
+    },
+    "warranty": {
+      "value": "ErgoPromise lifetime guarantee",
+      "source": "https://ergobaby.com/products/omni-deluxe-baby-carrier"
+    }
+  },
+  "conflicts": []
+}

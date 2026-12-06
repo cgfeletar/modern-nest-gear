@@ -186,3 +186,26 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 
 ### Aton G2 (`cybex-aton-g2`)
 - [ ] Cybex lists "Weight 9 lbs" without saying whether that's the carrier. We show it as carrier weight, the way Babylist does. Base weight isn't listed.
+
+# Carriers
+
+Several brand sites wouldn't load product pages for us, so some links go to a collection, size guide or comparison page on the brand's site, and some specs come from stores.
+
+## Links that aren't product pages
+- [ ] **LÍLLÉbaby Complete All Seasons** (`lillebaby-complete-all-seasons`): link is the Complete All Seasons collection page.
+- [ ] **Baby K'tan Original** (`baby-ktan-original`): link is Baby K'tan's fabric comparison page.
+- [ ] **Solly Baby Wrap** (`solly-baby-wrap`): link is the wraps collection page.
+- [ ] **Artipoppe Zeitgeist** (`artipoppe-zeitgeist`): link is Artipoppe's size guide.
+
+## Specs from stores, not the brand
+- [ ] **Ergobaby Omni Deluxe:** waist range (25.5 to 55.25 in) from Babylist.
+- [ ] **Ergobaby Omni Lite:** waist range (25.7 to 55.1 in) from Babylist, quoting Ergobaby.
+- [ ] **BabyBjörn Harmony and Mini:** carrier weights (1.5 and 1.74 lb) from Babylist. Bloomingdale's lists the Mini at 1 lb.
+- [ ] **Tula Original:** weight (1.7 lb) from Babylist; waist (27 to 57 in) from a New Zealand store.
+- [ ] **LÍLLÉbaby Complete All Seasons:** positions, lumbar support, hood, hip-healthy and fabric from Target and Toys"R"Us Canada. "No insert needed" from Babylist.
+- [ ] **Moby Classic Wrap:** weight range, positions, size, weight and the IHDI listing from Target.
+- [ ] **Solly Baby Wrap:** age range, size and positions from Babylist. Babylist calls it "hip-healthy certified" without naming IHDI, so we left that blank.
+- [ ] **Artipoppe Zeitgeist:** facing out (with an insert) from Babylist. Artipoppe's guide lists front, back and hip, and says up to about 2 years while the weight limit is 45 lb.
+
+## Not added yet
+- [ ] **Ergobaby Omni Breeze and Embrace, Boba Wrap:** couldn't find a working product page on the brand's site.

@@ -1,0 +1,87 @@
+{
+  "name": "BabyBjörn Harmony",
+  "brand": "BabyBjörn",
+  "model": "Baby Carrier Harmony",
+  "category": "carriers",
+  "subtype": "Structured",
+  "summary": "A soft, light structured carrier from 7 to 40 lb and up to about 3 years, with newborn, facing in, facing out and back positions.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/babybjorn-baby-carrier-harmony/22444/854990"
+    },
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-91104030"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        7,
+        40
+      ],
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/"
+    },
+    "childHeightIn": {
+      "value": [
+        21,
+        39
+      ],
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/"
+    },
+    "ageRange": {
+      "value": "0 to 3 years",
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/"
+    },
+    "wearerSizes": {
+      "value": "XS to XXL",
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/"
+    },
+    "carryPositions": {
+      "value": 4,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/"
+    },
+    "positions": {
+      "value": "Newborn, facing in, facing out, back",
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/"
+    },
+    "facingOut": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/"
+    },
+    "backCarry": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/"
+    },
+    "weightLb": {
+      "value": 1.5,
+      "source": "https://www.babylist.com/gp/babybjorn-baby-carrier-harmony/22444/854992"
+    },
+    "fabric": {
+      "value": "3D mesh: 100% polyester; woven: 100% recycled polyester",
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/"
+    },
+    "meshPanel": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/",
+      "note": "3D mesh version"
+    },
+    "hipHealthy": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/",
+      "note": "Warm, 104°F"
+    }
+  },
+  "conflicts": []
+}

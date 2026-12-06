@@ -1,0 +1,94 @@
+{
+  "name": "Ergobaby Omni Lite",
+  "brand": "Ergobaby",
+  "model": "Omni Lite",
+  "category": "carriers",
+  "subtype": "Structured",
+  "summary": "Ergo's simple one: facing in only, 7 to 35 lb, all mesh, no insert needed. Fewer buckles to figure out at 3 a.m.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://ergobaby.com/products/omni-lite-baby-carrier",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/ergobaby-omni-lite-carrier/84324/3369833"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        7,
+        35
+      ],
+      "source": "https://ergobaby.com/products/omni-lite-baby-carrier"
+    },
+    "ageRange": {
+      "value": "0 to 24 months",
+      "source": "https://ergobaby.com/products/omni-lite-baby-carrier"
+    },
+    "newbornNoInsert": {
+      "value": true,
+      "source": "https://ergobaby.com/products/omni-lite-baby-carrier"
+    },
+    "waistIn": {
+      "value": [
+        25.7,
+        55.1
+      ],
+      "source": "https://www.babylist.com/gp/ergobaby-omni-lite-carrier/84324/3369833",
+      "note": "Babylist quoting Ergobaby"
+    },
+    "wearerSizes": {
+      "value": "Petite to 4XL",
+      "source": "https://ergobaby.com/products/omni-lite-baby-carrier"
+    },
+    "carryPositions": {
+      "value": 1,
+      "source": "https://ergobaby.com/products/omni-lite-baby-carrier"
+    },
+    "positions": {
+      "value": "Front facing in",
+      "source": "https://ergobaby.com/products/omni-lite-baby-carrier"
+    },
+    "facingOut": {
+      "value": false,
+      "source": "https://ergobaby.com/products/omni-lite-baby-carrier"
+    },
+    "hipCarry": {
+      "value": false,
+      "source": "https://ergobaby.com/products/omni-lite-baby-carrier"
+    },
+    "backCarry": {
+      "value": false,
+      "source": "https://ergobaby.com/products/omni-lite-baby-carrier"
+    },
+    "fabric": {
+      "value": "100% polyester mesh",
+      "source": "https://ergobaby.com/products/omni-lite-baby-carrier"
+    },
+    "meshPanel": {
+      "value": true,
+      "source": "https://ergobaby.com/products/omni-lite-baby-carrier"
+    },
+    "hipHealthy": {
+      "value": true,
+      "source": "https://ergobaby.com/products/omni-lite-baby-carrier"
+    },
+    "lumbarSupport": {
+      "value": true,
+      "source": "https://ergobaby.com/products/omni-lite-baby-carrier"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://ergobaby.com/products/omni-lite-baby-carrier"
+    },
+    "warranty": {
+      "value": "ErgoPromise lifetime guarantee",
+      "source": "https://ergobaby.com/products/omni-lite-baby-carrier"
+    }
+  },
+  "conflicts": []
+}

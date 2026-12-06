@@ -1,0 +1,85 @@
+{
+  "name": "LÍLLÉbaby Complete All Seasons",
+  "brand": "LÍLLÉbaby",
+  "model": "Complete All Seasons",
+  "category": "carriers",
+  "subtype": "Structured",
+  "summary": "Six positions, 7 to 45 lb, and a front panel that zips down to mesh when it's hot. Lumbar support and a hood too.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.lillebaby.com/collections/complete-all-seasons",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-82687083"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/lillebaby-complete-all-seasons-6-1-baby-carrier/11200/1171325"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        7,
+        45
+      ],
+      "source": "https://www.lillebaby.com/collections/complete-all-seasons?p=2"
+    },
+    "newbornNoInsert": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/lillebaby-complete-all-seasons-6-1-baby-carrier/11200/1681558",
+      "note": "Babylist; LÍLLÉbaby says the seat folds narrow and is newborn ready"
+    },
+    "carryPositions": {
+      "value": 6,
+      "source": "https://www.lillebaby.com/collections/complete-all-seasons?p=2"
+    },
+    "positions": {
+      "value": "Front fetal, infant narrow seat, toddler wide seat, facing out, hip, back",
+      "source": "https://www.target.com/p/-/A-82687083"
+    },
+    "facingOut": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-82687083"
+    },
+    "hipCarry": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-82687083"
+    },
+    "backCarry": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-82687083"
+    },
+    "fabric": {
+      "value": "100% cotton panel that zips down to 3D mesh",
+      "source": "https://www.toysrus.ca/en/LILLEbaby-All-Seasons-Carrier-Moonbeam/94D7EA84.html"
+    },
+    "meshPanel": {
+      "value": true,
+      "source": "https://www.lillebaby.com/collections/complete-all-seasons?p=2",
+      "note": "Zip-down panel"
+    },
+    "hipHealthy": {
+      "value": true,
+      "source": "https://www.target.com/p/lillebaby-complete-all-seasons-baby-carrier-moonbeam/-/A-90077474"
+    },
+    "lumbarSupport": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-82687083"
+    },
+    "hood": {
+      "value": true,
+      "source": "https://www.target.com/p/-/-/A-84641128",
+      "note": "Detachable"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-82687083"
+    }
+  },
+  "conflicts": []
+}

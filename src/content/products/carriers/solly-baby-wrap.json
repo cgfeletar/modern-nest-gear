@@ -1,0 +1,71 @@
+{
+  "name": "Solly Baby Wrap",
+  "brand": "Solly Baby",
+  "model": "Wrap",
+  "category": "carriers",
+  "subtype": "Wrap",
+  "summary": "A thin, stretchy TENCEL Modal wrap for the first year, 8 to 25 lb. Lighter and cooler than most wraps.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://sollybaby.com/collections/wraps",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/solly-baby-wrap-carrier/14574/679698"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        8,
+        25
+      ],
+      "source": "https://sollybaby.com/collections/wraps%20"
+    },
+    "ageRange": {
+      "value": "Newborn to 9 to 12 months",
+      "source": "https://babylist.com/gp/solly-baby-wrap-carrier/14574/31609"
+    },
+    "wearerSizes": {
+      "value": "One size",
+      "source": "https://babylist.com/gp/solly-baby-wrap-carrier/14574/31609"
+    },
+    "carryPositions": {
+      "value": 1,
+      "source": "https://babylist.com/gp/solly-baby-wrap-carrier/14574/31609"
+    },
+    "positions": {
+      "value": "Front facing in, upright",
+      "source": "https://babylist.com/gp/solly-baby-wrap-carrier/14574/31609"
+    },
+    "facingOut": {
+      "value": false,
+      "source": "https://babylist.com/gp/solly-baby-wrap-carrier/14574/31609"
+    },
+    "hipCarry": {
+      "value": false,
+      "source": "https://babylist.com/gp/solly-baby-wrap-carrier/14574/31609"
+    },
+    "backCarry": {
+      "value": false,
+      "source": "https://babylist.com/gp/solly-baby-wrap-carrier/14574/31609"
+    },
+    "fabric": {
+      "value": "100% TENCEL Modal",
+      "source": "https://sollybaby.com/pages/faq"
+    },
+    "size": {
+      "value": "About 5.5 yards long, 24 to 26 in wide",
+      "source": "https://babylist.com/gp/solly-baby-wrap-carrier/14574/31609"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://sollybaby.com/pages/faq",
+      "note": "Cold, gentle; tumble dry low"
+    }
+  },
+  "conflicts": []
+}

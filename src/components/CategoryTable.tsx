@@ -116,7 +116,7 @@ export default function CategoryTable({ noun, columns, rows, filters, defaultSor
   const setField = (key: string, part: string, value: string) => setFields((f) => ({ ...f, [key]: { ...(f[key] ?? {}), [part]: value } }));
   const clearAll = () => { setActive([]); setFields({}); setNameQ(''); setTypes([]); };
   const sortBy = (key: string) => setSort((s) => (s.key === key ? { key, dir: s.dir === 'asc' ? 'desc' : 'asc' } : { key, dir: 'asc' }));
-  const fmt = (n: number | undefined) => (n === undefined ? '' : String(Math.round(n * 10) / 10));
+  const fmt = (n: number | undefined) => (n === undefined ? '' : String(Math.round(n * 100) / 100));
   const dimNames = (c: Column) => (c.dims ?? 'L × W × H').split('×').map((s) => s.trim());
   const dimWord: Record<string, string> = { L: 'length', W: 'width', H: 'height', D: 'depth' };
 

@@ -1,0 +1,75 @@
+{
+  "name": "Moby Classic Wrap",
+  "brand": "Moby",
+  "model": "Classic Wrap",
+  "category": "carriers",
+  "subtype": "Wrap",
+  "summary": "The original stretchy wrap: 16 feet of cotton that ties around you. One size fits all, 8 to 33 lb, front or hip.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://mobywrap.com/products/wrap-classic-black",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-11003995"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/moby-wrap/327/1044"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        8,
+        33
+      ],
+      "source": "https://www.target.com/p/-/-/A-77526766"
+    },
+    "wearerSizes": {
+      "value": "One size fits all",
+      "source": "https://www.target.com/p/-/-/A-77526766"
+    },
+    "positions": {
+      "value": "Front facing in, hip",
+      "source": "https://www.target.com/p/-/-/A-77526766"
+    },
+    "facingOut": {
+      "value": false,
+      "source": "https://www.target.com/p/-/-/A-77526766"
+    },
+    "hipCarry": {
+      "value": true,
+      "source": "https://www.target.com/p/-/-/A-77526766"
+    },
+    "weightLb": {
+      "value": 1.5,
+      "source": "https://www.target.com/p/-/-/A-77526766"
+    },
+    "fabric": {
+      "value": "100% cotton",
+      "source": "https://mobywrap.com/products/wrap-classic-black"
+    },
+    "size": {
+      "value": "192 × 22.25 in",
+      "source": "https://www.target.com/p/-/-/A-78861950"
+    },
+    "hipHealthy": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-90603504",
+      "note": "Listed as meeting IHDI standards"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.target.com/p/-/-/A-77526766"
+    },
+    "warranty": {
+      "value": "2 years",
+      "source": "https://mobywrap.com/products/wrap-classic-black"
+    }
+  },
+  "conflicts": []
+}

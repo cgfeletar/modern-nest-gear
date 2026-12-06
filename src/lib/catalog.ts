@@ -19,7 +19,8 @@ export async function getProducts(category?: string) {
     .sort((a, b) => a.data.name.localeCompare(b.data.name));
 }
 
-const num = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(1).replace(/\.0$/, ''));
+// Show the number as the source gives it (up to 2 decimals): 16.73 stays 16.73, never rounded to 16.7.
+const num = (n: number) => String(Math.round(n * 100) / 100);
 const metricOf: Record<string, (n: number) => string> = {
   in: (n) => `${Math.round(n * 2.54)} cm`,
   lb: (n) => `${(n * 0.4536).toFixed(1)} kg`,
