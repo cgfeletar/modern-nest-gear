@@ -1,0 +1,111 @@
+{
+  "name": "Clek Liing",
+  "brand": "Clek",
+  "model": "Liing",
+  "category": "car-seats",
+  "subtype": "Infant",
+  "summary": "A 16.9 in wide infant seat on a heavy base with rigid LATCH, a 13-position metal load leg and 7 recline positions. The carrier is 9 lb; the base is 17.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-06",
+    "url": "https://static.nhtsa.gov/odi/rcl/2021/RCONL-21C006-7514.pdf",
+    "note": "Two 2021 recalls cover older Liing seats (model LG19U1): 21C006 for a canopy support that could break off (made before September 15, 2020) and 21C007 for labels that could peel (made before February 22, 2021). Clek sends free replacement parts. The model and date are on the seat label."
+  },
+  "productUrl": "https://clekinc.com/products/liing",
+  "retailers": [
+    {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/collections/romer-infant-car-seats/products/clek-liing-2024-lightweight-infant-car-seat-with-load-leg-railroad-ziip"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 16.9,
+      "source": "https://clekinc.com/products/liing"
+    },
+    "dimsIn": {
+      "value": [
+        27.7,
+        16.9,
+        26.8
+      ],
+      "source": "https://clekinc.com/products/liing",
+      "note": "Carrier"
+    },
+    "carrierWeightLb": {
+      "value": 9,
+      "source": "https://clekinc.com/products/liing",
+      "note": "Newborn insert removed"
+    },
+    "baseWeightLb": {
+      "value": 17,
+      "source": "https://clekinc.com/products/liing"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        30
+      ],
+      "source": "https://clekinc.com/products/liing"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 32,
+      "source": "https://clekinc.com/products/liing"
+    },
+    "ageRange": {
+      "value": "From newborn",
+      "source": "https://clekinc.com/products/liing"
+    },
+    "expirationYears": {
+      "value": 9,
+      "source": "https://clekinc.com/products/liing"
+    },
+    "installMethods": {
+      "value": "Base with rigid LATCH or belt tensioner; carrier alone with a European belt path",
+      "source": "https://clekinc.com/products/liing"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://clekinc.com/products/liing"
+    },
+    "loadLeg": {
+      "value": true,
+      "source": "https://clekinc.com/products/liing",
+      "note": "13 positions, metal"
+    },
+    "baseIncluded": {
+      "value": true,
+      "source": "https://clekinc.com/products/liing"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://clekinc.com/products/liing"
+    },
+    "reclinePositions": {
+      "value": 7,
+      "source": "https://clekinc.com/products/liing"
+    },
+    "sideImpact": {
+      "value": "Two-piece energy-absorbing shell lined with EPP foam",
+      "source": "https://clekinc.com/products/liing"
+    },
+    "strollerCompat": {
+      "value": "Many strollers, with the stroller brand's own adapter",
+      "source": "https://clekinc.com/products/liing"
+    },
+    "materials": {
+      "value": "FR-free, PFAS-free, machine-washable covers",
+      "source": "https://clekinc.com/products/liing"
+    },
+    "warranty": {
+      "value": "Lifetime extended warranty",
+      "source": "https://clekinc.com/products/liing"
+    },
+    "includes": {
+      "value": "Base with load leg, headrest and newborn body support",
+      "source": "https://clekinc.com/products/liing"
+    }
+  },
+  "conflicts": []
+}

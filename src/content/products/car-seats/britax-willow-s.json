@@ -1,0 +1,83 @@
+{
+  "name": "Britax Willow S",
+  "brand": "Britax",
+  "model": "Willow S",
+  "category": "car-seats",
+  "subtype": "Infant",
+  "summary": "A 9.2 lb carrier with an Alpine base that uses ClickTight, so a seat belt install is mostly closing a lid.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://us.britax.com/shop/car-seats/willow-s-infant-car-seat-with-alpine-base",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-89285453"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/britax-willow-s-infant-car-seat-with-alpine-base/42121/3571759"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 16.9,
+      "source": "https://Buybuybaby.Com/products/britax-willow-s-infant-car-seat-with-alpine-base"
+    },
+    "dimsIn": {
+      "value": [
+        28.1,
+        16.9,
+        24.11
+      ],
+      "source": "https://Buybuybaby.Com/products/britax-willow-s-infant-car-seat-with-alpine-base"
+    },
+    "carrierWeightLb": {
+      "value": 9.2,
+      "source": "https://us.britax.com/shop/travel-systems/willow-brook-s-travel-system"
+    },
+    "baseWeightLb": {
+      "value": 10.2,
+      "source": "https://us.britax.com/shop/travel-systems/willow-brook-s-travel-system"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        30
+      ],
+      "source": "https://us.britax.com/support/faq/infant-car-seats"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 32,
+      "source": "https://us.britax.com/support/faq/infant-car-seats"
+    },
+    "installMethods": {
+      "value": "Alpine base with ClickTight seat belt install",
+      "source": "https://www.babylist.com/gp/britax-willow-s-infant-car-seat-with-alpine-base/42121/3571759"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://babylist.com/gp/britax-willow-s-infant-car-seat-with-alpine-base/42121/1627968",
+      "note": "Stability bar"
+    },
+    "baseIncluded": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/britax-willow-s-infant-car-seat-with-alpine-base/42121/3571759"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://Buybuybaby.Com/products/britax-willow-s-infant-car-seat-with-alpine-base"
+    },
+    "reclinePositions": {
+      "value": 4,
+      "source": "https://Buybuybaby.Com/products/britax-willow-s-infant-car-seat-with-alpine-base"
+    },
+    "materials": {
+      "value": "SafeWash fabrics; naturally flame-retardant",
+      "source": "https://babylist.com/gp/britax-willow-s-infant-car-seat-with-alpine-base/42121/1627968"
+    }
+  },
+  "conflicts": []
+}

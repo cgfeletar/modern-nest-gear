@@ -112,6 +112,9 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 
 ## Britax
 
+### Willow S (`britax-willow-s`)
+- [ ] Britax's product page has no specs. Limits come from Britax's FAQ, weights from Britax's Willow Brook S travel system page, and size, width and recline from buybuy BABY.
+
 ### Highpoint (`britax-highpoint`)
 - [ ] Britax's page has no weight or size. The 12 lb comes from Albee Baby and the 21.5 in width from Baby Cubby. Check the manual.
 
@@ -150,6 +153,10 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 - [ ] Evenflo's page doesn't mention LATCH. "LATCH compatible" comes from Target. Check the manual.
 
 ## Graco
+
+### SnugRide SnugFit 35 DLX (`graco-snugride-snugfit-35-dlx`)
+- [ ] **Sources disagree on the weight limit.** Target's listing says 4 to 35 lb; Babylist says 4 to 30 lb. Graco's page didn't show limits in what we could read. Check the label or manual.
+- [ ] Base weight (7.44 lb) and recline positions (5) come from Babylist.
 
 ### 4Ever DLX (`graco-4ever-dlx`)
 - [ ] Graco's pages wouldn't load for us; numbers come from Graco's listings as shown in search results. LATCH comes from Kohl's; recline (6) and headrest positions (10) from Target. Rear-facing height limit isn't given (Graco says head 1 in below the handle).
