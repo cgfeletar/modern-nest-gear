@@ -1,0 +1,100 @@
+{
+  "name": "Nuna TAVO next",
+  "brand": "Nuna",
+  "model": "TAVO next",
+  "category": "strollers",
+  "subtype": "Full-size",
+  "summary": "A mid-size Nuna that clicks straight onto PIPA car seats with no adapters. 23.2 lb before the insert, canopy and arm bar, with a 4-position recline.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://nunababy.com/usa/tavotm-next",
+  "retailers": [
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://potterybarnkids.com/products/nuna-tavo-next-stroller"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/nuna-tavo-next-stroller-1730395458/21123/663921"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 23.2,
+      "source": "https://www.nunababy.com/usa/tavo-next-pipa-rx",
+      "note": "Without insert, canopy and arm bar (about 3.2 lb more with them)"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.nunababy.com/usa/tavo-next-pipa-rx"
+    },
+    "ageRange": {
+      "value": "Birth to 50 lb",
+      "source": "https://www.nunababy.com/usa/tavo-next-pipa-rx"
+    },
+    "foldedIn": {
+      "value": [
+        28.35,
+        22.44,
+        20.87
+      ],
+      "source": "https://nunababy.com/usa/tavotm-next"
+    },
+    "unfoldedIn": {
+      "value": [
+        28.35,
+        22.44,
+        43.7
+      ],
+      "source": "https://nunababy.com/usa/tavotm-next"
+    },
+    "basketLimitLb": {
+      "value": 10,
+      "source": "https://www.babylist.com/gp/nuna-tavo-next-stroller-1730395458/21123/663919.md"
+    },
+    "suspension": {
+      "value": "Front and rear, plus Free-flex in the rear",
+      "source": "https://nunababy.com/usa/all-products/tavo-next-pipa-urbn-travel-system"
+    },
+    "recline": {
+      "value": "4 positions, one hand",
+      "source": "https://www.nunababy.com/usa/tavo-next-pipa-rx"
+    },
+    "harness": {
+      "value": "Magnetic buckle",
+      "source": "https://nunababy.com/usa/strollers/versatile-full-feature-strollers/tavo-next-stroller"
+    },
+    "canopy": {
+      "value": "Oversized, extendable, UPF 50+, multiple windows",
+      "source": "https://www.nunababy.com/usa/tavo-next-pipa-rx"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://nunababy.com/usa/all-products/tavo-next-pipa-urbn-travel-system"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://nunababy.com/usa/strollers/versatile-full-feature-strollers/tavo-next-stroller"
+    },
+    "foldType": {
+      "value": "One hand; fold-away axle; trolley mode",
+      "source": "https://nunababy.com/usa/tavotm-next"
+    },
+    "carSeatCompat": {
+      "value": "Nuna PIPA series, no adapters",
+      "source": "https://nunababy.com/usa/strollers/versatile-full-feature-strollers/tavo-next-stroller"
+    },
+    "materials": {
+      "value": "All-season seat that unsnaps to mesh; glossy black frame",
+      "source": "https://nunababy.com/usa/all-products/tavo-next-pipa-urbn-travel-system"
+    },
+    "includes": {
+      "value": "Infant insert, canopy, basket, arm bar",
+      "source": "https://potterybarnkids.com/products/nuna-tavo-next-stroller"
+    }
+  },
+  "conflicts": []
+}

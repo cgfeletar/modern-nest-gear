@@ -1,0 +1,76 @@
+{
+  "name": "Cybex Mios",
+  "brand": "Cybex",
+  "model": "Mios",
+  "category": "strollers",
+  "subtype": "Compact",
+  "summary": "Cybex's slim city stroller: 19.7 in wide and 21.4 lb, with a reversible seat and a 55 lb limit. Newborns ride in the Mios cot or a Cybex car seat.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://cybex-online.com/en/us/p/10108412.html",
+  "retailers": [
+    {
+      "name": "Cybex",
+      "url": "https://cybex-online.com/en/us/p/10108412.html"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 21.4,
+      "source": "https://www.cybex-online.com/en/ca/p/10108412.html"
+    },
+    "seatLimitLb": {
+      "value": 55,
+      "source": "https://cybex-online.com/en/us/p/10108412.html"
+    },
+    "ageRange": {
+      "value": "6 months to about 4 years (55 lb); from birth with Mios cot or infant car seat",
+      "source": "https://www.cybex-online.com/en/us/p/10110508.html"
+    },
+    "foldedIn": {
+      "value": [
+        16,
+        19.7,
+        30.1
+      ],
+      "source": "https://www.cybex-online.com/en/ca/p/10108412.html",
+      "note": "Most compact fold"
+    },
+    "unfoldedIn": {
+      "value": [
+        36.6,
+        19.7,
+        42.3
+      ],
+      "source": "https://www.cybex-online.com/en/ca/p/10108412.html"
+    },
+    "recline": {
+      "value": "Near-flat",
+      "source": "https://www.cybex-online.com/en/ca/p/10108418.html"
+    },
+    "reversibleSeat": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/ca/p/10108418.html"
+    },
+    "harness": {
+      "value": "One-pull",
+      "source": "https://www.cybex-online.com/en/ca/p/10108418.html"
+    },
+    "canopy": {
+      "value": "XXL, extendable",
+      "source": "https://www.cybex-online.com/en/ca/p/10108418.html"
+    },
+    "bassinet": {
+      "value": "Mios Fold Lux Carry Cot sold separately",
+      "source": "https://www.cybex-online.com/en/ca/p/10108418.html"
+    },
+    "carSeatCompat": {
+      "value": "Any CYBEX infant car seat, adapters included",
+      "source": "https://www.cybex-online.com/en/us/p/10108424.html"
+    }
+  },
+  "conflicts": []
+}

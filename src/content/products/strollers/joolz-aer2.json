@@ -112,6 +112,10 @@
     "rearWheelIn": {
       "value": 6.1,
       "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383"
+    },
+    "carSeatCompat": {
+      "value": "Select Nuna, Cybex and Maxi-Cosi with Joolz Aer2 adapters (sold separately). Joolz recalled those adapters in June 2026; the stroller itself is not part of the recall",
+      "source": "https://www.cpsc.gov/recalls/2026/joolz-recalls-aer2-car-seat-adapters-for-strollers-due-to-risk-of-serious-injury-from-fall-hazard"
     }
   },
   "conflicts": []

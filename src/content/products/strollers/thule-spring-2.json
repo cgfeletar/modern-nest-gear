@@ -1,0 +1,94 @@
+{
+  "name": "Thule Spring 2",
+  "brand": "Thule",
+  "model": "Spring 2",
+  "category": "strollers",
+  "subtype": "Compact",
+  "summary": "A compact all-terrain stroller with no-flat foam tires and a 55 lb seat limit. The rear wheels tuck in when it folds, and it stands on its own.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
+  "productUrl": "https://www.thule.com/en-us/thule-spring-2",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/thule-spring-2-0-compact-foldable-baby-lightweight-stroller-black/-/A-95175416"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 23.8,
+      "source": "https://www.thule.com/en-hu/strollers/compact-strollers/thule-spring-2-_-11300252",
+      "note": "Listed as 10.8 kg"
+    },
+    "seatLimitLb": {
+      "value": 55,
+      "source": "https://www.thule.com/en-us/thule-spring-2"
+    },
+    "basketLimitLb": {
+      "value": 22,
+      "source": "https://www.thule.com/en-vn/strollers/compact-strollers/thule-spring-2-_-11300260",
+      "note": "Listed as 10 kg"
+    },
+    "foldedIn": {
+      "value": [
+        19.5,
+        17.7,
+        15.3
+      ],
+      "source": "https://www.thule.com/en-us/thule-spring-2"
+    },
+    "unfoldedIn": {
+      "value": [
+        40.7,
+        23.4,
+        42.7
+      ],
+      "source": "https://www.target.com/p/product/-/A-94415298",
+      "note": "Length 35.2 to 40.7 in and height 38.6 to 42.7 in, depending on settings"
+    },
+    "ageRange": {
+      "value": "Birth with Thule bassinet or car seat adapters (sold separately); to 55 lb",
+      "source": "https://www.target.com/p/product/-/A-95175416"
+    },
+    "wheels": {
+      "value": "Soft foam-filled, no-flat; 8.5 in",
+      "source": "https://www.thule.com/en-in/strollers/compact-strollers/thule-spring-2-_-11300253"
+    },
+    "suspension": {
+      "value": "Front wheel",
+      "source": "https://www.thule.com/en-ua/strollers/compact-strollers/thule-spring-2-_-11300252"
+    },
+    "harness": {
+      "value": "5-point",
+      "source": "https://www.thule.com/en-hu/strollers/compact-strollers/thule-spring-2-_-11300252"
+    },
+    "canopy": {
+      "value": "Large, extendable, UPF 50+, rip-stop",
+      "source": "https://www.thule.com/en-us/strollers/compact-strollers/thule-spring-2-_-11300260"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://www.thule.com/en-ua/strollers/compact-strollers/thule-spring-2-_-11300252"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.thule.com/en-ua/strollers/compact-strollers/thule-spring-2-_-11300252"
+    },
+    "foldType": {
+      "value": "One hand; rear wheels tuck in",
+      "source": "https://www.thule.com/en-ua/strollers/compact-strollers/thule-spring-2-_-11300252"
+    },
+    "bassinet": {
+      "value": "Thule bassinet sold separately",
+      "source": "https://www.target.com/p/product/-/A-95175416"
+    },
+    "carSeatCompat": {
+      "value": "With Thule Spring car seat adapters (sold separately)",
+      "source": "https://www.target.com/p/product/-/A-95175416"
+    }
+  },
+  "conflicts": []
+}
