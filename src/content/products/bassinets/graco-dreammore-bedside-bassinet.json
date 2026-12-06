@@ -1,0 +1,61 @@
+{
+  "name": "Graco DreamMore Bedside Bassinet",
+  "brand": "Graco",
+  "model": "DreamMore Bedside Bassinet",
+  "category": "bassinets",
+  "subtype": "Travel",
+  "summary": "A no-frills Graco bassinet that folds one-handed into its own carry bag. No cords or motion, just mesh sides and a big storage organizer.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.gracobaby.com/shop/home-and-gear/bassinets/graco-dreammore-bedside-bassinet/SAP_2210661.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-95018385"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/graco-dreammore-bedside-bassinet/SAP_2210661.html"
+    },
+    "useLimit": {
+      "value": "Baby begins to push up on hands and knees, weighs over 20 lb (about 5 months), or baby's head and feet touch both ends at once, whichever comes first",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/graco-dreammore-bedside-bassinet/SAP_2210661.html"
+    },
+    "dimsIn": {
+      "value": [
+        36.5,
+        22.5,
+        28
+      ],
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/graco-dreammore-bedside-bassinet/SAP_2210661.html",
+      "note": "Graco lists 36.5 in wide, 22.5 in deep, 28 in tall"
+    },
+    "weightLb": {
+      "value": 15.2,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/graco-dreammore-bedside-bassinet/SAP_2210661.html"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/graco-dreammore-bedside-bassinet/SAP_2210661.html"
+    },
+    "foldsForTravel": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/graco-dreammore-bedside-bassinet/SAP_2210661.html",
+      "note": "Self-standing one-hand fold; travel carry bag included"
+    },
+    "storage": {
+      "value": "Large storage organizer with divider",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/graco-dreammore-bedside-bassinet/SAP_2210661.html"
+    },
+    "includes": {
+      "value": "Bassinet sheet, travel carry bag",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/graco-dreammore-bedside-bassinet/SAP_2210661.html"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Nuna MIXX Series Bassinet + Stand",
+  "brand": "Nuna",
+  "model": "MIXX series bassinet + stand",
+  "category": "bassinets",
+  "subtype": "Standalone",
+  "summary": "The MIXX stroller's bassinet plus a folding stand, so one bassinet does the bedside and the stroller. Nuna rates it for overnight sleep on the stand.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://nunababy.com/usa/all-products/mixx-series-bassinet-and-stand",
+  "retailers": [
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://www.potterybarnkids.com/products/nuna-mixx-bassinet/"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://nunababy.com/usa/all-products/mixx-series-bassinet-and-stand",
+      "note": "Listed as 20 lbs (9 kg); baby 27 in tall or less"
+    },
+    "useLimit": {
+      "value": "Baby begins to push up on hands and knees",
+      "source": "https://nunababy.com/usa/all-products/mixx-series-bassinet-and-stand"
+    },
+    "ageRange": {
+      "value": "Birth to 6 months",
+      "source": "https://nunababy.com/usa/all-products/mixx-series-bassinet-and-stand"
+    },
+    "footprintIn": {
+      "value": [
+        32,
+        20
+      ],
+      "source": "https://nunababy.com/usa/all-products/mixx-series-bassinet-and-stand",
+      "note": "Stand"
+    },
+    "dimsIn": {
+      "value": [
+        35.5,
+        20,
+        51
+      ],
+      "source": "https://nunababy.com/usa/all-products/mixx-series-bassinet-and-stand",
+      "note": "Bassinet on stand, open"
+    },
+    "weightLb": {
+      "value": 17.4,
+      "source": "https://nunababy.com/usa/all-products/mixx-series-bassinet-and-stand",
+      "note": "Bassinet and stand; bassinet alone 10.4 lb"
+    },
+    "foldsForTravel": {
+      "value": true,
+      "source": "https://nunababy.com/usa/all-products/mixx-series-bassinet-and-stand",
+      "note": "Bassinet folds flat; stand folds one-handed to 32 × 20 × 6 in"
+    },
+    "storage": {
+      "value": "Hidden pocket in the bassinet; storage basket on the stand",
+      "source": "https://nunababy.com/usa/all-products/mixx-series-bassinet-and-stand"
+    },
+    "materials": {
+      "value": "GOTS certified organic cotton mattress cover; aluminum stand",
+      "source": "https://nunababy.com/usa/all-products/mixx-series-bassinet-and-stand"
+    },
+    "includes": {
+      "value": "Bassinet, stand",
+      "source": "https://nunababy.com/usa/all-products/mixx-series-bassinet-and-stand"
+    }
+  },
+  "conflicts": []
+}

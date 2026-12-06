@@ -1,0 +1,79 @@
+{
+  "name": "Nuna SWIV & TRIV Bassinet",
+  "brand": "Nuna",
+  "model": "SWIV & TRIV series bassinet + stand",
+  "category": "bassinets",
+  "subtype": "Standalone",
+  "summary": "Nuna's lighter stroller bassinet (8 lb alone) with a bedside stand. Fits SWIV and TRIV strollers; overnight sleep is on the stand only.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://nunababy.com/usa/all-products/swiv-triv-series-bassinet-stand",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/nuna-swiv-triv-series-bassinet-stand/45000/2902929"
+    },
+    {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/products/nuna-swiv-triv-series-bassinet-stand-caviar-chocolate"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://nunababy.com/usa/all-products/swiv-triv-series-bassinet-stand",
+      "note": "Baby up to 27 in"
+    },
+    "useLimit": {
+      "value": "Baby begins to push up on hands and knees",
+      "source": "https://nunababy.com/usa/all-products/swiv-triv-series-bassinet-stand"
+    },
+    "ageRange": {
+      "value": "Birth to 6 months",
+      "source": "https://nunababy.com/usa/all-products/swiv-triv-series-bassinet-stand"
+    },
+    "footprintIn": {
+      "value": [
+        31,
+        20
+      ],
+      "source": "https://nunababy.com/usa/all-products/swiv-triv-series-bassinet-stand",
+      "note": "Stand"
+    },
+    "dimsIn": {
+      "value": [
+        33,
+        20,
+        44.5
+      ],
+      "source": "https://nunababy.com/usa/all-products/swiv-triv-series-bassinet-stand",
+      "note": "Bassinet on stand, open"
+    },
+    "weightLb": {
+      "value": 15,
+      "source": "https://nunababy.com/usa/all-products/swiv-triv-series-bassinet-stand",
+      "note": "Bassinet and stand; bassinet alone 8 lb"
+    },
+    "foldsForTravel": {
+      "value": true,
+      "source": "https://nunababy.com/usa/all-products/swiv-triv-series-bassinet-stand",
+      "note": "Folds to 34 × 20 × 10 in with the stand"
+    },
+    "storage": {
+      "value": "Hidden compartment in the bassinet; storage basket on the stand",
+      "source": "https://nunababy.com/usa/all-products/swiv-triv-series-bassinet-stand"
+    },
+    "materials": {
+      "value": "GOTS certified organic cotton mattress cover; aluminum stand",
+      "source": "https://nunababy.com/usa/all-products/swiv-triv-series-bassinet-stand"
+    },
+    "includes": {
+      "value": "Bassinet, stand",
+      "source": "https://nunababy.com/usa/all-products/swiv-triv-series-bassinet-stand"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Graco SmartSense Soothing Bassinet",
+  "brand": "Graco",
+  "model": "SmartSense Soothing Bassinet",
+  "category": "bassinets",
+  "subtype": "Smart",
+  "summary": "Graco's cry-sensing bassinet: it hears baby fuss and cycles through motion, vibration and sound on its own. Heavy at 31 lb, and done at 20 lb.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.gracobaby.com/shop/home-and-gear/bassinets/smartsense-soothing-bassinet/SAP_2203031.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/graco-smart-sense-cry-detection-bassinet-luna/-/A-91696051"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/smartsense-soothing-bassinet/SAP_2203031.html"
+    },
+    "useLimit": {
+      "value": "Baby begins to push up on hands and knees, weighs over 20 lb (about 5 months), or baby's head and feet touch both ends at once, whichever comes first",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/smartsense-soothing-bassinet/SAP_2203031.html"
+    },
+    "ageRange": {
+      "value": "Newborn to 5 months",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/smartsense-soothing-bassinet/SAP_2203031.html"
+    },
+    "dimsIn": {
+      "value": [
+        31.5,
+        22.75,
+        36
+      ],
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/smartsense-soothing-bassinet/SAP_2203031.html",
+      "note": "Graco lists 31.5 in wide, 22.75 in deep, 36 in tall"
+    },
+    "weightLb": {
+      "value": 31,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/smartsense-soothing-bassinet/SAP_2203031.html"
+    },
+    "rocks": {
+      "value": "Responds to crying with motion, vibration and white noise; also plays music and streams over Bluetooth",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/smartsense-soothing-bassinet/SAP_2203031.html"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/smartsense-soothing-bassinet/SAP_2203031.html"
+    },
+    "mattressIncluded": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/smartsense-soothing-bassinet/SAP_2203031.html",
+      "note": "Machine washable, organic cotton fabric"
+    },
+    "materials": {
+      "value": "Mattress with organic cotton fabric; woodgrain finish",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/smartsense-soothing-bassinet/SAP_2203031.html"
+    },
+    "includes": {
+      "value": "100% organic cotton sheet",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/smartsense-soothing-bassinet/SAP_2203031.html"
+    }
+  },
+  "conflicts": []
+}

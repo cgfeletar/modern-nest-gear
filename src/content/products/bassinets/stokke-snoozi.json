@@ -1,0 +1,66 @@
+{
+  "name": "Stokke Snoozi Bassinet",
+  "brand": "Stokke",
+  "model": "Snoozi Bassinet",
+  "category": "bassinets",
+  "subtype": "Standalone",
+  "summary": "A light oval bassinet on beech legs with breathable 3D mesh sides. Stokke rates it to 33 lb and 9 months, longer than most bassinets here.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.stokke.com/USA/en-us/nursery/6437.html",
+  "retailers": [
+    {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/products/stokke-snoozi-bassinet-graphite-grey"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 33,
+      "source": "https://www.stokke.com/USA/en-us/nursery/6437.html",
+      "note": "Listed as 15 kg / 33 lbs"
+    },
+    "ageRange": {
+      "value": "Birth to 9 months",
+      "source": "https://www.stokke.com/USA/en-us/nursery/6437.html"
+    },
+    "dimsIn": {
+      "value": [
+        34.3,
+        23.5,
+        29.9
+      ],
+      "source": "https://www.stokke.com/USA/en-us/nursery/6437.html",
+      "note": "Stokke lists W 23.5 × H 29.9 × D 34.3 in"
+    },
+    "weightLb": {
+      "value": 16.1,
+      "source": "https://www.stokke.com/USA/en-us/nursery/6437.html"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.stokke.com/USA/en-us/nursery/6437.html",
+      "note": "3D mesh main fabrics"
+    },
+    "mattressIncluded": {
+      "value": true,
+      "source": "https://www.stokke.com/USA/en-us/nursery/6437.html"
+    },
+    "materials": {
+      "value": "Legs beechwood (FSC certified); frame anodized aluminum; plastic parts PA6, POM, HDPE, TPE; textiles 100% recycled polyester",
+      "source": "https://www.stokke.com/USA/en-us/nursery/6437.html"
+    },
+    "warranty": {
+      "value": "3 years (extended warranty)",
+      "source": "https://www.stokke.com/USA/en-us/nursery/6437.html"
+    },
+    "includes": {
+      "value": "Bassinet, mattress",
+      "source": "https://www.stokke.com/USA/en-us/nursery/6437.html"
+    }
+  },
+  "conflicts": []
+}

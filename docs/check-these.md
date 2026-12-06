@@ -232,10 +232,16 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 - [ ] **HALO 2-in-1 Bedside Sleeper:** HALO's page lists 25.35 lb in the specs and 23.35 lb in an image. We show 25.35 with a note.
 - [ ] **HALO BassiNest 4.0 Air:** HALO says it fits beds up to 29 in in one place and 30 in in another, so we left bed height out.
 
+## Batch 2 (added Dec 6, 2026)
+- [ ] **Stokke Snoozi:** Stokke's page gives 33 lb and 0 to 9 months but no "stop using when" rule, so that column is blank. Check the manual. John Lewis (UK) lists 2 base heights; left blank until Stokke says so.
+- [ ] **Graco DreamMore and SmartSense:** Graco labels the long side "width" and the short side "depth". We show them as length × width. Worth a glance at the manual drawings.
+- [ ] **Nuna MIXX bassinet:** Nuna now lists the bassinet at 10.4 lb (17.4 lb with stand). Pottery Barn Kids still says 9 lb. We use Nuna's number.
+- [ ] **Nuna MIXX and SWIV & TRIV:** Nuna mentions mesh ventilation panels, not mesh sides, so "Mesh sides" is blank for both.
+- [ ] **Baby Delight Nova:** the 20 lb limit and "stop using when" come from Baby Delight's 2021 manual (the product page has neither). Babylist quotes Baby Delight saying the mattress is 30 × 17 in; left blank until it's on Baby Delight's page or manual.
+
 ## Recalls
-- [ ] No open CPSC recalls found for any of the 11 (checked Dec 6, 2026). Consumer Reports has asked for a recall of the HALO BassiNest Flex, which we didn't add. Worth a look if it ever comes up.
+- [ ] No open CPSC recalls found for any of the 17 (checked Dec 6, 2026, by brand on CPSC's recall database). Consumer Reports has asked for a recall of the HALO BassiNest Flex, which we didn't add. Worth a look if it ever comes up.
 
 ## Not added yet
 - [ ] **HALO BassiNest 3.0 and 3.0S:** HALO's site now lists the 4.0 instead.
-- [ ] **Mika Micky Bedside Sleeper:** couldn't reach the brand's site to confirm the specs.
-- [ ] **Baby Delight Nova, Graco, Stokke Snoozi, Nuna:** next batch.
+- [ ] **Mika Micky Bedside Sleeper:** mikamicky.com now loads an unrelated server, so there's no brand page to source from. Stores also disagree on the limit (a manual summary says 25 lb, resale listings say 33 lb). If you find the real brand page or the manual, it can go in.
