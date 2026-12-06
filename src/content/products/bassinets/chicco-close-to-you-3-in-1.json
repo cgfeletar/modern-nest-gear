@@ -1,0 +1,82 @@
+{
+  "name": "Chicco Close to You 3-in-1",
+  "brand": "Chicco",
+  "model": "Close to You 3-in-1 Bedside Bassinet",
+  "category": "bassinets",
+  "subtype": "Bedside",
+  "summary": "A bedside sleeper on wheels that glides over the bed, rolls from room to room, and later becomes a changing table (to 35 lb).",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-95018361"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html"
+    },
+    "useLimit": {
+      "value": "Baby begins to push up on hands and knees, or reaches 20 lb, whichever comes first",
+      "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html"
+    },
+    "dimsIn": {
+      "value": [
+        33.5,
+        28,
+        46
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html"
+    },
+    "mattressIn": {
+      "value": [
+        29.5,
+        18
+      ],
+      "source": "https://www.target.com/p/-/A-95018361",
+      "note": "Answered by Chicco on Target; 1 in thick"
+    },
+    "weightLb": {
+      "value": 33,
+      "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html"
+    },
+    "bedside": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html",
+      "note": "Glides over the bed"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html",
+      "note": "With brake"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html"
+    },
+    "storage": {
+      "value": "Diaper caddy with two mesh pockets and two shelves",
+      "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html"
+    },
+    "mattressIncluded": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html",
+      "note": "Reversible"
+    },
+    "materials": {
+      "value": "Main body 100% organic cotton; polyurethane foam mattress with EVA cover; no added fire retardants, PFAS, BPA or phthalates",
+      "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html"
+    },
+    "includes": {
+      "value": "Diaper caddy, mattress. Converts to a changing table for children up to 35 lb",
+      "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html"
+    }
+  },
+  "conflicts": []
+}

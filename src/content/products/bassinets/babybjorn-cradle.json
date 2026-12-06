@@ -1,0 +1,71 @@
+{
+  "name": "BabyBjörn Cradle",
+  "brand": "BabyBjörn",
+  "model": "Baby Cradle",
+  "category": "bassinets",
+  "subtype": "Standalone",
+  "summary": "A small, light cradle that rocks gently when baby moves or you give it a nudge. Folds flat, but it's outgrown earlier than most: 18 lb.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/baby-cradle/white/",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/babybjorn-baby-cradle-ivory/-/A-86387963"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 18,
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/baby-cradle/white/"
+    },
+    "useLimit": {
+      "value": "Baby begins to push up on hands and knees, or reaches 18 lb",
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/baby-cradle/white/"
+    },
+    "ageRange": {
+      "value": "Newborn to about 6 months",
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/baby-cradle/white/"
+    },
+    "mattressIn": {
+      "value": [
+        28,
+        14
+      ],
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/baby-cradle/white/"
+    },
+    "weightLb": {
+      "value": 13,
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/baby-cradle/white/"
+    },
+    "rocks": {
+      "value": "Rocks gently from baby's own movements or a push",
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/baby-cradle/white/"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/baby-cradle/white/"
+    },
+    "foldsForTravel": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/baby-cradle/white/",
+      "note": "Folds to 5 in thick"
+    },
+    "mattressIncluded": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/baby-cradle/white/"
+    },
+    "materials": {
+      "value": "Fabric, mesh and padding 100% polyester; legs wood and steel; polyether foam mattress; OEKO-TEX Standard 100",
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/baby-cradle/white/"
+    },
+    "warranty": {
+      "value": "10 years",
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/baby-cradle/white/"
+    }
+  },
+  "conflicts": []
+}

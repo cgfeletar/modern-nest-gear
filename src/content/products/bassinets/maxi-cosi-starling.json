@@ -1,0 +1,48 @@
+{
+  "name": "Maxi-Cosi Starling Smart Bassinet",
+  "brand": "Maxi-Cosi",
+  "model": "Starling Smart Bassinet",
+  "category": "bassinets",
+  "subtype": "Smart",
+  "summary": "A smart bassinet with wood legs: 5 rocking motions, 5 sounds, and an app with timers. It answers a cry on its own with motion or sound.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://maxicosi.com/products/starling-smart-bassinet-bt099",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/maxi-cosi-starling-smart-bassinet/56064/2112825"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://maxicosi.com/products/starling-smart-bassinet-bt099"
+    },
+    "rocks": {
+      "value": "5 motions with 3 speeds each; 5 sounds with 5 volume levels",
+      "source": "https://maxicosi.com/products/starling-smart-bassinet-bt099"
+    },
+    "power": {
+      "value": "Plugs in (cable and adapter included); Connected Family app",
+      "source": "https://maxicosi.com/products/starling-smart-bassinet-bt099"
+    },
+    "mattressIncluded": {
+      "value": true,
+      "source": "https://maxicosi.com/products/starling-smart-bassinet-bt099",
+      "note": "Removable, machine-washable cover"
+    },
+    "materials": {
+      "value": "Ash wood legs; 100% recycled fabric",
+      "source": "https://maxicosi.com/products/starling-smart-bassinet-bt099"
+    },
+    "includes": {
+      "value": "Cable and power adapter, 6 months of CryAssist",
+      "source": "https://maxicosi.com/products/starling-smart-bassinet-bt099"
+    }
+  },
+  "conflicts": []
+}

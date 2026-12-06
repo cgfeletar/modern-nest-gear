@@ -215,3 +215,27 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 ## Not added yet
 - [ ] **BabyBjörn Free:** BabyBjörn's page says it's discontinued in North America.
 - [ ] **Ergobaby Omni Breeze and Embrace, Boba Wrap:** couldn't find a working product page on the brand's site.
+
+# Bassinets
+
+## Limits to check first
+- [ ] **SNOO:** two numbers from Happiest Baby. Their help center says 25 lb max; their FDA labeling page (happiestbaby.com/pages/fda) says 33 lb. We show 25 lb and note the 33. Worth checking the manual in the box.
+- [ ] **Cradlewise:** the 20 lb bassinet-mode limit is from Wayfair. Cradlewise's own FAQ only says "after about 5 months, or once baby pushes up on hands and knees."
+- [ ] **Baby Delight Beside Me Dreamer:** the 20 lb limit is from Target. Baby Delight's page doesn't give one.
+- [ ] **UPPAbaby Remi V2:** UPPAbaby's page gives 20 lb for the bassinet but no "stop using when" rule. The manual should have it.
+- [ ] **Maxi-Cosi Starling:** Maxi-Cosi's page gives 20 lb and nothing else for size or weight. Dillard's says "up to 6 months or 20 lbs".
+
+## Specs from stores, not the brand
+- [ ] **Maxi-Cosi Iora:** size and weight from Babylist (38 × 25.8 × 36 in, 24.5 lb). Target says 40.5 × 17.5 × 27 in and 24 lb, so the page shows "sources disagree".
+- [ ] **Chicco Close to You:** mattress size (29.5 × 18 in) is Chicco's answer on Target, not on Chicco's page.
+- [ ] **SNOO:** age range, sound and motion levels, mesh and what's in the box from Babylist.
+- [ ] **HALO 2-in-1 Bedside Sleeper:** HALO's page lists 25.35 lb in the specs and 23.35 lb in an image. We show 25.35 with a note.
+- [ ] **HALO BassiNest 4.0 Air:** HALO says it fits beds up to 29 in in one place and 30 in in another, so we left bed height out.
+
+## Recalls
+- [ ] No open CPSC recalls found for any of the 11 (checked Dec 6, 2026). Consumer Reports has asked for a recall of the HALO BassiNest Flex, which we didn't add. Worth a look if it ever comes up.
+
+## Not added yet
+- [ ] **HALO BassiNest 3.0 and 3.0S:** HALO's site now lists the 4.0 instead.
+- [ ] **Mika Micky Bedside Sleeper:** couldn't reach the brand's site to confirm the specs.
+- [ ] **Baby Delight Nova, Graco, Stokke Snoozi, Nuna:** next batch.

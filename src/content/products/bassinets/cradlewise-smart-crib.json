@@ -1,0 +1,80 @@
+{
+  "name": "Cradlewise Smart Crib",
+  "brand": "Cradlewise",
+  "model": "Convertible Smart Bassinet & Crib",
+  "category": "bassinets",
+  "subtype": "Smart",
+  "summary": "A smart bassinet that turns into a crib, with a built-in camera. It bounces and plays sound when it senses baby stirring. 88 lb, so it stays put.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://cradlewise.com/en-US/explore/cradlewise-smart-crib/",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/cradlewise-all-in-one-bassinet-smart-crib-baby-monitor/44836"
+    },
+    {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/products/cradlewise-smart-bassinet-crib-albee-baby"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.wayfair.com/Cradlewise-Convertible-Smart-Bassinet-and-Crib-L397-K~CPDL1000.html",
+      "note": "Bassinet mode; crib mode to 33 lb"
+    },
+    "useLimit": {
+      "value": "Bassinet mode: after about 5 months, or once baby begins to push up on hands and knees",
+      "source": "https://cradlewise.com/en-US/faq/"
+    },
+    "ageRange": {
+      "value": "Birth to about 2 years, in crib mode up to 33 lb",
+      "source": "https://cradlewise.com/en-US/faq/"
+    },
+    "dimsIn": {
+      "value": [
+        40,
+        25,
+        42
+      ],
+      "source": "https://cradlewise.com/en-US/faq/"
+    },
+    "weightLb": {
+      "value": 88.2,
+      "source": "https://cradlewise.com/en-US/faq/"
+    },
+    "rocks": {
+      "value": "Bounces and plays sound when it senses baby stirring",
+      "source": "https://cradlewise.com/en-US/faq/"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/cradlewise-all-in-one-bassinet-smart-crib-baby-monitor/44836"
+    },
+    "power": {
+      "value": "Plugs in; app and built-in monitor",
+      "source": "https://www.babylist.com/gp/cradlewise-all-in-one-bassinet-smart-crib-baby-monitor/44836"
+    },
+    "mattressIncluded": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/cradlewise-all-in-one-bassinet-smart-crib-baby-monitor/44836"
+    },
+    "materials": {
+      "value": "White oak veneer and birch ply, mesh sides",
+      "source": "https://www.babylist.com/gp/cradlewise-all-in-one-bassinet-smart-crib-baby-monitor/44836"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://cradlewise.com/en-US/faq/"
+    },
+    "includes": {
+      "value": "Bassinet attachment, mattress and cover, fitted sheet, monitor",
+      "source": "https://www.babylist.com/gp/cradlewise-all-in-one-bassinet-smart-crib-baby-monitor/44836"
+    }
+  },
+  "conflicts": []
+}

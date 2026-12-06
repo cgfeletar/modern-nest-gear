@@ -1,0 +1,103 @@
+{
+  "name": "Maxi-Cosi Iora Bedside Bassinet",
+  "brand": "Maxi-Cosi",
+  "model": "Iora Bedside Bassinet",
+  "category": "bassinets",
+  "subtype": "Bedside",
+  "summary": "A bedside sleeper that slides toward your bed and folds flat into its own travel bag. Big storage basket underneath.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://maxicosi.com/products/iora-bedside-bassinet-bt079",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/maxi-cosi-iora-bassinet-classic-oat/-/A-91215386"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/maxi-cosi-iora-bedside-bassinet/21948/1550992"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079"
+    },
+    "useLimit": {
+      "value": "Baby can push up on hands and knees, or reaches 20 lb, whichever comes first",
+      "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079"
+    },
+    "dimsIn": {
+      "value": [
+        38,
+        25.8,
+        36
+      ],
+      "source": "https://www.babylist.com/gp/maxi-cosi-iora-bedside-bassinet/21948/1550992"
+    },
+    "mattressIn": {
+      "value": [
+        32,
+        20
+      ],
+      "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079"
+    },
+    "weightLb": {
+      "value": 24.5,
+      "source": "https://www.babylist.com/gp/maxi-cosi-iora-bedside-bassinet/21948/1550992"
+    },
+    "heightPositions": {
+      "value": 4,
+      "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079",
+      "note": "Plus 3 slide positions"
+    },
+    "bedside": {
+      "value": true,
+      "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079"
+    },
+    "foldsForTravel": {
+      "value": true,
+      "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079",
+      "note": "Travel bag included"
+    },
+    "storage": {
+      "value": "Large storage basket",
+      "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079"
+    },
+    "mattressIncluded": {
+      "value": true,
+      "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079"
+    },
+    "materials": {
+      "value": "100% recycled fabric made from plastic bottles (select colors)",
+      "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079"
+    },
+    "includes": {
+      "value": "Mattress, mattress pad cover, carry bag, travel bag",
+      "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079"
+    }
+  },
+  "conflicts": [
+    {
+      "spec": "dimsIn",
+      "otherValue": [
+        40.5,
+        17.5,
+        27
+      ],
+      "source": "https://www.target.com/p/-/A-91215387"
+    },
+    {
+      "spec": "weightLb",
+      "otherValue": 24,
+      "source": "https://www.target.com/p/-/A-91215387"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "SNOO Smart Sleeper",
+  "brand": "Happiest Baby",
+  "model": "SNOO Smart Sleeper",
+  "category": "bassinets",
+  "subtype": "Smart",
+  "summary": "The robot bassinet: it responds to crying with motion and white noise, and baby sleeps in a SNOO Sack that clips in. Pricey, heavy, and done at about 6 months.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://happiestbaby.com/products/snoo-smart-sleeper",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/happiest-baby-snoo-smart-sleeper-bassinet/18388/52298"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 25,
+      "source": "https://happiestbaby-support-us.gorgias.help/en-US/what-is-the-maximum-baby-weight-and-age-for-using-snoo-2540664",
+      "note": "Happiest Baby's help center says 25 lb; the FDA labeling page lists 33 lb"
+    },
+    "useLimit": {
+      "value": "Baby can push up on hands and knees, or reaches 6 months, whichever comes first",
+      "source": "https://www.happiestbaby.com/pages/fda"
+    },
+    "ageRange": {
+      "value": "Birth to 6 months, until baby can roll over consistently",
+      "source": "https://www.happiestbaby.com/pages/fda"
+    },
+    "dimsIn": {
+      "value": [
+        35.75,
+        19,
+        31
+      ],
+      "source": "https://happiestbaby.com/pages/snoo",
+      "note": "With legs"
+    },
+    "weightLb": {
+      "value": 38,
+      "source": "https://happiestbaby.com/pages/snoo"
+    },
+    "rocks": {
+      "value": "Responds to crying with motion and white noise; 5 levels",
+      "source": "https://babylist.com/gp/happiest-baby-snoo-smart-sleeper-bassinet/18388/52298"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://babylist.com/gp/happiest-baby-snoo-smart-sleeper-bassinet/18388/52298"
+    },
+    "power": {
+      "value": "App-controlled; basic functions work without a subscription",
+      "source": "https://babylist.com/gp/happiest-baby-snoo-smart-sleeper-bassinet/18388/52298"
+    },
+    "mattressIncluded": {
+      "value": true,
+      "source": "https://babylist.com/gp/happiest-baby-snoo-smart-sleeper-bassinet/18388/52298"
+    },
+    "includes": {
+      "value": "3 organic cotton SNOO Sacks, mattress, organic cotton fitted sheet",
+      "source": "https://babylist.com/gp/happiest-baby-snoo-smart-sleeper-bassinet/18388/52298"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,85 @@
+{
+  "name": "HALO 2-in-1 Bedside Sleeper",
+  "brand": "HALO",
+  "model": "2-in-1 Bedside BassiNest Sleeper",
+  "category": "bassinets",
+  "subtype": "Bedside",
+  "summary": "A bedside sleeper that attaches to your bed, then works as a standalone bassinet. Big sleep area: 35 × 20 in.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.halosleep.com/products/2-in-1-bedside-baby-bassinet-sleeper",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/product/-/A-95175414"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/halo-bassinest-2-in-1-bassinet-bedside-sleeper/79200/2821320"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.halosleep.com/products/2-in-1-bedside-baby-bassinet-sleeper"
+    },
+    "useLimit": {
+      "value": "Baby pushes up on hands and knees, or reaches 20 lb",
+      "source": "https://www.halosleep.com/products/2-in-1-bedside-baby-bassinet-sleeper"
+    },
+    "footprintIn": {
+      "value": [
+        41,
+        24.5
+      ],
+      "source": "https://www.halosleep.com/products/2-in-1-bedside-baby-bassinet-sleeper",
+      "note": "Base"
+    },
+    "mattressIn": {
+      "value": [
+        35,
+        20
+      ],
+      "source": "https://www.halosleep.com/products/2-in-1-bedside-baby-bassinet-sleeper"
+    },
+    "weightLb": {
+      "value": 25.35,
+      "source": "https://www.halosleep.com/products/2-in-1-bedside-baby-bassinet-sleeper",
+      "note": "HALO also shows 23.35 lb in an image"
+    },
+    "heightPositions": {
+      "value": 5,
+      "source": "https://www.halosleep.com/products/2-in-1-bedside-baby-bassinet-sleeper",
+      "note": "Overall height 24.75 to 29.75 in"
+    },
+    "bedside": {
+      "value": true,
+      "source": "https://www.halosleep.com/products/2-in-1-bedside-baby-bassinet-sleeper"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://www.halosleep.com/products/2-in-1-bedside-baby-bassinet-sleeper",
+      "note": "Front glide wheels"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.halosleep.com/products/2-in-1-bedside-baby-bassinet-sleeper"
+    },
+    "mattressIncluded": {
+      "value": true,
+      "source": "https://www.halosleep.com/products/2-in-1-bedside-baby-bassinet-sleeper"
+    },
+    "materials": {
+      "value": "Mesh walls 100% polyester; pad: polyester cover, polyurethane foam core",
+      "source": "https://www.halosleep.com/products/2-in-1-bedside-baby-bassinet-sleeper"
+    },
+    "includes": {
+      "value": "Pad, fitted sheet",
+      "source": "https://www.halosleep.com/products/2-in-1-bedside-baby-bassinet-sleeper"
+    }
+  },
+  "conflicts": []
+}

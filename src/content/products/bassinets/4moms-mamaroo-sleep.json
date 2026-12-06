@@ -1,0 +1,74 @@
+{
+  "name": "4moms mamaRoo Sleep Bassinet",
+  "brand": "4moms",
+  "model": "mamaRoo sleep bassinet",
+  "category": "bassinets",
+  "subtype": "Smart",
+  "summary": "The mamaRoo swing's motions in a bassinet: 5 motions, 5 speeds and 4 white noise sounds, run from your phone. You pick the setting; it doesn't react to crying on its own.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.4moms.com/products/mamaroo-sleep-bassinet",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/4moms-mamaroo-sleep-bassinet/-/A-79219342"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 25,
+      "source": "https://www.4moms.com/products/mamaroo-sleep-bassinet"
+    },
+    "useLimit": {
+      "value": "Baby can push up on hands or knees, or reaches 25 lb, whichever comes first",
+      "source": "https://www.4moms.com/products/mamaroo-sleep-bassinet"
+    },
+    "dimsIn": {
+      "value": [
+        34,
+        24,
+        39
+      ],
+      "source": "https://www.4moms.com/products/mamaroo-sleep-bassinet",
+      "note": "With leg extenders; 34.5 in tall without"
+    },
+    "weightLb": {
+      "value": 30,
+      "source": "https://www.4moms.com/products/mamaroo-sleep-bassinet"
+    },
+    "heightPositions": {
+      "value": 2,
+      "source": "https://www.4moms.com/products/mamaroo-sleep-bassinet",
+      "note": "4.5 in apart"
+    },
+    "rocks": {
+      "value": "5 motions, 5 speeds, 4 white noise sounds",
+      "source": "https://www.4moms.com/products/mamaroo-sleep-bassinet"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.4moms.com/products/mamaroo-sleep-bassinet"
+    },
+    "power": {
+      "value": "AC adapter; Bluetooth app",
+      "source": "https://www.4moms.com/products/mamaroo-sleep-bassinet"
+    },
+    "mattressIncluded": {
+      "value": true,
+      "source": "https://www.4moms.com/products/mamaroo-sleep-bassinet",
+      "note": "Water resistant, sheet included"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://www.4moms.com/products/mamaroo-sleep-bassinet"
+    },
+    "includes": {
+      "value": "Mattress, sheet, AC adapter",
+      "source": "https://www.4moms.com/products/mamaroo-sleep-bassinet"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,66 @@
+{
+  "name": "UPPAbaby Remi V2 Playard",
+  "brand": "UPPAbaby",
+  "model": "Remi V2 Playard",
+  "category": "bassinets",
+  "subtype": "Travel",
+  "summary": "A playard with a zip-on bassinet for the newborn months and a fold-away changer. Folds to about a carry-on's footprint for trips.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://uppababy.com/at-home/playard/remi-v2/",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/uppababy-remi-v2-playard-changing-station/86384/3580652"
+    },
+    {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/collections/albee-rewards-shop/products/uppababy-remi-v2-playard-mason-black-soft-knit"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://uppababy.com/at-home/playard/remi-v2/",
+      "note": "Bassinet; playard to 35 in tall"
+    },
+    "dimsIn": {
+      "value": [
+        42.1,
+        28.4,
+        29
+      ],
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "weightLb": {
+      "value": 24.6,
+      "source": "https://uppababy.com/at-home/playard/remi-v2/",
+      "note": "Playard and mattress"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "foldsForTravel": {
+      "value": true,
+      "source": "https://uppababy.com/at-home/playard/remi-v2/",
+      "note": "Folds to 14.2 × 12.6 × 28.4 in"
+    },
+    "mattressIncluded": {
+      "value": true,
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "warranty": {
+      "value": "3 years",
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "includes": {
+      "value": "Playard with changing station, bassinet insert, mattress, storage bag",
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    }
+  },
+  "conflicts": []
+}

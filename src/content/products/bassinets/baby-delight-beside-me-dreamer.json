@@ -1,0 +1,65 @@
+{
+  "name": "Baby Delight Beside Me Dreamer",
+  "brand": "Baby Delight",
+  "model": "Beside Me Dreamer Bassinet & Bedside Sleeper",
+  "category": "bassinets",
+  "subtype": "Bedside",
+  "summary": "A budget bedside sleeper: unzip the side next to your bed and baby is right there. 6 heights, no tools to set up.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.babydelight.com/products/beside-me-dreamer-bassinet-bedside-sleeper-charcoal-tweed",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/product/-/A-94817382"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/baby-delight-beside-me-dreamer-bassinet-bedside-sleeper/21335/46005"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.target.com/p/product/-/A-94817382"
+    },
+    "ageRange": {
+      "value": "0 to 5 months",
+      "source": "https://www.babydelight.com/products/beside-me-dreamer-bassinet-bedside-sleeper-charcoal-tweed"
+    },
+    "dimsIn": {
+      "value": [
+        36.5,
+        27.5,
+        31
+      ],
+      "source": "https://www.babydelight.com/products/beside-me-dreamer-bassinet-bedside-sleeper-charcoal-tweed",
+      "note": "27.5 in wide at the feet, 22.5 in at the bassinet; 27 to 31 in tall"
+    },
+    "weightLb": {
+      "value": 19,
+      "source": "https://www.babydelight.com/products/beside-me-dreamer-bassinet-bedside-sleeper-charcoal-tweed"
+    },
+    "heightPositions": {
+      "value": 6,
+      "source": "https://www.babydelight.com/products/beside-me-dreamer-bassinet-bedside-sleeper-charcoal-tweed"
+    },
+    "bedside": {
+      "value": true,
+      "source": "https://www.babydelight.com/products/beside-me-dreamer-bassinet-bedside-sleeper-charcoal-tweed",
+      "note": "For adult beds 20.5 to 28.6 in tall"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.babydelight.com/products/beside-me-dreamer-bassinet-bedside-sleeper-charcoal-tweed"
+    },
+    "jpma": {
+      "value": true,
+      "source": "https://www.babydelight.com/products/beside-me-dreamer-bassinet-bedside-sleeper-charcoal-tweed"
+    }
+  },
+  "conflicts": []
+}
