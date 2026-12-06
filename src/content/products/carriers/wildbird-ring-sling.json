@@ -1,0 +1,71 @@
+{
+  "name": "WildBird Linen Ring Sling",
+  "brand": "WildBird",
+  "model": "Linen Ring Sling",
+  "category": "carriers",
+  "subtype": "Sling",
+  "summary": "A 100% linen ring sling: on in seconds, folds into a diaper bag. Front or hip, 8 to 35 lb, standard or long.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://wildbird.co/collections/slings",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-80337064"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/wildbird-linen-ring-sling/20387/1423027"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        8,
+        35
+      ],
+      "source": "https://www.target.com/p/-/A-80337064"
+    },
+    "ageRange": {
+      "value": "0 to 36 months",
+      "source": "https://wildbird.co/"
+    },
+    "wearerSizes": {
+      "value": "Standard 74 in fits most; long 90 in for plus-size or 6 ft+",
+      "source": "https://www.babylist.com/gp/wildbird-linen-ring-sling/20387/1423027"
+    },
+    "positions": {
+      "value": "Front and hip",
+      "source": "https://wildbird.co/"
+    },
+    "hipCarry": {
+      "value": true,
+      "source": "https://wildbird.co/"
+    },
+    "facingOut": {
+      "value": false,
+      "source": "https://www.target.com/p/-/A-80337064"
+    },
+    "weightLb": {
+      "value": 1,
+      "source": "https://www.target.com/p/wildbird-ring-sling-baby-carrier/-/A-81358386"
+    },
+    "fabric": {
+      "value": "100% linen",
+      "source": "https://wildbird.co/"
+    },
+    "hipHealthy": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-80337064"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-80337064",
+      "note": "Air dry"
+    }
+  },
+  "conflicts": []
+}

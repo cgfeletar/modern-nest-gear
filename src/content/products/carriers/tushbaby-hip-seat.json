@@ -1,0 +1,79 @@
+{
+  "name": "Tushbaby Hip Seat",
+  "brand": "Tushbaby",
+  "model": "Hip Seat Carrier",
+  "category": "carriers",
+  "subtype": "Hip seat",
+  "summary": "A belt with a foam seat and lots of pockets, for the kid who wants up, then down, then up again. You still keep an arm around them.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://tushbaby.com/products/tushbaby",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/tushbaby-vegan-leather-hip-seat-baby-carrier-sand/-/A-84773143"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/tushbaby-hip-seat-carrier/20377/3119280"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        8,
+        45
+      ],
+      "source": "https://www.target.com/p/tushbaby-vegan-leather-hip-seat-baby-carrier-sand/-/A-84773143",
+      "note": "Tushbaby says up to 45 lb"
+    },
+    "ageRange": {
+      "value": "Newborn to 36 months",
+      "source": "https://tushbaby.com/products/tushbaby"
+    },
+    "waistIn": {
+      "value": [
+        23,
+        44
+      ],
+      "source": "https://tushbaby.com/products/tushbaby",
+      "note": "Extender adds up to 23 in"
+    },
+    "carryPositions": {
+      "value": 4,
+      "source": "https://tushbaby.com/products/tushbaby"
+    },
+    "positions": {
+      "value": "Face to face, side, facing out",
+      "source": "https://www.babylist.com/gp/tushbaby-hip-seat/20377/475286.md"
+    },
+    "hipCarry": {
+      "value": true,
+      "source": "https://tushbaby.com/products/tushbaby"
+    },
+    "backCarry": {
+      "value": false,
+      "source": "https://www.babylist.com/gp/tushbaby-hip-seat/20377/475286.md"
+    },
+    "fabric": {
+      "value": "Fabric versions 100% polyester; vegan leather versions 100% polyurethane",
+      "source": "https://tushbaby.com/products/tushbaby"
+    },
+    "size": {
+      "value": "Seat 6 in long, 7.5 in wide",
+      "source": "https://tushbaby.com/products/tushbaby"
+    },
+    "pockets": {
+      "value": "Three or five storage pockets, depending on version",
+      "source": "https://tushbaby.com/products/tushbaby"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://tushbaby.com/products/tushbaby"
+    }
+  },
+  "conflicts": []
+}

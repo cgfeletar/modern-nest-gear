@@ -1,0 +1,96 @@
+{
+  "name": "Tula Explore",
+  "brand": "Tula",
+  "model": "Explore",
+  "category": "carriers",
+  "subtype": "Structured",
+  "summary": "Tula's do-more carrier: facing in, facing out and back carry, 7 to 45 lb with no insert, in cotton, linen or mesh.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/tula-explore-baby-carrier/87327/3669026"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        7,
+        45
+      ],
+      "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check"
+    },
+    "ageRange": {
+      "value": "0 to 48 months",
+      "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check"
+    },
+    "newbornNoInsert": {
+      "value": true,
+      "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check"
+    },
+    "waistIn": {
+      "value": [
+        27,
+        57
+      ],
+      "source": "https://www.babylist.com/gp/tula-linen-explore-carrier/37737/2561228"
+    },
+    "wearerSizes": {
+      "value": "Petite to 4XL",
+      "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check"
+    },
+    "carryPositions": {
+      "value": 3,
+      "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check"
+    },
+    "positions": {
+      "value": "Front facing in, front facing out, back",
+      "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check",
+      "note": "Facing out between 14 and 25 lb"
+    },
+    "facingOut": {
+      "value": true,
+      "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check"
+    },
+    "backCarry": {
+      "value": true,
+      "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check"
+    },
+    "fabric": {
+      "value": "Mesh version: 100% polyester main fabric and hood, mesh panel. Also sold in cotton and linen",
+      "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check"
+    },
+    "meshPanel": {
+      "value": true,
+      "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check",
+      "note": "Mesh version"
+    },
+    "hipHealthy": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/baby-tula-explore-carrier/37737/2190060"
+    },
+    "lumbarSupport": {
+      "value": true,
+      "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check"
+    },
+    "hood": {
+      "value": true,
+      "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check"
+    },
+    "pockets": {
+      "value": "Phone pocket",
+      "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check",
+      "note": "Cold"
+    }
+  },
+  "conflicts": []
+}

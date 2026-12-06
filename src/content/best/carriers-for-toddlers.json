@@ -1,0 +1,11 @@
+{
+  "category": "carriers",
+  "title": "Carriers that last into the toddler years",
+  "short": "Up to 45 lb",
+  "intro": "Babies get heavy fast. These carriers are rated for kids up to 45 lb, so one carrier can cover the newborn days and the I-won't-walk-another-step days.",
+  "rules": [{ "spec": "childWeightLb", "op": "gte", "value": 45 }],
+  "ruleText": "Rated for a child of 45 lb or more",
+  "sort": { "spec": "weightLb", "dir": "asc" },
+  "highlight": ["childWeightLb", "carryPositions"],
+  "related": []
+}

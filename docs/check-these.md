@@ -196,6 +196,7 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 - [ ] **Baby K'tan Original** (`baby-ktan-original`): link is Baby K'tan's fabric comparison page.
 - [ ] **Solly Baby Wrap** (`solly-baby-wrap`): link is the wraps collection page.
 - [ ] **Artipoppe Zeitgeist** (`artipoppe-zeitgeist`): link is Artipoppe's size guide.
+- [ ] **WildBird Linen Ring Sling** (`wildbird-ring-sling`): link is WildBird's slings collection page.
 
 ## Specs from stores, not the brand
 - [ ] **Ergobaby Omni Deluxe:** waist range (25.5 to 55.25 in) from Babylist.
@@ -207,5 +208,10 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 - [ ] **Solly Baby Wrap:** age range, size and positions from Babylist. Babylist calls it "hip-healthy certified" without naming IHDI, so we left that blank.
 - [ ] **Artipoppe Zeitgeist:** facing out (with an insert) from Babylist. Artipoppe's guide lists front, back and hip, and says up to about 2 years while the weight limit is 45 lb.
 
+- [ ] **Tula Explore:** waist range (27 to 57 in) and the IHDI listing from Babylist. Babylist lists the carrier weight as both 1.7 and 3 lb, so it's blank.
+- [ ] **Tushbaby Hip Seat:** the 8 lb minimum is from Target (Tushbaby says only "up to 45 lb"). Positions from Babylist. Tushbaby says "under 1 lb", so carrier weight is blank.
+- [ ] **WildBird Linen Ring Sling:** weight range, IHDI and carrier weight from Target. Babylist says front, hip or back; WildBird's own site says front and hip, so we left back carry blank.
+
 ## Not added yet
+- [ ] **BabyBjörn Free:** BabyBjörn's page says it's discontinued in North America.
 - [ ] **Ergobaby Omni Breeze and Embrace, Boba Wrap:** couldn't find a working product page on the brand's site.
