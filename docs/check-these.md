@@ -151,6 +151,9 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 
 ## Graco
 
+### 4Ever DLX (`graco-4ever-dlx`)
+- [ ] Graco's pages wouldn't load for us; numbers come from Graco's listings as shown in search results. LATCH comes from Kohl's; recline (6) and headrest positions (10) from Target. Rear-facing height limit isn't given (Graco says head 1 in below the handle).
+
 ### TurboBooster 2.0 (`graco-turbobooster-2-0`)
 - [ ] Graco's page wouldn't load for us, so width, size and weight come from Graco's listing in search results. The 43 to 57 in height and "no LATCH" come from Graco's answers on Target. No expiration yet.
 
@@ -160,5 +163,19 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 
 ## Nuna
 
+### RAVA (`nuna-rava`)
+- [ ] Size and weight (16 × 19 × 25 in, 27.9 lb) come from Nuna's New Zealand page. Nuna's US page wouldn't load. Check the US numbers.
+- [ ] Rear-facing height (49 in) and the 2-year warranty come from Bloomingdale's. Recline (10) and forward-facing from 34 in come from Babylist.
+
 ### AACE (`nuna-aace`)
 - [ ] No expiration on Nuna's US page. Nuna's global page lists 38 to 60 in, the US page 43 to 60 in. We use the US page.
+
+## UPPAbaby
+
+### Mesa V3 (`uppababy-mesa-v3`)
+- [ ] No expiration on UPPAbaby's page. Check the manual.
+
+## Cybex
+
+### Aton G2 (`cybex-aton-g2`)
+- [ ] Cybex lists "Weight 9 lbs" without saying whether that's the carrier. We show it as carrier weight, the way Babylist does. Base weight isn't listed.

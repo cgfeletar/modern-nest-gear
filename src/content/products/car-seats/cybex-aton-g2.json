@@ -1,0 +1,106 @@
+{
+  "name": "Cybex Aton G2",
+  "brand": "Cybex",
+  "model": "Aton G2",
+  "category": "car-seats",
+  "subtype": "Infant",
+  "summary": "A 9 lb carrier on a load leg base, with linear side-impact protection and an 11-position headrest.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/cybex-aton-g2-infant-car-seat-with-load-leg-base/78438/2797217"
+    },
+    {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/collections/cash-back-products/products/cybex-aton-g2-infant-car-seat-with-load-leg-base-moon-black"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 17.5,
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html"
+    },
+    "dimsIn": {
+      "value": [
+        26.1,
+        17.5,
+        22.8
+      ],
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html",
+      "note": "Height 14.7 to 22.8 in"
+    },
+    "carrierWeightLb": {
+      "value": 9,
+      "source": "https://www.babylist.com/gp/cybex-aton-g2-infant-car-seat-with-load-leg-base/78438/2797218",
+      "note": "Cybex lists 9 lb without saying carrier or base"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        30
+      ],
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 32,
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html"
+    },
+    "ageRange": {
+      "value": "Newborn to about 18 months",
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html"
+    },
+    "expirationYears": {
+      "value": 6,
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html",
+      "note": "From the date of manufacture"
+    },
+    "installMethods": {
+      "value": "Load leg base with LATCH or SafeLock belt tensioner; carrier alone with a lap and shoulder belt",
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html"
+    },
+    "loadLeg": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html"
+    },
+    "baseIncluded": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html"
+    },
+    "harnessPositions": {
+      "value": 11,
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html",
+      "note": "Headrest positions"
+    },
+    "sideImpact": {
+      "value": "Linear Side-Impact Protection",
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html"
+    },
+    "strollerCompat": {
+      "value": "Any Cybex stroller, with the adapters that come with it",
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html"
+    },
+    "materials": {
+      "value": "Perforated shell, mesh fabrics; UPF 50+ canopy",
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html"
+    },
+    "includes": {
+      "value": "Load leg base, SensorSafe, infant insert",
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,101 @@
+{
+  "name": "Graco 4Ever DLX",
+  "brand": "Graco",
+  "model": "4Ever DLX 4-in-1",
+  "category": "car-seats",
+  "subtype": "All-in-one",
+  "summary": "The one-seat-for-10-years option: rear-facing from 4 lb, then forward-facing, then a highback and backless booster to 120 lb. It's 21.5 in wide.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/product/-/A-75662939"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/graco-4ever-dlx-4-in-1-car-seat-1742568911/38649/2428282"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 21.5,
+      "source": "https://gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html"
+    },
+    "dimsIn": {
+      "value": [
+        20,
+        21.5,
+        24
+      ],
+      "source": "https://gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html",
+      "note": "Listed as depth 20, width 21.5, height 24 in"
+    },
+    "weightLb": {
+      "value": 23,
+      "source": "https://gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        40
+      ],
+      "source": "https://www.gracobaby.com/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2074607.html"
+    },
+    "forwardFacingLb": {
+      "value": [
+        26.5,
+        65
+      ],
+      "source": "https://www.gracobaby.com/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2074607.html"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://www.gracobaby.com/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2074607.html"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        100
+      ],
+      "source": "https://www.gracobaby.com/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2074607.html",
+      "note": "Highback; backless 40 to 120 lb"
+    },
+    "boosterMaxHeightIn": {
+      "value": 57,
+      "source": "https://www.gracobaby.com/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2074607.html",
+      "note": "From 43 in"
+    },
+    "ageRange": {
+      "value": "Booster modes at least 4 years old",
+      "source": "https://www.gracobaby.com/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2074607.html"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://www.gracobaby.com/car-seats/all-in-one-car-seats/4ever-4-in-1-car-seat/SP_92202.html",
+      "note": "\"10 years of use\""
+    },
+    "installMethods": {
+      "value": "InRight LATCH or seat belt",
+      "source": "https://Kohls.Com/product/prd-3704829/graco-4ever-dlx-4-in-1-convertible-car-seat.jsp?prdPV=29"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://Kohls.Com/product/prd-3704829/graco-4ever-dlx-4-in-1-convertible-car-seat.jsp?prdPV=29"
+    },
+    "reclinePositions": {
+      "value": 6,
+      "source": "https://www.target.com/p/product/-/A-75662939"
+    },
+    "harnessPositions": {
+      "value": 10,
+      "source": "https://www.target.com/p/product/-/A-75662939",
+      "note": "Headrest positions"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,113 @@
+{
+  "name": "UPPAbaby Mesa V3",
+  "brand": "UPPAbaby",
+  "model": "Mesa V3",
+  "category": "car-seats",
+  "subtype": "Infant",
+  "summary": "A 9.9 lb carrier that clicks straight onto a Vista or Cruz. The base has SmartSecure, a red-to-green tightness window.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://uppababy.com/car-seats/infant/mesa-v3/james/",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/uppababy-mesa-v3-infant-car-seat/-/A-95053971"
+    },
+    {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/collections/uppababy-mesa-infant-car-seats/products/uppababy-mesa-v3-infant-car-seat-james-black"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 17,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "dimsIn": {
+      "value": [
+        25.8,
+        17,
+        23
+      ],
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/",
+      "note": "Carrier; 28 × 17 × 25 in on the base"
+    },
+    "carrierWeightLb": {
+      "value": 9.9,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "baseWeightLb": {
+      "value": 9,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        30
+      ],
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 32,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "ageRange": {
+      "value": "From birth, about 0 to 1 year",
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "installMethods": {
+      "value": "SmartSecure base with auto-retracting LATCH or seat belt lock-off; carrier alone with a European belt path",
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/",
+      "note": "Carry handle has an anti-rebound position"
+    },
+    "baseIncluded": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "harnessPositions": {
+      "value": 25,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/",
+      "note": "Headrest positions"
+    },
+    "sideImpact": {
+      "value": "Large adjustable headrest; meets FMVSS 213a side-impact standard",
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "strollerCompat": {
+      "value": "Clicks onto Vista and Cruz; adapters for Minu and Ridge",
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "materials": {
+      "value": "SafeTech fire-retardant-free fabric, GREENGUARD Gold; UPF 50+ canopy",
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "warranty": {
+      "value": "Product lifetime warranty",
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "includes": {
+      "value": "Base, infant insert",
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    }
+  },
+  "conflicts": []
+}
