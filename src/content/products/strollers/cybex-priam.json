@@ -5,7 +5,7 @@
   "category": "strollers",
   "subtype": "Full-size",
   "summary": "A premium full-size stroller with big 12.25 in rear wheels and a handle that reaches 45 in. The seat is for 6 months and up, so newborns ride in the cot or a Cybex car seat.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-05"
@@ -64,8 +64,8 @@
       "source": "https://www.cybex-online.com/en/us/p/10090628.html"
     },
     "wheels": {
-      "value": "7.25 in front, 12.25 in rear",
-      "source": "https://www.potterybarnkids.com/products/cybex-priam-stroller/"
+      "value": "Large wheels; two-wheel mode for stairs and sand",
+      "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html"
     },
     "flatForNewborn": {
       "value": "With Priam carry cot or a CYBEX infant car seat; seat from 6 months",
@@ -74,6 +74,42 @@
     "carSeatCompat": {
       "value": "Any CYBEX infant car seat, adapters included",
       "source": "https://www.potterybarnkids.com/products/cybex-priam-stroller/"
+    },
+    "ageRange": {
+      "value": "Birth to about 4 years (55 lb); cot or infant car seat for newborns",
+      "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html"
+    },
+    "frontWheelIn": {
+      "value": 7.25,
+      "source": "https://www.potterybarnkids.com/products/cybex-priam-stroller/"
+    },
+    "rearWheelIn": {
+      "value": 12.25,
+      "source": "https://www.potterybarnkids.com/products/cybex-priam-stroller/"
+    },
+    "recline": {
+      "value": "Near-flat",
+      "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html"
+    },
+    "reversibleSeat": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html"
+    },
+    "harness": {
+      "value": "One-pull",
+      "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html"
+    },
+    "canopy": {
+      "value": "XL, extra-extendable, UPF 50+",
+      "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html"
+    },
+    "bassinet": {
+      "value": "Priam Fold Lux Carry Cot sold separately",
+      "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html"
+    },
+    "includes": {
+      "value": "Bumper bar, basket, car seat adapters, rain cover, cup holder",
+      "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html"
     }
   },
   "conflicts": []

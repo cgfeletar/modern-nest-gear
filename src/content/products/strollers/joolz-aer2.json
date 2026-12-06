@@ -5,12 +5,12 @@
   "category": "strollers",
   "subtype": "Travel",
   "summary": "A 14.3 lb travel stroller that folds to carry-on size and comes with a baby nest so the reclined seat works from birth.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-05"
   },
-  "productUrl": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383",
+  "productUrl": "https://www.joolz.com/",
   "retailers": [
     {
       "name": "Target",
@@ -53,7 +53,64 @@
       "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383"
     },
     "wheels": {
-      "value": "5.7 in front, 6.1 in rear",
+      "value": "Rubber",
+      "source": "https://www.babylist.com/gp/joolz-aer2-stroller/75214"
+    },
+    "ageRange": {
+      "value": "Birth (lie-flat) to 50 lb",
+      "source": "https://www.babylist.com/gp/joolz-aer2-stroller/75214"
+    },
+    "basketLimitLb": {
+      "value": 17.6,
+      "source": "https://www.albeebaby.com/collections/test-fb-ter-do-not-delete/products/joolz-aer2-lightweight-compact-stroller-space-black"
+    },
+    "recline": {
+      "value": "3 positions, one hand, lies flat",
+      "source": "https://www.albeebaby.com/collections/test-fb-ter-do-not-delete/products/joolz-aer2-lightweight-compact-stroller-space-black"
+    },
+    "suspension": {
+      "value": "All-wheel",
+      "source": "https://www.babylist.com/gp/joolz-aer2-stroller/75214"
+    },
+    "harness": {
+      "value": "One-pull",
+      "source": "https://www.potterybarnkids.com/products/joolz-aer2-travel-stroller"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.potterybarnkids.com/products/joolz-aer2-travel-stroller"
+    },
+    "foldType": {
+      "value": "One hand, one second; automatic transport lock",
+      "source": "https://www.potterybarnkids.com/products/joolz-aer2-travel-stroller"
+    },
+    "carryOn": {
+      "value": true,
+      "source": "https://www.mamasandpapas.com/products/joolz-aer2-pushchair-38762m100",
+      "note": "IATA compliant"
+    },
+    "bassinet": {
+      "value": "Sold separately",
+      "source": "https://www.babylist.com/gp/joolz-aer2-stroller/75214"
+    },
+    "materials": {
+      "value": "Fabrics made from recycled PET bottles; BPA-free",
+      "source": "https://www.babylist.com/gp/joolz-aer2-stroller/75214/2674032.md"
+    },
+    "warranty": {
+      "value": "2 years, or 10 years if registered within 6 months",
+      "source": "https://www.babylist.com/gp/joolz-aer2-stroller/75214/2674032.md"
+    },
+    "includes": {
+      "value": "Travel pouch",
+      "source": "https://www.babylist.com/gp/joolz-aer2-stroller/75214/2575185"
+    },
+    "frontWheelIn": {
+      "value": 5.7,
+      "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383"
+    },
+    "rearWheelIn": {
+      "value": 6.1,
       "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383"
     }
   },

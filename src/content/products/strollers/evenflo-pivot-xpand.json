@@ -5,7 +5,7 @@
   "category": "strollers",
   "subtype": "Single to double",
   "summary": "A budget single-to-double that adds a second seat without tools or adapters. It's the widest and heaviest here: 26.5 in across and 30.2 lb.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-05"
@@ -66,8 +66,8 @@
       "source": "https://evenflo.com/products/pivot-xpand-single-double-strollers"
     },
     "wheels": {
-      "value": "Large cruiser tires (EVA)",
-      "source": "https://evenflo.com/products/pivot-xpand-single-double-strollers"
+      "value": "EVA cruiser tires",
+      "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers"
     },
     "carSeatCompat": {
       "value": "Evenflo LiteMax and SafeMax, no adapter needed",
@@ -75,6 +75,34 @@
     },
     "convertsToDouble": {
       "value": true,
+      "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers"
+    },
+    "ageRange": {
+      "value": "Birth to 5 years (3 to 55 lb)",
+      "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers"
+    },
+    "basketLimitLb": {
+      "value": 10,
+      "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers"
+    },
+    "reversibleSeat": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers"
+    },
+    "canopy": {
+      "value": "Height-adjustable, UPF",
+      "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers"
+    },
+    "materials": {
+      "value": "Steel frame; nylon, polypropylene and polyethylene parts; GREENGUARD Gold",
+      "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers"
+    },
+    "warranty": {
+      "value": "90 days",
+      "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers"
+    },
+    "includes": {
+      "value": "Toddler seat, snack tray, parent cup holder",
       "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers"
     }
   },

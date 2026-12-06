@@ -5,12 +5,12 @@
   "category": "strollers",
   "subtype": "Jogging",
   "summary": "UPPAbaby's three-wheel jogger, with foam-filled tires that can't go flat, a hand brake and a 55 lb seat limit. Seat from 3 months, or from birth with the bassinet or an infant car seat.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-05"
   },
-  "productUrl": "https://www.target.com/p/uppababy-ridge-v2-jogging-stroller-charcoal/-/A-95126958",
+  "productUrl": "https://uppababy.com/strollers/ridge-v2/evelyn/",
   "retailers": [
     {
       "name": "Target",
@@ -23,9 +23,8 @@
   ],
   "specs": {
     "weightLb": {
-      "value": 29.1,
-      "source": "https://de.uppababy.com/en/products/kinderwagen-ridge-v2-buggy-sport-gelaende-james",
-      "note": "Listed as 13.2 kg"
+      "value": 29.2,
+      "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
     },
     "foldedIn": {
       "value": [
@@ -66,9 +65,8 @@
       "source": "https://www.babylist.com/gp/uppababy-ridge-v2-stroller/79450/2839938.md"
     },
     "wheels": {
-      "value": "Foam-filled, puncture-proof: 12 in front, 16 in rear",
-      "source": "https://de.uppababy.com/en/products/kinderwagen-ridge-v2-buggy-sport-gelaende-james",
-      "note": "Listed as 30.5 cm and 40.6 cm"
+      "value": "Foam-filled, never-flat; front wheel locks for jogging",
+      "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
     },
     "flatForNewborn": {
       "value": "No. Seat from 3 months; from birth with UPPAbaby bassinet or an infant car seat",
@@ -77,6 +75,54 @@
     "carSeatCompat": {
       "value": "UPPAbaby MESA with RIDGE adapter; select Nuna, Maxi-Cosi and CYBEX with adapters",
       "source": "https://www.babylist.com/gp/uppababy-ridge-v2-stroller/79450/2839940.md"
+    },
+    "childHeightMaxIn": {
+      "value": 40,
+      "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
+    },
+    "ageRange": {
+      "value": "3 months to 55 lb; from birth with bassinet or infant car seat",
+      "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
+    },
+    "frontWheelIn": {
+      "value": 12,
+      "source": "https://www.target.com/p/-/A-95126968"
+    },
+    "rearWheelIn": {
+      "value": 16,
+      "source": "https://www.target.com/p/-/A-95126968"
+    },
+    "brakes": {
+      "value": "Disc hand brake and foot brake",
+      "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
+    },
+    "recline": {
+      "value": "Infinite, up to 55 lb",
+      "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
+    },
+    "canopy": {
+      "value": "Zip-out extension, UPF 50+",
+      "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
+    },
+    "foldType": {
+      "value": "One hand; stands on its own",
+      "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
+    },
+    "bassinet": {
+      "value": "Sold separately; attaches with adapters",
+      "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
+    },
+    "materials": {
+      "value": "Water-repellent fabrics; GREENGUARD Gold certified",
+      "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
+    },
+    "warranty": {
+      "value": "3 years",
+      "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
+    },
+    "includes": {
+      "value": "Water bottle holder, basket cover",
+      "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
     }
   },
   "conflicts": [
@@ -84,11 +130,6 @@
       "spec": "weightLb",
       "otherValue": 30,
       "source": "https://www.babylist.com/gp/uppababy-ridge-v2-stroller/79450/2839938.md"
-    },
-    {
-      "spec": "weightLb",
-      "otherValue": 29.2,
-      "source": "https://www.target.com/p/uppababy-ridge-v2-jogging-stroller-charcoal/-/A-95126958"
     }
   ]
 }

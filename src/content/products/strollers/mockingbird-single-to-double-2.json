@@ -5,14 +5,14 @@
   "category": "strollers",
   "subtype": "Single to double",
   "summary": "An expandable stroller that's a lot cheaper than most single-to-doubles. It's 25.5 in wide and 27 lb as a single, and the handlebar rotates rather than telescopes.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "resolved",
     "checkedAt": "2026-12-05",
     "url": "https://www.cpsc.gov/Recalls/2023/Mockingbird-Recalls-Single-to-Double-Strollers-Due-to-Fall-Hazard",
     "note": "In November 2022, Mockingbird recalled Single-to-Double strollers with lot numbers 20091 to 22602, sold March 2020 to September 2022. The lot number is on the white label inside the left side of the frame."
   },
-  "productUrl": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982",
+  "productUrl": "https://hellomockingbird.com/collections/frontpage",
   "retailers": [
     {
       "name": "Babylist",
@@ -62,12 +62,12 @@
       "source": "https://babylist.com/gp/mockingbird-mockingbird-single-to-double-stroller/19982"
     },
     "suspension": {
-      "value": "All-wheel",
-      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0-and-bassinet-bundle/72177/2394435"
+      "value": "Dual suspension",
+      "source": "https://www.target.com/p/mockingbird-single-to-double-stroller-2-0-sea-windowpane/-/A-89526142"
     },
     "wheels": {
       "value": "Never-flat",
-      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0-and-bassinet-bundle/72177/2394435"
+      "source": "https://www.target.com/p/mockingbird-single-to-double-stroller-2-0-sea-windowpane/-/A-89526142"
     },
     "carSeatCompat": {
       "value": "Select Nuna, Chicco, Britax, Graco, Cybex and Maxi-Cosi seats, with Mockingbird adapter",
@@ -76,6 +76,38 @@
     "convertsToDouble": {
       "value": true,
       "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
+    },
+    "ageRange": {
+      "value": "6 months to 50 lb (42 in); from birth with infant accessories",
+      "source": "https://babylist.com/gp/mockingbird-mockingbird-single-to-double-stroller/19982"
+    },
+    "reversibleSeat": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
+    },
+    "harness": {
+      "value": "Auto-adjusting, no-rethread",
+      "source": "https://www.target.com/p/-/-/A-89526142"
+    },
+    "canopy": {
+      "value": "Extendable, UPF 50+, peekaboo window",
+      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
+    },
+    "warranty": {
+      "value": "Lifetime limited",
+      "source": "https://www.target.com/p/-/-/A-90365920"
+    },
+    "includes": {
+      "value": "Seat, bumper bar, canopy, basket",
+      "source": "https://www.target.com/p/-/-/A-90365920"
+    },
+    "bassinet": {
+      "value": "Sold separately",
+      "source": "https://babylist.com/gp/mockingbird-mockingbird-single-to-double-stroller/19982"
     }
   },
   "conflicts": [

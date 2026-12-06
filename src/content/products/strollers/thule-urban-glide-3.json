@@ -5,20 +5,95 @@
   "category": "strollers",
   "subtype": "Jogging",
   "summary": "A three-wheel all-terrain jogger with 16 in air-filled rear tires and a twist hand brake. At 26.2 lb it's not light, but it folds with one hand and stands on its own.",
-  "lastChecked": "2026-12-05",
-  "recall": { "status": "none", "checkedAt": "2026-12-05" },
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-05"
+  },
   "productUrl": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992",
-  "retailers": [{ "name": "Thule", "url": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992" }],
+  "retailers": [
+    {
+      "name": "Thule",
+      "url": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    }
+  ],
   "specs": {
-    "weightLb": { "value": 26.2, "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992" },
-    "foldedIn": { "value": [34.6, 22.8, 12.2], "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992" },
-    "seatLimitLb": { "value": 49, "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992" },
-    "basketLimitLb": { "value": 15, "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992" },
-    "oneHandFold": { "value": true, "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992" },
-    "selfStanding": { "value": true, "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992" },
-    "flatForNewborn": { "value": "With Thule bassinet (sold separately)", "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992" },
-    "wheels": { "value": "16 in air-filled rear tires", "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992" },
-    "carSeatCompat": { "value": "Maxi-Cosi and Chicco, with adapter (sold separately)", "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992" }
+    "weightLb": {
+      "value": 26.2,
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "foldedIn": {
+      "value": [
+        34.6,
+        22.8,
+        12.2
+      ],
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "seatLimitLb": {
+      "value": 49,
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "basketLimitLb": {
+      "value": 15,
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "flatForNewborn": {
+      "value": "With Thule bassinet (sold separately)",
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "wheels": {
+      "value": "Air-filled; swivel front wheel locks",
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "carSeatCompat": {
+      "value": "Maxi-Cosi and Chicco, with adapter (sold separately)",
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "ageRange": {
+      "value": "Birth to 49 lb with Thule bassinet or car seat adapter (sold separately)",
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "rearWheelIn": {
+      "value": 16,
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "brakes": {
+      "value": "Twist hand brake",
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "recline": {
+      "value": "Adjustable",
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "harness": {
+      "value": "Padded 5-point, magnetic buckle",
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "canopy": {
+      "value": "Full coverage, ventilated, reflective, peekaboo window",
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "foldType": {
+      "value": "One hand; stands",
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "bassinet": {
+      "value": "Sold separately",
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "materials": {
+      "value": "Aluminum frame, steel and nylon parts, polyester cover",
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    }
   },
   "conflicts": []
 }

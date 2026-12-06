@@ -5,12 +5,12 @@
   "category": "strollers",
   "subtype": "Full-size",
   "summary": "A full-size stroller with a true-flat recline, so no bassinet needed, and a fold that stands on its own. At 28.3 lb before the arm bar, it's one of the heavier ones.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-05"
   },
-  "productUrl": "https://www.babylist.com/gp/nuna-mixx-next/21607/2210168",
+  "productUrl": "https://www.nunababy.com/mixx",
   "retailers": [
     {
       "name": "Babylist",
@@ -51,10 +51,6 @@
       "value": true,
       "source": "https://www.potterybarnkids.com/products/nuna-mixx-next-stroller/?pkey=cnuna"
     },
-    "reclinePositions": {
-      "value": 5,
-      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/731997"
-    },
     "flatForNewborn": {
       "value": "Yes, true-flat recline",
       "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/731997"
@@ -70,6 +66,50 @@
     "carSeatCompat": {
       "value": "Nuna PIPA series, ring adapter included",
       "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/731998.md"
+    },
+    "ageRange": {
+      "value": "Birth to 50 lb",
+      "source": "https://www.nunababy.com/mixx"
+    },
+    "recline": {
+      "value": "True-flat recline",
+      "source": "https://babylist.com/gp/nuna-mixx-next-stroller-with-mag-buckle/21607/2072845"
+    },
+    "reversibleSeat": {
+      "value": true,
+      "source": "https://www.nunababy.com/mixx"
+    },
+    "harness": {
+      "value": "Magnetic buckle, no-rethread",
+      "source": "https://www.babylist.com/gp/nuna-mixx-next-stroller-with-mag-buckle/21607/731997"
+    },
+    "canopy": {
+      "value": "Extendable, UPF 50+, water-repellent, peekaboo window, eyeshade",
+      "source": "https://babylist.com/gp/nuna-mixx-next-stroller-with-mag-buckle/21607/2072845"
+    },
+    "brakes": {
+      "value": "One-touch rear brake",
+      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/731997"
+    },
+    "foldType": {
+      "value": "Compact fold-away axle; stands; trolley mode",
+      "source": "https://babylist.com/gp/nuna-mixx-next-stroller-with-mag-buckle/21607/2072845"
+    },
+    "bassinet": {
+      "value": "Sold separately",
+      "source": "https://www.nunababy.com/mixx"
+    },
+    "materials": {
+      "value": "Aluminum, plastic, polyester blend, rubber",
+      "source": "https://www.bloomingdales.com/shop/product/?ID=3946391"
+    },
+    "warranty": {
+      "value": "2 years",
+      "source": "https://www.bloomingdales.com/shop/product/?ID=3946391"
+    },
+    "includes": {
+      "value": "Ring adapter, canopy, arm bar, insert",
+      "source": "https://www.potterybarnkids.com/products/nuna-mixx-next-stroller/?pkey=cnuna"
     }
   },
   "conflicts": []

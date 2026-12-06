@@ -13,7 +13,17 @@
 .ct-arrow { margin-left: 0.25rem; color: var(--color-primary); }
 .ct-table tbody tr { transition: background-color var(--dur) var(--ease); }
 .ct-table tbody tr:hover { background: #FAF7F1; }
+.ct-scroll-hint { display: none; margin: 0; }
 .ct-name { font-weight: 400; min-width: 13rem; white-space: normal !important; }
+.ct-text { white-space: normal !important; min-width: 11rem; max-width: 16rem; line-height: 1.4; }
+/* Wide screens: the name column stays put while the specs scroll sideways. */
+@media (min-width: 48rem) {
+  .ct-table { font-size: 0.875rem; }
+  .ct-table th, .ct-table td { padding: 0.75rem 0.875rem; }
+  .ct-table .ct-name, .ct-table thead th:first-child { position: sticky; left: 0; z-index: 1; background: var(--color-surface); box-shadow: 1px 0 0 var(--color-line); }
+  .ct-table tbody tr:hover .ct-name { background: #FAF7F1; }
+  .ct-scroll-hint { display: block; }
+}
 .ct-name a { color: var(--color-ink); font-weight: 500; text-decoration: none; }
 .ct-name a:hover { color: var(--color-primary); text-decoration: underline; }
 .ct-sub { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; font-size: 0.8125rem; color: var(--color-muted); }
@@ -29,8 +39,12 @@
   .ct-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .ct-table tbody tr { background: var(--color-surface); border: 1px solid var(--color-line); border-radius: var(--radius-card); margin-bottom: 0.75rem; padding: 0.5rem 0; }
   .ct-table th, .ct-table td { border: 0; padding: 0.375rem 1.125rem; white-space: normal; }
-  .ct-table td[data-label] { display: flex; justify-content: space-between; gap: 1rem; }
-  .ct-table td[data-label]::before { content: attr(data-label); color: var(--color-muted); }
+  .ct-table tbody tr { display: grid; grid-template-columns: 1fr 1fr; column-gap: 0.25rem; }
+  .ct-table tbody th, .ct-buy { grid-column: 1 / -1; }
+  .ct-table td[data-label] { display: flex; flex-direction: column; gap: 0.125rem; padding: 0.375rem 1.125rem; font-size: 0.9375rem; }
+  .ct-table td[data-label]::before { content: attr(data-label); color: var(--color-muted); font-size: 0.75rem; }
+  .ct-text { min-width: 0; max-width: none; }
+  .ct-table td.ct-text { grid-column: 1 / -1; }
   .ct-buy { text-align: left !important; padding-top: 0.75rem !important; }
   .ct-buy .btn { width: 100%; }
   .ct-count { margin-left: 0; width: 100%; }

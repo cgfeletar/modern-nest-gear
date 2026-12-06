@@ -5,7 +5,7 @@
   "category": "strollers",
   "subtype": "Jogging",
   "summary": "A jogging stroller with mountain-bike-style suspension, a 75 lb seat limit and a 9-position handlebar from 34.5 to 48 in.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-05"
@@ -64,8 +64,8 @@
       "source": "https://bobgear.com/revolution-flex-30-1"
     },
     "wheels": {
-      "value": "Air-filled: 12 in front, 16 in rear",
-      "source": "https://babylist.com/gp/bob-gear-revo-flex-3-0/16195/312124"
+      "value": "Air-filled, all-terrain; rear wheels remove",
+      "source": "https://www.bobgear.com/revolution-flex-30"
     },
     "flatForNewborn": {
       "value": "No. Seat from 8 weeks for walking and 8 months for jogging; from birth with an adapter and infant car seat",
@@ -74,6 +74,46 @@
     "carSeatCompat": {
       "value": "Most major brands, with BOB adapter (sold separately)",
       "source": "https://rei.com/product/178726/bob-gear-revolution-flex-30-jogging-stroller"
+    },
+    "ageRange": {
+      "value": "8 weeks (walking) or 8 months (jogging) to 75 lb",
+      "source": "https://www.bobgear.com/revolution-flex-30"
+    },
+    "seatWidthIn": {
+      "value": 14.5,
+      "source": "https://www.bobgear.com/revolution-flex-30"
+    },
+    "seatBackIn": {
+      "value": 20,
+      "source": "https://www.bobgear.com/revolution-flex-30"
+    },
+    "frontWheelIn": {
+      "value": 12,
+      "source": "https://www.bobgear.com/revolution-flex-30"
+    },
+    "rearWheelIn": {
+      "value": 16,
+      "source": "https://www.bobgear.com/revolution-flex-30"
+    },
+    "brakes": {
+      "value": "Foot parking brake",
+      "source": "https://www.bobgear.com/revolution-flex-30"
+    },
+    "recline": {
+      "value": "Near-flat to upright, one hand",
+      "source": "https://www.bobgear.com/revolution-flex-30"
+    },
+    "harness": {
+      "value": "5-point, no-rethread",
+      "source": "https://www.bobgear.com/revolution-flex-30"
+    },
+    "canopy": {
+      "value": "UPF 50+, reflective",
+      "source": "https://www.bobgear.com/revolution-flex-30"
+    },
+    "materials": {
+      "value": "Aluminum frame, water-resistant canvas fabric",
+      "source": "https://www.bobgear.com/revolution-flex-30"
     }
   },
   "conflicts": [

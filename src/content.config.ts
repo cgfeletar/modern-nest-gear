@@ -46,6 +46,11 @@ const products = defineCollection({
       if (!cat.subtypes.includes(p.subtype)) {
         ctx.addIssue({ code: 'custom', path: ['subtype'], message: `"${p.subtype}" is not a ${cat.singular} subtype (${cat.subtypes.join(', ')})` });
       }
+      // productUrl is the brand's own page; retailer links go in retailers.
+      const retailerHosts = /(^|\.)(target|amazon|babylist|albeebaby|potterybarnkids|bloomingdales|walmart|zola|rei|kohls|nordstrom|costco|buybuybaby|macrobaby|snugglebugz|dillards|abt|well)\.(com|ca)$/;
+      if (retailerHosts.test(new URL(p.productUrl).hostname)) {
+        ctx.addIssue({ code: 'custom', path: ['productUrl'], message: `productUrl should be ${p.brand}'s own page, not a retailer (${new URL(p.productUrl).hostname})` });
+      }
       if (p.recall.status !== 'none' && (!p.recall.url || !p.recall.note)) {
         ctx.addIssue({ code: 'custom', path: ['recall'], message: 'a recall needs the CPSC link and a note on which units it covers' });
       }

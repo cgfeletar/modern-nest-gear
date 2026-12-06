@@ -5,12 +5,12 @@
   "category": "strollers",
   "subtype": "Single to double",
   "summary": "A single-to-double that takes a second seat, cot or infant seat in place of its removable shopping basket. At 25.4 in wide it's built for sidewalks, not narrow aisles.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-05"
   },
-  "productUrl": "https://www.cybex-online.com/en/us/p/10077350.html",
+  "productUrl": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s.html",
   "retailers": [
     {
       "name": "Babylist",
@@ -57,8 +57,8 @@
       "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s.html"
     },
     "suspension": {
-      "value": "All-wheel",
-      "source": "https://www.babylist.com/gp/cybex-gazelle-s-stroller-1795221201/38515/2847008"
+      "value": "All-wheel, with frame shock absorption",
+      "source": "https://www.potterybarnkids.com/products/cybex-gazelle-s-2-stroller/"
     },
     "wheels": {
       "value": "Foam (never-flat)",
@@ -70,6 +70,38 @@
     },
     "convertsToDouble": {
       "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/10077350.html"
+    },
+    "ageRange": {
+      "value": "3 months to about 4 years (50 lb); from birth with cot or infant car seat",
+      "source": "https://www.cybex-online.com/en/us/p/10077350.html"
+    },
+    "recline": {
+      "value": "Near-flat",
+      "source": "https://www.cybex-online.com/en/us/p/10077350.html"
+    },
+    "reversibleSeat": {
+      "value": true,
+      "source": "https://www.potterybarnkids.com/products/cybex-gazelle-s-2-stroller/"
+    },
+    "canopy": {
+      "value": "XXL, extendable, UPF 50+, mesh window",
+      "source": "https://www.cybex-online.com/en/us/p/10077350.html"
+    },
+    "bassinet": {
+      "value": "Gazelle S Cot sold separately",
+      "source": "https://www.cybex-online.com/en/us/p/10077350.html"
+    },
+    "foldType": {
+      "value": "Folds with one or two seats attached",
+      "source": "https://www.cybex-online.com/en/us/p/10077350.html"
+    },
+    "materials": {
+      "value": "All-aluminum frame, leatherette handlebar and bumper bar",
+      "source": "https://www.potterybarnkids.com/products/cybex-gazelle-s-2-stroller/"
+    },
+    "includes": {
+      "value": "Shopping basket, shopper, bumper bar, canopy, car seat adapters, cup holder, rain cover",
       "source": "https://www.cybex-online.com/en/us/p/10077350.html"
     }
   },

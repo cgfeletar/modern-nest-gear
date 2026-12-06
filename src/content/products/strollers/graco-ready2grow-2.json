@@ -5,7 +5,7 @@
   "category": "strollers",
   "subtype": "Double",
   "summary": "A budget sit-and-stand double: two seats, a bench and a standing platform. It takes two Graco infant car seats at once, which makes it a common pick for twins.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-05"
@@ -46,6 +46,30 @@
     "carSeatCompat": {
       "value": "All Graco infant car seats, two at once",
       "source": "https://www.gracobaby.com/strollers/double-strollers/ready2grow-2.0-double-stroller/SAP_2140042.html"
+    },
+    "ageRange": {
+      "value": "Newborn to 5 years; front seat 50 lb, rear seat 40 lb",
+      "source": "https://www.target.com/p/graco-ready2grow-2-0-double-stroller-rafa/-/A-88374320"
+    },
+    "frontWheelIn": {
+      "value": 7.5,
+      "source": "https://www.target.com/p/product/-/A-80179074"
+    },
+    "recline": {
+      "value": "Front seat 2 positions",
+      "source": "https://www.target.com/p/graco-ready2grow-2-0-double-stroller-rafa/-/A-88374320"
+    },
+    "harness": {
+      "value": "Convertible 3- or 5-point",
+      "source": "https://www.zola.com/shop/product/graco_ready2grow_2.0_double_stroller"
+    },
+    "foldType": {
+      "value": "Folds with the seats on",
+      "source": "https://www.target.com/p/graco-ready2grow-2-0-double-stroller/-/A-88940072"
+    },
+    "includes": {
+      "value": "2 seats, bench seat, standing platform",
+      "source": "https://www.target.com/p/graco-ready2grow-2-0-double-stroller-rafa/-/A-88374320"
     }
   },
   "conflicts": [

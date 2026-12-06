@@ -5,12 +5,12 @@
   "category": "strollers",
   "subtype": "Travel",
   "summary": "A 16.7 lb travel stroller that folds to 10 × 18 × 21.5 in and works from birth without extra parts. The handlebar doesn't adjust.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-05"
   },
-  "productUrl": "https://www.target.com/p/-/A-95019207",
+  "productUrl": "https://uppababy.com/minu/",
   "retailers": [
     {
       "name": "Target",
@@ -67,8 +67,8 @@
       "source": "https://www.babylist.com/gp/uppababy-minu-v3-stroller/70504/2348685"
     },
     "suspension": {
-      "value": "All-wheel",
-      "source": "https://www.albeebaby.com/collections/uppababy/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
+      "value": "All-wheel, independent rear",
+      "source": "https://uppababy.com/minu/"
     },
     "carSeatCompat": {
       "value": "UPPAbaby Mesa and Aria, with adapters",
@@ -77,6 +77,44 @@
     "convertsToDouble": {
       "value": false,
       "source": "https://www.albeebaby.com/collections/dc_oos/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
+    },
+    "ageRange": {
+      "value": "Birth to 50 lb",
+      "source": "https://uppababy.com/minu/"
+    },
+    "frontWheelIn": {
+      "value": 5.5,
+      "source": "https://www.target.com/p/-/A-95019207"
+    },
+    "recline": {
+      "value": "Deep recline that lies flat",
+      "source": "https://uppababy.com/minu/"
+    },
+    "reversibleSeat": {
+      "value": false,
+      "source": "https://www.target.com/p/-/A-95019207",
+      "note": "Forward-facing seat"
+    },
+    "canopy": {
+      "value": "Extendable, UPF 50+, water-repellent, peekaboo window",
+      "source": "https://uppababy.com/minu/"
+    },
+    "carryOn": {
+      "value": true,
+      "source": "https://uppababy.com/minu/",
+      "note": "IATA compatible, fits overhead bins"
+    },
+    "foldType": {
+      "value": "One hand, one motion; carry strap",
+      "source": "https://uppababy.com/minu/"
+    },
+    "materials": {
+      "value": "Aluminum frame, full-grain leather; GREENGUARD Gold certified",
+      "source": "https://uppababy.com/minu/"
+    },
+    "warranty": {
+      "value": "3 years",
+      "source": "https://uppababy.com/minu/"
     }
   },
   "conflicts": []

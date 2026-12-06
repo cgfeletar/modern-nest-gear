@@ -5,7 +5,7 @@
   "category": "strollers",
   "subtype": "Jogging",
   "summary": "A jogging stroller with air-filled 16 in rear tires, a hand brake and the tallest handlebar range we list: 31 to 48 in. It's also heavy, at 32.3 lb.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-05"
@@ -72,8 +72,8 @@
       "source": "https://bobgear.com/alterrain-pro"
     },
     "wheels": {
-      "value": "Air-filled: 12 in front, 16 in rear",
-      "source": "https://www.albeebaby.com/collections/sale/products/bob-alterrain-pro-single-jogging-stroller-black"
+      "value": "Air-filled, all-terrain",
+      "source": "https://bobgear.com/alterrain-pro"
     },
     "flatForNewborn": {
       "value": "No. Seat from 8 weeks for walking and 8 months for jogging; from birth with an adapter and infant car seat",
@@ -82,6 +82,50 @@
     "carSeatCompat": {
       "value": "Britax, Chicco, Graco and others, with BOB adapter (sold separately)",
       "source": "https://www.pumpstation.com/collections/strollers-1/products/bobgear-alterrainpro"
+    },
+    "ageRange": {
+      "value": "8 weeks (walking) or 8 months (jogging) to 75 lb",
+      "source": "https://bobgear.com/alterrain-pro"
+    },
+    "seatWidthIn": {
+      "value": 14.5,
+      "source": "https://bobgear.com/alterrain-pro"
+    },
+    "seatBackIn": {
+      "value": 20,
+      "source": "https://bobgear.com/alterrain-pro"
+    },
+    "frontWheelIn": {
+      "value": 12,
+      "source": "https://bobgear.com/alterrain-pro"
+    },
+    "rearWheelIn": {
+      "value": 16,
+      "source": "https://bobgear.com/alterrain-pro"
+    },
+    "brakes": {
+      "value": "Hand brake and parking brake",
+      "source": "https://bobgear.com/alterrain-pro"
+    },
+    "recline": {
+      "value": "Near-flat, one hand",
+      "source": "https://bobgear.com/alterrain-pro"
+    },
+    "harness": {
+      "value": "5-point, no-rethread",
+      "source": "https://bobgear.com/alterrain-pro"
+    },
+    "canopy": {
+      "value": "All-weather, water-resistant, UPF 50+, peekaboo window",
+      "source": "https://bobgear.com/alterrain-pro"
+    },
+    "foldType": {
+      "value": "One hand, one step; stands",
+      "source": "https://bobgear.com/alterrain-pro"
+    },
+    "materials": {
+      "value": "Aluminum frame, water-resistant seat and basket",
+      "source": "https://bobgear.com/alterrain-pro"
     }
   },
   "conflicts": []

@@ -51,7 +51,7 @@ const rows = products.map((p) => ({
   matches: Object.fromEntries(cat.filters.map((f) => [f.id, meets(p, f)])),
   buy: p.data.retailers[0],
 }));
-const columns = tableFields.map((f) => ({ key: f.key, label: f.short ?? f.label, unit: f.unit === 'years' ? 'yr' : f.unit }));
+const columns = tableFields.map((f) => ({ key: f.key, label: f.short ?? f.label, unit: f.unit === 'years' ? 'yr' : f.unit, text: f.type === 'text' }));
 
 const title = `${cat.name} compared by the numbers`;
 const description = `${products.length} ${cat.plural} side by side: ${tableFields.slice(0, 3).map((f) => (f.short ?? f.label).toLowerCase()).join(', ')} and more, with a source for every spec.`;

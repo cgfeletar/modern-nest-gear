@@ -5,12 +5,12 @@
   "category": "strollers",
   "subtype": "Travel",
   "summary": "A 16 lb travel stroller that folds small enough for most overhead bins. The seat doesn't recline flat and the handlebar is fixed at 40.3 in.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-05"
   },
-  "productUrl": "https://www.target.com/p/-/A-94630867",
+  "productUrl": "https://bugaboo.com/us-en/strollers/bugaboo-butterfly",
   "retailers": [
     {
       "name": "Target",
@@ -66,13 +66,63 @@
       "value": "No. Usable from birth in the most reclined position, which is not flat",
       "source": "https://www.babylist.com/gp/bugaboo-butterfly-2-complete-stroller/74320/2491085"
     },
-    "wheels": {
-      "value": "5.5 in front, 6 in rear",
-      "source": "https://www.bugaboo.com/it-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
-    },
     "carSeatCompat": {
       "value": "Bugaboo Turtle Air by Nuna, with Butterfly 2 adapters",
       "source": "https://www.babylist.com/gp/bugaboo-butterfly-2-complete-stroller/74320/2491085"
+    },
+    "ageRange": {
+      "value": "Birth to about 4 years (50 lb)",
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
+    },
+    "frontWheelIn": {
+      "value": 5.5,
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
+    },
+    "rearWheelIn": {
+      "value": 6,
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
+    },
+    "seatWidthIn": {
+      "value": 11.8,
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html",
+      "note": "Seat depth 9.4 in"
+    },
+    "suspension": {
+      "value": "Full suspension",
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
+    },
+    "harness": {
+      "value": "5-point",
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
+    },
+    "canopy": {
+      "value": "Detachable, extendable, UPF 50+, peekaboo panel",
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
+    },
+    "carryOn": {
+      "value": true,
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html",
+      "note": "IATA compatible"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.bloomingdales.com/shop/product/bugaboo-butterfly-2-complete?ID=5555194"
+    },
+    "foldType": {
+      "value": "One second, two buttons on the handlebar",
+      "source": "https://www.bloomingdales.com/shop/product/bugaboo-butterfly-2-complete?ID=5555194"
+    },
+    "materials": {
+      "value": "Polyester and polyamide fabrics, vegan leather grips",
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
+    },
+    "warranty": {
+      "value": "2 years",
+      "source": "https://www.babylist.com/gp/bugaboo-butterfly-2-complete-stroller/74320/2491085"
+    },
+    "includes": {
+      "value": "Bumper bar, sun canopy, underseat basket",
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
     }
   },
   "conflicts": []

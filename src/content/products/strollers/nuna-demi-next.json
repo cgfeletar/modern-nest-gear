@@ -5,12 +5,12 @@
   "category": "strollers",
   "subtype": "Single to double",
   "summary": "A single-to-double that ships with a rider board and takes a sibling seat later. It's 26 lb before the insert, canopy and arm bar, and 24 in wide.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-05"
   },
-  "productUrl": "https://www.potterybarnkids.com/products/nuna-demi-grow-next-stroller/",
+  "productUrl": "https://nunababy.com/usa/strollers/demi-next-stroller",
   "retailers": [
     {
       "name": "Pottery Barn Kids",
@@ -58,7 +58,75 @@
     "convertsToDouble": {
       "value": true,
       "source": "https://www.babylist.com/gp/nuna-demi-next-stroller/45001/1741072"
+    },
+    "ageRange": {
+      "value": "Birth to 50 lb",
+      "source": "https://www.potterybarnkids.com/products/nuna-demi-grow-next-stroller/"
+    },
+    "frontWheelIn": {
+      "value": 8.5,
+      "source": "https://nunababy.com/sg/demi-next-stroller",
+      "note": "Listed as 21.6 cm"
+    },
+    "rearWheelIn": {
+      "value": 12,
+      "source": "https://nunababy.com/sg/demi-next-stroller",
+      "note": "Listed as 30.5 cm"
+    },
+    "wheels": {
+      "value": "Foam-filled",
+      "source": "https://www.babylist.com/gp/nuna-demi-next-stroller-1730394523/45001/2127169"
+    },
+    "suspension": {
+      "value": "Custom dual suspension",
+      "source": "https://www.babylist.com/gp/nuna-demi-next-stroller-1730394523/45001/2127169"
+    },
+    "brakes": {
+      "value": "One-touch rear brake",
+      "source": "https://www.babylist.com/gp/nuna-demi-next-stroller/45001/2127169"
+    },
+    "recline": {
+      "value": "4 positions plus upright, one hand",
+      "source": "https://www.babylist.com/gp/nuna-demi-next-stroller/45001/2127169"
+    },
+    "reversibleSeat": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/nuna-demi-next-stroller/45001/2127169"
+    },
+    "harness": {
+      "value": "Magnetic buckle, no-rethread",
+      "source": "https://www.babylist.com/gp/nuna-demi-next-stroller-1730394523/45001/2127169"
+    },
+    "canopy": {
+      "value": "UPF 50+, water-repellent",
+      "source": "https://nunababy.com/sg/demi-next-stroller"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/nuna-demi-next-stroller-1730394523/45001/2127169"
+    },
+    "bassinet": {
+      "value": "Sold separately",
+      "source": "https://nunababy.com/usa/strollers/demi-next-stroller"
+    },
+    "materials": {
+      "value": "All-season seat, leatherette pushbar; GREENGUARD Gold",
+      "source": "https://www.albeebaby.com/collections/facebook-promotions/products/nuna-demi-next-stroller-with-rider-board-caviar-chocolate"
+    },
+    "includes": {
+      "value": "Rider board, rain cover, ring and post adapters",
+      "source": "https://nunababy.com/usa/strollers/demi-next-stroller"
     }
   },
-  "conflicts": []
+  "conflicts": [
+    {
+      "spec": "unfoldedIn",
+      "otherValue": [
+        39.5,
+        24,
+        49
+      ],
+      "source": "https://nunababy.com/usa/strollers/demi-next-stroller"
+    }
+  ]
 }

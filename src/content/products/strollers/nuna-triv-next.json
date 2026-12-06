@@ -5,7 +5,7 @@
   "category": "strollers",
   "subtype": "Compact",
   "summary": "An 18.4 lb stroller with a full-size feel and a fold that stands up. Nuna recommends a PIPA car seat until about 6 months, since the seat doesn't lie flat.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-05"
@@ -56,12 +56,12 @@
       "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
     },
     "suspension": {
-      "value": "All-wheel",
-      "source": "https://babylist.com/gp/nuna-triv-next-stroller/35739/2127167"
+      "value": "All-wheel, plus spring under the seat",
+      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
     },
     "wheels": {
-      "value": "Rubber, foam-filled",
-      "source": "https://www.potterybarnkids.com/products/nuna-triv-next-stroller/"
+      "value": "Foam-filled rubber, swivel-lock front",
+      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
     },
     "flatForNewborn": {
       "value": "No. Nuna recommends a PIPA car seat until about 6 months",
@@ -69,6 +69,42 @@
     },
     "carSeatCompat": {
       "value": "Nuna PIPA series, ring adapter included",
+      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
+    },
+    "ageRange": {
+      "value": "Birth to 50 lb; PIPA car seat until about 6 months",
+      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
+    },
+    "recline": {
+      "value": "3 positions, one hand",
+      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
+    },
+    "harness": {
+      "value": "5-point no-rethread, converts to 3-point",
+      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
+    },
+    "canopy": {
+      "value": "Extendable, UPF 50+, water-repellent, window, flip-out eyeshade",
+      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
+    },
+    "brakes": {
+      "value": "One-touch rear brake",
+      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
+    },
+    "foldType": {
+      "value": "One hand; stands; folds flat either way the seat faces",
+      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
+    },
+    "reversibleSeat": {
+      "value": true,
+      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
+    },
+    "materials": {
+      "value": "All-season seat, Merino wool and TENCEL insert, leatherette pushbar; GREENGUARD Gold",
+      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
+    },
+    "includes": {
+      "value": "Ring adapter for PIPA car seats",
       "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
     }
   },

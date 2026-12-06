@@ -5,14 +5,14 @@
   "category": "strollers",
   "subtype": "Travel",
   "summary": "A 13.7 lb travel stroller that folds to 20.5 × 17.3 × 7.1 in, small enough for most cabin baggage limits. The 6+ seat is for babies 6 months and up.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "resolved",
     "checkedAt": "2026-12-05",
     "url": "https://www.cpsc.gov/Recalls/2025/Stokke-Recalls-YOYO3-Strollers-Due-to-Injury-Hazard",
     "note": "In November 2024, Stokke recalled about 2,890 YOYO3 strollers sold September to October 2024 with serial numbers starting 142AA and below 0062239 (parking brake). The serial is on the label under the seat."
   },
-  "productUrl": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2073006",
+  "productUrl": "https://www.stokke.com/USA/en-us/654600.html",
   "retailers": [
     {
       "name": "Babylist",
@@ -47,8 +47,8 @@
       "source": "https://stokke.com/en-ca/customer-service/faq/faq-yoyo/faq-yoyo.html"
     },
     "suspension": {
-      "value": "Hytrel elastomer",
-      "source": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2073006"
+      "value": "All-wheel, Hytrel elastomer",
+      "source": "https://www.albeebaby.com/collections/ergobaby-metro-strollers/products/stokke-yoyo3-ultra-compact-6-stroller-one-box-black-black"
     },
     "flatForNewborn": {
       "value": "No. The 6+ seat is from 6 months; from birth with the Newborn Pack, bassinet or a car seat",
@@ -57,6 +57,40 @@
     "carSeatCompat": {
       "value": "Clek Liing, Maxi-Cosi, Nuna PIPA, Cybex Aton, with Stokke adapters (sold separately)",
       "source": "https://www.babylist.com/gp/stokke-yoyo-stroller-frame/55556/2072992.md"
+    },
+    "ageRange": {
+      "value": "6 months to 48.5 lb; from birth with Newborn Pack, bassinet or car seat",
+      "source": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2072994"
+    },
+    "unfoldedIn": {
+      "value": [
+        41.7,
+        17.3,
+        33.9
+      ],
+      "source": "https://www.babylist.com/gp/stokke-yoyo-stroller-frame/55556/2072992",
+      "note": "Listed as 41.7 L × 17.3 W × 33.9 H; Albee lists 41.7 × 33.8 × 17.3"
+    },
+    "canopy": {
+      "value": "Extendable, UPF 50+, water-repellent, peekaboo and ventilation windows",
+      "source": "https://www.albeebaby.com/collections/ergobaby-metro-strollers/products/stokke-yoyo3-ultra-compact-6-stroller-one-box-black-black"
+    },
+    "carryOn": {
+      "value": true,
+      "source": "https://stokke.com/en-ca/customer-service/faq/faq-yoyo/faq-yoyo.html",
+      "note": "Accepted as cabin luggage by most airlines"
+    },
+    "materials": {
+      "value": "UPF 50+ water-repellent fabric, faux leather handlebar",
+      "source": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2073007"
+    },
+    "warranty": {
+      "value": "2 years",
+      "source": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2073007"
+    },
+    "includes": {
+      "value": "Carry bag, shoulder strap, basket",
+      "source": "https://www.albeebaby.com/collections/uppababy-strollers/products/stokke-yoyo3-ultra-compact-6-stroller-one-box-black-black"
     }
   },
   "conflicts": []

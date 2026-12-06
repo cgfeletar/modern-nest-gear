@@ -5,12 +5,12 @@
   "category": "strollers",
   "subtype": "Single to double",
   "summary": "An inline single-to-double: the sibling seat goes in front rather than below. Sources disagree on its weight by almost 9 lb, so check what's included in each number.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-05"
   },
-  "productUrl": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/",
+  "productUrl": "https://www.bugaboo.com/us-en/bugaboo-kangaroo",
   "retailers": [
     {
       "name": "Target",
@@ -72,8 +72,8 @@
       "source": "https://www.babylist.com/gp/bugaboo-kangaroo-stroller/80467/2927292"
     },
     "wheels": {
-      "value": "Puncture-proof: 8.5 in front, 12 in rear",
-      "source": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/"
+      "value": "Puncture-proof, all-terrain",
+      "source": "https://www.babylist.com/gp/bugaboo-kangaroo-stroller/80467/2927292"
     },
     "flatForNewborn": {
       "value": "With bassinet (included per Target listing)",
@@ -86,6 +86,47 @@
     "convertsToDouble": {
       "value": true,
       "source": "https://www.babylist.com/gp/bugaboo-kangaroo-stroller/80467/2927292"
+    },
+    "ageRange": {
+      "value": "Seat from 6 months to about 4 years (50 lb); from birth with bassinet or infant car seat",
+      "source": "https://www.albeebaby.com/collections/bugaboo-kangaroo-strollers"
+    },
+    "frontWheelIn": {
+      "value": 8.5,
+      "source": "https://www.target.com/p/-/A-95240270"
+    },
+    "rearWheelIn": {
+      "value": 12,
+      "source": "https://www.target.com/p/-/A-95240270"
+    },
+    "seatWidthIn": {
+      "value": 12.2,
+      "source": "https://www.albeebaby.com/collections/bugaboo-kangaroo-strollers",
+      "note": "Seat length 19.7 in"
+    },
+    "suspension": {
+      "value": "Front-wheel",
+      "source": "https://www.target.com/p/-/A-93643359"
+    },
+    "reversibleSeat": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/compare-strollers/bugaboo-fox-5-renew-2-in-1-stroller-PM007563"
+    },
+    "recline": {
+      "value": "Reclinable, one hand",
+      "source": "https://albeebaby.com/products/bugaboo-kangaroo-complete-single-to-double-stroller-black-midnight-black-midnight-black"
+    },
+    "materials": {
+      "value": "Partly bio-based materials, premium fabrics",
+      "source": "https://www.babylist.com/gp/bugaboo-kangaroo-stroller/80467/2927288"
+    },
+    "includes": {
+      "value": "Car seat adapters, sun canopy, underseat basket",
+      "source": "https://www.albeebaby.com/collections/bugaboo-kangaroo-strollers"
+    },
+    "bassinet": {
+      "value": "Bassinet version available; holds up to 20 lb",
+      "source": "https://albeebaby.com/products/bugaboo-kangaroo-complete-single-to-double-stroller-black-midnight-black-midnight-black"
     }
   },
   "conflicts": [

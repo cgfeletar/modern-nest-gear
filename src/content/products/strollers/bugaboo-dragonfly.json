@@ -5,14 +5,14 @@
   "category": "strollers",
   "subtype": "Compact",
   "summary": "A city stroller that folds with one hand without taking the seat off, then stands on its own. It's 21.8 lb and 20.5 in wide, narrow for a stroller with a full-size seat.",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "recall": {
     "status": "resolved",
     "checkedAt": "2026-12-05",
     "url": "https://www.cpsc.gov/Recalls/2024/Bugaboo-Recalls-Dragonfly-Seat-Strollers-Due-to-Injury-Hazard-Recall-Alert",
     "note": "In December 2023, Bugaboo recalled Dragonfly seats sold May to June 2023 with certain serial numbers. Check the serial label under your seat against the notice."
   },
-  "productUrl": "https://www.target.com/p/product/-/A-89285444",
+  "productUrl": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-only-stroller-black-base-grey-melange-fabrics-misty-white-sun-canopy-PV006814.html",
   "retailers": [
     {
       "name": "Target",
@@ -71,12 +71,57 @@
       "source": "https://www.bugaboo.com/fr-fr/poussettes/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
     },
     "wheels": {
-      "value": "7 in front, 8.5 in rear",
-      "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+      "value": "Rubber",
+      "source": "https://www.target.com/p/product/-/A-89285444"
     },
     "carSeatCompat": {
       "value": "Bugaboo Turtle One and Turtle Air by Nuna, adapters included",
       "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "ageRange": {
+      "value": "Birth to 48 months with seat (cocoon recommended under 6 months)",
+      "source": "https://www.bugaboo.com/fr-fr/poussettes/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "frontWheelIn": {
+      "value": 7,
+      "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "rearWheelIn": {
+      "value": 8.5,
+      "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "seatWidthIn": {
+      "value": 11.8,
+      "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html",
+      "note": "Seat length 22.8 in"
+    },
+    "recline": {
+      "value": "Full recline, one hand",
+      "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "reversibleSeat": {
+      "value": true,
+      "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "harness": {
+      "value": "Adjustable 5-point",
+      "source": "https://www.bugaboo.com/jp-ja/%E3%82%B9%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%BC/%E3%83%90%E3%82%AC%E3%83%96%E3%83%BC-%E3%83%89%E3%83%A9%E3%83%B3%E3%82%B4%E3%83%B3%E3%83%95%E3%83%A9%E3%82%A4/bugaboo-dragonfly-seat-stroller-PM006775.html"
+    },
+    "canopy": {
+      "value": "Extendable, UPF 50+, peekaboo panel",
+      "source": "https://www.bugaboo.com/be-nl/kinderwagens/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "foldType": {
+      "value": "One hand with the seat on, either direction; stands",
+      "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "materials": {
+      "value": "100% polyester fabrics (PFAS-free coating), bio-based plastics, vegetarian leather grips",
+      "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "includes": {
+      "value": "Bumper bar, car seat adapters, sun canopy, basket",
+      "source": "https://bloomingdales.com/shop/product/bugaboo-dragonfly-seat-complete-stroller?ID=4790587"
     }
   },
   "conflicts": []

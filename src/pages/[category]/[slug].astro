@@ -18,7 +18,7 @@ export async function getStaticPaths() {
 const { product } = Astro.props as { product: Product };
 const p = product.data;
 const cat = categoryBySlug[p.category];
-const stats = cat.fields.filter((f) => f.stat && p.specs[f.key]).slice(0, 4);
+const stats = cat.fields.filter((f) => f.stat && p.specs[f.key]).slice(0, 6);
 const lists = (await getPublishedLists(p.category)).filter(({ products }) => products.some((x) => x.id === product.id));
 const siblings = (await getProducts(p.category)).filter((x) => x.id !== product.id);
 const similar = [...siblings.filter((x) => x.data.subtype === p.subtype), ...siblings.filter((x) => x.data.subtype !== p.subtype)].slice(0, 3);
@@ -111,7 +111,7 @@ const productLd = {
         })}
         <div class="card notice">
           <p class="notice-title">Limits come from the manufacturer</p>
-          <p>Your product's own label and manual always win. {p.manualUrl ? <a href={p.manualUrl} rel="nofollow noopener" target="_blank">Read the {p.name} manual</a> : <a href={p.productUrl} rel="nofollow noopener" target="_blank">See the manufacturer's page</a>}</p>
+          <p>Your product's own label and manual always win. {p.manualUrl && <Fragment><a href={p.manualUrl} rel="nofollow noopener" target="_blank">Read the {p.name} manual</a> or </Fragment>}<a href={p.productUrl} rel="nofollow noopener" target="_blank">{p.manualUrl ? 'see' : 'See'} {p.brand}'s page for it</a>.</p>
         </div>
       </div>
     </section>
@@ -147,7 +147,7 @@ const productLd = {
   .head { flex: 1 1 30rem; display: flex; flex-direction: column; gap: 1.25rem; }
   .head h1 { margin-bottom: 0.75rem; }
   .head .lede { margin: 0; }
-  .stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); gap: 0.75rem; }
   .section-head { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: baseline; justify-content: space-between; }
   .section-head h2, .section-head p { margin: 0; }
   .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--color-sage); margin-right: 0.5rem; }
