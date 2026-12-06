@@ -122,6 +122,7 @@ if (!existsSync(join(dist, 'robots.txt'))) fail('/', 'no robots.txt');
 if (!existsSync(join(dist, 'sitemap-index.xml'))) fail('/', 'no sitemap');
 
 // Launch blockers: fine during the build, must be done before going live.
+if (existsSync('netlify.toml') && readFileSync('netlify.toml', 'utf8').includes('X-Robots-Tag = "noindex"')) blocker('netlify.toml', 'pre-launch noindex header still on');
 if (!existsSync('public/og.jpg')) blocker('public/', 'no og.jpg social share image (1200x630)');
 const starterFavicon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#1a1a1a"/></svg>';
 if (readFileSync('public/favicon.svg', 'utf8').trim() === starterFavicon) blocker('public/', 'favicon.svg and apple-touch-icon.png are still the starter placeholders');

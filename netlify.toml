@@ -8,6 +8,13 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# Pre-launch: keep the netlify.app preview out of search results.
+# Delete this block on launch day (check:launch fails while it's here).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
 # Security headers on every page.
 [[headers]]
   for = "/*"
