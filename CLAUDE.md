@@ -88,6 +88,8 @@ These win over any installed skill. Third-party skills are written for general u
 - Shared styles: `src/styles/tokens.css` (from DESIGN.md) and `global.css`. Component styles stay scoped in the component.
 - Data: products in `src/content/products/<category>/<slug>.json`, "best for" lists in `src/content/best/<slug>.json`, both validated by `src/content.config.ts`. Spec fields per category live in `src/lib/categories.ts`; helpers in `src/lib/catalog.ts`. Site facts in `src/data/site.json`. How to add a product: `docs/adding-products.md`.
 - Layout fixtures: `src/content/fixtures/` holds made-up "Example" products. They load only with `MNG_FIXTURES=1` (e.g. `MNG_FIXTURES=1 npm run verify`) and never ship; `check:launch` fails on them.
+- Views: a category can split into views (`views` in `categories.ts`), like `/strollers/single` and `/strollers/double`. A product can sit in more than one view (single-to-doubles are on both). The category page becomes a short hub; views share the `[category]/[slug]` route with product pages, and the build fails if a view slug matches a product slug.
+- Filters: every table column has a filter in the "All filters" panel (ranges for numbers, max L/W/H for sizes, yes/no for features, word search for text). Quick-filter chips come from `filters` in `categories.ts`; a chip every product passes is hidden.
 - Navigation only links categories that have products, and a "best for" list only builds with 5+ non-recalled matches.
 - Fonts: Fraunces and DM Sans from `@fontsource` packages, registered with Astro's local font provider in `astro.config.mjs`. No font CDN.
 - URLs have no trailing slash and pages build as `page.html`. Link to `/strollers`, never `/strollers/`.

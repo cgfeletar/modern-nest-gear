@@ -28,6 +28,17 @@ export interface Filter {
   value: number | boolean | string;
 }
 
+/** A slice of a category with its own page, like single or double strollers.
+ *  A product can sit in more than one view. */
+export interface View {
+  slug: string;
+  name: string;
+  /** Short label for cards and breadcrumbs. */
+  short: string;
+  intro: string;
+  includes: (p: { subtype: string; specs: Record<string, { value: unknown }> }) => boolean;
+}
+
 export interface Category {
   slug: string;
   name: string;
@@ -39,6 +50,7 @@ export interface Category {
   filters: Filter[];
   defaultSort: { spec: string; dir: 'asc' | 'desc' };
   glossary: { term: string; text: string }[];
+  views?: View[];
 }
 
 const f = (key: string, label: string, group: string, type: SpecType, extra: Partial<SpecField> = {}): SpecField => ({ key, label, group, type, ...extra });
@@ -91,6 +103,22 @@ export const categories: Category[] = [
       { id: 'double', label: 'Converts to a double', spec: 'convertsToDouble', op: 'eq', value: true },
     ],
     defaultSort: { spec: 'weightLb', dir: 'asc' },
+    views: [
+      {
+        slug: 'single',
+        name: 'Single strollers',
+        short: 'Single',
+        intro: 'Every stroller that carries one kid, including the ones that can grow into a double later.',
+        includes: (p) => p.subtype !== 'Double',
+      },
+      {
+        slug: 'double',
+        name: 'Double strollers',
+        short: 'Double',
+        intro: 'Strollers that carry two kids now, or can once you add a second seat. Single-to-doubles show up here and on the single page.',
+        includes: (p) => p.subtype === 'Double' || p.specs.convertsToDouble?.value === true,
+      },
+    ],
     glossary: [
       { term: 'Folded size', text: 'Length, width and height with the stroller folded, as the manufacturer measures it. Compare it to your trunk with a tape measure, not a guess.' },
       { term: 'Handlebar height', text: 'Measured from the ground to the top of the handlebar at its lowest and highest settings.' },

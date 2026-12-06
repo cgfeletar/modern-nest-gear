@@ -1,0 +1,163 @@
+---
+import Base from './Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Disclosure from '../components/Disclosure.astro';
+import BuyButtons from '../components/BuyButtons.astro';
+import Stat from '../components/Stat.astro';
+import SpecSheet from '../components/SpecSheet.astro';
+import CategoryIcon from '../components/CategoryIcon.astro';
+import JsonLd from '../components/JsonLd.astro';
+import { categoryBySlug } from '../lib/categories';
+import { getProducts, getPublishedLists, productHref, productSlug, bestHref, formatValue, formatWithUnit, fullDate, fieldOf, type Product } from '../lib/catalog';
+
+interface Props { product: Product }
+const { product } = Astro.props;
+const p = product.data;
+const cat = categoryBySlug[p.category];
+const stats = cat.fields.filter((f) => f.stat && p.specs[f.key]).slice(0, 6);
+const views = (cat.views ?? []).filter((v) => v.includes(p));
+const lists = (await getPublishedLists(p.category)).filter(({ products }) => products.some((x) => x.id === product.id));
+const siblings = (await getProducts(p.category)).filter((x) => x.id !== product.id);
+const similar = [...siblings.filter((x) => x.data.subtype === p.subtype), ...siblings.filter((x) => x.data.subtype !== p.subtype)].slice(0, 3);
+const tableFields = cat.fields.filter((f) => f.table && f.type !== 'bool').slice(0, 3);
+const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
+
+const title = `${p.name} specs`;
+const top = stats.slice(0, 3).map((f) => `${(f.short ?? f.label).toLowerCase()} ${formatWithUnit(f, p.specs[f.key].value)}`).join(', ');
+const description = `${p.name} ${cat.singular} specs with sources: ${top}. Every spec links to where it came from.`.slice(0, 158);
+const productLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: p.name,
+  brand: { '@type': 'Brand', name: p.brand },
+  model: p.model,
+  category: cat.name,
+  description: p.summary,
+  url: new URL(productHref(product), Astro.site).toString(),
+  ...(p.gtin ? { gtin: p.gtin } : {}),
+};
+---
+<Base title={title} description={description}>
+  <JsonLd slot="head" data={productLd} />
+  <div class="wrap stack page">
+    <Breadcrumbs items={[{ label: cat.name, href: `/${cat.slug}` }, { label: p.name }]} />
+
+    <section class="top">
+      <div class="card art">
+        <CategoryIcon category={p.category} size={220} label={`Line drawing of a ${cat.singular}`} />
+        <div class="badges">
+          <span class="badge">Specs checked {fullDate(p.lastChecked)}</span>
+          {p.recall.status === 'open' ? (
+            <a class="badge badge-alert" href={p.recall.url}>Open recall: read the CPSC notice</a>
+          ) : p.recall.status === 'resolved' ? (
+            <a class="badge badge-disagree" href={p.recall.url}>Past recall on some units: check yours</a>
+          ) : (
+            <span class="badge badge-ok">No open CPSC recalls as of {fullDate(p.recall.checkedAt)}</span>
+          )}
+        </div>
+      </div>
+      <div class="head">
+        <div>
+          <p class="eyebrow">{p.brand} · {p.subtype} {cat.singular}</p>
+          <h1>{p.name}</h1>
+          <p class="lede">{p.summary}</p>
+        </div>
+        {stats.length > 0 && (
+          <div class="stats">
+            {stats.map((f) => <Stat label={f.short ?? f.label} value={formatValue(f, p.specs[f.key].value)} unit={f.unit === 'years' ? 'years' : f.unit} />)}
+          </div>
+        )}
+        {p.recall.status !== 'open' && (
+          <Fragment>
+            <Disclosure />
+            <BuyButtons retailers={p.retailers} label={p.name} />
+          </Fragment>
+        )}
+      </div>
+    </section>
+
+    {p.recall.status === 'resolved' && (
+      <div class="card notice disagree">
+        <p class="notice-title">A past recall covered some units</p>
+        <p>{p.recall.note} <a href={p.recall.url}>Read the CPSC recall notice</a></p>
+      </div>
+    )}
+
+    {p.recall.status === 'open' && (
+      <div class="card notice alert">
+        <p class="notice-title">This product has an open recall</p>
+        <p>{p.recall.note ?? 'Check the CPSC notice for affected models and what to do.'} <a href={p.recall.url}>Read the CPSC recall notice</a></p>
+      </div>
+    )}
+
+    <section aria-labelledby="specs-h" class="stack-sm">
+      <div class="section-head">
+        <h2 id="specs-h">Full specs</h2>
+        <p class="small muted"><span class="dot" aria-hidden="true"></span>Each dot links to the page the number came from.</p>
+      </div>
+      <SpecSheet product={product} />
+      <div class="notes">
+        {p.conflicts.map((c) => {
+          const f = fieldOf(p.category, c.spec)!;
+          return (
+            <div class="card notice disagree">
+              <p class="notice-title">Sources disagree on {f.label.toLowerCase()}</p>
+              <p>We show {formatWithUnit(f, p.specs[c.spec].value)} from {host(p.specs[c.spec].source)}. <a href={c.source} rel="nofollow noopener" target="_blank">{host(c.source)}</a> lists {formatWithUnit(f, c.otherValue)}.</p>
+            </div>
+          );
+        })}
+        <div class="card notice">
+          <p class="notice-title">Limits come from the manufacturer</p>
+          <p>Your product's own label and manual always win. {p.manualUrl && <Fragment><a href={p.manualUrl} rel="nofollow noopener" target="_blank">Read the {p.name} manual</a> or </Fragment>}<a href={p.productUrl} rel="nofollow noopener" target="_blank">{p.manualUrl ? 'see' : 'See'} {p.brand}'s page for it</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    {(lists.length > 0 || views.length > 0) && (
+      <section aria-labelledby="lists-h" class="stack-sm">
+        <h2 id="lists-h">Compare it with others</h2>
+        <div class="chips">
+          {views.map((v) => <a class="chip" href={`/${cat.slug}/${v.slug}`}>All {v.name.toLowerCase()}</a>)}
+          {lists.map(({ list }) => <a class="chip" href={bestHref(list)}>{list.data.title}</a>)}
+        </div>
+      </section>
+    )}
+
+    {similar.length > 0 && (
+      <section aria-labelledby="sim-h" class="stack-sm">
+        <h2 id="sim-h">Similar {cat.plural}</h2>
+        <div class="grid-auto">
+          {similar.map((s) => (
+            <a href={productHref(s)} class="card sim">
+              <span class="sim-name">{s.data.name}</span>
+              <span class="small muted num">{tableFields.filter((f) => s.data.specs[f.key]).map((f) => `${f.short ?? f.label}: ${formatWithUnit(f, s.data.specs[f.key].value)}`).join(' · ')}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+  </div>
+</Base>
+<style>
+  .page { padding-top: 0.5rem; }
+  .stack-sm { display: flex; flex-direction: column; gap: 1rem; }
+  .top { display: flex; flex-wrap: wrap; gap: 2.5rem; align-items: stretch; }
+  .art { flex: 1 1 20rem; min-height: 22rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.25rem; padding: 2rem; }
+  .badges { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+  .head { flex: 1 1 30rem; display: flex; flex-direction: column; gap: 1.25rem; }
+  .head h1 { margin-bottom: 0.75rem; }
+  .head .lede { margin: 0; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); gap: 0.75rem; }
+  .section-head { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: baseline; justify-content: space-between; }
+  .section-head h2, .section-head p { margin: 0; }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--color-sage); margin-right: 0.5rem; }
+  .notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1rem; }
+  .notice { padding: 1.25rem 1.5rem; }
+  .notice p { margin: 0; font-size: 0.9375rem; }
+  .notice-title { font-weight: 500; margin-bottom: 0.25rem !important; font-size: 1rem !important; }
+  .disagree { background: #FBF3EA; border-color: #E7C9A9; }
+  .alert { background: var(--color-alert-bg); border-color: #E9BFB8; }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.625rem; }
+  .sim { padding: 1.25rem 1.5rem; display: flex; flex-direction: column; gap: 0.375rem; }
+  .sim-name { font-family: var(--font-display); font-size: 1.3125rem; line-height: 1.2; }
+</style>
