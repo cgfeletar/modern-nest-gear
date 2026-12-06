@@ -72,11 +72,5 @@
       "source": "https://www.target.com/p/graco-ready2grow-2-0-double-stroller-rafa/-/A-88374320"
     }
   },
-  "conflicts": [
-    {
-      "spec": "weightLb",
-      "otherValue": 26,
-      "source": "https://www.target.com/p/product/-/A-80179074"
-    }
-  ]
+  "conflicts": []
 }

@@ -108,11 +108,5 @@
       "source": "https://www.chiccousa.com/shop-our-products/strollers/full-size/corso-le-modular-stroller/79557.html"
     }
   },
-  "conflicts": [
-    {
-      "spec": "flatForNewborn",
-      "otherValue": "Seat from 6 months; from birth with an infant car seat",
-      "source": "https://www.babylist.com/gp/chicco/20869/615521"
-    }
-  ]
+  "conflicts": []
 }

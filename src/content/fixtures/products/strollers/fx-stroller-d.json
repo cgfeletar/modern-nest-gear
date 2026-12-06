@@ -1,75 +1,75 @@
 {
- "name": "Example Stroller D",
- "brand": "Example",
- "model": "Stroller D",
- "category": "strollers",
- "subtype": "Travel",
- "summary": "Layout fixture with made-up numbers. Never shipped: only builds with MNG_FIXTURES=1.",
- "lastChecked": "2026-12-01",
- "recall": {
-  "status": "none",
-  "checkedAt": "2026-12-01"
- },
- "productUrl": "https://example.com/fixture-source",
- "retailers": [
-  {
-   "name": "Amazon",
-   "url": "https://example.com/fixture-source"
+  "name": "Example Stroller D",
+  "brand": "Example",
+  "model": "Stroller D",
+  "category": "strollers",
+  "subtype": "Travel",
+  "summary": "Layout fixture with made-up numbers. Never shipped: only builds with MNG_FIXTURES=1.",
+  "lastChecked": "2026-12-01",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-01"
   },
-  {
-   "name": "Target",
-   "url": "https://example.com/fixture-source"
-  }
- ],
- "specs": {
-  "weightLb": {
-   "value": 13.2,
-   "source": "https://example.com/fixture-source"
+  "productUrl": "https://example.com/fixture-source",
+  "retailers": [
+    {
+      "name": "Amazon",
+      "url": "https://example.com/fixture-source"
+    },
+    {
+      "name": "Target",
+      "url": "https://example.com/fixture-source"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 13.2,
+      "source": "https://example.com/fixture-source"
+    },
+    "foldedIn": {
+      "value": [
+        20,
+        17,
+        8
+      ],
+      "source": "https://example.com/fixture-source"
+    },
+    "unfoldedIn": {
+      "value": [
+        28,
+        17,
+        36
+      ],
+      "source": "https://example.com/fixture-source"
+    },
+    "handlebarMinIn": {
+      "value": 37,
+      "source": "https://example.com/fixture-source"
+    },
+    "handlebarMaxIn": {
+      "value": 39.5,
+      "source": "https://example.com/fixture-source"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://example.com/fixture-source"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://example.com/fixture-source"
+    },
+    "convertsToDouble": {
+      "value": false,
+      "source": "https://example.com/fixture-source"
+    },
+    "wheels": {
+      "value": "Foam-filled rubber",
+      "source": "https://example.com/fixture-source"
+    },
+    "recline": {
+      "value": "4 positions",
+      "source": "https://example.com/fixture-source"
+    }
   },
-  "foldedIn": {
-   "value": [
-    20,
-    17,
-    8
-   ],
-   "source": "https://example.com/fixture-source"
-  },
-  "unfoldedIn": {
-   "value": [
-    28,
-    17,
-    36
-   ],
-   "source": "https://example.com/fixture-source"
-  },
-  "handlebarMinIn": {
-   "value": 37,
-   "source": "https://example.com/fixture-source"
-  },
-  "handlebarMaxIn": {
-   "value": 39.5,
-   "source": "https://example.com/fixture-source"
-  },
-  "seatLimitLb": {
-   "value": 50,
-   "source": "https://example.com/fixture-source"
-  },
-  "oneHandFold": {
-   "value": true,
-   "source": "https://example.com/fixture-source"
-  },
-  "convertsToDouble": {
-   "value": false,
-   "source": "https://example.com/fixture-source"
-  },
-  "reclinePositions": {
-   "value": 4,
-   "source": "https://example.com/fixture-source"
-  },
-  "wheels": {
-   "value": "Foam-filled rubber",
-   "source": "https://example.com/fixture-source"
-  }
- },
- "conflicts": []
+  "conflicts": []
 }

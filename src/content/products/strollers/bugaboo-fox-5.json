@@ -126,11 +126,5 @@
       "source": "https://bugaboo.com/us-en/support/bugaboo-fox/"
     }
   },
-  "conflicts": [
-    {
-      "spec": "seatLimitLb",
-      "otherValue": 48.5,
-      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-fox-5/bugaboo-fox-5-base-100052MI.html"
-    }
-  ]
+  "conflicts": []
 }

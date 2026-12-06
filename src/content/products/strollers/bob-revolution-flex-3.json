@@ -116,11 +116,5 @@
       "source": "https://www.bobgear.com/revolution-flex-30"
     }
   },
-  "conflicts": [
-    {
-      "spec": "weightLb",
-      "otherValue": 28,
-      "source": "https://rei.com/product/178726/bob-gear-revolution-flex-30-jogging-stroller"
-    }
-  ]
+  "conflicts": []
 }

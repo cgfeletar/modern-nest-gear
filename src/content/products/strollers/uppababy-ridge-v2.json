@@ -125,11 +125,5 @@
       "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
     }
   },
-  "conflicts": [
-    {
-      "spec": "weightLb",
-      "otherValue": 30,
-      "source": "https://www.babylist.com/gp/uppababy-ridge-v2-stroller/79450/2839938.md"
-    }
-  ]
+  "conflicts": []
 }

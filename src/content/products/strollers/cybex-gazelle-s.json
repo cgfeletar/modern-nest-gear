@@ -105,11 +105,5 @@
       "source": "https://www.cybex-online.com/en/us/p/10077350.html"
     }
   },
-  "conflicts": [
-    {
-      "spec": "weightLb",
-      "otherValue": 28.4,
-      "source": "https://www.babylist.com/gp/cybex-gazelle-s-stroller-1795221201/38515/2847008"
-    }
-  ]
+  "conflicts": []
 }

@@ -4,7 +4,7 @@
   "model": "Butterfly 2",
   "category": "strollers",
   "subtype": "Travel",
-  "summary": "A 16 lb travel stroller that folds small enough for most overhead bins. The seat doesn't recline flat and the handlebar is fixed at 40.3 in.",
+  "summary": "A 16 lb travel stroller that folds small enough for most overhead bins. Bugaboo says the seat goes from lay-flat to fully upright, and it lists one handlebar height: 40.3 in.",
   "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
@@ -63,8 +63,8 @@
       "source": "https://www.bugaboo.com/be-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
     },
     "flatForNewborn": {
-      "value": "No. Usable from birth in the most reclined position, which is not flat",
-      "source": "https://www.babylist.com/gp/bugaboo-butterfly-2-complete-stroller/74320/2491085"
+      "value": "Yes. Bugaboo lists a lay-flat seat angle and use from birth",
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
     },
     "carSeatCompat": {
       "value": "Bugaboo Turtle Air by Nuna, with Butterfly 2 adapters",
@@ -122,6 +122,10 @@
     },
     "includes": {
       "value": "Bumper bar, sun canopy, underseat basket",
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
+    },
+    "recline": {
+      "value": "Lay-flat to fully upright",
       "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
     }
   },

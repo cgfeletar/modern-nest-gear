@@ -23,8 +23,9 @@
   ],
   "specs": {
     "weightLb": {
-      "value": 13.5,
-      "source": "https://potterybarnkids.com/products/gb-pockit-plus-all-city-stroller"
+      "value": 13.2,
+      "source": "https://gb-online.com/en-us/strollers/pockit-all-city/functions",
+      "note": "Listed as 6 kg"
     },
     "foldedIn": {
       "value": [
@@ -93,11 +94,5 @@
       "source": "https://www.albeebaby.com/collections/single-stroller-sale/products/gb-open-box-pockit-all-city-ultra-compact-lightweight-stroller-night-blue"
     }
   },
-  "conflicts": [
-    {
-      "spec": "weightLb",
-      "otherValue": 13,
-      "source": "https://snugglebugz.ca/blogs/learning-centre/goodbaby-pockit-all-city-stroller-review"
-    }
-  ]
+  "conflicts": []
 }

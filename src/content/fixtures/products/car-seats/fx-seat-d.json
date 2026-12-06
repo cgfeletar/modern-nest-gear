@@ -1,55 +1,56 @@
 {
- "name": "Example Car Seat D",
- "brand": "Example",
- "model": "Car Seat D",
- "category": "car-seats",
- "subtype": "All-in-one",
- "summary": "Layout fixture with made-up numbers. Never shipped: only builds with MNG_FIXTURES=1.",
- "lastChecked": "2026-12-01",
- "recall": {
-  "status": "open",
-  "checkedAt": "2026-12-01",
-  "url": "https://www.cpsc.gov/Recalls"
- },
- "productUrl": "https://example.com/fixture-source",
- "retailers": [
-  {
-   "name": "Amazon",
-   "url": "https://example.com/fixture-source"
+  "name": "Example Car Seat D",
+  "brand": "Example",
+  "model": "Car Seat D",
+  "category": "car-seats",
+  "subtype": "All-in-one",
+  "summary": "Layout fixture with made-up numbers. Never shipped: only builds with MNG_FIXTURES=1.",
+  "lastChecked": "2026-12-01",
+  "recall": {
+    "status": "open",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.cpsc.gov/Recalls",
+    "note": "Example fixture: all units of this made-up seat."
   },
-  {
-   "name": "Target",
-   "url": "https://example.com/fixture-source"
-  }
- ],
- "specs": {
-  "widthIn": {
-   "value": 19.0,
-   "source": "https://example.com/fixture-source"
+  "productUrl": "https://example.com/fixture-source",
+  "retailers": [
+    {
+      "name": "Amazon",
+      "url": "https://example.com/fixture-source"
+    },
+    {
+      "name": "Target",
+      "url": "https://example.com/fixture-source"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 19.0,
+      "source": "https://example.com/fixture-source"
+    },
+    "weightLb": {
+      "value": 26.4,
+      "source": "https://example.com/fixture-source"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        40
+      ],
+      "source": "https://example.com/fixture-source"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://example.com/fixture-source"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://example.com/fixture-source"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://example.com/fixture-source"
+    }
   },
-  "weightLb": {
-   "value": 26.4,
-   "source": "https://example.com/fixture-source"
-  },
-  "rearFacingLb": {
-   "value": [
-    4,
-    40
-   ],
-   "source": "https://example.com/fixture-source"
-  },
-  "faaApproved": {
-   "value": true,
-   "source": "https://example.com/fixture-source"
-  },
-  "expirationYears": {
-   "value": 10,
-   "source": "https://example.com/fixture-source"
-  },
-  "latch": {
-   "value": true,
-   "source": "https://example.com/fixture-source"
-  }
- },
- "conflicts": []
+  "conflicts": []
 }

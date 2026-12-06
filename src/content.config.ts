@@ -70,8 +70,15 @@ const products = defineCollection({
           (field.type === 'dims' && Array.isArray(v) && v.length === (field.dims?.split('×').length ?? 3));
         if (!ok) ctx.addIssue({ code: 'custom', path: ['specs', key, 'value'], message: `"${key}" should be a ${field.type}${field.dims ? ` (${field.dims})` : ''}` });
       }
+      // The brand is the source of truth: a brand-sourced value never gets a "sources disagree" note,
+      // and a store value that the brand contradicts should be swapped for the brand's.
+      const site = (u: string) => new URL(u).hostname.split('.').slice(-2).join('.');
+      const brandSite = site(p.productUrl);
       for (const c of p.conflicts) {
-        if (!p.specs[c.spec]) ctx.addIssue({ code: 'custom', path: ['conflicts'], message: `conflict for "${c.spec}", which has no value` });
+        const s = p.specs[c.spec];
+        if (!s) { ctx.addIssue({ code: 'custom', path: ['conflicts'], message: `conflict for "${c.spec}", which has no value` }); continue; }
+        if (site(s.source) === brandSite) ctx.addIssue({ code: 'custom', path: ['conflicts'], message: `"${c.spec}" comes from ${p.brand}, so it can't have a conflict: the brand wins` });
+        else if (site(c.source) === brandSite) ctx.addIssue({ code: 'custom', path: ['conflicts'], message: `${p.brand} lists "${c.spec}" as ${JSON.stringify(c.otherValue)}: use the brand's value instead of a conflict` });
       }
     }),
 });

@@ -6,7 +6,7 @@ Read project rules A to D in `CLAUDE.md` first. The short version: every value h
 2. **Check recalls.** Search cpsc.gov/Recalls for the brand and model. Record the date in `recall.checkedAt`. An open recall needs `recall.url`.
 3. **Create the file** at `src/content/products/<category>/<brand-model>.json` (lowercase, dashes). Copy `src/content/products/strollers/thule-urban-glide-3.json` as a template. Spec keys must match the category's fields in `src/lib/categories.ts`; the build fails on an unknown key, a wrong type, or a missing source.
 4. **Leave out anything you can't source.** A missing spec shows as a dash. Never fill a gap from memory or a review site.
-5. **Disagreements.** Keep the manufacturer's value in `specs` and add the other one to `conflicts` with its source.
+5. **Disagreements.** The brand wins. If the brand states the value, use it and record no conflict, whatever retailers say (the build fails otherwise). Only when the brand says nothing and retailers disagree, keep the clearest-labeled value and add the other to `conflicts` with its source. Anything you couldn't settle goes in `docs/check-these.md`.
 6. **Summary.** One or two sentences in the brief's voice, from the specs only: no claims about how it rides, feels or holds up.
 7. **Retailers.** The first retailer is the main "Check price" button. Once Amazon Associates is approved, use tagged links.
 8. **Run** `npm run verify` and look at the product page screenshot.

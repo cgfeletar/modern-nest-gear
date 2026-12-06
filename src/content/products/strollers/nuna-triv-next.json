@@ -108,15 +108,5 @@
       "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
     }
   },
-  "conflicts": [
-    {
-      "spec": "unfoldedIn",
-      "otherValue": [
-        37,
-        22.5,
-        42.25
-      ],
-      "source": "https://www.potterybarnkids.com/products/nuna-triv-next-stroller/"
-    }
-  ]
+  "conflicts": []
 }
