@@ -37,6 +37,8 @@ export interface View {
   short: string;
   intro: string;
   includes: (p: { subtype: string; specs: Record<string, { value: unknown }> }) => boolean;
+  /** Table columns this view moves up front, after the first three. */
+  lead?: string[];
 }
 
 export interface Category {
@@ -170,7 +172,7 @@ export const categories: Category[] = [
       f('includes', 'In the box', 'Materials and warranty', 'text'),
     ],
     filters: [
-      { id: 'narrow', label: 'Under 17 in wide', spec: 'widthIn', op: 'lte', value: 17 },
+      { id: 'narrow', label: '17 in wide or less', spec: 'widthIn', op: 'lte', value: 17 },
       { id: 'faa', label: 'FAA approved', spec: 'faaApproved', op: 'eq', value: true },
       { id: 'light', label: 'Carrier 10 lb or less', spec: 'carrierWeightLb', op: 'lte', value: 10 },
     ],
@@ -178,9 +180,9 @@ export const categories: Category[] = [
     recallAgency: 'NHTSA',
     viewsHeading: 'Pick a stage',
     views: [
-      { slug: 'infant', name: 'Infant car seats', short: 'Infant', intro: 'Rear-facing seats with a carry handle, most with a base that stays in the car and a stroller click.', includes: (p) => p.subtype === 'Infant' },
+      { slug: 'infant', name: 'Infant car seats', short: 'Infant', intro: 'Rear-facing seats with a carry handle, most with a base that stays in the car and a stroller click.', includes: (p) => p.subtype === 'Infant', lead: ['carrierWeightLb', 'rearFacingLb', 'rearFacingMaxHeightIn'] },
       { slug: 'convertible', name: 'Convertible car seats', short: 'Convertible', intro: 'Seats that go rear-facing, then forward-facing. All-in-ones are here too, and on the booster page.', includes: (p) => p.subtype === 'Convertible' || p.subtype === 'All-in-one' },
-      { slug: 'booster', name: 'Booster seats', short: 'Booster', intro: 'Boosters for big kids, plus the all-in-ones that turn into one.', includes: (p) => p.subtype === 'Booster' || p.subtype === 'All-in-one' },
+      { slug: 'booster', name: 'Booster seats', short: 'Booster', intro: 'Boosters for big kids, plus the all-in-ones that turn into one.', includes: (p) => p.subtype === 'Booster' || p.subtype === 'All-in-one', lead: ['boosterLb', 'boosterMaxHeightIn', 'latch'] },
     ],
     glossary: [
       { term: 'Width', text: 'The widest point of the seat, as the manufacturer lists it. Cup holders and side-impact pods can add to it.' },

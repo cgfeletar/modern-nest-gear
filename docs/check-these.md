@@ -112,6 +112,9 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 
 ## Britax
 
+### Highpoint (`britax-highpoint`)
+- [ ] Britax's page has no weight or size. The 12 lb comes from Albee Baby and the 21.5 in width from Baby Cubby. Check the manual.
+
 ### Poplar (`britax-poplar`)
 - [ ] **Forward-facing range left blank.** Britax's page gives only "up to 65 lb". Its FAQ mentions 22 to 65 lb for harness pads, and Car Seats for the Littles says the 2025 update changed it to 30 to 65 lb. Check the current manual and fill in `forwardFacingLb` and `forwardFacingMaxHeightIn`.
 - [ ] Size (20.5 × 17 × 23.5 in) is from buybuy BABY. Britax lists the width only.
@@ -119,11 +122,17 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 
 ## Chicco
 
+### KidFit ClearTex Plus (`chicco-kidfit-cleartex-plus`)
+- [ ] No expiration on Chicco's page. Check the manual.
+
 ### KeyFit 35 (`chicco-keyfit-35`)
 - [ ] No width on Chicco's page, so it's blank (and the seat can't show on "three across"). Reviewers measure 16.5 to 16.7 in.
 - [ ] Carrier (10 lb) and base (8.5 lb) weights come from the ClearTex version's spec table. Confirm the regular KeyFit 35 matches.
 
 ## Clek
+
+### Oobr (`clek-oobr`)
+- [ ] Clek gives only the 20 in width with the cup holder on, and no depth or height. Size is blank.
 
 ### Foonf and Fllo (`clek-foonf`, `clek-fllo`)
 - [ ] FAA approval comes from Albee Baby, not Clek's page.
@@ -142,6 +151,14 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 
 ## Graco
 
+### TurboBooster 2.0 (`graco-turbobooster-2-0`)
+- [ ] Graco's page wouldn't load for us, so width, size and weight come from Graco's listing in search results. The 43 to 57 in height and "no LATCH" come from Graco's answers on Target. No expiration yet.
+
 ### SlimFit3 LX (`graco-slimfit3-lx`)
 - [ ] FAA approval comes from a Graco answer on Target, not Graco's page. Check the label section of the manual.
 - [ ] Rear-facing height limit isn't on Graco's page (it says head 1 in below the handle). Left blank.
+
+## Nuna
+
+### AACE (`nuna-aace`)
+- [ ] No expiration on Nuna's US page. Nuna's global page lists 38 to 60 in, the US page 43 to 60 in. We use the US page.

@@ -1,0 +1,67 @@
+{
+  "name": "Graco TurboBooster 2.0",
+  "brand": "Graco",
+  "model": "TurboBooster 2.0 Highback",
+  "category": "car-seats",
+  "subtype": "Booster",
+  "summary": "A 9.8 lb highback booster that's 16.7 in wide and turns into a backless one. No LATCH: the seat belt holds it and your kid in.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SP_2678611.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-88882630"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 16.73,
+      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SP_2678611.html"
+    },
+    "dimsIn": {
+      "value": [
+        9.09,
+        16.73,
+        29.39
+      ],
+      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SP_2678611.html",
+      "note": "Listed as depth 9.09, width 16.73, height 29.39 in"
+    },
+    "weightLb": {
+      "value": 9.81,
+      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SP_2678611.html"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        100
+      ],
+      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SP_2678611.html"
+    },
+    "boosterMaxHeightIn": {
+      "value": 57,
+      "source": "https://www.target.com/p/graco-turbo-booster-2-0-highback-booster-seat/-/A-88882630",
+      "note": "Highback from 43 in, answered by Graco on Target"
+    },
+    "ageRange": {
+      "value": "Ages 4 to 10; backless mode 40 to 100 lb and up to 57 in",
+      "source": "https://www.target.com/p/-/A-88882630",
+      "note": "Answered by Graco on Target"
+    },
+    "installMethods": {
+      "value": "Vehicle seat belt",
+      "source": "https://www.target.com/p/product/-/A-88882630",
+      "note": "Answered by Graco on Target"
+    },
+    "latch": {
+      "value": false,
+      "source": "https://www.target.com/p/product/-/A-88882630",
+      "note": "The TurboBooster 2.0 LX version adds LATCH"
+    }
+  },
+  "conflicts": []
+}

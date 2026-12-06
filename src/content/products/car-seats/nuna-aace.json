@@ -1,0 +1,86 @@
+{
+  "name": "Nuna AACE",
+  "brand": "Nuna",
+  "model": "AACE",
+  "category": "car-seats",
+  "subtype": "Booster",
+  "summary": "A roomy 15.6 lb booster with an 8-position recline, 3 seat depths and side impact pods. Wide, at 22.5 in.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://nunababy.com/usa/aace-high-back-booster-seat",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/nuna-aace-booster/15865/2903602"
+    },
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://potterybarnkids.com/products/nuna-aace-fr-free-booster-seat"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 22.5,
+      "source": "https://nunababy.com/usa/aace-high-back-booster-seat",
+      "note": "Headrest at its highest; 21.5 in at its lowest"
+    },
+    "dimsIn": {
+      "value": [
+        15,
+        22.5,
+        33
+      ],
+      "source": "https://nunababy.com/usa/aace-high-back-booster-seat",
+      "note": "Headrest at its highest"
+    },
+    "weightLb": {
+      "value": 15.6,
+      "source": "https://nunababy.com/usa/aace-high-back-booster-seat"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        110
+      ],
+      "source": "https://nunababy.com/usa/aace-high-back-booster-seat",
+      "note": "High back; no back 50 to 120 lb"
+    },
+    "boosterMaxHeightIn": {
+      "value": 60,
+      "source": "https://nunababy.com/usa/aace-high-back-booster-seat",
+      "note": "From 43 in"
+    },
+    "ageRange": {
+      "value": "High back at least 4 years; no back at least 5 years",
+      "source": "https://nunababy.com/usa/aace-high-back-booster-seat"
+    },
+    "installMethods": {
+      "value": "Lower anchor connectors, plus the vehicle belt",
+      "source": "https://nunababy.com/usa/aace-high-back-booster-seat"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://nunababy.com/usa/aace-high-back-booster-seat"
+    },
+    "reclinePositions": {
+      "value": 8,
+      "source": "https://nunababy.com/usa/aace-high-back-booster-seat"
+    },
+    "sideImpact": {
+      "value": "Side impact protection pods",
+      "source": "https://nunababy.com/usa/aace-high-back-booster-seat"
+    },
+    "materials": {
+      "value": "Washable knit; no added fire retardant chemicals; GREENGUARD Gold",
+      "source": "https://nunababy.com/usa/aace-high-back-booster-seat"
+    },
+    "includes": {
+      "value": "AACE starter kit with a dishwasher-safe cup holder",
+      "source": "https://nunababy.com/usa/aace-high-back-booster-seat"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Clek Oobr",
+  "brand": "Clek",
+  "model": "Oobr",
+  "category": "car-seats",
+  "subtype": "Booster",
+  "summary": "A 20 lb full-back booster with rigid LATCH, a steel base and a recline. Splits into a 10 lb backless booster later.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://clekinc.com/products/oobr",
+  "retailers": [
+    {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/collections/clek-sale/products/clek-oobr-high-back-belt-positioning-booster-car-seat-edge-ziip"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 20,
+      "source": "https://clekinc.com/products/oobr",
+      "note": "With the drink-thingy"
+    },
+    "weightLb": {
+      "value": 20,
+      "source": "https://clekinc.com/products/oobr",
+      "note": "10 lb in backless mode"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        100
+      ],
+      "source": "https://clekinc.com/products/oobr",
+      "note": "Same in backless mode"
+    },
+    "boosterMaxHeightIn": {
+      "value": 57,
+      "source": "https://clekinc.com/products/oobr",
+      "note": "From 43.3 in"
+    },
+    "ageRange": {
+      "value": "4+ years recommended; 43.3 to 57 in",
+      "source": "https://clekinc.com/products/oobr"
+    },
+    "expirationYears": {
+      "value": 9,
+      "source": "https://clekinc.com/products/oobr"
+    },
+    "installMethods": {
+      "value": "Rigid LATCH, plus the vehicle belt",
+      "source": "https://clekinc.com/products/oobr"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://clekinc.com/products/oobr"
+    },
+    "frame": {
+      "value": "High-impact copolymer frame with a steel base sub-frame",
+      "source": "https://clekinc.com/products/oobr"
+    },
+    "materials": {
+      "value": "No brominated or chlorinated flame retardants; polyester or wool blend fabrics by color",
+      "source": "https://clekinc.com/products/oobr"
+    },
+    "warranty": {
+      "value": "Lifetime extended warranty",
+      "source": "https://clekinc.com/products/oobr"
+    },
+    "includes": {
+      "value": "Drink-thingy (cup holder)",
+      "source": "https://clekinc.com/products/oobr"
+    }
+  },
+  "conflicts": []
+}

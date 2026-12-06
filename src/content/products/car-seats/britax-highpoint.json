@@ -1,0 +1,78 @@
+{
+  "name": "Britax Highpoint",
+  "brand": "Britax",
+  "model": "Highpoint 2-Stage",
+  "category": "car-seats",
+  "subtype": "Booster",
+  "summary": "The tall-kid booster: high back mode fits kids up to 63 in and 120 lb, about as far as boosters go.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://us.britax.com/shop/car-seats/highpoint-2-stage-belt-positioning-booster-seat",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-87183152"
+    },
+    {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/collections/big-kid-upgrades-boosters-beds/products/britax-highpoint-2-stage-belt-positioning-booster-car-seat-gray-ombre"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 21.5,
+      "source": "https://www.babycubby.com/products/britax-highpoint-2-stage-booster",
+      "note": "Maximum width"
+    },
+    "weightLb": {
+      "value": 12,
+      "source": "https://www.albeebaby.com/collections/big-kid-upgrades-boosters-beds/products/britax-highpoint-2-stage-belt-positioning-booster-car-seat-gray-ombre"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        120
+      ],
+      "source": "https://us.britax.com/shop/car-seats/highpoint-2-stage-belt-positioning-booster-seat",
+      "note": "High back; backless 48 to 120 lb"
+    },
+    "boosterMaxHeightIn": {
+      "value": 63,
+      "source": "https://us.britax.com/shop/car-seats/highpoint-2-stage-belt-positioning-booster-seat",
+      "note": "High back from 44 in; backless 46 to 63 in"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://us.britax.com/shop/car-seats/highpoint-2-stage-belt-positioning-booster-seat"
+    },
+    "installMethods": {
+      "value": "Quick-Push lower connectors, plus the vehicle belt",
+      "source": "https://us.britax.com/shop/car-seats/highpoint-2-stage-belt-positioning-booster-seat"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://us.britax.com/shop/car-seats/highpoint-2-stage-belt-positioning-booster-seat"
+    },
+    "faaApproved": {
+      "value": false,
+      "source": "https://www.target.com/p/-/A-87460577",
+      "note": "Britax on Target: not FAA certified, because planes have lap belts only"
+    },
+    "sideImpact": {
+      "value": "Seat shell, foam-lined headrest and side cushions",
+      "source": "https://us.britax.com/shop/car-seats/highpoint-2-stage-belt-positioning-booster-seat"
+    },
+    "materials": {
+      "value": "SafeWash cover, machine wash and dry; no added FR chemicals",
+      "source": "https://us.britax.com/shop/car-seats/highpoint-2-stage-belt-positioning-booster-seat"
+    },
+    "warranty": {
+      "value": "1 year limited",
+      "source": "https://us.britax.com/shop/car-seats/highpoint-2-stage-belt-positioning-booster-seat"
+    }
+  },
+  "conflicts": []
+}

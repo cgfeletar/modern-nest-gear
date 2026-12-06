@@ -1,0 +1,77 @@
+{
+  "name": "Chicco KidFit ClearTex Plus",
+  "brand": "Chicco",
+  "model": "KidFit ClearTex Plus",
+  "category": "car-seats",
+  "subtype": "Booster",
+  "summary": "A 17 in wide, 10 lb highback booster with quick-release LATCH, so it stays put when your kid isn't in it and comes out with one hand.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.chiccousa.com/shop-our-products/car-seats/booster/kidfit-cleartex-plus-2-in-1-belt-positioning-booster-car-seat/79627.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-86496379"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 17,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/kidfit-cleartex-plus-2-in-1-belt-positioning-booster-car-seat---reef/06079627620070.html"
+    },
+    "dimsIn": {
+      "value": [
+        17,
+        17,
+        26
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/kidfit-cleartex-plus-2-in-1-belt-positioning-booster-car-seat---reef/06079627620070.html"
+    },
+    "weightLb": {
+      "value": 10,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/kidfit-cleartex-plus-2-in-1-belt-positioning-booster-car-seat---reef/06079627620070.html"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        100
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/kidfit-cleartex-plus-2-in-1-belt-positioning-booster-car-seat---reef/06079627620070.html",
+      "note": "High back; backless 40 to 110 lb"
+    },
+    "boosterMaxHeightIn": {
+      "value": 57,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/kidfit-cleartex-plus-2-in-1-belt-positioning-booster-car-seat---reef/06079627620070.html",
+      "note": "From 44 in"
+    },
+    "ageRange": {
+      "value": "At least 4 years; 44 to 57 in",
+      "source": "https://www.target.com/p/product/-/A-85294254",
+      "note": "Answered by Chicco on Target"
+    },
+    "installMethods": {
+      "value": "Quick-release LATCH with SuperCinch tightener, plus the vehicle belt",
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/kidfit-cleartex-plus-2-in-1-belt-positioning-booster-car-seat---drift/00079627120070.html"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/kidfit-cleartex-plus-2-in-1-belt-positioning-booster-car-seat---reef/06079627620070.html"
+    },
+    "reclinePositions": {
+      "value": 2,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/kidfit-cleartex-plus-2-in-1-belt-positioning-booster-car-seat---reef/06079627620070.html"
+    },
+    "materials": {
+      "value": "100% polyester seat pad; no added fire retardants, PFAS, BPA or phthalates",
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/kidfit-cleartex-plus-2-in-1-belt-positioning-booster-car-seat---drift/00079627120070.html"
+    },
+    "includes": {
+      "value": "2 dishwasher-safe cup holders",
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/kidfit-cleartex-plus-2-in-1-belt-positioning-booster-car-seat---drift/00079627120070.html"
+    }
+  },
+  "conflicts": []
+}

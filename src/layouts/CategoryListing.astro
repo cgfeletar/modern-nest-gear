@@ -25,7 +25,12 @@ const noun = products.length === 1 ? cat.singular : view ? view.name.toLowerCase
 // A quick filter every product passes (like "converts to a double" on the double page), or none does, is noise.
 const quick = cat.filters.filter((f) => !products.every((p) => meets(p, f)) && products.some((p) => meets(p, f)));
 const lists = await getPublishedLists(cat.slug);
-const tableFields = cat.fields.filter((f) => f.table);
+// A column no product on this page fills (rear-facing limits on the booster page) is left off.
+const filled = cat.fields.filter((f) => f.table && products.some((p) => p.data.specs[f.key]));
+const lead = view?.lead ?? [];
+const leadFields = lead.map((k) => filled.find((f) => f.key === k)).filter((f) => f !== undefined);
+const rest = filled.filter((f) => !lead.includes(f.key));
+const tableFields = [...rest.slice(0, 3), ...leadFields, ...rest.slice(3)];
 const lastChecked = new Date(Math.max(...products.map((p) => p.data.lastChecked.getTime())));
 
 const stats = (highlights[cat.slug] ?? []).flatMap(([key, pick, label]) => {
