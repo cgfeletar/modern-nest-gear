@@ -1,0 +1,99 @@
+{
+  "name": "Graco SlimFit3 LX",
+  "brand": "Graco",
+  "model": "SlimFit3 LX",
+  "category": "car-seats",
+  "subtype": "All-in-one",
+  "summary": "Graco's 16.7 in wide 3-in-1, built to fit three across in many cars. Rear-facing to 40 lb, forward-facing to 65 lb, then a booster to 100 lb.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/slimfit3-lx-3-in-1-car-seat/SAP_2215325.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-82286566"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/graco-slimfit3-lx-3-in-1-car-seat/21211/2365239"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 16.7,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/slimfit3-lx-3-in-1-car-seat/SAP_2215325.html"
+    },
+    "dimsIn": {
+      "value": [
+        20.7,
+        16.7,
+        24.5
+      ],
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/slimfit3-lx-3-in-1-car-seat/SAP_2215325.html",
+      "note": "Listed as depth 20.7, width 16.7, height 24.5 in"
+    },
+    "weightLb": {
+      "value": 19.2,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/slimfit3-lx-3-in-1-car-seat/SAP_2215325.html"
+    },
+    "rearFacingLb": {
+      "value": [
+        5,
+        40
+      ],
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/slimfit3-lx-3-in-1-car-seat/SAP_2215325.html"
+    },
+    "forwardFacingLb": {
+      "value": [
+        26.5,
+        65
+      ],
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/slimfit3-lx-3-in-1-car-seat/SAP_2215325.html"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/slimfit3-lx-3-in-1-car-seat/SAP_2215325.html"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        100
+      ],
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/slimfit3-lx-3-in-1-car-seat/SAP_2215325.html"
+    },
+    "boosterMaxHeightIn": {
+      "value": 57,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/slimfit3-lx-3-in-1-car-seat/SAP_2215325.html",
+      "note": "Booster from 43 in"
+    },
+    "ageRange": {
+      "value": "From 5 lb rear-facing; booster from 4 years",
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/slimfit3-lx-3-in-1-car-seat/SAP_2215325.html"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/slimfit3-lx-3-in-1-car-seat/SAP_2215325.html"
+    },
+    "installMethods": {
+      "value": "InRight LATCH or seat belt",
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/slimfit3-lx-3-in-1-car-seat/SAP_2215325.html"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/slimfit3-lx-3-in-1-car-seat/SAP_2215325.html"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-82286566",
+      "note": "Answered by Graco on Target; harness modes"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://www.target.com/p/product/-/A-82136123"
+    }
+  },
+  "conflicts": []
+}

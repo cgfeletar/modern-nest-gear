@@ -107,3 +107,41 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 
 ### Pivot Xpand (`evenflo-pivot-xpand`)
 - [ ] Evenflo's page said 30.2 lb when we first checked and 30.70 lb on Dec 6. We show 30.7 lb. Worth a glance in case it changes again.
+
+# Car seats
+
+## Britax
+
+### Poplar (`britax-poplar`)
+- [ ] **Forward-facing range left blank.** Britax's page gives only "up to 65 lb". Its FAQ mentions 22 to 65 lb for harness pads, and Car Seats for the Littles says the 2025 update changed it to 30 to 65 lb. Check the current manual and fill in `forwardFacingLb` and `forwardFacingMaxHeightIn`.
+- [ ] Size (20.5 × 17 × 23.5 in) is from buybuy BABY. Britax lists the width only.
+- [ ] FAA approval isn't on Britax's page. Check the manual.
+
+## Chicco
+
+### KeyFit 35 (`chicco-keyfit-35`)
+- [ ] No width on Chicco's page, so it's blank (and the seat can't show on "three across"). Reviewers measure 16.5 to 16.7 in.
+- [ ] Carrier (10 lb) and base (8.5 lb) weights come from the ClearTex version's spec table. Confirm the regular KeyFit 35 matches.
+
+## Clek
+
+### Foonf and Fllo (`clek-foonf`, `clek-fllo`)
+- [ ] FAA approval comes from Albee Baby, not Clek's page.
+- [ ] Fllo rear-facing limits (14 to 50 lb, 43 in) come from Albee Baby. Clek's Fllo page shows forward-facing limits only in what we could read.
+
+## Diono
+
+### Radian 3QXT and Radian 3R Max (not listed yet)
+- [ ] The 3QXT looks discontinued (diono.com only shows the Radian 3R Max). We dropped it.
+- [ ] The 3R Max is on diono.com (16.9 in wide, 24.5 lb, rear-facing to 50 lb), but we couldn't find a US store selling it. Add it once there's a retailer link. Diono's page also lacks the forward-facing and booster limits and expiration.
+
+## Evenflo
+
+### Revolve360 Slim (`evenflo-revolve360-slim`)
+- [ ] Evenflo's page doesn't mention LATCH. "LATCH compatible" comes from Target. Check the manual.
+
+## Graco
+
+### SlimFit3 LX (`graco-slimfit3-lx`)
+- [ ] FAA approval comes from a Graco answer on Target, not Graco's page. Check the label section of the manual.
+- [ ] Rear-facing height limit isn't on Graco's page (it says head 1 in below the handle). Left blank.

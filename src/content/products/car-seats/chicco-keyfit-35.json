@@ -1,0 +1,73 @@
+{
+  "name": "Chicco KeyFit 35",
+  "brand": "Chicco",
+  "model": "KeyFit 35",
+  "category": "car-seats",
+  "subtype": "Infant",
+  "summary": "Chicco's longer-lasting KeyFit: 4 to 35 lb and up to 32 in, with an anti-rebound bar on the base and a belt path for baseless installs.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-35-infant-car-seat/79625.html",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/chicco-keyfit-35-infant-car-seat/20018/437585"
+    }
+  ],
+  "specs": {
+    "rearFacingLb": {
+      "value": [
+        4,
+        35
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/chicco-keyfit-35-infant-car-seat/"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 32,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/chicco-keyfit-35-infant-car-seat/"
+    },
+    "ageRange": {
+      "value": "4 to 35 lb and up to 32 in",
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/chicco-keyfit-35-infant-car-seat/"
+    },
+    "carrierWeightLb": {
+      "value": 10,
+      "source": "https://chiccousa.com/on/demandware.store/Sites-Chicco-Site/default/Product-Variation?pid=79737",
+      "note": "Listed for the ClearTex version"
+    },
+    "baseWeightLb": {
+      "value": 8.5,
+      "source": "https://chiccousa.com/on/demandware.store/Sites-Chicco-Site/default/Product-Variation?pid=79737",
+      "note": "Listed for the ClearTex version"
+    },
+    "installMethods": {
+      "value": "Base with SuperCinch LATCH or LockSure belt; carrier-only with a belt path",
+      "source": "https://chiccousa.com/on/demandware.store/Sites-Chicco-Site/default/Product-Variation?pid=79737"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://chiccousa.com/on/demandware.store/Sites-Chicco-Site/default/Product-Variation?pid=79737"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/chicco-keyfit-35-infant-car-seat/"
+    },
+    "baseIncluded": {
+      "value": true,
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-35-cleartex-infant-car-seat/79737.html"
+    },
+    "reclinePositions": {
+      "value": 6,
+      "source": "https://chiccousa.com/on/demandware.store/Sites-Chicco-Site/default/Product-Variation?pid=79737",
+      "note": "On the base"
+    },
+    "strollerCompat": {
+      "value": "All Chicco strollers except the Liteway",
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-35-cleartex-infant-car-seat/79737.html"
+    }
+  },
+  "conflicts": []
+}

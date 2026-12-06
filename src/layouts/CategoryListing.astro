@@ -21,9 +21,9 @@ interface Props { cat: Category; view?: View }
 const { cat, view } = Astro.props;
 const all = await getProducts(cat.slug);
 const products = view ? all.filter((p) => view.includes(p.data)) : all;
-const noun = view ? view.name.toLowerCase() : cat.plural;
-// A quick filter every product passes (like "converts to a double" on the double page) is noise.
-const quick = cat.filters.filter((f) => !products.every((p) => meets(p, f)));
+const noun = products.length === 1 ? cat.singular : view ? view.name.toLowerCase() : cat.plural;
+// A quick filter every product passes (like "converts to a double" on the double page), or none does, is noise.
+const quick = cat.filters.filter((f) => !products.every((p) => meets(p, f)) && products.some((p) => meets(p, f)));
 const lists = await getPublishedLists(cat.slug);
 const tableFields = cat.fields.filter((f) => f.table);
 const lastChecked = new Date(Math.max(...products.map((p) => p.data.lastChecked.getTime())));
@@ -52,7 +52,8 @@ const rows = products.map((p) => ({
 const columns = tableFields.map((f) => ({ key: f.key, label: f.short ?? f.label, unit: f.unit === 'years' ? 'yr' : f.unit, kind: f.type, dims: f.dims }));
 
 const heading = view ? view.name : cat.name;
-const title = `${heading} compared by the numbers`;
+const long = `${heading} compared by the numbers`;
+const title = long.length <= 42 ? long : `${heading} compared`;
 const description = `${products.length} ${noun} side by side: ${tableFields.slice(0, 3).map((f) => (f.short ?? f.label).toLowerCase()).join(', ')} and more, with a source for every spec.`;
 const itemList = {
   '@context': 'https://schema.org',

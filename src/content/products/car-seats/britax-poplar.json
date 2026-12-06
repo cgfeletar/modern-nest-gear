@@ -1,0 +1,104 @@
+{
+  "name": "Britax Poplar",
+  "brand": "Britax",
+  "model": "Poplar",
+  "category": "car-seats",
+  "subtype": "Convertible",
+  "summary": "A 17 in wide convertible with Britax ClickTight belt install, rear-facing to 50 lb and 49 in, and a 14-position no-rethread harness.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/britax-poplar-convertible-car-seat-slim-17-34-design-clicktight-technology-stone-onyx/-/A-94586798"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/britax-poplar-convertible-car-seat/45775/1791051"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 17,
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "dimsIn": {
+      "value": [
+        20.5,
+        17,
+        23.5
+      ],
+      "source": "https://Buybuybaby.Com/products/britax-poplar-convertible-car-seat",
+      "note": "Listed as 23.5 H × 17 W × 20.5 D"
+    },
+    "weightLb": {
+      "value": 27.2,
+      "source": "https://us.britax.com/support/faq/convertible-car-seats"
+    },
+    "rearFacingLb": {
+      "value": [
+        5,
+        50
+      ],
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "ageRange": {
+      "value": "Rear-facing 5 to 50 lb and up to 49 in; forward-facing up to 65 lb",
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "installMethods": {
+      "value": "ClickTight (seat belt), with a V-shaped top tether forward-facing",
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "antiRebound": {
+      "value": false,
+      "source": "https://us.britax.com/support/faq/convertible-car-seats",
+      "note": "ReboundReduce bar is sold separately"
+    },
+    "harnessPositions": {
+      "value": 14,
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "reclinePositions": {
+      "value": 6,
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "frame": {
+      "value": "Carbon steel",
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "sideImpact": {
+      "value": "SafeCell crumple zone, two layers of energy management",
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "materials": {
+      "value": "SafeWash covers, machine washable and dryable; naturally flame-retardant, no added FR chemicals",
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "warranty": {
+      "value": "1 year limited",
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "includes": {
+      "value": "Infant insert, cup holders",
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    }
+  },
+  "conflicts": []
+}

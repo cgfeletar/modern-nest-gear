@@ -51,6 +51,10 @@ export interface Category {
   defaultSort: { spec: string; dir: 'asc' | 'desc' };
   glossary: { term: string; text: string }[];
   views?: View[];
+  /** Heading above the view cards on the category hub. */
+  viewsHeading?: string;
+  /** Who publishes recalls for this kind of product. */
+  recallAgency?: 'CPSC' | 'NHTSA';
 }
 
 const f = (key: string, label: string, group: string, type: SpecType, extra: Partial<SpecField> = {}): SpecField => ({ key, label, group, type, ...extra });
@@ -103,6 +107,7 @@ export const categories: Category[] = [
       { id: 'double', label: 'Converts to a double', spec: 'convertsToDouble', op: 'eq', value: true },
     ],
     defaultSort: { spec: 'weightLb', dir: 'asc' },
+    viewsHeading: 'One kid or two?',
     views: [
       {
         slug: 'single',
@@ -134,29 +139,54 @@ export const categories: Category[] = [
     intro: 'Widths, weights and every limit from the label, side by side. Handy when you need three across, or a seat you can actually carry.',
     subtypes: ['Infant', 'Convertible', 'All-in-one', 'Booster'],
     fields: [
-      f('widthIn', 'Width at widest point', 'Size and fit', 'number', { unit: 'in', table: true, short: 'Width', stat: true }),
-      f('weightLb', 'Seat weight', 'Size and fit', 'number', { unit: 'lb', table: true, short: 'Weight', stat: true }),
-      f('carrierWeightLb', 'Carrier weight (without base)', 'Size and fit', 'number', { unit: 'lb' }),
+      f('widthIn', 'Width at widest point', 'Size and weight', 'number', { unit: 'in', table: true, short: 'Width', stat: true }),
+      f('dimsIn', 'Seat size', 'Size and weight', 'dims', { unit: 'in', dims: 'L × W × H', table: true, short: 'Size' }),
+      f('weightLb', 'Seat weight', 'Size and weight', 'number', { unit: 'lb', table: true, short: 'Weight', stat: true }),
+      f('carrierWeightLb', 'Carrier weight (without base)', 'Size and weight', 'number', { unit: 'lb', table: true, short: 'Carrier' }),
+      f('baseWeightLb', 'Base weight', 'Size and weight', 'number', { unit: 'lb' }),
+      f('ageRange', 'Age range', 'Limits from the label', 'text', { table: true, short: 'Age range' }),
       f('rearFacingLb', 'Rear-facing weight range', 'Limits from the label', 'range', { unit: 'lb', table: true, short: 'Rear-facing', stat: true }),
-      f('rearFacingMaxHeightIn', 'Rear-facing height limit', 'Limits from the label', 'number', { unit: 'in' }),
-      f('forwardFacingLb', 'Forward-facing weight range', 'Limits from the label', 'range', { unit: 'lb' }),
-      f('boosterLb', 'Booster weight range', 'Limits from the label', 'range', { unit: 'lb' }),
+      f('rearFacingMaxHeightIn', 'Rear-facing height limit', 'Limits from the label', 'number', { unit: 'in', table: true, short: 'RF height max' }),
+      f('forwardFacingLb', 'Forward-facing weight range', 'Limits from the label', 'range', { unit: 'lb', table: true, short: 'Forward-facing', stat: true }),
+      f('forwardFacingMaxHeightIn', 'Forward-facing height limit', 'Limits from the label', 'number', { unit: 'in', table: true, short: 'FF height max' }),
+      f('boosterLb', 'Booster weight range', 'Limits from the label', 'range', { unit: 'lb', table: true, short: 'Booster', stat: true }),
+      f('boosterMaxHeightIn', 'Booster height limit', 'Limits from the label', 'number', { unit: 'in' }),
       f('expirationYears', 'Expires after', 'Limits from the label', 'number', { unit: 'years', table: true, short: 'Expires' }),
+      f('installMethods', 'Install methods', 'Install and travel', 'text', { table: true, short: 'Install' }),
+      f('latch', 'LATCH install', 'Install and travel', 'bool', { table: true, short: 'LATCH' }),
+      f('loadLeg', 'Load leg', 'Install and travel', 'bool', { table: true, short: 'Load leg' }),
+      f('antiRebound', 'Anti-rebound bar', 'Install and travel', 'bool', { table: true, short: 'Anti-rebound' }),
+      f('rotating', 'Rotates for loading', 'Install and travel', 'bool', { table: true, short: 'Rotates' }),
+      f('baseIncluded', 'Base included', 'Install and travel', 'bool', { table: true, short: 'Base' }),
       f('faaApproved', 'FAA approved for aircraft', 'Install and travel', 'bool', { table: true, short: 'FAA approved' }),
-      f('baseIncluded', 'Base included', 'Install and travel', 'bool'),
-      f('latch', 'LATCH install', 'Install and travel', 'bool'),
-      f('harnessPositions', 'Harness height positions', 'Comfort and adjustments', 'number'),
-      f('reclinePositions', 'Recline positions', 'Comfort and adjustments', 'number'),
+      f('strollerCompat', 'Strollers it clicks into', 'Install and travel', 'text'),
+      f('harnessPositions', 'Harness height positions', 'Comfort and adjustments', 'number', { table: true, short: 'Harness heights' }),
+      f('noRethread', 'No-rethread harness', 'Comfort and adjustments', 'bool', { table: true, short: 'No-rethread' }),
+      f('reclinePositions', 'Recline positions', 'Comfort and adjustments', 'number', { table: true, short: 'Recline' }),
+      f('sideImpact', 'Side impact protection', 'Safety features', 'text'),
+      f('frame', 'Frame', 'Safety features', 'text'),
+      f('materials', 'Materials and fabric', 'Materials and warranty', 'text', { table: true, short: 'Materials' }),
+      f('warranty', 'Warranty', 'Materials and warranty', 'text', { table: true, short: 'Warranty' }),
+      f('includes', 'In the box', 'Materials and warranty', 'text'),
     ],
     filters: [
       { id: 'narrow', label: 'Under 17 in wide', spec: 'widthIn', op: 'lte', value: 17 },
       { id: 'faa', label: 'FAA approved', spec: 'faaApproved', op: 'eq', value: true },
-      { id: 'light', label: 'Under 10 lb', spec: 'weightLb', op: 'lte', value: 10 },
+      { id: 'light', label: 'Carrier 10 lb or less', spec: 'carrierWeightLb', op: 'lte', value: 10 },
     ],
     defaultSort: { spec: 'widthIn', dir: 'asc' },
+    recallAgency: 'NHTSA',
+    viewsHeading: 'Pick a stage',
+    views: [
+      { slug: 'infant', name: 'Infant car seats', short: 'Infant', intro: 'Rear-facing seats with a carry handle, most with a base that stays in the car and a stroller click.', includes: (p) => p.subtype === 'Infant' },
+      { slug: 'convertible', name: 'Convertible car seats', short: 'Convertible', intro: 'Seats that go rear-facing, then forward-facing. All-in-ones are here too, and on the booster page.', includes: (p) => p.subtype === 'Convertible' || p.subtype === 'All-in-one' },
+      { slug: 'booster', name: 'Booster seats', short: 'Booster', intro: 'Boosters for big kids, plus the all-in-ones that turn into one.', includes: (p) => p.subtype === 'Booster' || p.subtype === 'All-in-one' },
+    ],
     glossary: [
       { term: 'Width', text: 'The widest point of the seat, as the manufacturer lists it. Cup holders and side-impact pods can add to it.' },
       { term: 'Limits from the label', text: 'Weight and height limits are copied from the manufacturer. Your seat\'s own label and manual always win.' },
+      { term: 'Expires after', text: 'How many years the manufacturer says the seat can be used. Most count from the date of manufacture on the label; a few count from purchase. The manual says which.' },
+      { term: 'FAA approved', text: 'The label says the seat is certified for use in aircraft. Check your airline\'s rules too.' },
     ],
   },
   {

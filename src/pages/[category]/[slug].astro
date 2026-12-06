@@ -14,6 +14,7 @@ export async function getStaticPaths() {
   for (const c of categories) {
     if (!products.some((p) => p.data.category === c.slug)) continue;
     for (const v of c.views ?? []) {
+      if (!products.some((p) => p.data.category === c.slug && v.includes(p.data))) continue; // no empty pages
       if (paths.some((x) => x.params.category === c.slug && x.params.slug === v.slug)) throw new Error(`/${c.slug}/${v.slug} is both a product and a view`);
       paths.push({ params: { category: c.slug, slug: v.slug }, props: { view: v } });
     }

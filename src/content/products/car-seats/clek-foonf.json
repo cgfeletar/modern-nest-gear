@@ -1,0 +1,102 @@
+{
+  "name": "Clek Foonf",
+  "brand": "Clek",
+  "model": "Foonf",
+  "category": "car-seats",
+  "subtype": "Convertible",
+  "summary": "A 16.9 in wide convertible that rear-faces to 50 lb and comes with an anti-rebound bar. It's heavy: 38 lb set up rear-facing.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-06",
+    "url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21C005-1869.PDF",
+    "note": "In December 2021, Clek recalled Foonf seats made December 3, 2012 to May 20, 2021 (models FO12 to FO19) because a child could pick at the seat foam. Clek sends a plastic insert. The date of manufacture is on the seat label."
+  },
+  "productUrl": "https://clekinc.com/products/foonf",
+  "retailers": [
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://potterybarnkids.com/products/clek-foonf-convertible-car-seat"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/clek-foonf-convertible-car-seat/14346/2283358"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 16.9,
+      "source": "https://clekinc.com/foonf/"
+    },
+    "weightLb": {
+      "value": 38,
+      "source": "https://clekinc.com/foonf/",
+      "note": "Set up rear-facing; 33 lb forward-facing"
+    },
+    "rearFacingLb": {
+      "value": [
+        14,
+        50
+      ],
+      "source": "https://clekinc.com/foonf/"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 43,
+      "source": "https://clekinc.com/foonf/",
+      "note": "Rear-facing from 25 in"
+    },
+    "forwardFacingLb": {
+      "value": [
+        26.5,
+        65
+      ],
+      "source": "https://clekinc.com/products/foonf"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://clekinc.com/products/foonf",
+      "note": "Forward-facing from 30 in"
+    },
+    "ageRange": {
+      "value": "Rear-facing once able to sit upright alone; forward-facing 2+ years recommended (1 year minimum)",
+      "source": "https://clekinc.com/products/foonf"
+    },
+    "expirationYears": {
+      "value": 9,
+      "source": "https://clekinc.com/foonf/"
+    },
+    "installMethods": {
+      "value": "Rear-facing: flexible LATCH or seat belt. Forward-facing: rigid LATCH or seat belt",
+      "source": "https://clekinc.com/products/foonf"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://clekinc.com/products/foonf"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://clekinc.com/products/foonf"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://www.albeebaby.com/clek-foonf-convertible-car-seat-snow.html"
+    },
+    "reclinePositions": {
+      "value": 3,
+      "source": "https://clekinc.com/products/foonf"
+    },
+    "materials": {
+      "value": "Flame retardant free and PFAS-free fabrics",
+      "source": "https://clekinc.com/products/foonf"
+    },
+    "warranty": {
+      "value": "Lifetime extended warranty",
+      "source": "https://clekinc.com/foonf/"
+    },
+    "includes": {
+      "value": "Anti-rebound bar, rear-facing base",
+      "source": "https://clekinc.com/foonf/"
+    }
+  },
+  "conflicts": []
+}

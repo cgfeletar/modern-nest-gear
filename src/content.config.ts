@@ -52,7 +52,7 @@ const products = defineCollection({
         ctx.addIssue({ code: 'custom', path: ['productUrl'], message: `productUrl should be ${p.brand}'s own page, not a retailer (${new URL(p.productUrl).hostname})` });
       }
       if (p.recall.status !== 'none' && (!p.recall.url || !p.recall.note)) {
-        ctx.addIssue({ code: 'custom', path: ['recall'], message: 'a recall needs the CPSC link and a note on which units it covers' });
+        ctx.addIssue({ code: 'custom', path: ['recall'], message: 'a recall needs the CPSC or NHTSA link and a note on which units it covers' });
       }
       const fields = Object.fromEntries(cat.fields.map((f) => [f.key, f]));
       for (const [key, s] of Object.entries(p.specs)) {

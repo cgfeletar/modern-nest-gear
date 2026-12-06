@@ -1,0 +1,108 @@
+{
+  "name": "Evenflo Revolve360 Slim",
+  "brand": "Evenflo",
+  "model": "Revolve360 Slim",
+  "category": "car-seats",
+  "subtype": "Convertible",
+  "summary": "A rotating convertible that's 16.9 in wide. Install it once, then spin it one-handed to load your kid, rear- or forward-facing.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-06",
+    "url": "https://www.evenflo.com/pages/revolve360-slim-recall-u-s-canada",
+    "note": "NHTSA recall 25C010 (September 2025) covers Revolve360 Slim and Gold Revolve360 Slim seats with model numbers starting 3681: a child could pick foam from the headrest. Evenflo sends a repair kit. Seats with model numbers starting CS2601 or 3682 are not affected. The model number is on the label on the back of the shell."
+  },
+  "productUrl": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-92391009"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 16.9,
+      "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat"
+    },
+    "dimsIn": {
+      "value": [
+        21,
+        16.9,
+        24.3
+      ],
+      "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat",
+      "note": "Listed as 16.9 W × 24.3 H × 21 D"
+    },
+    "weightLb": {
+      "value": 28.5,
+      "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        50
+      ],
+      "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 48,
+      "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat",
+      "note": "From 17 in"
+    },
+    "forwardFacingLb": {
+      "value": [
+        30,
+        65
+      ],
+      "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat",
+      "note": "From 35 in"
+    },
+    "ageRange": {
+      "value": "Rear-facing from birth; forward-facing from 2 years",
+      "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat-sensorsafe",
+      "note": "From the date of manufacture"
+    },
+    "installMethods": {
+      "value": "Sure360 install with LockStrong belt tensioning and Tether360; installs once for both directions",
+      "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-90364136"
+    },
+    "rotating": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat",
+      "note": "One-hand 360°"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-90364136"
+    },
+    "sideImpact": {
+      "value": "Side impact protection",
+      "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat"
+    },
+    "materials": {
+      "value": "Polyester; GREENGUARD Gold",
+      "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat"
+    },
+    "warranty": {
+      "value": "90 days limited",
+      "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat"
+    },
+    "baseIncluded": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat"
+    }
+  },
+  "conflicts": []
+}

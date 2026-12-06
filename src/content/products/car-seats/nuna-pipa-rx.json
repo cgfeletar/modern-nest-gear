@@ -1,0 +1,102 @@
+{
+  "name": "Nuna PIPA rx",
+  "brand": "Nuna",
+  "model": "PIPA rx",
+  "category": "car-seats",
+  "subtype": "Infant",
+  "summary": "A 7.6 lb infant carrier with a RELX base that has a load leg and on-the-go recline. It also installs without the base, which helps in taxis.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://nunababy.com/usa/car-seats/pipa-rx-infant-car-seat-with-relx-base",
+  "retailers": [
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://www.potterybarnkids.com/products/nuna-pipa-rx-car-seat"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/nuna-pipa-rx/16140/310275"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 17.5,
+      "source": "https://nunababy.com/usa/all-products/pipa-rx-infant-car-seat-with-relx-base"
+    },
+    "dimsIn": {
+      "value": [
+        25.2,
+        17.5,
+        23
+      ],
+      "source": "https://nunababy.com/usa/all-products/pipa-rx-infant-car-seat-with-relx-base"
+    },
+    "carrierWeightLb": {
+      "value": 7.6,
+      "source": "https://nunababy.com/usa/all-products/pipa-rx-infant-car-seat-with-relx-base",
+      "note": "Without canopy and inserts (about 1 lb more with them)"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        32
+      ],
+      "source": "https://www.nunababy.com/pipa-rx"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 32,
+      "source": "https://www.nunababy.com/pipa-rx"
+    },
+    "ageRange": {
+      "value": "4 to 32 lb and up to 32 in",
+      "source": "https://www.nunababy.com/pipa-rx"
+    },
+    "installMethods": {
+      "value": "RELX base with rigid LATCH, or seat belt without the base",
+      "source": "https://nunababy.com/usa/car-seats/pipa-rx-infant-car-seat-with-relx-base"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://www.nunababy.com/pipa-rx"
+    },
+    "loadLeg": {
+      "value": true,
+      "source": "https://www.nunababy.com/pipa-rx"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://www.nunababy.com/pipa-rx",
+      "note": "Anti-rebound panel on the base"
+    },
+    "baseIncluded": {
+      "value": true,
+      "source": "https://nunababy.com/usa/car-seats/pipa-rx-infant-car-seat-with-relx-base"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://nunababy.com/usa/car-seats/pipa-rx-infant-car-seat-with-relx-base",
+      "note": "With or without the base"
+    },
+    "strollerCompat": {
+      "value": "All Nuna strollers and select premium strollers",
+      "source": "https://nunababy.com/usa/car-seats/pipa-rx-infant-car-seat-with-relx-base"
+    },
+    "reclinePositions": {
+      "value": 4,
+      "source": "https://nunababy.com/usa/all-products/pipa-rx-infant-car-seat-with-relx-base",
+      "note": "On-the-go recline on the base"
+    },
+    "sideImpact": {
+      "value": "Side impact protection",
+      "source": "https://nunababy.com/usa/all-products/pipa-rx-infant-car-seat-with-relx-base"
+    },
+    "materials": {
+      "value": "Organic jersey insert; no added fire retardant chemicals",
+      "source": "https://www.potterybarnkids.com/products/nuna-pipa-rx-car-seat"
+    }
+  },
+  "conflicts": []
+}

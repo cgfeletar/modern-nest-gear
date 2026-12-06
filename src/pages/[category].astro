@@ -25,7 +25,7 @@ const lists = await getPublishedLists(cat.slug);
 const lastChecked = new Date(Math.max(...products.map((p) => p.data.lastChecked.getTime())));
 const weight = cat.fields.find((f) => f.key === 'weightLb');
 
-const cards = views.map((v) => {
+const cards = views.filter((v) => products.some((p) => v.includes(p.data))).map((v) => {
   const ps = products.filter((p) => v.includes(p.data));
   const ws = weight ? (ps.map((p) => sortValue(weight, p.data.specs.weightLb?.value)).filter((x) => typeof x === 'number') as number[]) : [];
   return { v, count: ps.length, lightest: ws.length ? formatValue(weight!, Math.min(...ws)) : undefined, both: ps.filter((p) => views.filter((o) => o.includes(p.data)).length > 1).length };
@@ -61,7 +61,7 @@ const itemList = {
       </section>
 
       <section aria-labelledby="views-h" class="stack-sm">
-        <h2 id="views-h">One kid or two?</h2>
+        <h2 id="views-h">{cat.viewsHeading ?? `Browse ${cat.plural}`}</h2>
         <div class="views">
           {cards.map(({ v, count, lightest, both }) => (
             <a href={`/${cat.slug}/${v.slug}`} class="card view-card">
@@ -72,11 +72,11 @@ const itemList = {
               <span class="view-name">{v.name}</span>
               <span class="view-intro">{v.intro}</span>
               <span class="view-facts">
-                <span><strong>{count}</strong> {cat.plural}</span>
+                <span><strong>{count}</strong> {count === 1 ? cat.singular : cat.plural}</span>
                 {lightest && <span>Lightest <strong>{lightest}</strong> lb</span>}
                 {both > 0 && <span><strong>{both}</strong> also on the other page</span>}
               </span>
-              <span class="view-go">Compare {count} {v.name.toLowerCase()} <span aria-hidden="true">→</span></span>
+              <span class="view-go">{count === 1 ? `See the ${cat.singular}` : `Compare ${count} ${v.name.toLowerCase()}`} <span aria-hidden="true">→</span></span>
             </a>
           ))}
         </div>
@@ -90,7 +90,7 @@ const itemList = {
               <a href={bestHref(list)} class="card list-card">
                 <span class="list-title">{list.data.short}</span>
                 <span class="small muted">{list.data.ruleText}</span>
-                <span class="small count">{ps.length} {cat.plural}</span>
+                <span class="small count">{ps.length} {ps.length === 1 ? cat.singular : cat.plural}</span>
               </a>
             ))}
           </div>

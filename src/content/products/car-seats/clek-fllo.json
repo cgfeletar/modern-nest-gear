@@ -1,0 +1,95 @@
+{
+  "name": "Clek Fllo",
+  "brand": "Clek",
+  "model": "Fllo",
+  "category": "car-seats",
+  "subtype": "Convertible",
+  "summary": "The lighter, simpler Foonf: same 16.9 in width and 50 lb rear-facing limit, about 25 lb, with a one-position flip foot instead of an adjustable recline.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-06",
+    "url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21C005-1869.PDF",
+    "note": "In December 2021, Clek recalled Fllo seats made before May 21, 2021 (models FL15 to FL19) because a child could pick at the seat foam. Clek sends a plastic insert. The date of manufacture is on the seat label."
+  },
+  "productUrl": "https://clekinc.com/products/fllo",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/clek-fllo-convertible-car-seat/11433/2028188"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 16.9,
+      "source": "https://clekinc.com/products/fllo"
+    },
+    "weightLb": {
+      "value": 25,
+      "source": "https://clekinc.com/fllo",
+      "note": "Rear-facing; 28 lb with the anti-rebound bar"
+    },
+    "rearFacingLb": {
+      "value": [
+        14,
+        50
+      ],
+      "source": "https://www.albeebaby.com/collections/clek-fllo-convertible-car-seats/products/clek-fllo-narrow-convertible-car-seat-with-anti-rebound-bar-carbon-jersey-knit"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 43,
+      "source": "https://www.albeebaby.com/collections/clek-fllo-convertible-car-seats/products/clek-fllo-narrow-convertible-car-seat-with-anti-rebound-bar-carbon-jersey-knit"
+    },
+    "forwardFacingLb": {
+      "value": [
+        26.5,
+        65
+      ],
+      "source": "https://clekinc.com/fllo"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://clekinc.com/fllo",
+      "note": "Forward-facing from 30 in"
+    },
+    "ageRange": {
+      "value": "Forward-facing 2+ years recommended (1 year minimum)",
+      "source": "https://clekinc.com/fllo"
+    },
+    "expirationYears": {
+      "value": 9,
+      "source": "https://clekinc.com/products/fllo"
+    },
+    "installMethods": {
+      "value": "Flexible LATCH or seat belt, both directions",
+      "source": "https://clekinc.com/products/fllo"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://clekinc.com/products/fllo"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://clekinc.com/fllo",
+      "note": "Included"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://www.albeebaby.com/clek-fllo-convertible-car-seat-ink.html"
+    },
+    "reclinePositions": {
+      "value": 1,
+      "source": "https://clekinc.com/products/fllo",
+      "note": "Flip foot, set by hand"
+    },
+    "materials": {
+      "value": "Flame retardant free and PFAS-free fabrics",
+      "source": "https://clekinc.com/products/fllo"
+    },
+    "includes": {
+      "value": "Anti-rebound bar",
+      "source": "https://clekinc.com/fllo"
+    }
+  },
+  "conflicts": []
+}

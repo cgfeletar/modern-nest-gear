@@ -14,6 +14,7 @@ interface Props { product: Product }
 const { product } = Astro.props;
 const p = product.data;
 const cat = categoryBySlug[p.category];
+const agency = cat.recallAgency ?? 'CPSC';
 const stats = cat.fields.filter((f) => f.stat && p.specs[f.key]).slice(0, 6);
 const views = (cat.views ?? []).filter((v) => v.includes(p));
 const lists = (await getPublishedLists(p.category)).filter(({ products }) => products.some((x) => x.id === product.id));
@@ -49,11 +50,11 @@ const productLd = {
         <div class="badges">
           <span class="badge">Specs checked {fullDate(p.lastChecked)}</span>
           {p.recall.status === 'open' ? (
-            <a class="badge badge-alert" href={p.recall.url}>Open recall: read the CPSC notice</a>
+            <a class="badge badge-alert" href={p.recall.url}>Open recall: read the {agency} notice</a>
           ) : p.recall.status === 'resolved' ? (
             <a class="badge badge-disagree" href={p.recall.url}>Past recall on some units: check yours</a>
           ) : (
-            <span class="badge badge-ok">No open CPSC recalls as of {fullDate(p.recall.checkedAt)}</span>
+            <span class="badge badge-ok">No open {agency} recalls as of {fullDate(p.recall.checkedAt)}</span>
           )}
         </div>
       </div>
@@ -80,14 +81,14 @@ const productLd = {
     {p.recall.status === 'resolved' && (
       <div class="card notice disagree">
         <p class="notice-title">A past recall covered some units</p>
-        <p>{p.recall.note} <a href={p.recall.url}>Read the CPSC recall notice</a></p>
+        <p>{p.recall.note} <a href={p.recall.url}>Read the {agency} recall notice</a></p>
       </div>
     )}
 
     {p.recall.status === 'open' && (
       <div class="card notice alert">
         <p class="notice-title">This product has an open recall</p>
-        <p>{p.recall.note ?? 'Check the CPSC notice for affected models and what to do.'} <a href={p.recall.url}>Read the CPSC recall notice</a></p>
+        <p>{p.recall.note ?? `Check the ${agency} notice for affected models and what to do.`} <a href={p.recall.url}>Read the {agency} recall notice</a></p>
       </div>
     )}
 
