@@ -22,7 +22,8 @@ const similar = [...siblings.filter((x) => x.data.subtype === p.subtype), ...sib
 const tableFields = cat.fields.filter((f) => f.table && f.type !== 'bool').slice(0, 3);
 const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
 
-const title = `${p.name} specs`;
+// Keep the full title (with " | Modern Nest Gear") at 60 characters or less.
+const title = `${p.name} specs`.length <= 40 ? `${p.name} specs` : p.name;
 const top = stats.slice(0, 3).map((f) => `${(f.short ?? f.label).toLowerCase()} ${formatWithUnit(f, p.specs[f.key].value)}`).join(', ');
 const description = `${p.name} ${cat.singular} specs with sources: ${top}. Every spec links to where it came from.`.slice(0, 158);
 const productLd = {
