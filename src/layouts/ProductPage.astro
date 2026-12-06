@@ -46,7 +46,7 @@ const productLd = {
 
     <section class="top">
       <div class="card art">
-        <CategoryIcon category={p.category} size={220} label={`Line drawing of a ${cat.singular}`} />
+        <CategoryIcon category={p.category} size={220} variant={p.subtype === 'Double' ? 'double' : undefined} label={`Line drawing of a ${p.subtype === 'Double' ? 'double ' : ''}${cat.singular}`} />
         <div class="badges">
           <span class="badge">Specs checked {fullDate(p.lastChecked)}</span>
           {p.recall.status === 'open' ? (

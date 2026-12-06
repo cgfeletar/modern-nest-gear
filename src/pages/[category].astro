@@ -66,8 +66,7 @@ const itemList = {
           {cards.map(({ v, count, lightest, both }) => (
             <a href={`/${cat.slug}/${v.slug}`} class="card view-card">
               <span class="view-icons" aria-hidden="true">
-                <CategoryIcon category={cat.slug} size={96} />
-                {v.slug === 'double' && <CategoryIcon category={cat.slug} size={96} />}
+                <CategoryIcon category={cat.slug} size={96} variant={v.slug === 'double' ? 'double' : undefined} />
               </span>
               <span class="view-name">{v.name}</span>
               <span class="view-intro">{v.intro}</span>
@@ -120,7 +119,6 @@ const itemList = {
   .view-card { display: flex; flex-direction: column; gap: 0.75rem; padding: 2rem; color: var(--color-ink); text-decoration: none; transition: border-color var(--dur) var(--ease), background-color var(--dur) var(--ease); }
   .view-card:hover { border-color: var(--color-sage); background: #FFFEFB; }
   .view-icons { display: flex; }
-  .view-icons > :global(svg + svg) { margin-left: -44px; }
   .view-name { font-family: var(--font-display); font-size: 2rem; line-height: 1.1; }
   .view-intro { color: var(--color-muted); max-width: 34rem; }
   .view-facts { display: flex; flex-wrap: wrap; gap: 0.5rem; }
