@@ -97,8 +97,9 @@ Source: Google Fonts, self-hosted through Astro's font API. Two families only.
 
 The data pages stay calm. The home page is allowed to draw people in:
 
-- A statement hero: large Fraunces headline with an italic accent, an arch-shaped image frame, and a spec "ticket" card that overlaps it and shows one real number from the data.
-- Hero image: Caitlyn's own artwork at `src/assets/home/hero.(jpg|png|webp)`. Until it exists, `HeroArt.astro` (the logo drawn big) fills the frame.
+- Phones crop the hero to 3:2, anchored left so all three parents stay in.
+- `public/og.jpg` (social share image) is the same illustration, cropped to 1200 × 630.
+- A statement hero: large Fraunces headline with an italic accent, the shopping question beside it, then Caitlyn's wide illustration (`src/assets/home/hero.png`, 16:9, alt text in `src/data/home.json`) with a spec "ticket" card overlapping its bottom edge that shows one real number from the data.
 - Category tiles can take photos at `src/assets/home/categories/<slug>.(jpg|png|webp)`: Caitlyn's own photos or images from an approved retailer image API only, never scraped. Without a photo the tile shows the line drawing on a tint.
 - A full-width primary green band for "how this works".
 - One hero entrance (a 600ms fade and rise), off under reduced motion.

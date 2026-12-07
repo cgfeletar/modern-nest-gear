@@ -3,7 +3,6 @@ import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import Base from '../layouts/Base.astro';
 import CategoryIcon from '../components/CategoryIcon.astro';
-import HeroArt from '../components/HeroArt.astro';
 import { categories } from '../lib/categories';
 import { getProducts, getPublishedLists, bestHref, productHref } from '../lib/catalog';
 import site from '../data/site.json';
@@ -57,8 +56,9 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
           {Array.from({ length: 13 }, (_, i) => <path d={`M${1 + i * 19.8} 2 V${i % 2 ? 8 : 13}`} />)}
         </svg>
         <p class="lede">{home.lede}</p>
+      </div>
 
-        <div class="ask" data-ask>
+      <div class="ask" data-ask>
           <p class="ask-q" id="ask-q">{home.question}</p>
           <ul class="ask-chips" role="list" aria-labelledby="ask-q">
             {cats.map(({ c }) => (
@@ -77,15 +77,14 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
               <a class="btn btn-go" href={`/${c.slug}`}>See all {n} {c.name.toLowerCase()} side by side <span aria-hidden="true">→</span></a>
             </div>
           ))}
-        </div>
       </div>
 
       <div class="hero-visual">
-        <div class="arch">
-          {heroPhoto
-            ? <Image src={heroPhoto} alt={home.heroAlt} widths={[480, 720, 960, 1200]} sizes="(min-width: 60rem) 36rem, 100vw" loading="eager" fetchpriority="high" />
-            : <HeroArt />}
-        </div>
+        {heroPhoto && (
+          <div class="frame">
+            <Image src={heroPhoto} alt={home.heroAlt} widths={[640, 960, 1280, 1792]} sizes="(min-width: 80rem) 76rem, 100vw" loading="eager" fetchpriority="high" />
+          </div>
+        )}
         {lightest && (
           <a class="ticket card" href={productHref(lightest)}>
             <span class="ticket-label">Lightest stroller on the site</span>
@@ -205,14 +204,14 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
       var(--color-bg);
     padding-block: clamp(2rem, 1rem + 4vw, 5rem) clamp(3rem, 2rem + 4vw, 6rem);
   }
-  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: clamp(2rem, 1rem + 4vw, 5rem); align-items: center; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 2.5rem clamp(2rem, 1rem + 4vw, 5rem); align-items: end; }
   .hero-copy { animation: rise 600ms var(--ease) both; }
   .hero h1 { font-size: clamp(2.75rem, 1.4rem + 5.4vw, 5.75rem); line-height: 1; letter-spacing: -0.02em; margin: 0; }
-  .hero h1 em { display: block; font-style: italic; color: var(--color-primary); }
+  .hero h1 em { font-style: italic; color: var(--color-primary); }
   .ruler { width: 15rem; height: 14px; margin: 1.5rem 0 1.25rem; fill: none; stroke: var(--color-tan); stroke-width: 2; stroke-linecap: round; }
   .hero .lede { max-width: 34rem; margin: 0; }
 
-  .ask { margin-top: 2rem; padding: 1.25rem 1.25rem 1.375rem; background: rgb(255 253 249 / 0.75); border: 1px solid var(--color-line); border-radius: 20px; max-width: 38rem; }
+  .ask { align-self: end; padding: 1.25rem 1.25rem 1.375rem; background: rgb(255 253 249 / 0.75); border: 1px solid var(--color-line); border-radius: 20px; max-width: 38rem; }
   .ask-q { font-family: var(--font-display); font-size: 1.375rem; margin: 0 0 0.875rem; }
   .ask-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; margin: 0; padding: 0; }
   .ask-chip { padding-left: 0.625rem; color: var(--color-ink); transition: background-color var(--dur) var(--ease), border-color var(--dur) var(--ease); }
@@ -227,10 +226,10 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
   .btn-go { background: var(--color-primary); }
   .btn-go:hover { background: var(--color-ink); }
 
-  .hero-visual { position: relative; animation: rise 600ms 120ms var(--ease) both; }
-  .arch { aspect-ratio: 4 / 5; border-radius: 999px 999px 28px 28px; overflow: hidden; background: var(--color-surface-soft); border: 1px solid var(--color-line); }
-  .arch :global(img) { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .ticket { position: absolute; left: -2.5rem; top: 3.5rem; display: grid; gap: 0.125rem; padding: 1rem 1.25rem 1.125rem; min-width: 13rem; box-shadow: 0 10px 30px -12px rgb(15 44 61 / 0.25); }
+  .hero-visual { grid-column: 1 / -1; position: relative; margin-top: 1rem; animation: rise 600ms 120ms var(--ease) both; }
+  .frame { aspect-ratio: 16 / 9; border-radius: 28px; overflow: hidden; border: 1px solid var(--color-line); background: var(--color-surface-soft); }
+  .frame :global(img) { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ticket { position: absolute; right: 2.5rem; bottom: 0; transform: translateY(45%); display: grid; gap: 0.125rem; padding: 1rem 1.25rem 1.125rem; min-width: 13rem; box-shadow: 0 10px 30px -12px rgb(15 44 61 / 0.25); }
   .ticket-label { font-size: 0.75rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-primary); }
   .ticket-num { font-family: var(--font-display); font-size: 3rem; line-height: 1.05; }
   .ticket-name { font-weight: 500; }
@@ -285,8 +284,8 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
 
   @media (max-width: 60rem) {
     .hero-grid { grid-template-columns: 1fr; }
-    .hero-visual { max-width: 30rem; width: 100%; margin-inline: auto; }
-    .ticket { left: -0.75rem; top: 2.5rem; }
+    .ask { max-width: none; }
+    .ticket { right: 1.25rem; }
     .section-head { grid-template-columns: 1fr; }
     .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .tile, .tile-wide { grid-column: span 1; }
@@ -297,8 +296,9 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
     .tiles { grid-template-columns: 1fr; }
     .tile, .tile-wide { grid-column: span 1; }
     .tile-art, .tile-wide .tile-art { aspect-ratio: 16 / 9; }
-    .arch { aspect-ratio: 1 / 1; }
-    .ticket { position: relative; left: auto; top: auto; display: inline-grid; margin: -3rem 0 0 1rem; }
+    .frame { aspect-ratio: 3 / 2; border-radius: 20px; }
+    .frame :global(img) { object-position: 15% 50%; }
+    .ticket { position: relative; right: auto; transform: none; display: inline-grid; margin: -2.5rem 0 0 1rem; }
     .ask { padding: 1rem; }
   }
   @media (prefers-reduced-motion: reduce) {
