@@ -49,6 +49,10 @@
       "value": 50,
       "source": "https://babyletto.com/products/palma-4-in-1-convertible-crib-with-toddler-bed-conversion-kit"
     },
+    "bigKidBed": {
+      "value": true,
+      "source": "https://babyletto.com/products/palma-4-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
     "convertsTo": {
       "value": "Toddler bed, daybed and full-size bed (toddler kit included; full-size kit M7689 sold separately)",
       "source": "https://babyletto.com/products/palma-4-in-1-convertible-crib-with-toddler-bed-conversion-kit"

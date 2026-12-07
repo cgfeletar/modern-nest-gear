@@ -1,0 +1,11 @@
+{
+  "category": "cribs",
+  "title": "Cribs for small spaces",
+  "short": "Small spaces",
+  "intro": "Nursery doubling as the office, or the closet with ambitions? Every crib here is 41 in long or shorter. Minis take a smaller mattress than full-size cribs, so buy sheets to match.",
+  "rules": [{ "spec": "footprintIn", "op": "lte", "value": 41, "dim": 0 }],
+  "ruleText": "41 in long or shorter",
+  "sort": { "spec": "footprintIn", "dir": "asc", "dim": 0 },
+  "highlight": ["footprintIn"],
+  "related": ["cribs-that-become-a-big-kid-bed", "greenguard-gold-cribs"]
+}

@@ -62,9 +62,15 @@ export function fieldOf(category: string, key: string) {
   return categoryBySlug[category].fields.find((f) => f.key === key);
 }
 
-export function meets(p: Product, rule: Pick<Filter, 'spec' | 'op' | 'value'>): boolean {
+/** One dimension of a size (0 = L, 1 = W, 2 = H) when `dim` is set, otherwise the usual sort value. */
+function pick(field: SpecField | undefined, v: Value | undefined, dim?: number) {
+  if (dim !== undefined && Array.isArray(v)) return v[dim];
+  return sortValue(field, v);
+}
+
+export function meets(p: Product, rule: Pick<Filter, 'spec' | 'op' | 'value'> & { dim?: number }): boolean {
   const field = fieldOf(p.data.category, rule.spec);
-  const v = sortValue(field, p.data.specs[rule.spec]?.value);
+  const v = pick(field, p.data.specs[rule.spec]?.value, rule.dim);
   if (v === undefined) return false;
   const target = typeof rule.value === 'boolean' ? (rule.value ? 1 : 0) : rule.value;
   if (rule.op === 'eq') return v === target;
@@ -72,11 +78,11 @@ export function meets(p: Product, rule: Pick<Filter, 'spec' | 'op' | 'value'>): 
   return rule.op === 'gte' ? v >= target : v <= target;
 }
 
-export function sortProducts(list: Product[], category: string, spec: string, dir: 'asc' | 'desc') {
+export function sortProducts(list: Product[], category: string, spec: string, dir: 'asc' | 'desc', dim?: number) {
   const field = fieldOf(category, spec);
   return [...list].sort((a, b) => {
-    const av = sortValue(field, a.data.specs[spec]?.value);
-    const bv = sortValue(field, b.data.specs[spec]?.value);
+    const av = pick(field, a.data.specs[spec]?.value, dim);
+    const bv = pick(field, b.data.specs[spec]?.value, dim);
     if (av === undefined) return 1;
     if (bv === undefined) return -1;
     const c = typeof av === 'number' && typeof bv === 'number' ? av - bv : String(av).localeCompare(String(bv));
@@ -88,7 +94,7 @@ export function sortProducts(list: Product[], category: string, spec: string, di
 export async function listProducts(list: BestList) {
   const pool = (await getProducts(list.data.category)).filter((p) => p.data.recall.status !== 'open');
   const matching = pool.filter((p) => list.data.rules.every((r) => meets(p, r)));
-  return sortProducts(matching, list.data.category, list.data.sort.spec, list.data.sort.dir);
+  return sortProducts(matching, list.data.category, list.data.sort.spec, list.data.sort.dir, list.data.sort.dim);
 }
 
 /** The "best for" lists that have enough products to publish. */

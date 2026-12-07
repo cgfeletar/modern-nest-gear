@@ -7,7 +7,7 @@ PRODUCTS = {
   retailers=[{'name':'Babylist','url':'https://www.babylist.com/gp/babyletto-gelato-4-in-1-convertible-crib-with-conversion-kit/14242/30270'}],
   sources=dict(gf='https://babyletto.com/products/gelato-4-in-1-convertible-crib-with-toddler-bed-conversion-kit'),
   specs=dict(footprintIn=([55,31,35.25],'gf'), interiorIn=([52,28],'gf'), mattressPositions=(4,'gf'), weightLb=(46.29,'gf'), weightLimitLb=(50,'gf'),
-   convertsTo=('Toddler bed, daybed and full-size bed (toddler kit included; full-size kit M5789 sold separately)','gf'),
+   bigKidBed=(True,'gf'), convertsTo=('Toddler bed, daybed and full-size bed (toddler kit included; full-size kit M5789 sold separately)','gf'),
    material=('Solid New Zealand pine','gf'), greenguardGold=(True,'gf'))),
  'babyletto-palma': dict(
   name='Babyletto Palma 4-in-1 Crib', brand='Babyletto', model='Palma 4-in-1 Convertible Crib with Toddler Bed Conversion Kit', subtype='Convertible',
@@ -16,7 +16,7 @@ PRODUCTS = {
   retailers=[{'name':'Babylist','url':'https://www.babylist.com/gp/babyletto-palma-4-in-1-convertible-crib-with-toddler-bed-conversion-kit/15801/2094871'},{'name':'Target','url':'https://www.target.com/p/-/A-1006630318'}],
   sources=dict(bp='https://babyletto.com/products/palma-4-in-1-convertible-crib-with-toddler-bed-conversion-kit'),
   specs=dict(footprintIn=([55.5,29.5,44.5],'bp'), interiorIn=([52,28],'bp'), mattressPositions=(4,'bp'), weightLb=(75,'bp'), weightLimitLb=(50,'bp'),
-   convertsTo=('Toddler bed, daybed and full-size bed (toddler kit included; full-size kit M7689 sold separately)','bp'),
+   bigKidBed=(True,'bp'), convertsTo=('Toddler bed, daybed and full-size bed (toddler kit included; full-size kit M7689 sold separately)','bp'),
    material=('Solid New Zealand pine; headboard in acacia veneered TSCA compliant engineered wood','bp'), greenguardGold=(True,'bp'))),
  'davinci-otto-mini': dict(
   name='DaVinci Otto 3-in-1 Mini Crib', brand='DaVinci', model='Otto 3-in-1 Convertible Mini Crib with 4" Mattress', subtype='Mini',
@@ -35,7 +35,7 @@ PRODUCTS = {
   sources=dict(cf='https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib'),
   specs=dict(footprintIn=([40.25,25.25,43.5],'cf'), mattressSize=('Mini crib mattress, 24 × 38 in (1 in waterproof pad included)','cf'),
    interiorIn=([37,24],'cf'), mattressPositions=(4,'cf'), weightLb=(53.5,'cf'), weightLimitLb=(45,'cf'),
-   convertsTo=('Twin bed (kit M5789 sold separately)','cf'), wheels=(True,'cf','Wheels lock to keep the crib in place'),
+   bigKidBed=(True,'cf'), convertsTo=('Twin bed (kit M5789 sold separately)','cf'), wheels=(True,'cf','Wheels lock to keep the crib in place'),
    greenguardGold=(True,'cf'))),
 }
 for _v in PRODUCTS.values():

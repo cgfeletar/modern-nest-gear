@@ -40,7 +40,7 @@ PRODUCTS = {
   specs=dict(footprintIn=([39.75,26,35],'bg'), mattressSize=('Mini crib mattress (1.5 in waterproof pad included)','bg','Babyletto recommends 37 × 23.5 in'),
    interiorIn=([37,24],'bg'), mattressPositions=(4,'bg'), weightLb=(37,'bg'), weightLimitLb=(45,'bg'),
    useLimit=('Child reaches 35 in tall or starts to climb','bg'),
-   convertsTo=('Toddler bed, daybed and twin bed (kits sold separately)','bg'), wheels=(False,'bg'),
+   bigKidBed=(True,'bg'), convertsTo=('Toddler bed, daybed and twin bed (kits sold separately)','bg'), wheels=(False,'bg'),
    material=('Solid New Zealand pine','bg'), greenguardGold=(True,'bg'))),
  'davinci-kalani': dict(
   name='DaVinci Kalani 4-in-1 Crib', brand='DaVinci', model='Kalani 4-in-1 Convertible Crib', subtype='Convertible',
@@ -49,7 +49,7 @@ PRODUCTS = {
   retailers=[{'name':'Target','url':'https://www.target.com/p/davinci-kalani-4-in-1-convertible-crib/-/A-1007325103'}],
   sources=dict(dk='https://davincibaby.com/products/kalani-4-in-1-convertible-crib'),
   specs=dict(footprintIn=([54.5,35,42],'dk'), interiorIn=([52,28],'dk'), mattressPositions=(4,'dk'), weightLb=(56,'dk'), weightLimitLb=(50,'dk'),
-   convertsTo=('Toddler bed, daybed and full-size bed (toddler kit M3099 and full-size kit M4799 sold separately)','dk'),
+   bigKidBed=(True,'dk'), convertsTo=('Toddler bed, daybed and full-size bed (toddler kit M3099 and full-size kit M4799 sold separately)','dk'),
    material=('Solid New Zealand pine (FSC certified)','dk'), greenguardGold=(True,'dk'))),
  'ikea-sniglar': dict(
   name='IKEA SNIGLAR Crib', brand='IKEA', model='SNIGLAR Crib, beech', subtype='Standard',

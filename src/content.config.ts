@@ -91,10 +91,11 @@ const best = defineCollection({
     title: z.string(),
     short: z.string(),
     intro: z.string(),
-    rules: z.array(z.object({ spec: z.string(), op: z.enum(['gte', 'lte', 'eq']), value: z.union([z.number(), z.boolean(), z.string()]) })).min(1),
+    // dim picks one side of a size (0 = L, 1 = W, 2 = H); without it a size compares by volume.
+    rules: z.array(z.object({ spec: z.string(), op: z.enum(['gte', 'lte', 'eq']), value: z.union([z.number(), z.boolean(), z.string()]), dim: z.number().int().min(0).max(2).optional() })).min(1),
     ruleText: z.string(),
     why: z.object({ text: z.string(), source: z.url() }).optional(),
-    sort: z.object({ spec: z.string(), dir: z.enum(['asc', 'desc']) }),
+    sort: z.object({ spec: z.string(), dir: z.enum(['asc', 'desc']), dim: z.number().int().min(0).max(2).optional() }),
     highlight: z.array(z.string()).min(1),
     related: z.array(z.string()).default([]),
   }),

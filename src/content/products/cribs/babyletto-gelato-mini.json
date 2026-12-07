@@ -54,6 +54,10 @@
       "value": "Child reaches 35 in tall or starts to climb",
       "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
     },
+    "bigKidBed": {
+      "value": true,
+      "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
+    },
     "convertsTo": {
       "value": "Toddler bed, daybed and twin bed (kits sold separately)",
       "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"

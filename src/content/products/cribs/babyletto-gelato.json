@@ -45,6 +45,10 @@
       "value": 50,
       "source": "https://babyletto.com/products/gelato-4-in-1-convertible-crib-with-toddler-bed-conversion-kit"
     },
+    "bigKidBed": {
+      "value": true,
+      "source": "https://babyletto.com/products/gelato-4-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
     "convertsTo": {
       "value": "Toddler bed, daybed and full-size bed (toddler kit included; full-size kit M5789 sold separately)",
       "source": "https://babyletto.com/products/gelato-4-in-1-convertible-crib-with-toddler-bed-conversion-kit"

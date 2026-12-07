@@ -271,6 +271,7 @@ export const categories: Category[] = [
       { id: 'mesh', label: 'Mesh sides', spec: 'meshSides', op: 'eq', value: true },
       { id: 'travel', label: 'Folds for travel', spec: 'foldsForTravel', op: 'eq', value: true },
       { id: 'wheels', label: 'Wheels', spec: 'wheels', op: 'eq', value: true },
+      { id: 'big-kid-bed', label: 'Becomes a twin or full bed', spec: 'bigKidBed', op: 'eq', value: true },
     ],
     defaultSort: { spec: 'weightLimitLb', dir: 'desc' },
     glossary: [
@@ -295,6 +296,7 @@ export const categories: Category[] = [
       f('weightLimitLb', 'Weight limit', 'Limits from the manual', 'number', { unit: 'lb', table: true, short: 'Limit', stat: true }),
       f('useLimit', 'Stop using when', 'Limits from the manual', 'text', { table: true, short: 'Stop using when' }),
       f('convertsTo', 'Converts to', 'Converts', 'text', { table: true, short: 'Converts to', stat: true }),
+      f('bigKidBed', 'Converts to a twin or full-size bed', 'Converts', 'bool'),
       f('wheels', 'Wheels', 'Build', 'bool', { table: true }),
       f('material', 'Material', 'Build', 'text', { table: true, short: 'Material', stat: true }),
       f('greenguardGold', 'GREENGUARD Gold certified', 'Certifications', 'bool', { table: true, short: 'GREENGUARD Gold' }),
@@ -303,6 +305,7 @@ export const categories: Category[] = [
     filters: [
       { id: 'greenguard', label: 'GREENGUARD Gold', spec: 'greenguardGold', op: 'eq', value: true },
       { id: 'wheels', label: 'Wheels', spec: 'wheels', op: 'eq', value: true },
+      { id: 'big-kid-bed', label: 'Becomes a twin or full bed', spec: 'bigKidBed', op: 'eq', value: true },
     ],
     defaultSort: { spec: 'footprintIn', dir: 'asc' },
     glossary: [
