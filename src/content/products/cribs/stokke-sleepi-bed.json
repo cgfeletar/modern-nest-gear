@@ -1,0 +1,53 @@
+{
+  "name": "Stokke Sleepi Bed",
+  "brand": "Stokke",
+  "model": "Sleepi 2-in-1 Bed (V3)",
+  "category": "cribs",
+  "subtype": "Convertible",
+  "summary": "The oval beech crib. Stokke rates it from newborn to 5 years; take one side off and it's a toddler bed. It needs Stokke's own oval mattress.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.stokke.com/USA/en-us/591602.html",
+  "retailers": [
+    {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/products/stokke-2023-sleepi-bed-hazy-grey"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        55.5,
+        29.1,
+        33.1
+      ],
+      "source": "https://www.stokke.com/USA/en-us/591602.html",
+      "note": "Stokke lists W 29.1 × H 33.1 × D 55.5 in"
+    },
+    "mattressSize": {
+      "value": "Stokke Sleepi Bed mattress (oval; sold separately)",
+      "source": "https://www.stokke.com/USA/en-us/591602.html"
+    },
+    "weightLb": {
+      "value": 47.4,
+      "source": "https://www.stokke.com/USA/en-us/591602.html"
+    },
+    "weightLimitLb": {
+      "value": 264,
+      "source": "https://www.stokke.com/USA/en-us/591602.html",
+      "note": "Stokke lists \"suitable for weight 120 kg / 264 lbs\" and ages 0 to 60 months"
+    },
+    "convertsTo": {
+      "value": "Toddler bed (remove one side)",
+      "source": "https://www.stokke.com/USA/en-us/591602.html"
+    },
+    "material": {
+      "value": "Beech wood; curved parts beech laminate; plates beech plywood",
+      "source": "https://www.stokke.com/USA/en-us/591602.html"
+    }
+  },
+  "conflicts": []
+}

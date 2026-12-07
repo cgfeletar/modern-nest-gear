@@ -248,7 +248,7 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 
 # Cribs
 
-12 cribs as of Dec 6, 2026 (two batches of 6). The crib table gained five columns: interior size, crib weight, weight limit, "stop using when" and wheels.
+17 cribs as of Dec 6, 2026. The crib table gained five columns: interior size, crib weight, weight limit, "stop using when" and wheels.
 
 ## Specs to check
 - [ ] **IKEA SNIGLAR:** IKEA's US page gives size, mattress size, the 50 lb max load and "solid beech", but not the number of base heights or whether a side comes off, so those are blank. IKEA's printed guide and its Puerto Rico store page say the base sits at two heights. The link is IKEA's US page for article 502.485.41 (its address oddly says "gulliver"). Swap in a cleaner URL if you find one.
@@ -262,6 +262,11 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 - [ ] **Oeuf Sparrow and Classic:** no crib weight limit on Oeuf's pages. Oeuf gives the toddler bed limit (age 5 to 6 or 45 in) but not one for the crib.
 - [ ] **Nursery Works Vetro:** the only retailer link we have is Perigold.
 
+## Batch 3 (premium)
+- [ ] **Stokke Sleepi Bed:** Stokke's spec panel says "suitable for weight 120 kg / 264 lbs", so that's what the weight limit column shows. It reads like a bed limit, not a crib limit; check the manual and tell me if you'd rather show a dash. Stokke's "What's included" panel ticks the wheels, but the description says wheels are sold separately, so wheels are blank. A "Greenguard" badge shows, but not "Gold", so GREENGUARD Gold is blank. Stokke's 2007 recall was for Sleepi foam mattresses, not the crib.
+- [ ] **Kalon Caravan:** Kalon gives no crib weight or weight limit. The 50 lb on Modern Nursery's page is a retailer number; left blank for now.
+- [ ] **Ubabub Nifty Timber:** specs come from babyletto.com, which sells it under the same parent company. Kalon, Ubabub and the Otto had no CPSC recalls.
+
 ## Recalls
 - [ ] No open recalls. Three cribs show a past-recall note for older units, same as the strollers: IKEA SNIGLAR (model 60091931, 2005 to 2010), DaVinci Jenny Lind (made May to Dec 2012), Oeuf Sparrow (models 1SPCR to 5SPCR, 2007 to Jan 2014). A Munire "Essex" crib recall from 2008 is a different company, not Delta's Essex.
 - [ ] Earlier note: no CPSC recalls for any of the first 6 current models (checked Dec 6, 2026). IKEA recalled an older SNIGLAR crib (model 60091931, sold 2005 to 2010) in 2011 for short mattress support bolts; the current crib has a different article number. DaVinci's 2015 crib recall covered the Reagan, Emily, Jamie and Jenny Lind, not the Kalani.
@@ -271,4 +276,6 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 - [ ] **Babyletto Sprout 4-in-1:** Babyletto's spec panel wouldn't load in my tools. Easy add once it's readable.
 - [ ] **Bloom Alma Mini:** Bloom's text doesn't name its size, and retailers say 23 in tall while Bloom's size page lists 36 in. Skipped until that's clear.
 - [ ] **Delta Children Riverside and Geneva:** both "No Longer Available" on Delta's site.
+- [ ] **Babyletto Harlow, Oeuf Rhea, Nursery Works Luma:** brand pages didn't expose specs to my tools.
+- [ ] **Charlie Crane KIMI and Ubabub Pod:** listed to European or Australian standards (KIMI is also rated from 6 months), so they don't fit a US crib table.
 - [ ] **Stokke Sleepi Mini:** Stokke's comparison page lists odd numbers for it (a 264 lb max weight, "up until 6 months"), so it waits until the product page or manual can be checked.

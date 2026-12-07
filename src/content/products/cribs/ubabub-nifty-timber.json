@@ -1,0 +1,66 @@
+{
+  "name": "Ubabub Nifty Timber 3-in-1 Crib",
+  "brand": "Ubabub",
+  "model": "Nifty Timber 3-in-1 Crib (US0310)",
+  "category": "cribs",
+  "subtype": "Convertible",
+  "summary": "Chunky flat slats and flared legs, very mid-century. It's heavy at 104 lb, with four mattress heights and a toddler kit sold separately.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://babyletto.com/products/nifty-timber-3-in-1-crib",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/ubabub-nifty-timber-3-in-1-crib/15452/272990"
+    },
+    {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/products/ubabub-nifty-timber-3-in-1-crib-warm-white-finish"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        54.5,
+        31.75,
+        35.5
+      ],
+      "source": "https://babyletto.com/products/nifty-timber-3-in-1-crib"
+    },
+    "interiorIn": {
+      "value": [
+        52,
+        28
+      ],
+      "source": "https://babyletto.com/products/nifty-timber-3-in-1-crib"
+    },
+    "mattressPositions": {
+      "value": 4,
+      "source": "https://babyletto.com/products/nifty-timber-3-in-1-crib"
+    },
+    "weightLb": {
+      "value": 104,
+      "source": "https://babyletto.com/products/nifty-timber-3-in-1-crib"
+    },
+    "weightLimitLb": {
+      "value": 50,
+      "source": "https://babyletto.com/products/nifty-timber-3-in-1-crib"
+    },
+    "convertsTo": {
+      "value": "Toddler bed and daybed (toddler kit UB0399 sold separately)",
+      "source": "https://babyletto.com/products/nifty-timber-3-in-1-crib"
+    },
+    "material": {
+      "value": "American poplar hardwood, walnut veneer and TSCA certified engineered wood",
+      "source": "https://babyletto.com/products/nifty-timber-3-in-1-crib"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://babyletto.com/products/nifty-timber-3-in-1-crib"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Kalon Studios Caravan Crib",
+  "brand": "Kalon Studios",
+  "model": "Caravan Crib",
+  "category": "cribs",
+  "subtype": "Convertible",
+  "summary": "Solid ash, white oak or walnut with a plant-based oil finish, made in Europe. It works as a three-walled toddler bed with no kit; the Divan kit is extra.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://kalonstudios.com/shop/caravan-crib/",
+  "retailers": [
+    {
+      "name": "Modern Nursery",
+      "url": "https://www.modernnursery.com/products/kalon-studios-caravan-crib"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        54.5,
+        30,
+        34
+      ],
+      "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1"
+    },
+    "mattressSize": {
+      "value": "Standard crib mattress, at least 27 1/4 × 51 5/8 in, 4 to 6 in thick",
+      "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1"
+    },
+    "mattressPositions": {
+      "value": 2,
+      "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1",
+      "note": "Mattress support 18.7 in or 7.5 in from the floor"
+    },
+    "convertsTo": {
+      "value": "Three-walled toddler bed as-is; Caravan Divan with conversion kit (sold separately)",
+      "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1"
+    },
+    "material": {
+      "value": "Solid ash, white oak or black walnut; plant-based oil/wax finish",
+      "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1"
+    }
+  },
+  "conflicts": []
+}
