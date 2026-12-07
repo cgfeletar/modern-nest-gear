@@ -1,0 +1,66 @@
+{
+  "name": "Babyletto Palma 4-in-1 Crib",
+  "brand": "Babyletto",
+  "model": "Palma 4-in-1 Convertible Crib with Toddler Bed Conversion Kit",
+  "category": "cribs",
+  "subtype": "Convertible",
+  "summary": "A tall headboard in acacia veneer over solid pine. At 44.5 in it's one of the taller cribs here; toddler kit included, full-size kit extra.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://babyletto.com/products/palma-4-in-1-convertible-crib-with-toddler-bed-conversion-kit",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/babyletto-palma-4-in-1-convertible-crib-with-toddler-bed-conversion-kit/15801/2094871"
+    },
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-1006630318"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        55.5,
+        29.5,
+        44.5
+      ],
+      "source": "https://babyletto.com/products/palma-4-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "interiorIn": {
+      "value": [
+        52,
+        28
+      ],
+      "source": "https://babyletto.com/products/palma-4-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "mattressPositions": {
+      "value": 4,
+      "source": "https://babyletto.com/products/palma-4-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "weightLb": {
+      "value": 75,
+      "source": "https://babyletto.com/products/palma-4-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "weightLimitLb": {
+      "value": 50,
+      "source": "https://babyletto.com/products/palma-4-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "convertsTo": {
+      "value": "Toddler bed, daybed and full-size bed (toddler kit included; full-size kit M7689 sold separately)",
+      "source": "https://babyletto.com/products/palma-4-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "material": {
+      "value": "Solid New Zealand pine; headboard in acacia veneered TSCA compliant engineered wood",
+      "source": "https://babyletto.com/products/palma-4-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://babyletto.com/products/palma-4-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    }
+  },
+  "conflicts": []
+}

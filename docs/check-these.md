@@ -248,7 +248,7 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 
 # Cribs
 
-17 cribs as of Dec 6, 2026. The crib table gained five columns: interior size, crib weight, weight limit, "stop using when" and wheels.
+21 cribs as of Dec 6, 2026. The crib table gained five columns: interior size, crib weight, weight limit, "stop using when" and wheels.
 
 ## Specs to check
 - [ ] **IKEA SNIGLAR:** IKEA's US page gives size, mattress size, the 50 lb max load and "solid beech", but not the number of base heights or whether a side comes off, so those are blank. IKEA's printed guide and its Puerto Rico store page say the base sits at two heights. The link is IKEA's US page for article 502.485.41 (its address oddly says "gulliver"). Swap in a cleaner URL if you find one.
@@ -266,6 +266,10 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 - [ ] **Stokke Sleepi Bed:** Stokke's spec panel says "suitable for weight 120 kg / 264 lbs", so that's what the weight limit column shows. It reads like a bed limit, not a crib limit; check the manual and tell me if you'd rather show a dash. Stokke's "What's included" panel ticks the wheels, but the description says wheels are sold separately, so wheels are blank. A "Greenguard" badge shows, but not "Gold", so GREENGUARD Gold is blank. Stokke's 2007 recall was for Sleepi foam mattresses, not the crib.
 - [ ] **Kalon Caravan:** Kalon gives no crib weight or weight limit. The 50 lb on Modern Nursery's page is a retailer number; left blank for now.
 - [ ] **Ubabub Nifty Timber:** specs come from babyletto.com, which sells it under the same parent company. Kalon, Ubabub and the Otto had no CPSC recalls.
+
+## Batch 4
+- [ ] **DaVinci Otto Mini and Charlie Folding Mini:** DaVinci gives 45 lb but no height or climbing rule for its minis (Babyletto's minis say 35 in or climbing). Check the manuals. DaVinci's page doesn't give the Otto Mini's wheels or the Charlie's folded size.
+- [ ] **DaVinci Kalani Mini:** its old page now redirects to DaVinci's mini list, so it's likely discontinued. Not added.
 
 ## Recalls
 - [ ] No open recalls. Three cribs show a past-recall note for older units, same as the strollers: IKEA SNIGLAR (model 60091931, 2005 to 2010), DaVinci Jenny Lind (made May to Dec 2012), Oeuf Sparrow (models 1SPCR to 5SPCR, 2007 to Jan 2014). A Munire "Essex" crib recall from 2008 is a different company, not Delta's Essex.

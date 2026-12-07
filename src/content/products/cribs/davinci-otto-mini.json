@@ -1,0 +1,66 @@
+{
+  "name": "DaVinci Otto 3-in-1 Mini Crib",
+  "brand": "DaVinci",
+  "model": "Otto 3-in-1 Convertible Mini Crib with 4\" Mattress",
+  "category": "cribs",
+  "subtype": "Mini",
+  "summary": "The Otto shrunk to mini size, and it comes with a real 4 in mattress instead of a thin pad. Four heights; toddler kit extra.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://davincibaby.com/products/otto-3-in-1-convertible-mini-crib-with-4-mattress",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/davinci-otto-3-in-1-convertible-mini-crib-with-4-mattress/28394/1304621"
+    },
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/davinci-otto-3-in-1-convertible-mini-crib-with-4-mattress/-/A-1007266607"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        38.5,
+        25.5,
+        34.75
+      ],
+      "source": "https://davincibaby.com/products/otto-3-in-1-convertible-mini-crib-with-4-mattress"
+    },
+    "mattressSize": {
+      "value": "Mini crib mattress, 24 × 38 in (4 in mattress included)",
+      "source": "https://davincibaby.com/products/otto-3-in-1-convertible-mini-crib-with-4-mattress"
+    },
+    "interiorIn": {
+      "value": [
+        37,
+        24
+      ],
+      "source": "https://davincibaby.com/products/otto-3-in-1-convertible-mini-crib-with-4-mattress"
+    },
+    "mattressPositions": {
+      "value": 4,
+      "source": "https://davincibaby.com/products/otto-3-in-1-convertible-mini-crib-with-4-mattress"
+    },
+    "weightLb": {
+      "value": 51.5,
+      "source": "https://davincibaby.com/products/otto-3-in-1-convertible-mini-crib-with-4-mattress"
+    },
+    "weightLimitLb": {
+      "value": 45,
+      "source": "https://davincibaby.com/products/otto-3-in-1-convertible-mini-crib-with-4-mattress"
+    },
+    "convertsTo": {
+      "value": "Toddler bed and daybed (toddler kit M22599 sold separately)",
+      "source": "https://davincibaby.com/products/otto-3-in-1-convertible-mini-crib-with-4-mattress"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://davincibaby.com/products/otto-3-in-1-convertible-mini-crib-with-4-mattress"
+    }
+  },
+  "conflicts": []
+}

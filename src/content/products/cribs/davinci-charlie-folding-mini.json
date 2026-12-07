@@ -1,0 +1,71 @@
+{
+  "name": "DaVinci Charlie Folding Mini Crib",
+  "brand": "DaVinci",
+  "model": "Charlie Folding Portable 3-in-1 Mini Crib (M12898)",
+  "category": "cribs",
+  "subtype": "Mini",
+  "summary": "A folding mini crib on locking wheels with a 1 in pad in the box. Later it becomes a twin bed with a kit sold separately.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/davinci-charlie-folding-portable-3-in-1-mini-crib/38213/1472108"
+    },
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/product/-/A-1007124776"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        40.25,
+        25.25,
+        43.5
+      ],
+      "source": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib"
+    },
+    "mattressSize": {
+      "value": "Mini crib mattress, 24 × 38 in (1 in waterproof pad included)",
+      "source": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib"
+    },
+    "interiorIn": {
+      "value": [
+        37,
+        24
+      ],
+      "source": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib"
+    },
+    "mattressPositions": {
+      "value": 4,
+      "source": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib"
+    },
+    "weightLb": {
+      "value": 53.5,
+      "source": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib"
+    },
+    "weightLimitLb": {
+      "value": 45,
+      "source": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib"
+    },
+    "convertsTo": {
+      "value": "Twin bed (kit M5789 sold separately)",
+      "source": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib",
+      "note": "Wheels lock to keep the crib in place"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib"
+    }
+  },
+  "conflicts": []
+}
