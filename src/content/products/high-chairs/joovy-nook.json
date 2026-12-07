@@ -1,0 +1,75 @@
+{
+  "name": "Joovy Nook High Chair",
+  "brand": "Joovy",
+  "model": "Nook Compact Fold Swing Open Tray High Chair",
+  "category": "high-chairs",
+  "subtype": "Compact",
+  "summary": "Folds flat to 9 in and weighs 15 lb, with a 50 lb limit. The tray swings open to one side, and its insert goes in the dishwasher.",
+  "lastChecked": "2026-12-07",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-07"
+  },
+  "productUrl": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/joovy-new-nook-high-chair/-/A-51962744"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/joovy-nook-high-chair/13341/40190"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        23.5,
+        32,
+        41
+      ],
+      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray",
+      "note": "Listed as 41 in H × 23.5 in W × 32 in L"
+    },
+    "foldedIn": {
+      "value": [
+        23.5,
+        28.5,
+        9
+      ],
+      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray",
+      "note": "Listed as 9 in H × 23.5 in W × 28.5 in L"
+    },
+    "weightLb": {
+      "value": 15,
+      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray"
+    },
+    "weightLimitLb": {
+      "value": 50,
+      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray"
+    },
+    "ageRange": {
+      "value": "From 6 months, up to 50 lb",
+      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray",
+      "note": "Four depth positions"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray",
+      "note": "The removable tray insert"
+    }
+  },
+  "conflicts": []
+}

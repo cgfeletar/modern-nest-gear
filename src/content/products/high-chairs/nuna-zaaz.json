@@ -1,0 +1,77 @@
+{
+  "name": "Nuna ZAAZ High Chair",
+  "brand": "Nuna",
+  "model": "ZAAZ",
+  "category": "high-chairs",
+  "subtype": "Convertible",
+  "summary": "A grow-with-me chair that holds up to 220 lb once the tray and harness come off. The removable plastic parts go in the dishwasher.",
+  "lastChecked": "2026-12-07",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-07",
+    "url": "https://www.cpsc.gov/Recalls/2016/Nuna-Baby-Essentials-Recalls-High-Chairs",
+    "note": "A 2016 recall covered ZAAZ chairs with model numbers HC-07-004, -005, -006, -009 and HC-08-004, -005, -006, -009, for a fall hazard. Nuna sends a free replacement arm bar. The model number is on the label under the chair."
+  },
+  "productUrl": "https://nunababy.com/usa/zaaz-easy-clean-high-chair",
+  "retailers": [
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://potterybarnkids.com/products/nuna-zaaz-high-chair/?pkey=cnuna"
+    },
+    {
+      "name": "Strolleria",
+      "url": "https://strolleria.com/products/nuna-zaaz-high-chair"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        17.75,
+        25.75,
+        34.25
+      ],
+      "source": "https://nunababy.com/usa/zaaz-easy-clean-high-chair",
+      "note": "Listed as L 25.75 × W 17.75 × H 34.25 in"
+    },
+    "weightLb": {
+      "value": 23,
+      "source": "https://nunababy.com/usa/zaaz-easy-clean-high-chair"
+    },
+    "chairLimitLb": {
+      "value": 220,
+      "source": "https://potterybarnkids.com/products/nuna-zaaz-high-chair/?pkey=cnuna"
+    },
+    "ageRange": {
+      "value": "From when a child can sit up unaided",
+      "source": "https://nunababy.com/usa/zaaz-easy-clean-high-chair"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://nunababy.com/usa/zaaz-easy-clean-high-chair",
+      "note": "3- or 5-point harness"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://nunababy.com/usa/zaaz-easy-clean-high-chair"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://nunababy.com/usa/zaaz-easy-clean-high-chair",
+      "note": "Removable plastic parts"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://crateandbarrel.com/nuna-zaaz-frost-white-and-grey-plastic-baby-high-chair/s302668",
+      "note": "Tray, harness and footrest come off"
+    },
+    "material": {
+      "value": "BPA, PVC and DEHP free plastics; aluminum",
+      "source": "https://potterybarnkids.com/products/nuna-zaaz-high-chair/?pkey=cnuna"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://nunababy.com/usa/zaaz-easy-clean-high-chair"
+    }
+  },
+  "conflicts": []
+}

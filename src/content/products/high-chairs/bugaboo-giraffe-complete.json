@@ -1,0 +1,84 @@
+{
+  "name": "Bugaboo Giraffe Complete High Chair",
+  "brand": "Bugaboo",
+  "model": "Giraffe Complete (chair, baby set and tray)",
+  "category": "high-chairs",
+  "subtype": "Convertible",
+  "summary": "An 11 lb beechwood chair that comes with its baby set and tray. Rated to 33 lb as a high chair and 220 lb as a plain chair.",
+  "lastChecked": "2026-12-07",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-07",
+    "url": "https://www.cpsc.gov/Recalls/2025/Bugaboo-North-America-Recalls-Giraffe-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+    "note": "A June 2025 recall covers Giraffe chairs sold May 2023 through April 2025 (item codes 200008001 to 200008005 under the seat): the legs can detach if the screws were not fully tightened at assembly. CPSC says to stop using affected chairs and contact Bugaboo for a free repair kit."
+  },
+  "productUrl": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html",
+  "retailers": [
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://potterybarnkids.com/products/bugaboo-giraffe-complete-high-chair"
+    },
+    {
+      "name": "Bloomingdale's",
+      "url": "https://www.bloomingdales.com/shop/product/p?ID=5677035"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        21.1,
+        23.2,
+        30.1
+      ],
+      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html",
+      "note": "Listed as 23.2 × 21.1 × 30.1 in (L × W × H), in use"
+    },
+    "weightLb": {
+      "value": 11,
+      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html"
+    },
+    "weightLimitLb": {
+      "value": 33,
+      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html",
+      "note": "With the baby set, 6 to 36 months"
+    },
+    "chairLimitLb": {
+      "value": 220,
+      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html",
+      "note": "With no accessories, from 36 months"
+    },
+    "ageRange": {
+      "value": "6 to 36 months with the baby set; from birth with the newborn set, sold separately",
+      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-warm-wood-grey-PP200008003.html"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://www.bloomingdales.com/shop/product/p?ID=5677035"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html"
+    },
+    "convertsTo": {
+      "value": "Kid and adult chair, up to 220 lb, with no accessories",
+      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html"
+    },
+    "material": {
+      "value": "Beechwood, metal and PP plastic",
+      "source": "https://www.bloomingdales.com/shop/product/p?ID=5677035"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html"
+    }
+  },
+  "conflicts": []
+}

@@ -283,3 +283,21 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 - [ ] **Babyletto Harlow, Oeuf Rhea, Nursery Works Luma:** brand pages didn't expose specs to my tools.
 - [ ] **Charlie Crane KIMI and Ubabub Pod:** listed to European or Australian standards (KIMI is also rated from 6 months), so they don't fit a US crib table.
 - [ ] **Stokke Sleepi Mini:** Stokke's comparison page lists odd numbers for it (a 264 lb max weight, "up until 6 months"), so it waits until the product page or manual can be checked.
+
+# High chairs
+
+## Batch 1 (Dec 7, 2026)
+- [ ] **New fields:** high chairs now have two limits (as a high chair, and as a kid or adult chair), plus folds, wheels, tray included, converts to, material and GREENGUARD Gold. Size is width × depth × height.
+- [ ] **Stokke Tripp Trapp:** Stokke's US page gives size, weight and age (6 to 50 months) for the chair with Baby Set, but no weight limit. The weight (21.4 lb) is for the chair, Baby Set and harness as sold. Check the manual for the Baby Set and chair limits.
+- [ ] **IKEA ANTILOP:** IKEA lists the height as 35 3/8 in; the table shows it as 35.38. No chair weight (IKEA only gives package weights) and no harness points ("safety belt included"). IKEA doesn't say whether the tray is dishwasher safe.
+- [ ] **Nuna ZAAZ:** Nuna's US page gives no weight limit; the 220 lb comes from Pottery Barn Kids. Snuggle Bugz says the ZAAZ is leaving Nuna's lineup, and Nuna's page shows it out of stock. Check whether it's discontinued.
+- [ ] **Lalo The Chair:** Lalo's help center gives 33 in from the floor to the top of the seat; that's the height shown. The age range comes from Babylist.
+- [ ] **Bugaboo Giraffe Complete:** Bugaboo's page lists 11 lb and 23.2 × 21.1 × 30.1 in "in use". Pottery Barn Kids lists 14 lb for the Complete set. The Bugaboo page is in its "Pretty Perfect" section; swap in the regular product page if you find one.
+- [ ] **Joovy Nook:** Joovy lists the folded size as 9 in H × 23.5 in W × 28.5 in L; the table shows 23.5 × 28.5 × 9.
+
+## Recalls
+- [ ] No open recalls. Three chairs show a past-recall note, same as strollers and cribs: IKEA ANTILOP (2012, buckle, chairs dated 0607 to 0911 with supplier 17389), Nuna ZAAZ (2016, arm bar, models HC-07 and HC-08) and Bugaboo Giraffe (June 2025, legs, sold May 2023 to April 2025, item codes 200008001 to 200008005). The Giraffe one is recent; tell me if you'd rather mark it as open.
+- [ ] Peg Perego's 2025 Tatamia recall and Stokke's 2022 Clikk recall are different chairs.
+
+## Not added yet
+- [ ] **Peg Perego Siesta:** researched (23 lb, newborn to 45 lb, 9 heights, 5 recline positions, folds, wheels) but I couldn't find Peg Perego's own US page, and retailers don't label which number is width, depth or height. Easy add once the brand page turns up.
