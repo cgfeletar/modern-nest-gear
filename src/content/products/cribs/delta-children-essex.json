@@ -1,0 +1,61 @@
+{
+  "name": "Delta Children Essex 4-in-1 Crib",
+  "brand": "Delta Children",
+  "model": "Essex 4-in-1 Convertible Crib (W103150)",
+  "category": "cribs",
+  "subtype": "Convertible",
+  "summary": "A light, low-priced crib with splayed pine legs. The daybed rail is in the box; the toddler guardrail is extra.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://www.deltachildren.com/products/essex-4-in-1-convertible-crib",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/delta-children-essex-4-in-1-convertible-baby-crib/19782/398690"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        54,
+        29.5,
+        34
+      ],
+      "source": "https://www.deltachildren.com/products/essex-4-in-1-convertible-crib",
+      "note": "Delta lists 54 in wide, 29.5 in deep, 34 in tall"
+    },
+    "mattressSize": {
+      "value": "Standard crib mattress",
+      "source": "https://www.deltachildren.com/products/essex-4-in-1-convertible-crib"
+    },
+    "mattressPositions": {
+      "value": 3,
+      "source": "https://www.deltachildren.com/products/essex-4-in-1-convertible-crib"
+    },
+    "weightLb": {
+      "value": 40.25,
+      "source": "https://www.deltachildren.com/products/essex-4-in-1-convertible-crib"
+    },
+    "weightLimitLb": {
+      "value": 50,
+      "source": "https://www.kohls.com/product/prd-4438210/delta-children-essex-4-in-1-convertible-crib.jsp",
+      "note": "Delta's page doesn't list it; from Kohl's listing"
+    },
+    "convertsTo": {
+      "value": "Toddler bed, daybed and sofa (daybed rail included; toddler guardrail 0094 sold separately)",
+      "source": "https://www.deltachildren.com/products/essex-4-in-1-convertible-crib"
+    },
+    "material": {
+      "value": "New Zealand pine, poplar and TSCA compliant engineered wood",
+      "source": "https://www.deltachildren.com/products/essex-4-in-1-convertible-crib"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://www.deltachildren.com/products/essex-4-in-1-convertible-crib"
+    }
+  },
+  "conflicts": []
+}

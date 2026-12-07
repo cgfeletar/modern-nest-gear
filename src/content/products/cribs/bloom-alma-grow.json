@@ -1,0 +1,57 @@
+{
+  "name": "Bloom Alma Grow Crib",
+  "brand": "Bloom",
+  "model": "alma grow crib",
+  "category": "cribs",
+  "subtype": "Mini",
+  "summary": "A solid beech mini crib on locking wheels that folds flat, with a 4 in mattress in the box. An extension kit turns it into the full-size Alma Papa.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://bloombaby.com/products/alma-grow-crib",
+  "retailers": [
+    {
+      "name": "Bloom",
+      "url": "https://bloombaby.com/products/alma-grow-crib"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        39.5,
+        25.5,
+        36.6
+      ],
+      "source": "https://www.bloombaby.com/pages/alma-cribs",
+      "note": "From Bloom's Alma crib page (newborn to 2 years entry)"
+    },
+    "mattressSize": {
+      "value": "Mini crib mattress, 24 × 38 in (4 in mattress included)",
+      "source": "https://bloombaby.com/products/alma-grow-crib"
+    },
+    "mattressPositions": {
+      "value": 2,
+      "source": "https://bloombaby.com/products/alma-grow-crib"
+    },
+    "convertsTo": {
+      "value": "Full-size Alma Papa crib and toddler bed (extension kit sold separately)",
+      "source": "https://bloombaby.com/products/alma-grow-crib"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://bloombaby.com/products/alma-grow-crib",
+      "note": "4 lockable castors"
+    },
+    "material": {
+      "value": "Solid American beech",
+      "source": "https://bloombaby.com/products/alma-grow-crib"
+    },
+    "assemblyMin": {
+      "value": 15,
+      "source": "https://bloombaby.com/products/alma-grow-crib"
+    }
+  },
+  "conflicts": []
+}

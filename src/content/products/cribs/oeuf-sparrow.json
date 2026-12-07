@@ -1,0 +1,62 @@
+{
+  "name": "Oeuf Sparrow Crib",
+  "brand": "Oeuf",
+  "model": "Sparrow Crib",
+  "category": "cribs",
+  "subtype": "Convertible",
+  "summary": "Slim birch rails and an airy look, made in Europe. Three mattress heights, and a toddler bed kit if you want one later.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-06",
+    "url": "https://www.cpsc.gov/Recalls/2014/Oeuf-Recalls-to-Repair-Cribs",
+    "note": "In 2014, Oeuf recalled Sparrow cribs made July 2007 to January 2014 with model numbers 1SPCR, 2SPCR, 4SPCR or 5SPCR (slats and top rail could detach). The model and date are on the warning label on the mattress support."
+  },
+  "productUrl": "https://oeufnyc.com/products/sparrow-crib",
+  "retailers": [
+    {
+      "name": "Albee Baby",
+      "url": "https://albeebaby.com/products/oeuf-sparrow-crib-white"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        54,
+        29.5,
+        36
+      ],
+      "source": "https://oeufnyc.com/products/sparrow-crib"
+    },
+    "mattressSize": {
+      "value": "Standard crib mattress, no more than 6 in thick",
+      "source": "https://oeufnyc.com/products/sparrow-crib"
+    },
+    "mattressPositions": {
+      "value": 3,
+      "source": "https://oeufnyc.com/products/sparrow-crib"
+    },
+    "weightLb": {
+      "value": 80.7,
+      "source": "https://oeufnyc.com/products/sparrow-crib"
+    },
+    "convertsTo": {
+      "value": "Toddler bed (Sparrow conversion kit sold separately)",
+      "source": "https://oeufnyc.com/products/sparrow-crib"
+    },
+    "material": {
+      "value": "Solid birch and Baltic birch plywood",
+      "source": "https://oeufnyc.com/products/sparrow-crib"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://oeufnyc.com/products/sparrow-crib"
+    },
+    "assemblyMin": {
+      "value": 60,
+      "source": "https://oeufnyc.com/products/sparrow-crib",
+      "note": "About one hour, two adults"
+    }
+  },
+  "conflicts": []
+}

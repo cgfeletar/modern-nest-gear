@@ -248,7 +248,7 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 
 # Cribs
 
-First batch of 6 added Dec 6, 2026. The crib table gained five columns: interior size, crib weight, weight limit, "stop using when" and wheels.
+12 cribs as of Dec 6, 2026 (two batches of 6). The crib table gained five columns: interior size, crib weight, weight limit, "stop using when" and wheels.
 
 ## Specs to check
 - [ ] **IKEA SNIGLAR:** IKEA's US page gives size, mattress size, the 50 lb max load and "solid beech", but not the number of base heights or whether a side comes off, so those are blank. IKEA's printed guide and its Puerto Rico store page say the base sits at two heights. The link is IKEA's US page for article 502.485.41 (its address oddly says "gulliver"). Swap in a cleaner URL if you find one.
@@ -256,9 +256,19 @@ First batch of 6 added Dec 6, 2026. The crib table gained five columns: interior
 - [ ] **Babyletto Gelato Mini:** Babyletto says 4 mattress heights. A Babylist answer says 2. We use Babyletto's 4.
 - [ ] **Babyletto Hudson and Lolly:** no "stop using when" rule on Babyletto's pages for the full-size cribs (the minis say 35 in or climbing). Check the manuals.
 
+## Batch 2
+- [ ] **Delta Children Essex:** Delta's page gives size, weight, 3 heights and GREENGUARD Gold, but no weight limit. The 50 lb comes from Kohl's (Babylist says the same).
+- [ ] **Bloom Alma Grow:** Bloom's own size page lists two cribs without names. We used the "newborn to 2 years (4yr + kit)" entry, 39.5 × 25.5 × 36.6 in, which matches the Grow's description. Worth a glance. Bloom sells it direct, so the "Check price" button goes to Bloom.
+- [ ] **Oeuf Sparrow and Classic:** no crib weight limit on Oeuf's pages. Oeuf gives the toddler bed limit (age 5 to 6 or 45 in) but not one for the crib.
+- [ ] **Nursery Works Vetro:** the only retailer link we have is Perigold.
+
 ## Recalls
-- [ ] No CPSC recalls for any of the 6 current models (checked Dec 6, 2026). IKEA recalled an older SNIGLAR crib (model 60091931, sold 2005 to 2010) in 2011 for short mattress support bolts; the current crib has a different article number. DaVinci's 2015 crib recall covered the Reagan, Emily, Jamie and Jenny Lind, not the Kalani.
+- [ ] No open recalls. Three cribs show a past-recall note for older units, same as the strollers: IKEA SNIGLAR (model 60091931, 2005 to 2010), DaVinci Jenny Lind (made May to Dec 2012), Oeuf Sparrow (models 1SPCR to 5SPCR, 2007 to Jan 2014). A Munire "Essex" crib recall from 2008 is a different company, not Delta's Essex.
+- [ ] Earlier note: no CPSC recalls for any of the first 6 current models (checked Dec 6, 2026). IKEA recalled an older SNIGLAR crib (model 60091931, sold 2005 to 2010) in 2011 for short mattress support bolts; the current crib has a different article number. DaVinci's 2015 crib recall covered the Reagan, Emily, Jamie and Jenny Lind, not the Kalani.
 
 ## Not added yet
 - [ ] **Graco Benton 5-in-1:** Graco cribs are made and sold by Storkcraft, and Graco's own site doesn't list them. Specs would come from Target and Walmart only. Many reviews also say the toddler conversion parts aren't included.
+- [ ] **Babyletto Sprout 4-in-1:** Babyletto's spec panel wouldn't load in my tools. Easy add once it's readable.
+- [ ] **Bloom Alma Mini:** Bloom's text doesn't name its size, and retailers say 23 in tall while Bloom's size page lists 36 in. Skipped until that's clear.
+- [ ] **Delta Children Riverside and Geneva:** both "No Longer Available" on Delta's site.
 - [ ] **Stokke Sleepi Mini:** Stokke's comparison page lists odd numbers for it (a 264 lb max weight, "up until 6 months"), so it waits until the product page or manual can be checked.

@@ -1,0 +1,60 @@
+{
+  "name": "Oeuf Classic Crib",
+  "brand": "Oeuf",
+  "model": "Classic Crib",
+  "category": "cribs",
+  "subtype": "Convertible",
+  "summary": "Oeuf's first crib: white panels on solid birch legs. Heavy at 119 lb, and it becomes a toddler bed with Oeuf's kit.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://oeufnyc.com/products/classic-crib",
+  "retailers": [
+    {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/collections/cribs-toddler-beds-1/products/oeuf-classic-crib-white-birch-1"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        54,
+        29.5,
+        36
+      ],
+      "source": "https://oeufnyc.com/products/classic-crib"
+    },
+    "mattressSize": {
+      "value": "Standard crib mattress, no more than 6 in thick",
+      "source": "https://oeufnyc.com/products/classic-crib"
+    },
+    "mattressPositions": {
+      "value": 3,
+      "source": "https://oeufnyc.com/products/classic-crib"
+    },
+    "weightLb": {
+      "value": 119,
+      "source": "https://oeufnyc.com/products/classic-crib"
+    },
+    "convertsTo": {
+      "value": "Toddler bed (Classic conversion kit sold separately)",
+      "source": "https://oeufnyc.com/products/classic-crib"
+    },
+    "material": {
+      "value": "Solid birch, Baltic birch plywood and eco-MDF",
+      "source": "https://oeufnyc.com/products/classic-crib"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://oeufnyc.com/products/classic-crib"
+    },
+    "assemblyMin": {
+      "value": 60,
+      "source": "https://oeufnyc.com/products/classic-crib",
+      "note": "About one hour"
+    }
+  },
+  "conflicts": []
+}

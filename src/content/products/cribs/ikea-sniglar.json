@@ -7,8 +7,10 @@
   "summary": "IKEA's plain solid beech crib. It takes a standard 27 1/2 × 52 in mattress and holds up to 50 lb; IKEA lists little else.",
   "lastChecked": "2026-12-06",
   "recall": {
-    "status": "none",
-    "checkedAt": "2026-12-06"
+    "status": "resolved",
+    "checkedAt": "2026-12-06",
+    "url": "https://www.cpsc.gov/Recalls/2011/IKEA-Recalls-to-Repair-Cribs-Due-to-Mattress-Support-Collapse-Cribs-Pose-Entrapment-and",
+    "note": "In 2011, IKEA recalled SNIGLAR cribs with model number 60091931, sold October 2005 to June 2010 (mattress support bolts too short). The model number is on the label on the mattress support."
   },
   "productUrl": "https://www.ikea.com/us/en/p/gulliver-crib-white-50248541/",
   "retailers": [

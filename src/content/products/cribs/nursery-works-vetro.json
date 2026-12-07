@@ -1,0 +1,54 @@
+{
+  "name": "Nursery Works Vetro Crib",
+  "brand": "Nursery Works",
+  "model": "Vetro Crib (S1000CA)",
+  "category": "cribs",
+  "subtype": "Standard",
+  "summary": "The clear acrylic crib. You can see straight through it, it weighs 167 lb, and it doesn't convert to anything.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://nurseryworks.net/products/vetro-crib",
+  "retailers": [
+    {
+      "name": "Perigold",
+      "url": "https://www.perigold.com/furniture/pdp/nursery-works-vetro-crib-nwk1222.html"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        54,
+        29.75,
+        35.25
+      ],
+      "source": "https://nurseryworks.net/products/vetro-crib"
+    },
+    "interiorIn": {
+      "value": [
+        52,
+        28
+      ],
+      "source": "https://nurseryworks.net/products/vetro-crib"
+    },
+    "mattressPositions": {
+      "value": 3,
+      "source": "https://nurseryworks.net/products/vetro-crib"
+    },
+    "weightLb": {
+      "value": 167,
+      "source": "https://nurseryworks.net/products/vetro-crib"
+    },
+    "weightLimitLb": {
+      "value": 50,
+      "source": "https://nurseryworks.net/products/vetro-crib"
+    },
+    "material": {
+      "value": "100% recyclable, non-toxic acrylic",
+      "source": "https://nurseryworks.net/products/vetro-crib"
+    }
+  },
+  "conflicts": []
+}
