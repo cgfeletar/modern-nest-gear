@@ -1,0 +1,42 @@
+{
+  "eyebrow": "Side-by-side specs, with sources",
+  "headline": "Baby gear,",
+  "headlineAccent": "by the numbers.",
+  "lede": "Folded sizes, weight limits, how wide it is at the wheels. Every number we can find, lined up next to the others, with a link to where it came from. Close a few of those 14 tabs.",
+  "heroAlt": "",
+  "question": "What are you shopping for?",
+  "questionHint": "Pick one and we'll point you to the right table.",
+  "tileHeading": "Start with the big stuff",
+  "tileLede": "Each category is one big table you can sort and filter. Strollers by folded size, car seats by width, cribs by how much floor they take.",
+  "bandEyebrow": "How this works",
+  "bandHeading": "Every number comes with a receipt.",
+  "bandText": "Manufacturer spec pages and manuals come first, then major retailers. Each value links to its source, each product shows when we last checked it, and each one is checked against recall lists. We don't test gear and we don't hand out stars. We line up what the brands publish so you can compare it in one place.",
+  "listsHeading": "Shortlists with a rule you can check",
+  "listsLede": "No \"our pick.\" Each list is a filter with the rule written on top, so you can see exactly why a product made it.",
+  "pinterestHeading": "Saving ideas for the nursery?",
+  "pinterestText": "We post the key number for each product on Pinterest, sized for your boards.",
+  "tileStats": {
+    "strollers": {
+      "spec": "weightLb",
+      "text": "weights {min} to {max} lb"
+    },
+    "car-seats": {
+      "spec": "widthIn",
+      "text": "widths {min} to {max} in"
+    },
+    "carriers": {
+      "spec": "childWeightLb",
+      "dim": 1,
+      "text": "top child limits {min} to {max} lb"
+    },
+    "bassinets": {
+      "spec": "weightLimitLb",
+      "text": "weight limits {min} to {max} lb"
+    },
+    "cribs": {
+      "spec": "footprintIn",
+      "dim": 0,
+      "text": "{min} to {max} in long"
+    }
+  }
+}

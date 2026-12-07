@@ -93,6 +93,17 @@ Source: Google Fonts, self-hosted through Astro's font API. Two families only.
 - One illustration style: thin sage line art with a single tan fill accent. No stock photos.
 - Pinterest images: 1000 x 1500, cream background, Fraunces title, the key number large ("Folds to 30 in"), wordmark at the bottom.
 
+### Home page exceptions (approved by Caitlyn, Dec 2026)
+
+The data pages stay calm. The home page is allowed to draw people in:
+
+- A statement hero: large Fraunces headline with an italic accent, an arch-shaped image frame, and a spec "ticket" card that overlaps it and shows one real number from the data.
+- Hero image: Caitlyn's own artwork at `src/assets/home/hero.(jpg|png|webp)`. Until it exists, `HeroArt.astro` (the logo drawn big) fills the frame.
+- Category tiles can take photos at `src/assets/home/categories/<slug>.(jpg|png|webp)`: Caitlyn's own photos or images from an approved retailer image API only, never scraped. Without a photo the tile shows the line drawing on a tint.
+- A full-width primary green band for "how this works".
+- One hero entrance (a 600ms fade and rise), off under reduced motion.
+- Rust still only on Check price. Home buttons are primary green or cream.
+
 ## 7. Motion
 
 Quiet only (see CLAUDE.md house rules).

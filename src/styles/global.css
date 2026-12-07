@@ -75,6 +75,6 @@ a.card:hover { border-color: var(--color-sage); box-shadow: 0 1px 3px rgb(15 44 
 /* Reduced motion: movement stops; colour changes still show state. */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  *, *::before, *::after { transition-duration: 0.01ms !important; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation: none !important; }
   .btn:active { transform: none; }
 }

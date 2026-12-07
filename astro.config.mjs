@@ -17,6 +17,7 @@ export default defineConfig({
       options: { variants: [
         { src: ['./node_modules/@fontsource/fraunces/files/fraunces-latin-400-normal.woff2'], weight: 400, style: 'normal' },
         { src: ['./node_modules/@fontsource/fraunces/files/fraunces-latin-500-normal.woff2'], weight: 500, style: 'normal' },
+        { src: ['./node_modules/@fontsource/fraunces/files/fraunces-latin-400-italic.woff2'], weight: 400, style: 'italic' },
       ] },
     },
     {
