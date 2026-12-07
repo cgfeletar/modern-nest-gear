@@ -245,3 +245,20 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 ## Not added yet
 - [ ] **HALO BassiNest 3.0 and 3.0S:** HALO's site now lists the 4.0 instead.
 - [ ] **Mika Micky Bedside Sleeper:** mikamicky.com now loads an unrelated server, so there's no brand page to source from. Stores also disagree on the limit (a manual summary says 25 lb, resale listings say 33 lb). If you find the real brand page or the manual, it can go in.
+
+# Cribs
+
+First batch of 6 added Dec 6, 2026. The crib table gained five columns: interior size, crib weight, weight limit, "stop using when" and wheels.
+
+## Specs to check
+- [ ] **IKEA SNIGLAR:** IKEA's US page gives size, mattress size, the 50 lb max load and "solid beech", but not the number of base heights or whether a side comes off, so those are blank. IKEA's printed guide and its Puerto Rico store page say the base sits at two heights. The link is IKEA's US page for article 502.485.41 (its address oddly says "gulliver"). Swap in a cleaner URL if you find one.
+- [ ] **DaVinci Kalani:** DaVinci's page doesn't say "standard crib mattress" outright (Target's listing does), so mattress size is blank. Interior is 52 × 28 in.
+- [ ] **Babyletto Gelato Mini:** Babyletto says 4 mattress heights. A Babylist answer says 2. We use Babyletto's 4.
+- [ ] **Babyletto Hudson and Lolly:** no "stop using when" rule on Babyletto's pages for the full-size cribs (the minis say 35 in or climbing). Check the manuals.
+
+## Recalls
+- [ ] No CPSC recalls for any of the 6 current models (checked Dec 6, 2026). IKEA recalled an older SNIGLAR crib (model 60091931, sold 2005 to 2010) in 2011 for short mattress support bolts; the current crib has a different article number. DaVinci's 2015 crib recall covered the Reagan, Emily, Jamie and Jenny Lind, not the Kalani.
+
+## Not added yet
+- [ ] **Graco Benton 5-in-1:** Graco cribs are made and sold by Storkcraft, and Graco's own site doesn't list them. Specs would come from Target and Walmart only. Many reviews also say the toddler conversion parts aren't included.
+- [ ] **Stokke Sleepi Mini:** Stokke's comparison page lists odd numbers for it (a 264 lb max weight, "up until 6 months"), so it waits until the product page or manual can be checked.

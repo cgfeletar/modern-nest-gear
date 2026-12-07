@@ -1,0 +1,75 @@
+{
+  "name": "Babyletto Gelato 4-in-1 Mini Crib",
+  "brand": "Babyletto",
+  "model": "Gelato 4-in-1 Convertible Mini Crib",
+  "category": "cribs",
+  "subtype": "Mini",
+  "summary": "A mini crib that later becomes a toddler bed, daybed or twin bed with kits sold separately. No wheels; it stays put.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/babyletto-gelato-4-in-1-convertible-mini-crib/13743/22013"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        39.75,
+        26,
+        35
+      ],
+      "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
+    },
+    "mattressSize": {
+      "value": "Mini crib mattress (1.5 in waterproof pad included)",
+      "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib",
+      "note": "Babyletto recommends 37 × 23.5 in"
+    },
+    "interiorIn": {
+      "value": [
+        37,
+        24
+      ],
+      "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
+    },
+    "mattressPositions": {
+      "value": 4,
+      "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
+    },
+    "weightLb": {
+      "value": 37,
+      "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
+    },
+    "weightLimitLb": {
+      "value": 45,
+      "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
+    },
+    "useLimit": {
+      "value": "Child reaches 35 in tall or starts to climb",
+      "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
+    },
+    "convertsTo": {
+      "value": "Toddler bed, daybed and twin bed (kits sold separately)",
+      "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
+    },
+    "wheels": {
+      "value": false,
+      "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
+    },
+    "material": {
+      "value": "Solid New Zealand pine",
+      "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
+    }
+  },
+  "conflicts": []
+}

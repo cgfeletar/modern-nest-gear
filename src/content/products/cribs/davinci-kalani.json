@@ -1,0 +1,62 @@
+{
+  "name": "DaVinci Kalani 4-in-1 Crib",
+  "brand": "DaVinci",
+  "model": "Kalani 4-in-1 Convertible Crib",
+  "category": "cribs",
+  "subtype": "Convertible",
+  "summary": "A classic curved-top crib that goes all the way to a full-size bed. Both conversion kits are extra, and it's a big one: 54.5 × 35 in.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/davinci-kalani-4-in-1-convertible-crib/-/A-1007325103"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        54.5,
+        35,
+        42
+      ],
+      "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib"
+    },
+    "interiorIn": {
+      "value": [
+        52,
+        28
+      ],
+      "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib"
+    },
+    "mattressPositions": {
+      "value": 4,
+      "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib"
+    },
+    "weightLb": {
+      "value": 56,
+      "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib"
+    },
+    "weightLimitLb": {
+      "value": 50,
+      "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib"
+    },
+    "convertsTo": {
+      "value": "Toddler bed, daybed and full-size bed (toddler kit M3099 and full-size kit M4799 sold separately)",
+      "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib"
+    },
+    "material": {
+      "value": "Solid New Zealand pine (FSC certified)",
+      "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib"
+    }
+  },
+  "conflicts": []
+}

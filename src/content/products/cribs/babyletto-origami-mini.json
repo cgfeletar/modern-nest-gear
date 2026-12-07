@@ -1,0 +1,76 @@
+{
+  "name": "Babyletto Origami Mini Crib",
+  "brand": "Babyletto",
+  "model": "Origami Mini Crib",
+  "category": "cribs",
+  "subtype": "Mini",
+  "summary": "A mini crib on locking casters that folds for storage, so it can roll between rooms. Doesn't convert; it's done at 35 in tall or once your kid starts climbing.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://babyletto.com/products/origami-mini-crib",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/babyletto-origami-mini-crib/12796/2094875"
+    },
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/babyletto-origami-mini-portable-folding-crib-with-wheels/-/A-1007800215"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        39.25,
+        25.75,
+        36
+      ],
+      "source": "https://babyletto.com/products/origami-mini-crib"
+    },
+    "mattressSize": {
+      "value": "Mini crib mattress (1 in waterproof pad included)",
+      "source": "https://babyletto.com/products/origami-mini-crib",
+      "note": "Babyletto recommends 37 × 23.5 in"
+    },
+    "interiorIn": {
+      "value": [
+        37,
+        24
+      ],
+      "source": "https://babyletto.com/products/origami-mini-crib"
+    },
+    "mattressPositions": {
+      "value": 2,
+      "source": "https://babyletto.com/products/origami-mini-crib"
+    },
+    "weightLb": {
+      "value": 50,
+      "source": "https://babyletto.com/products/origami-mini-crib"
+    },
+    "weightLimitLb": {
+      "value": 45,
+      "source": "https://babyletto.com/products/origami-mini-crib"
+    },
+    "useLimit": {
+      "value": "Child reaches 35 in tall or starts to climb",
+      "source": "https://babyletto.com/products/origami-mini-crib"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://babyletto.com/products/origami-mini-crib",
+      "note": "Removable locking casters; the frame folds for storage"
+    },
+    "material": {
+      "value": "Solid New Zealand pine (FSC certified); engineered wood mattress support",
+      "source": "https://babyletto.com/products/origami-mini-crib"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://babyletto.com/products/origami-mini-crib"
+    }
+  },
+  "conflicts": []
+}

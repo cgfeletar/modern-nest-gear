@@ -289,18 +289,26 @@ export const categories: Category[] = [
     fields: [
       f('footprintIn', 'Footprint', 'Size', 'dims', { unit: 'in', dims: 'L × W × H', table: true, short: 'Size', stat: true }),
       f('mattressSize', 'Mattress size', 'Size', 'text', { table: true, short: 'Mattress' }),
-      f('mattressPositions', 'Mattress heights', 'Size', 'number'),
+      f('interiorIn', 'Interior size', 'Size', 'dims', { unit: 'in', dims: 'L × W' }),
+      f('mattressPositions', 'Mattress heights', 'Size', 'number', { table: true, short: 'Heights' }),
+      f('weightLb', 'Crib weight', 'Size', 'number', { unit: 'lb', table: true, short: 'Weight' }),
+      f('weightLimitLb', 'Weight limit', 'Limits from the manual', 'number', { unit: 'lb', table: true, short: 'Limit', stat: true }),
+      f('useLimit', 'Stop using when', 'Limits from the manual', 'text', { table: true, short: 'Stop using when' }),
       f('convertsTo', 'Converts to', 'Converts', 'text', { table: true, short: 'Converts to', stat: true }),
+      f('wheels', 'Wheels', 'Build', 'bool', { table: true }),
       f('material', 'Material', 'Build', 'text', { table: true, short: 'Material', stat: true }),
       f('greenguardGold', 'GREENGUARD Gold certified', 'Certifications', 'bool', { table: true, short: 'GREENGUARD Gold' }),
       f('assemblyMin', 'Assembly time (manufacturer estimate)', 'Build', 'number', { unit: 'min' }),
     ],
     filters: [
       { id: 'greenguard', label: 'GREENGUARD Gold', spec: 'greenguardGold', op: 'eq', value: true },
+      { id: 'wheels', label: 'Wheels', spec: 'wheels', op: 'eq', value: true },
     ],
     defaultSort: { spec: 'footprintIn', dir: 'asc' },
     glossary: [
       { term: 'GREENGUARD Gold', text: 'A third-party certification for low chemical emissions. We only mark it when the manufacturer lists it.' },
+      { term: 'Stop using when', text: 'The manufacturer\'s limit, often a child\'s height or the point they start climbing out. Your crib\'s own label and manual always win.' },
+      { term: 'Safe sleep', text: 'We list specs, not sleep advice. For how to set up a safe sleep space, see the American Academy of Pediatrics at healthychildren.org.' },
     ],
   },
   {

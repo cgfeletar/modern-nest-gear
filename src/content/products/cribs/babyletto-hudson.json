@@ -1,0 +1,67 @@
+{
+  "name": "Babyletto Hudson 3-in-1 Crib",
+  "brand": "Babyletto",
+  "model": "Hudson 3-in-1 Convertible Crib with Toddler Bed Conversion Kit",
+  "category": "cribs",
+  "subtype": "Convertible",
+  "summary": "Babyletto's spindle crib with turned-out feet, in solid pine. The toddler bed kit is in the box, so there's nothing extra to buy for that stage.",
+  "lastChecked": "2026-12-06",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-06"
+  },
+  "productUrl": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/babyletto-hudson-crib/13740/1472121"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        53.75,
+        29.75,
+        35
+      ],
+      "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "mattressSize": {
+      "value": "Standard crib mattress",
+      "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit",
+      "note": "Babyletto recommends 52 × 27.75 in"
+    },
+    "interiorIn": {
+      "value": [
+        52,
+        28
+      ],
+      "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "mattressPositions": {
+      "value": 4,
+      "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "weightLb": {
+      "value": 54,
+      "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "weightLimitLb": {
+      "value": 50,
+      "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "convertsTo": {
+      "value": "Toddler bed and daybed (toddler bed kit included)",
+      "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "material": {
+      "value": "Solid New Zealand pine (FSC certified)",
+      "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    }
+  },
+  "conflicts": []
+}
