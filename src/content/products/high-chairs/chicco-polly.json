@@ -1,0 +1,67 @@
+{
+  "name": "Chicco Polly High Chair",
+  "brand": "Chicco",
+  "model": "Polly High Chair (79756)",
+  "category": "high-chairs",
+  "subtype": "Compact",
+  "summary": "Seven heights, three recline positions and wheels, then a fold that stands on its own about 11 in wide. Rated for 6 to 36 months, up to 40 lb.",
+  "lastChecked": "2026-12-15",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-15",
+    "url": "https://www.cpsc.gov/Recalls/2012/Chicco-Polly-High-Chairs-Recalled-Due-to-Laceration-Hazard",
+    "note": "A 2012 recall covered older Polly chairs with model numbers such as 00063803430070 on a label under the seat, for a laceration hazard. The Polly listed here is item 79756."
+  },
+  "productUrl": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/chicco-polly-compact-fold-easy-clean-highchair/-/A-82445524"
+    },
+    {
+      "name": "Kohl's",
+      "url": "https://www.kohls.com/product/prd-6651431/chicco-polly-adjustable-high-chair.jsp"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 23.2,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html"
+    },
+    "weightLimitLb": {
+      "value": 40,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html"
+    },
+    "ageRange": {
+      "value": "6 to 36 months, up to 40 lb",
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html"
+    },
+    "heightPositions": {
+      "value": 7,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html"
+    },
+    "recline": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html",
+      "note": "3 recline positions"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html",
+      "note": "Stands on its own, about 11 in wide folded"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html"
+    }
+  },
+  "conflicts": []
+}

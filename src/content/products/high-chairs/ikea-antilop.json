@@ -1,0 +1,50 @@
+{
+  "name": "IKEA ANTILOP High Chair with Tray",
+  "brand": "IKEA",
+  "model": "ANTILOP high chair with tray, white/white (395.975.17)",
+  "category": "high-chairs",
+  "subtype": "Full-size",
+  "summary": "A plastic seat on steel legs with a tray, rated to 33 lb. About as simple as high chairs get, and it comes apart to bring along.",
+  "lastChecked": "2026-12-07",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-07",
+    "url": "https://www.cpsc.gov/Recalls/2012/IKEA-Recalls-to-Repair-High-Chairs-Due-to-Fall-Hazard",
+    "note": "A 2012 recall covered ANTILOP chairs 701.467.92, 501.467.93 and 300.697.24 with a date between 0607 and 0911 and supplier number 17389 molded under the seat, for a restraint buckle that could open. IKEA sends a free replacement restraint. The chair listed here has a different article number."
+  },
+  "productUrl": "https://www.ikea.com/us/en/p/antilop-high-chair-with-tray-white-white-s39597517/",
+  "retailers": [
+    {
+      "name": "IKEA",
+      "url": "https://www.ikea.com/us/en/p/antilop-high-chair-with-tray-white-white-s39597517/"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        24,
+        26,
+        35.375
+      ],
+      "source": "https://www.ikea.com/us/en/p/antilop-high-chair-with-tray-white-white-s39597517/",
+      "note": "Listed as 24 in wide, 26 in deep, 35 3/8 in high"
+    },
+    "weightLimitLb": {
+      "value": 33,
+      "source": "https://www.ikea.com/us/en/p/antilop-high-chair-with-tray-white-white-s39597517/"
+    },
+    "ageRange": {
+      "value": "Children able to sit up unaided, up to 3 years",
+      "source": "https://www.ikea.com/us/en/p/antilop-high-chair-with-tray-white-white-s39597517/"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://www.ikea.com/us/en/p/antilop-high-chair-with-tray-white-white-s39597517/"
+    },
+    "material": {
+      "value": "Polypropylene seat and tray; powder-coated steel legs",
+      "source": "https://www.ikea.com/us/en/p/antilop-high-chair-with-tray-white-white-s39597517/"
+    }
+  },
+  "conflicts": []
+}

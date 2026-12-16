@@ -1,0 +1,58 @@
+{
+  "name": "Stokke Tripp Trapp High Chair",
+  "brand": "Stokke",
+  "model": "Tripp Trapp High Chair (chair, Baby Set and harness)",
+  "category": "high-chairs",
+  "subtype": "Convertible",
+  "summary": "The wooden grow-with-me chair, sold with its Baby Set and harness. The tray is extra, and without the Baby Set it carries on as a kid and adult chair.",
+  "lastChecked": "2026-12-07",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-07"
+  },
+  "productUrl": "https://www.stokke.com/USA/en-us/high-chairs/tripp-trapp/stokke-tripp-trapp-highchair.html",
+  "retailers": [
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://www.potterybarnkids.com/products/stokke-trip-trapp-baby-high-chair/"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        18.1,
+        22.4,
+        32.5
+      ],
+      "source": "https://www.stokke.com/USA/en-us/high-chairs/tripp-trapp/stokke-tripp-trapp-highchair.html",
+      "note": "With the Baby Set. The chair alone is 18.1 × 19.3 × 31.1 in"
+    },
+    "weightLb": {
+      "value": 21.4,
+      "source": "https://www.stokke.com/USA/en-us/high-chairs/tripp-trapp/stokke-tripp-trapp-highchair.html",
+      "note": "As sold: chair, Baby Set and harness"
+    },
+    "ageRange": {
+      "value": "6 to 50 months with the Baby Set; from birth with the Newborn Set, sold separately",
+      "source": "https://www.stokke.com/USA/en-us/high-chairs/tripp-trapp/stokke-tripp-trapp-highchair.html"
+    },
+    "trayIncluded": {
+      "value": false,
+      "source": "https://www.stokke.com/USA/en-us/high-chairs/tripp-trapp/stokke-tripp-trapp-highchair.html",
+      "note": "The Stokke Tray is an add-on"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://www.stokke.com/USA/en-us/high-chairs/tripp-trapp/stokke-tripp-trapp-highchair.html"
+    },
+    "convertsTo": {
+      "value": "Kid and adult chair (take off the Baby Set)",
+      "source": "https://www.stokke.com/USA/en-us/high-chairs/tripp-trapp/stokke-tripp-trapp-highchair.html"
+    },
+    "material": {
+      "value": "Beech or oak",
+      "source": "https://www.stokke.com/USA/en-us/high-chairs/tripp-trapp/stokke-tripp-trapp-highchair.html"
+    }
+  },
+  "conflicts": []
+}

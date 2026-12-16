@@ -283,3 +283,35 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 - [ ] **Babyletto Harlow, Oeuf Rhea, Nursery Works Luma:** brand pages didn't expose specs to my tools.
 - [ ] **Charlie Crane KIMI and Ubabub Pod:** listed to European or Australian standards (KIMI is also rated from 6 months), so they don't fit a US crib table.
 - [ ] **Stokke Sleepi Mini:** Stokke's comparison page lists odd numbers for it (a 264 lb max weight, "up until 6 months"), so it waits until the product page or manual can be checked.
+
+# High chairs
+
+## Batch 1 (Dec 7, 2026)
+- [ ] **New fields:** high chairs now have two limits (as a high chair, and as a kid or adult chair), plus folds, wheels, tray included, converts to, material and GREENGUARD Gold. Size is width × depth × height.
+- [ ] **Stokke Tripp Trapp:** Stokke's US page gives size, weight and age (6 to 50 months) for the chair with Baby Set, but no weight limit. The weight (21.4 lb) is for the chair, Baby Set and harness as sold. Check the manual for the Baby Set and chair limits.
+- [ ] **IKEA ANTILOP:** IKEA lists the height as 35 3/8 in; the table shows it as 35.38. No chair weight (IKEA only gives package weights) and no harness points ("safety belt included"). IKEA doesn't say whether the tray is dishwasher safe.
+- [ ] **Nuna ZAAZ:** Nuna's US page gives no weight limit; the 220 lb comes from Pottery Barn Kids. Snuggle Bugz says the ZAAZ is leaving Nuna's lineup, and Nuna's page shows it out of stock. Check whether it's discontinued.
+- [ ] **Lalo The Chair:** Lalo's help center gives 33 in from the floor to the top of the seat; that's the height shown. The age range comes from Babylist.
+- [ ] **Bugaboo Giraffe Complete:** Bugaboo's page lists 11 lb and 23.2 × 21.1 × 30.1 in "in use". Pottery Barn Kids lists 14 lb for the Complete set. The Bugaboo page is in its "Pretty Perfect" section; swap in the regular product page if you find one.
+- [ ] **Joovy Nook:** Joovy lists the folded size as 9 in H × 23.5 in W × 28.5 in L; the table shows 23.5 × 28.5 × 9.
+
+## Recalls
+- [ ] No open recalls. Three chairs show a past-recall note, same as strollers and cribs: IKEA ANTILOP (2012, buckle, chairs dated 0607 to 0911 with supplier 17389), Nuna ZAAZ (2016, arm bar, models HC-07 and HC-08) and Bugaboo Giraffe (June 2025, legs, sold May 2023 to April 2025, item codes 200008001 to 200008005). The Giraffe one is recent; tell me if you'd rather mark it as open.
+- [ ] Peg Perego's 2025 Tatamia recall and Stokke's 2022 Clikk recall are different chairs.
+
+## Not added yet
+- [ ] **Peg Perego Siesta:** researched (23 lb, newborn to 45 lb, 9 heights, 5 recline positions, folds, wheels) but I couldn't find Peg Perego's own US page, and retailers don't label which number is width, depth or height. Easy add once the brand page turns up.
+
+## Batch 2 (Dec 15, 2026)
+- [ ] **Graco Blossom 6-in-1:** Graco's page shows it out of stock ("currently not available") but doesn't say discontinued. The 60 lb is Graco's toddler booster limit, shown as the second limit.
+- [ ] **Chicco Polly:** Chicco lists 33 × 21.5 × 41 in without saying which is width, depth or height, so size is blank. Chicco gives no folded depth or height, only that it folds about 11 in wide, and doesn't say the tray is dishwasher safe.
+- [ ] **Skip Hop EON:** skiphop.com now redirects to Carter's (Skip Hop's parent), so the product link and source are Carter's pages. The 13 lb chair weight comes from Macrobaby; Skip Hop doesn't list one.
+- [ ] **Ingenuity SmartClean Trio Elite:** Kids2 lists 35.04 in (W) × 22.44 in (L), wider than it is long, which reads odd for a high chair; check the box or manual. The 50 lb is Kids2's single "maximum weight for use." Whether the main tray is dishwasher safe isn't clear (a review says only the cover is), so it's blank. No chair weight from Kids2.
+
+## Recalls (batch 2)
+- [ ] No open recalls. Chicco recalled older Polly chairs in 2012 (model numbers like 00063803430070); the Polly here is item 79756, so it shows a past-recall note. Graco's high chair recalls (Table2Table 2018, Classic Wood, Harmony, Contempo) don't cover the Blossom. Skip Hop's high chair recalls (2018) were the Tuo, not the EON. No Ingenuity or Kids2 high chair recalls.
+
+## Not added yet (batch 2)
+- [ ] **Inglesina Fast Table Chair:** a hook-on chair (6 to 36 months, 37 lb, 4.2 lb), but I couldn't find Inglesina's own US page, only retailers.
+- [ ] **Maxi-Cosi Minla and Keekaroo Height Right:** good retailer data, no brand page found yet.
+- [ ] **OXO Tot and 4moms:** not researched yet; 4moms' high chair may be discontinued.

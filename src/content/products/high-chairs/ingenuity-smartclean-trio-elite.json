@@ -1,0 +1,61 @@
+{
+  "name": "Ingenuity SmartClean Trio Elite",
+  "brand": "Ingenuity",
+  "model": "SmartClean Trio Elite 3-in-1 High Chair, Slate (11610)",
+  "category": "high-chairs",
+  "subtype": "Convertible",
+  "summary": "A high chair on wheels that turns into a chair-top booster and a toddler seat, and can seat two kids at once. From 6 months, up to 50 lb.",
+  "lastChecked": "2026-12-15",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-15"
+  },
+  "productUrl": "https://shop.kids2.com/products/ingenuity-smartclean-trio-elite-3in1-high-chair-slate",
+  "retailers": [
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/864553381"
+    },
+    {
+      "name": "Kohl's",
+      "url": "https://www.kohls.com/product/prd-7087453/ingenuity-smartclean-trio-elite-3-in-1-high-chair-slate.jsp"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        35.04,
+        22.44,
+        43.31
+      ],
+      "source": "https://shop.kids2.com/products/ingenuity-smartclean-trio-elite-3in1-high-chair-slate",
+      "note": "Listed as 43.31 in (H) × 35.04 in (W) × 22.44 in (L)"
+    },
+    "weightLimitLb": {
+      "value": 50,
+      "source": "https://shop.kids2.com/products/ingenuity-smartclean-trio-elite-3in1-high-chair-slate",
+      "note": "Listed as the maximum weight for use"
+    },
+    "ageRange": {
+      "value": "From 6 months",
+      "source": "https://shop.kids2.com/products/ingenuity-smartclean-trio-elite-3in1-high-chair-slate"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/ingenuity-smartclean-trio-elite-3in1-high-chair-slate"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/ingenuity-smartclean-trio-elite-3in1-high-chair-slate"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/ingenuity-smartclean-trio-elite-3in1-high-chair-slate"
+    },
+    "convertsTo": {
+      "value": "Chair-top booster and toddler seat; can seat two kids at once",
+      "source": "https://shop.kids2.com/products/ingenuity-smartclean-trio-elite-3in1-high-chair-slate"
+    }
+  },
+  "conflicts": []
+}

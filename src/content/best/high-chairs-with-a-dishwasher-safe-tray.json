@@ -1,0 +1,11 @@
+{
+  "category": "high-chairs",
+  "title": "High chairs with a dishwasher-safe tray",
+  "short": "Dishwasher tray",
+  "intro": "Because nobody wants to scrub dried oatmeal out of tray corners. On some chairs it's the whole tray, on others the insert or liner, and each spec sheet says which.",
+  "rules": [{ "spec": "trayDishwasher", "op": "eq", "value": true }],
+  "ruleText": "Tray or tray insert is dishwasher safe, per the manufacturer",
+  "sort": { "spec": "weightLb", "dir": "asc" },
+  "highlight": ["trayDishwasher"],
+  "related": ["high-chairs-that-grow-with-your-child", "narrow-high-chairs"]
+}

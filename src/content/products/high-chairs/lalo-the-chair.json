@@ -1,0 +1,79 @@
+{
+  "name": "Lalo The Chair 3-in-1 High Chair",
+  "brand": "Lalo",
+  "model": "The Chair",
+  "category": "high-chairs",
+  "subtype": "Convertible",
+  "summary": "Ten pounds of plastic seat on beechwood legs, rated to 30 lb as a high chair. The tray goes on the dishwasher's top rack; booster and play chair kits cost extra.",
+  "lastChecked": "2026-12-07",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-07"
+  },
+  "productUrl": "https://help.meetlalo.com/category/ptdyfz406n-the-chair",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/lalo-high-chair-sage/-/A-93939076"
+    },
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://potterybarnkids.com/products/lalo-the-chair"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        24.5,
+        24.5,
+        33
+      ],
+      "source": "https://help.meetlalo.com/article/tyocghkxub-what-are-the-dimensions-and-weight-of-the-chair",
+      "note": "Footprint 24.5 × 24.5 in; 33 in from the floor to the top of the seat"
+    },
+    "weightLb": {
+      "value": 10,
+      "source": "https://help.meetlalo.com/article/tyocghkxub-what-are-the-dimensions-and-weight-of-the-chair"
+    },
+    "weightLimitLb": {
+      "value": 30,
+      "source": "https://help.meetlalo.com/category/ptdyfz406n-the-chair"
+    },
+    "chairLimitLb": {
+      "value": 200,
+      "source": "https://help.meetlalo.com/category/ptdyfz406n-the-chair",
+      "note": "As the Play Chair, with conversion legs sold separately"
+    },
+    "ageRange": {
+      "value": "4 months (when they can sit up on their own) up to 3 years",
+      "source": "https://babylist.com/gp/lalo-3-in-1-high-chair-kit/52748/1982358"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://help.meetlalo.com/category/ptdyfz406n-the-chair"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://help.meetlalo.com/category/ptdyfz406n-the-chair"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://help.meetlalo.com/category/ptdyfz406n-the-chair",
+      "note": "Top rack"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://www.target.com/p/lalo-high-chair-sage/-/A-93939076",
+      "note": "With add-on accessories sold separately"
+    },
+    "convertsTo": {
+      "value": "Booster seat and play chair (kits sold separately)",
+      "source": "https://www.target.com/p/lalo-high-chair-sage/-/A-93939076"
+    },
+    "material": {
+      "value": "ABS plastic seat; FSC-certified beechwood legs",
+      "source": "https://potterybarnkids.com/products/lalo-the-chair-and-infant-bundle"
+    }
+  },
+  "conflicts": []
+}

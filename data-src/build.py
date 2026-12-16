@@ -16,7 +16,7 @@ def write(slug, cat, d):
         specs[k] = e
     out = {
         'name': d['name'], 'brand': d['brand'], 'model': d['model'], 'category': cat, 'subtype': d['subtype'],
-        'summary': d['summary'], 'lastChecked': TODAY,
+        'summary': d['summary'], 'lastChecked': d.get('lastChecked', TODAY),
         'recall': {'status': d.get('recall', 'none'), 'checkedAt': d.get('recallChecked', RECALL_CHECKED), **({'url': d['recallUrl']} if d.get('recallUrl') else {}), **({'note': d['recallNote']} if d.get('recallNote') else {})},
         'productUrl': d['productUrl'],
         'retailers': d['retailers'],

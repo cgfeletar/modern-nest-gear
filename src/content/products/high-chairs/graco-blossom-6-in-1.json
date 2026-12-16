@@ -1,0 +1,88 @@
+{
+  "name": "Graco Blossom 6-in-1 High Chair",
+  "brand": "Graco",
+  "model": "Blossom 6-in-1 Convertible High Chair (1925913)",
+  "category": "high-chairs",
+  "subtype": "Convertible",
+  "summary": "Six heights, three recline positions and wheels, rated to 40 lb as a high chair and 60 lb as a toddler booster. It can also seat two kids at once.",
+  "lastChecked": "2026-12-15",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-15"
+  },
+  "productUrl": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/graco-blossom-6-in-1-seating-system-convertible-high-chair-studio/-/A-50803428"
+    },
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/51723068"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        22.5,
+        29,
+        41
+      ],
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html"
+    },
+    "weightLb": {
+      "value": 32.56,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html"
+    },
+    "weightLimitLb": {
+      "value": 40,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html"
+    },
+    "chairLimitLb": {
+      "value": 60,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html",
+      "note": "As a toddler booster"
+    },
+    "ageRange": {
+      "value": "Up to 6 years",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html"
+    },
+    "heightPositions": {
+      "value": 6,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html"
+    },
+    "recline": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html",
+      "note": "3 recline positions"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html",
+      "note": "Converts between 3- and 5-point"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html",
+      "note": "Front wheels and locking rear casters"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html",
+      "note": "The removable tray insert"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html"
+    },
+    "convertsTo": {
+      "value": "Infant booster, toddler booster and youth chair; can seat two kids at once",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html"
+    }
+  },
+  "conflicts": []
+}

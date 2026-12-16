@@ -1,0 +1,11 @@
+{
+  "category": "high-chairs",
+  "title": "High chairs that grow with your child",
+  "short": "Grows with child",
+  "intro": "Buy once and keep it at the table for years. Every chair here turns into a toddler, kid or even adult chair, according to the manufacturer. Some need a conversion kit sold separately, and the spec sheet says which.",
+  "rules": [{ "spec": "convertsToToddler", "op": "eq", "value": true }],
+  "ruleText": "Converts to a toddler or kid chair, per the manufacturer",
+  "sort": { "spec": "weightLb", "dir": "asc" },
+  "highlight": ["convertsToToddler"],
+  "related": ["high-chairs-with-a-dishwasher-safe-tray", "narrow-high-chairs"]
+}

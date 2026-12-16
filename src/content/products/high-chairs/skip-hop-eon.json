@@ -1,0 +1,80 @@
+{
+  "name": "Skip Hop EON 4-in-1 High Chair",
+  "brand": "Skip Hop",
+  "model": "EON 4-in-1 High Chair",
+  "category": "high-chairs",
+  "subtype": "Convertible",
+  "summary": "High chair, two kinds of booster and a big-kid chair rated to 80 lb. The tray insert goes in the dishwasher, and the legs are FSC-certified wood.",
+  "lastChecked": "2026-12-15",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-15"
+  },
+  "productUrl": "https://www.carters.com/p/eon-4-in-1-high-chair-grey-white/V_9M494410",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/skip-hop-eon-4-in-1-high-chair-gray-white/-/A-83641066"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/skip-hop-eon-4-in-1-multi-stage-high-chair/23305/1965931"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        26.4,
+        27.4,
+        36
+      ],
+      "source": "https://api.carters.com/skiphop-infant-feeding/194135799806.html",
+      "note": "Listed as 26.4L × 27.4D × 36H, as a high chair"
+    },
+    "weightLb": {
+      "value": 13,
+      "source": "https://www.macrobaby.com/collections/new-collection/products/skip-hop-eon-4-in-1-high-chair-grey-white"
+    },
+    "weightLimitLb": {
+      "value": 33,
+      "source": "https://api.carters.com/skiphop-infant-feeding/194135799806.html",
+      "note": "High chair mode, 6 months to 3 years"
+    },
+    "chairLimitLb": {
+      "value": 80,
+      "source": "https://api.carters.com/skiphop-infant-feeding/194135799806.html",
+      "note": "As the big kid chair, up to 5 years"
+    },
+    "ageRange": {
+      "value": "High chair 6 months to 3 years; big kid chair up to 5 years",
+      "source": "https://api.carters.com/skiphop-infant-feeding/194135799806.html"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://api.carters.com/skiphop-infant-feeding/194135799806.html",
+      "note": "Removable"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://api.carters.com/skiphop-infant-feeding/194135799806.html"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://api.carters.com/skiphop-infant-feeding/194135799806.html",
+      "note": "The tray insert"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://api.carters.com/skiphop-infant-feeding/194135799806.html"
+    },
+    "convertsTo": {
+      "value": "Dining booster, tableside booster and big kid chair",
+      "source": "https://api.carters.com/skiphop-infant-feeding/194135799806.html"
+    },
+    "material": {
+      "value": "FSC-certified wood legs; wipe-clean plastic seat",
+      "source": "https://api.carters.com/skiphop-infant-feeding/194135799806.html"
+    }
+  },
+  "conflicts": []
+}
