@@ -97,9 +97,9 @@ Source: Google Fonts, self-hosted through Astro's font API. Two families only.
 
 The data pages stay calm. The home page is allowed to draw people in:
 
-- Phones crop the hero to 3:2, anchored left so all three parents stay in.
+- Phones use their own crop (`hero-phone.jpg`): the stroller parent and the carrier parent, with the same plain wall above.
 - `public/og.jpg` (social share image) is the same illustration, cropped to 1200 × 630.
-- A statement hero: large Fraunces headline with an italic accent, the shopping question beside it, then Caitlyn's wide illustration (`src/assets/home/hero.png`, 16:9, alt text in `src/data/home.json`) with a spec "ticket" card overlapping its bottom edge that shows one real number from the data.
+- A full-image hero: Caitlyn's illustration (`src/assets/home/hero.jpg`) runs edge to edge, with the headline, ruler, short intro and category buttons centered on its plain wall, above the awnings. Text never sits on leaves or people. A spec "ticket" card overlaps the bottom edge and shows one real number from the data. Alt text is in `src/data/home.json`.
 - Category tiles can take photos at `src/assets/home/categories/<slug>.(jpg|png|webp)`: Caitlyn's own photos or images from an approved retailer image API only, never scraped. Without a photo the tile shows the line drawing on a tint.
 - A full-width primary green band for "how this works".
 - One hero entrance (a 600ms fade and rise), off under reduced motion.
