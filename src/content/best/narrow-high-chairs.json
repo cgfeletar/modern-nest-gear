@@ -1,0 +1,11 @@
+{
+  "category": "high-chairs",
+  "title": "Narrow high chairs for small kitchens",
+  "short": "Narrow",
+  "intro": "Tight kitchen, or a table already ringed with chairs? Every high chair here is 24 in wide or narrower, as the manufacturer measures it, usually without the tray.",
+  "rules": [{ "spec": "footprintIn", "op": "lte", "value": 24, "dim": 0 }],
+  "ruleText": "24 in wide or narrower",
+  "sort": { "spec": "footprintIn", "dir": "asc", "dim": 0 },
+  "highlight": ["footprintIn"],
+  "related": ["high-chairs-that-grow-with-your-child", "high-chairs-with-a-dishwasher-safe-tray"]
+}
