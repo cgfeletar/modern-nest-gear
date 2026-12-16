@@ -37,6 +37,10 @@
       "spec": "footprintIn",
       "dim": 0,
       "text": "{min} to {max} in long"
+    },
+    "high-chairs": {
+      "spec": "weightLb",
+      "text": "weights {min} to {max} lb"
     }
   }
 }

@@ -43,6 +43,8 @@ const strollers = live.filter((p) => p.data.category === 'strollers' && typeof p
 const lightest = strollers.sort((a, b) => (a.data.specs.weightLb!.value as number) - (b.data.specs.weightLb!.value as number))[0];
 
 const specCount = all.reduce((t, p) => t + Object.keys(p.data.specs).length, 0);
+// Rows hold 2 wide tiles or 3 narrow ones; pick how many lead wide so no row is left half empty.
+const wideCount = [0, 4, 2][cats.length % 3];
 const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage', 'tint-soft', 'tint-match'];
 ---
 <Base title={`${site.name}: ${site.tagline.toLowerCase()}`} rawTitle description={site.description}>
@@ -104,11 +106,11 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
     </div>
     <div class="tiles">
       {cats.map(({ c, n, range, img }, i) => (
-        <a href={`/${c.slug}`} class={`tile tile-${i < 2 ? 'wide' : 'narrow'}`}>
+        <a href={`/${c.slug}`} class={`tile tile-${i < wideCount ? 'wide' : 'narrow'}`}>
           <div class={`tile-art ${tints[i % tints.length]}`}>
             {img
               ? <Image src={img} alt="" widths={[400, 700, 1000]} sizes="(min-width: 60rem) 40vw, 100vw" />
-              : <CategoryIcon category={c.slug} size={i < 2 ? 200 : 150} />}
+              : <CategoryIcon category={c.slug} size={i < wideCount ? 200 : 150} />}
           </div>
           <div class="tile-label">
             <span class="tile-name">{c.name}</span>
