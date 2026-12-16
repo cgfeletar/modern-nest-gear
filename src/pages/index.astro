@@ -61,7 +61,6 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
       </div>
     )}
     <div class="wrap hero-copy">
-      <p class="eyebrow">{home.eyebrow}</p>
       <h1 id="hero-h">{home.headline} <em>{home.headlineAccent}</em></h1>
       <svg class="ruler" viewBox="0 0 240 14" aria-hidden="true">
         <path d="M1 2 H239" />
@@ -154,11 +153,10 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
 <style>
   /* The picture is pinned to the bottom edge. The min-height leaves the copy a
      fixed band of plain wall above the awnings (which start 37vw up the image). */
-  .hero { position: relative; min-height: calc(37vw + 21.5rem); background: #ECE0C9; }
+  .hero { position: relative; min-height: calc(37vw + 20.5rem); background: #ECE0C9; }
   .scene { position: absolute; inset: 0; overflow: hidden; }
   .scene :global(img) { position: absolute; left: 0; bottom: 0; display: block; width: 100%; height: auto; max-width: none; }
-  .hero-copy { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; padding-top: 2.25rem; animation: rise 600ms var(--ease) both; }
-  .hero .eyebrow { margin-bottom: 0.375rem; color: #3D5449; }
+  .hero-copy { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; padding-top: 3rem; animation: rise 600ms var(--ease) both; }
   .hero h1 { font-size: clamp(3.25rem, 5.5vw, 5.25rem); line-height: 1; letter-spacing: -0.02em; margin: 0; }
   .hero h1 em { font-style: italic; color: #3D5449; }
   .ruler { width: 15rem; height: 14px; margin: 1rem 0 0.625rem; fill: none; stroke: var(--color-accent); stroke-width: 2; stroke-linecap: round; }
@@ -231,14 +229,14 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
   /* Below this the picture is shorter than the hero, so its top branches would sit behind the headline: fade them out. */
   @media (max-width: 66rem) {
     .scene :global(img) { mask-image: linear-gradient(transparent 20%, #000 27%); }
-    .hero-copy { padding-top: 1.75rem; }
+    .hero-copy { padding-top: 2.25rem; }
     .ticket { transform: translateY(80%); padding: 0.625rem 1rem 0.75rem; }
     .hero + .section { padding-top: 8.5rem; }
   }
   @media (max-width: 54rem) { .hero-chips { max-width: 30rem; } }
   @media (max-width: 47.5rem) {
     .scene :global(img) { mask-image: linear-gradient(transparent, #000 10%); }
-    .hero { min-height: calc(69vw + 29.25rem); }
+    .hero { min-height: calc(69vw + 28rem); }
     .hero h1 { font-size: min(2.875rem, 11.5vw); }
     .hero h1 em { display: block; }
     .hero .lede { font-size: 1.0625rem; }
