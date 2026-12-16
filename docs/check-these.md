@@ -301,3 +301,17 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 
 ## Not added yet
 - [ ] **Peg Perego Siesta:** researched (23 lb, newborn to 45 lb, 9 heights, 5 recline positions, folds, wheels) but I couldn't find Peg Perego's own US page, and retailers don't label which number is width, depth or height. Easy add once the brand page turns up.
+
+## Batch 2 (Dec 15, 2026)
+- [ ] **Graco Blossom 6-in-1:** Graco's page shows it out of stock ("currently not available") but doesn't say discontinued. The 60 lb is Graco's toddler booster limit, shown as the second limit.
+- [ ] **Chicco Polly:** Chicco lists 33 × 21.5 × 41 in without saying which is width, depth or height, so size is blank. Chicco gives no folded depth or height, only that it folds about 11 in wide, and doesn't say the tray is dishwasher safe.
+- [ ] **Skip Hop EON:** skiphop.com now redirects to Carter's (Skip Hop's parent), so the product link and source are Carter's pages. The 13 lb chair weight comes from Macrobaby; Skip Hop doesn't list one.
+- [ ] **Ingenuity SmartClean Trio Elite:** Kids2 lists 35.04 in (W) × 22.44 in (L), wider than it is long, which reads odd for a high chair; check the box or manual. The 50 lb is Kids2's single "maximum weight for use." Whether the main tray is dishwasher safe isn't clear (a review says only the cover is), so it's blank. No chair weight from Kids2.
+
+## Recalls (batch 2)
+- [ ] No open recalls. Chicco recalled older Polly chairs in 2012 (model numbers like 00063803430070); the Polly here is item 79756, so it shows a past-recall note. Graco's high chair recalls (Table2Table 2018, Classic Wood, Harmony, Contempo) don't cover the Blossom. Skip Hop's high chair recalls (2018) were the Tuo, not the EON. No Ingenuity or Kids2 high chair recalls.
+
+## Not added yet (batch 2)
+- [ ] **Inglesina Fast Table Chair:** a hook-on chair (6 to 36 months, 37 lb, 4.2 lb), but I couldn't find Inglesina's own US page, only retailers.
+- [ ] **Maxi-Cosi Minla and Keekaroo Height Right:** good retailer data, no brand page found yet.
+- [ ] **OXO Tot and 4moms:** not researched yet; 4moms' high chair may be discontinued.
