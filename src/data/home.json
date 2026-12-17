@@ -13,6 +13,12 @@
   "listsLede": "No \"our pick.\" Each list is a filter with the rule written on top, so you can see exactly why a product made it.",
   "pinterestHeading": "Saving ideas for the nursery?",
   "pinterestText": "We post the key number for each product on Pinterest, sized for your boards.",
+  "standouts": [
+    { "category": "strollers", "spec": "weightLb", "pick": "min", "unit": "lb", "label": "Lightest stroller" },
+    { "category": "car-seats", "spec": "widthIn", "pick": "min", "unit": "in", "label": "Narrowest car seat" },
+    { "category": "cribs", "spec": "footprintIn", "dim": 0, "pick": "min", "unit": "in", "label": "Shortest crib" },
+    { "category": "high-chairs", "spec": "weightLb", "pick": "min", "unit": "lb", "label": "Lightest high chair" }
+  ],
   "tileStats": {
     "strollers": {
       "spec": "weightLb",
