@@ -1,11 +1,9 @@
 {
-  "eyebrow": "Side-by-side specs, with sources",
   "headline": "Baby gear,",
   "headlineAccent": "by the numbers.",
-  "lede": "Folded sizes, weight limits, how wide it is at the wheels. Every number we can find, lined up next to the others, with a link to where it came from. Close a few of those 14 tabs.",
+  "lede": "Every size and weight limit we can find, side by side, with a link to where it came from. Close a few of those 14 tabs.",
   "heroAlt": "Illustration of three parents walking past shop fronts: one pushing a stroller, one wearing a baby in a carrier, one carrying an infant car seat.",
   "question": "What are you shopping for?",
-  "questionHint": "Pick one and we'll point you to the right table.",
   "tileHeading": "Start with the big stuff",
   "tileLede": "Each category is one big table you can sort and filter. Strollers by folded size, car seats by width, cribs by how much floor they take.",
   "bandEyebrow": "How this works",
@@ -15,6 +13,12 @@
   "listsLede": "No \"our pick.\" Each list is a filter with the rule written on top, so you can see exactly why a product made it.",
   "pinterestHeading": "Saving ideas for the nursery?",
   "pinterestText": "We post the key number for each product on Pinterest, sized for your boards.",
+  "standouts": [
+    { "category": "strollers", "spec": "weightLb", "pick": "min", "unit": "lb", "label": "Lightest stroller" },
+    { "category": "car-seats", "spec": "widthIn", "pick": "min", "unit": "in", "label": "Narrowest car seat" },
+    { "category": "cribs", "spec": "footprintIn", "dim": 0, "pick": "min", "unit": "in", "label": "Shortest crib" },
+    { "category": "high-chairs", "spec": "weightLb", "pick": "min", "unit": "lb", "label": "Lightest high chair" }
+  ],
   "tileStats": {
     "strollers": {
       "spec": "weightLb",
