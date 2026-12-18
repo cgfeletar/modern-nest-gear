@@ -1,0 +1,90 @@
+{
+  "name": "Doona+ Car Seat & Stroller",
+  "brand": "Doona",
+  "model": "Doona+",
+  "category": "car-seats",
+  "subtype": "Infant",
+  "summary": "An infant seat with wheels that fold out of the bottom, so it becomes its own stroller. That makes it heavy to carry: 17.2 lb before the baby.",
+  "lastChecked": "2026-12-17",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-17",
+    "note": "Not recalled. In July 2026 NHTSA opened an investigation (PE26005) into carry handles separating on 2020 to 2024 Doona seats."
+  },
+  "productUrl": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green",
+  "retailers": [
+    {
+      "name": "Doona",
+      "url": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 17.4,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
+    },
+    "dimsIn": {
+      "value": [
+        26,
+        17.4,
+        22.4
+      ],
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green",
+      "note": "Folded, as a car seat"
+    },
+    "carrierWeightLb": {
+      "value": 17.2,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green",
+      "note": "Includes the built-in wheels"
+    },
+    "baseWeightLb": {
+      "value": 10.4,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        30
+      ],
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 32,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
+    },
+    "installMethods": {
+      "value": "LATCH base, or the seat alone with the vehicle belt",
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green",
+      "note": "The handlebar doubles as the anti-rebound bar"
+    },
+    "baseIncluded": {
+      "value": true,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
+    },
+    "strollerCompat": {
+      "value": "It is the stroller: the wheels fold out of the seat",
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
+    },
+    "sideImpact": {
+      "value": "Head support with energy-absorbing side protection",
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
+    },
+    "includes": {
+      "value": "LATCH base, infant insert, head support, vehicle seat protector",
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
+    }
+  },
+  "conflicts": []
+}

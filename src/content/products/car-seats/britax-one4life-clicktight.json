@@ -1,0 +1,92 @@
+{
+  "name": "Britax One4Life ClickTight",
+  "brand": "Britax",
+  "model": "One4Life ClickTight All-in-One",
+  "category": "car-seats",
+  "subtype": "All-in-one",
+  "summary": "One seat from 5 lb to 120 lb: rear-facing to 50, harnessed to 65, then a booster. ClickTight makes the seat belt install mostly a matter of closing a panel.",
+  "lastChecked": "2026-12-17",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-17"
+  },
+  "productUrl": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat",
+  "retailers": [
+    {
+      "name": "Britax",
+      "url": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat"
+    }
+  ],
+  "specs": {
+    "dimsIn": {
+      "value": [
+        20.5,
+        19.5,
+        25
+      ],
+      "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat/variant/3532016?bvstate=pg%3A2%2Fct%3Ar",
+      "note": "Listed as 20.5 x 19.5 x 25 in"
+    },
+    "weightLb": {
+      "value": 30,
+      "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat/variant/3532016?bvstate=pg%3A2%2Fct%3Ar",
+      "note": "Seat only"
+    },
+    "rearFacingLb": {
+      "value": [
+        5,
+        50
+      ],
+      "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat",
+      "note": "Starts at 5 lb per the product specs"
+    },
+    "forwardFacingLb": {
+      "value": [
+        30,
+        65
+      ],
+      "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        120
+      ],
+      "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat"
+    },
+    "installMethods": {
+      "value": "ClickTight seat belt install",
+      "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat"
+    },
+    "antiRebound": {
+      "value": false,
+      "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat",
+      "note": "Sold separately"
+    },
+    "harnessPositions": {
+      "value": 15,
+      "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat"
+    },
+    "reclinePositions": {
+      "value": 9,
+      "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat"
+    },
+    "frame": {
+      "value": "High-strength steel",
+      "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat"
+    },
+    "materials": {
+      "value": "Naturally flame-retardant SafeWash fabric, no added FR chemicals",
+      "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat"
+    },
+    "warranty": {
+      "value": "1 year limited",
+      "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat"
+    }
+  },
+  "conflicts": []
+}

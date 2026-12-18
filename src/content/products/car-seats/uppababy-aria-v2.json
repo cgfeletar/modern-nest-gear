@@ -1,0 +1,110 @@
+{
+  "name": "UPPAbaby Aria V2",
+  "brand": "UPPAbaby",
+  "model": "Aria V2",
+  "category": "car-seats",
+  "subtype": "Infant",
+  "summary": "A 6 lb carrier, the lightest infant seat we list, on a base with a load leg and an anti-rebound panel. Clicks straight onto a Vista, Cruz or Kona.",
+  "lastChecked": "2026-12-17",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-17"
+  },
+  "productUrl": "https://uppababy.com/car-seats/infant/aria-v2/",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-95019222"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 17,
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "dimsIn": {
+      "value": [
+        25.8,
+        17,
+        23.7
+      ],
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/",
+      "note": "Carrier"
+    },
+    "carrierWeightLb": {
+      "value": 6,
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/",
+      "note": "Without canopy and insert"
+    },
+    "baseWeightLb": {
+      "value": 12.8,
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        30
+      ],
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 30,
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "ageRange": {
+      "value": "From birth to about 1 year",
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "installMethods": {
+      "value": "Base with auto-retracting LATCH or the seat belt lock-off; carrier alone with European belt routing",
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "loadLeg": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/",
+      "note": "Anti-Rebound+ Panel"
+    },
+    "baseIncluded": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/",
+      "note": "Carrier"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "strollerCompat": {
+      "value": "Vista, Cruz and Kona directly; Minu and Ridge with adapters",
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "sideImpact": {
+      "value": "Side impact protection; meets FMVSS 213a",
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "materials": {
+      "value": "DualTech fabrics with no added fire retardants; GREENGUARD Gold",
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "warranty": {
+      "value": "Product lifetime warranty",
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "includes": {
+      "value": "Carrier, base, two-piece infant insert, All-Weather FootCover",
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    }
+  },
+  "conflicts": []
+}
