@@ -1,0 +1,66 @@
+{
+  "name": "Chicco NextFit",
+  "brand": "Chicco",
+  "model": "NextFit Convertible",
+  "category": "car-seats",
+  "subtype": "Convertible",
+  "summary": "A convertible with a 9-position leveling recline and a SuperCinch LATCH tightener, rear-facing to 40 lb and forward-facing to 65.",
+  "lastChecked": "2026-12-17",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-17"
+  },
+  "productUrl": "https://www.chiccousa.com/gear/car-seats/convertible/nextfit-convertible-car-seat---juno/08079319070070.html",
+  "retailers": [
+    {
+      "name": "Chicco",
+      "url": "https://www.chiccousa.com/shop-our-products/car-seats/convertible/nextfit-convertible-car-seat---pulse/06079319700070.html?cgid=gear_car_seats_convertible_car_seats"
+    }
+  ],
+  "specs": {
+    "dimsIn": {
+      "value": [
+        21,
+        19,
+        29.2
+      ],
+      "source": "https://www.chiccousa.com/gear/car-seats/convertible/nextfit-convertible-car-seat---cadence/04079319380070.html?yoReviewsPage=5&bvstate=pg:2/ct:r",
+      "note": "Listed as 21 x 19 x 29.2 in"
+    },
+    "weightLb": {
+      "value": 25,
+      "source": "https://www.chiccousa.com/gear/car-seats/convertible/nextfit-convertible-car-seat---cadence/04079319380070.html?yoReviewsPage=5&bvstate=pg:2/ct:r"
+    },
+    "rearFacingLb": {
+      "value": [
+        5,
+        40
+      ],
+      "source": "https://www.chiccousa.com/gear/car-seats/convertible/nextfit-convertible-car-seat---juno/08079319070070.html"
+    },
+    "forwardFacingLb": {
+      "value": [
+        22,
+        65
+      ],
+      "source": "https://www.chiccousa.com/gear/car-seats/convertible/nextfit-convertible-car-seat---juno/08079319070070.html"
+    },
+    "installMethods": {
+      "value": "LATCH with the SuperCinch tightener, or the seat belt",
+      "source": "https://www.chiccousa.com/gear/car-seats/convertible/nextfit-convertible-car-seat---passion/07079319640070.html?bvstate=pg:2/ct:r"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://www.chiccousa.com/gear/car-seats/convertible/nextfit-convertible-car-seat---passion/07079319640070.html?bvstate=pg:2/ct:r"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://www.chiccousa.com/gear/car-seats/convertible/nextfit-convertible-car-seat---passion/07079319640070.html?bvstate=pg:2/ct:r"
+    },
+    "reclinePositions": {
+      "value": 9,
+      "source": "https://www.chiccousa.com/gear/car-seats/convertible/nextfit-convertible-car-seat---passion/07079319640070.html?bvstate=pg:2/ct:r"
+    }
+  },
+  "conflicts": []
+}

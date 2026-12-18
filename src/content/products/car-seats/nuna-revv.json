@@ -1,0 +1,75 @@
+{
+  "name": "Nuna REVV",
+  "brand": "Nuna",
+  "model": "REVV Rotating Convertible",
+  "category": "car-seats",
+  "subtype": "Convertible",
+  "summary": "A convertible that spins 360 degrees on its base, so you can buckle in facing the door. Rear-facing to 30 lb, forward-facing to 40, with a 10-position recline.",
+  "lastChecked": "2026-12-17",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-17",
+    "note": "Not recalled. NHTSA investigation PE24-026 (opened 2024) is looking at harness complaints on several Nuna seats, including the REVV."
+  },
+  "productUrl": "https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat",
+  "retailers": [
+    {
+      "name": "Nuna",
+      "url": "https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat"
+    }
+  ],
+  "specs": {
+    "rearFacingLb": {
+      "value": [
+        5,
+        30
+      ],
+      "source": "https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 34,
+      "source": "https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat"
+    },
+    "forwardFacingLb": {
+      "value": [
+        30,
+        40
+      ],
+      "source": "https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 43,
+      "source": "https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat"
+    },
+    "ageRange": {
+      "value": "Birth up; forward-facing from at least 2 years old",
+      "source": "https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat"
+    },
+    "installMethods": {
+      "value": "Vehicle belt or lower anchors, with the tether",
+      "source": "https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat"
+    },
+    "rotating": {
+      "value": true,
+      "source": "https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat"
+    },
+    "reclinePositions": {
+      "value": 10,
+      "source": "https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat"
+    },
+    "sideImpact": {
+      "value": "Side impact protection",
+      "source": "https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat"
+    },
+    "frame": {
+      "value": "Steel Strength Technology",
+      "source": "https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://nunababy.com/media/catalog/product/N/u/Nuna_REVV_UserManual_US_ac2b.pdf"
+}
