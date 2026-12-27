@@ -1,0 +1,53 @@
+{
+  "name": "IKEA GULLIVER Crib",
+  "brand": "IKEA",
+  "model": "GULLIVER Crib, white (802.485.25)",
+  "category": "cribs",
+  "subtype": "Standard",
+  "summary": "IKEA's solid wood crib with the toddler conversion kit already in the box. Two base heights, a standard 27 1/2 × 52 in mattress and a 50 lb max load.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.ikea.com/us/en/p/gulliver-crib-white-80248525/",
+  "retailers": [
+    {
+      "name": "IKEA",
+      "url": "https://www.ikea.com/us/en/p/gulliver-crib-white-80248525/"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        53.9,
+        29.5,
+        33.1
+      ],
+      "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-80248525/",
+      "note": "Listed as 53 7/8 × 29 1/2 × 33 1/8 in"
+    },
+    "mattressSize": {
+      "value": "Standard crib mattress, 27 1/2 × 52 in",
+      "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-80248525/"
+    },
+    "mattressPositions": {
+      "value": 2,
+      "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-80248525/"
+    },
+    "weightLimitLb": {
+      "value": 50,
+      "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-80248525/",
+      "note": "Max. load"
+    },
+    "convertsTo": {
+      "value": "Toddler bed (conversion kit included)",
+      "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-80248525/"
+    },
+    "material": {
+      "value": "Solid wood with acrylic paint; bed rail in solid wood and fiberboard",
+      "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-80248525/"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Namesake Liberty 3-in-1 Spindle Crib",
+  "brand": "Namesake",
+  "model": "Liberty 3-in-1 Convertible Spindle Crib with Toddler Bed Conversion Kit (M7101)",
+  "category": "cribs",
+  "subtype": "Convertible",
+  "summary": "A spindle crib in solid pine that weighs just 37.5 lb, with the toddler kit included. Four heights and a 50 lb limit.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://namesakehome.com/products/liberty-3-in-1-convertible-spindle-crib-with-toddler-bed-conversion-kit",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/namesake-liberty-3-in-1-spindle-crib-with-toddler-bed-conversion-kit/24105/1248644"
+    },
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/Namesake-Liberty-Wood-3-in-1-Convertible-Crib-in-Forest-Green/1503470564"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        55,
+        30.5,
+        41
+      ],
+      "source": "https://namesakehome.com/products/liberty-3-in-1-convertible-spindle-crib-with-toddler-bed-conversion-kit"
+    },
+    "interiorIn": {
+      "value": [
+        52,
+        28
+      ],
+      "source": "https://namesakehome.com/products/liberty-3-in-1-convertible-spindle-crib-with-toddler-bed-conversion-kit"
+    },
+    "mattressPositions": {
+      "value": 4,
+      "source": "https://namesakehome.com/products/liberty-3-in-1-convertible-spindle-crib-with-toddler-bed-conversion-kit"
+    },
+    "weightLb": {
+      "value": 37.5,
+      "source": "https://namesakehome.com/products/liberty-3-in-1-convertible-spindle-crib-with-toddler-bed-conversion-kit"
+    },
+    "weightLimitLb": {
+      "value": 50,
+      "source": "https://namesakehome.com/products/liberty-3-in-1-convertible-spindle-crib-with-toddler-bed-conversion-kit"
+    },
+    "convertsTo": {
+      "value": "Toddler bed and daybed (toddler kit included)",
+      "source": "https://namesakehome.com/products/liberty-3-in-1-convertible-spindle-crib-with-toddler-bed-conversion-kit"
+    },
+    "material": {
+      "value": "Solid New Zealand pinewood (FSC certified)",
+      "source": "https://namesakehome.com/products/liberty-3-in-1-convertible-spindle-crib-with-toddler-bed-conversion-kit"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://namesakehome.com/products/liberty-3-in-1-convertible-spindle-crib-with-toddler-bed-conversion-kit"
+    }
+  },
+  "conflicts": []
+}

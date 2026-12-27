@@ -1,0 +1,64 @@
+{
+  "name": "Graco Benton Convertible Crib with Drawer",
+  "brand": "Graco",
+  "model": "Benton Convertible Crib With Drawer (2236155)",
+  "category": "cribs",
+  "subtype": "Convertible",
+  "summary": "A full-size crib with a storage drawer underneath, because nursery closets are never big enough. Four heights, 44 lb, and it goes all the way to a full-size bed with kits sold separately.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.gracobaby.com/benton-convertible-crib-with-drawer/SP_5173846.html",
+  "retailers": [
+    {
+      "name": "Amazon",
+      "url": "https://www.amazon.com/Graco-Benton-Convertible-Drawer-White/dp/B0B5JMV9QB"
+    },
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/Graco-Benton-5-in-1-Convertible-Baby-Crib-with-Drawer-White/1218126592"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        54.72,
+        29.02,
+        41.69
+      ],
+      "source": "https://www.gracobaby.com/benton-convertible-crib-with-drawer/SP_5173846.html",
+      "note": "Listed as width 54.72 in, depth 29.02 in, height 41.69 in"
+    },
+    "mattressSize": {
+      "value": "Standard full-size crib mattress (sold separately)",
+      "source": "https://www.gracobaby.com/benton-convertible-crib-with-drawer/SP_5173846.html"
+    },
+    "mattressPositions": {
+      "value": 4,
+      "source": "https://www.gracobaby.com/benton-convertible-crib-with-drawer/SP_5173846.html"
+    },
+    "weightLb": {
+      "value": 44,
+      "source": "https://www.gracobaby.com/benton-convertible-crib-with-drawer/SP_5173846.html"
+    },
+    "bigKidBed": {
+      "value": true,
+      "source": "https://www.gracobaby.com/benton-convertible-crib-with-drawer/SP_5173846.html"
+    },
+    "convertsTo": {
+      "value": "Toddler bed, daybed and full-size bed (toddler guardrail and full-size kit sold separately)",
+      "source": "https://www.gracobaby.com/benton-convertible-crib-with-drawer/SP_5173846.html"
+    },
+    "material": {
+      "value": "Pine wood, engineered wood and wood composites",
+      "source": "https://www.gracobaby.com/benton-convertible-crib-with-drawer/SP_5173846.html"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://www.gracobaby.com/benton-convertible-crib-with-drawer/SP_5173846.html"
+    }
+  },
+  "conflicts": []
+}
