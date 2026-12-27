@@ -1,0 +1,75 @@
+{
+  "name": "Abiie Beyond Junior Y High Chair",
+  "brand": "Abiie",
+  "model": "Beyond Junior Y High Chair",
+  "category": "high-chairs",
+  "subtype": "Convertible",
+  "summary": "A beechwood chair with a tray, from 6 months to grown-up, rated to 250 lb. Take off the tray and footrest and it's a regular chair.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.abiie.com/products/beyond-junior-high-chair",
+  "retailers": [
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/Abiie-Beyond-Junior-Wooden-High-Chair-Tray-Convertible-Baby-Highchair-Adjustable-Babies-Toddlers-6-Months-250-Lbs-Stain-Water-Resistant-Natural-Wood/14496807800"
+    },
+    {
+      "name": "Abiie",
+      "url": "https://www.abiie.com/products/beyond-junior-high-chair"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        17.6,
+        21,
+        34.5
+      ],
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair",
+      "note": "Footprint listed as L 21 × W 17.6 × H 34.5 in"
+    },
+    "weightLb": {
+      "value": 18,
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair"
+    },
+    "chairLimitLb": {
+      "value": 250,
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair"
+    },
+    "ageRange": {
+      "value": "From 6 months to adulthood",
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair",
+      "note": "Five-point or three-point harness"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair",
+      "note": "Tray and plastic tray cover"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair",
+      "note": "The tray cover"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair"
+    },
+    "convertsTo": {
+      "value": "Standard chair (remove the tray and footrest)",
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair"
+    },
+    "material": {
+      "value": "FSC and PEFC certified European beechwood with a plant-based lacquer",
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair"
+    }
+  },
+  "conflicts": []
+}

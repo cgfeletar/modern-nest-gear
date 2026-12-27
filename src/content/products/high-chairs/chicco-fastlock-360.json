@@ -1,0 +1,53 @@
+{
+  "name": "Chicco FastLock 360 Hook-On Chair",
+  "brand": "Chicco",
+  "model": "FastLock 360 Hook-On Chair (79676)",
+  "category": "high-chairs",
+  "subtype": "Hook-on",
+  "summary": "A hook-on seat that clicks to face forward, sideways or back, for tables 0.75 to 1.5 in thick. Rated to 37 lb, and the snap-on tray goes in the dishwasher.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/hook-ons-and-travel-seats/fastlock-360-hook-on-chair/79676.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/chicco-fastlock-360-hook-on-high-chair-charcoal/-/A-88374324"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/chicco-fastlock-360-hook-on-chair/26090/1235958"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 8.5,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/hook-ons-and-travel-seats/fastlock-360-hook-on-chair/79676.html"
+    },
+    "weightLimitLb": {
+      "value": 37,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/hook-ons-and-travel-seats/fastlock-360-hook-on-chair/79676.html"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/hook-ons-and-travel-seats/fastlock-360-hook-on-chair/79676.html",
+      "note": "Folds flat"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/hook-ons-and-travel-seats/fastlock-360-hook-on-chair/79676.html",
+      "note": "Snap-on tray"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/hook-ons-and-travel-seats/fastlock-360-hook-on-chair/79676.html"
+    },
+    "material": {
+      "value": "Seat pad: 100% polyurethane",
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/hook-ons-and-travel-seats/fastlock-360-hook-on-chair/79676.html"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Stokke Clikk High Chair",
+  "brand": "Stokke",
+  "model": "Clikk High Chair (chair, tray and harness)",
+  "category": "high-chairs",
+  "subtype": "Compact",
+  "summary": "About 10 lb, put together without tools, and it comes with its tray and 5-point harness. For 6 months to 3 years, up to 33 lb.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-27",
+    "url": "https://www.cpsc.gov/Recalls/2022/Stokke-Recalls-Clikk-High-Chairs-Due-to-Fall-and-Injury-Hazards",
+    "note": "An April 2022 recall covered about 790 white Clikk chairs (item 552104, serial numbers 135AA0057070 to 135AA0057908 under the seat) sold January to June 2021, for a seat that could break. Stokke sends a free replacement."
+  },
+  "productUrl": "https://www.stokke.com/USA/en-us/high-chairs/clikk-highchairs/5521.html",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/stokke-clikk-high-chair/16192/312121"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        22.1,
+        27.2,
+        32.5
+      ],
+      "source": "https://www.babylist.com/gp/stokke-clikk-high-chair/16192/312121",
+      "note": "Listed as 27.2 in L × 32.5 in H × 22.1 in W"
+    },
+    "weightLb": {
+      "value": 10.1,
+      "source": "https://www.babylist.com/gp/stokke-clikk-high-chair/16192/312121"
+    },
+    "weightLimitLb": {
+      "value": 33,
+      "source": "https://www.babylist.com/gp/stokke-clikk-high-chair/16192/312121"
+    },
+    "ageRange": {
+      "value": "6 months to 3 years",
+      "source": "https://www.stokke.com/USA/en-us/high-chairs/clikk-highchairs/5521.html"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://support.stokke.com/hc/en-us/articles/44470349032849-General-info-Stokke-Clikk-Chair-accessories"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://www.stokke.com/USA/en-us/high-chairs/clikk-highchairs/5521.html",
+      "note": "Chair, tray and harness in one box"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/stokke-clikk-high-chair/16192/312121"
+    },
+    "material": {
+      "value": "PP-TC/PA plastics; FSC-certified wood legs",
+      "source": "https://www.babylist.com/gp/stokke-clikk-high-chair/16192/312121"
+    }
+  },
+  "conflicts": []
+}

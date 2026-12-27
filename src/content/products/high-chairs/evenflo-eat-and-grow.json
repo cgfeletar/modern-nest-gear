@@ -1,0 +1,75 @@
+{
+  "name": "Evenflo Eat & Grow 4-Mode High Chair",
+  "brand": "Evenflo",
+  "model": "Eat & Grow 4-Mode High Chair",
+  "category": "high-chairs",
+  "subtype": "Convertible",
+  "summary": "Twelve pounds of high chair that turns into a toddler chair and a big kid table and chair, from 6 months to 50 lb. The tray stays out of the dishwasher.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.evenflo.com/products/eat-n-grow-high-chair",
+  "retailers": [
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/Evenflo-Eat-Grow-4-in-1-Convertible-Toddler-High-Chair-Pop-Star-White/932056926"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/evenflo-4-in-1-eat-grow-convertible-high-chair/20287/1261590"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        21.75,
+        24,
+        37
+      ],
+      "source": "https://www.evenflo.com/products/eat-n-grow-high-chair",
+      "note": "Listed as assembled 24 in D × 21.75 in W × 37 in H"
+    },
+    "weightLb": {
+      "value": 12,
+      "source": "https://www.evenflo.com/products/eat-n-grow-high-chair"
+    },
+    "weightLimitLb": {
+      "value": 50,
+      "source": "https://www.evenflo.com/products/eat-n-grow-high-chair",
+      "note": "Listed as Max. 50 lbs; not broken out by mode"
+    },
+    "ageRange": {
+      "value": "From 6 months, up to 50 lb",
+      "source": "https://www.evenflo.com/products/eat-n-grow-high-chair"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.evenflo.com/products/eat-n-grow-high-chair"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/eat-n-grow-high-chair",
+      "note": "Removable tray"
+    },
+    "trayDishwasher": {
+      "value": false,
+      "source": "https://www.evenflo.com/products/eat-n-grow-high-chair",
+      "note": "The brand says not to wash the tray in a dishwasher"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/eat-n-grow-high-chair"
+    },
+    "convertsTo": {
+      "value": "Toddler dining chair with tray, toddler standalone chair, and big kid table and chair",
+      "source": "https://www.evenflo.com/products/eat-n-grow-high-chair"
+    },
+    "material": {
+      "value": "Seat pad: 100% polyester",
+      "source": "https://www.evenflo.com/products/eat-n-grow-high-chair"
+    }
+  },
+  "conflicts": []
+}

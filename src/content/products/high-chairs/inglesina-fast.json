@@ -1,0 +1,76 @@
+{
+  "name": "Inglesina Fast Table Chair",
+  "brand": "Inglesina",
+  "model": "Fast Table Chair",
+  "category": "high-chairs",
+  "subtype": "Hook-on",
+  "summary": "A 4.2 lb hook-on seat for tables 0.8 to 3.5 in thick, from 6 months up to 37 lb. It folds to 4 in tall; the tray is sold separately.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-27",
+    "url": "https://www.cpsc.gov/Recalls/2001/CPSC-Firms-Announce-Recall-of-Chain-Saws-and-Child-Table-Seats",
+    "note": "A 2001 recall covered about 780 Inglesina Table Chairs sold June 2000 through May 2001 without a seat belt. Inglesina offered a replacement or refund. The Fast listed here has a 3-point harness."
+  },
+  "productUrl": "https://inglesina.us/products/fast-table-chair",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/inglesina-fast-table-chair/4677/1217376"
+    },
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/Inglesina-Fast-Table-Chair/185272235"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        14,
+        16,
+        11
+      ],
+      "source": "https://inglesina.us/products/fast-table-chair",
+      "note": "Listed as 11 in H × 14 in W × 16 in D"
+    },
+    "foldedIn": {
+      "value": [
+        14,
+        17,
+        4
+      ],
+      "source": "https://inglesina.us/products/fast-table-chair",
+      "note": "Listed as 4 in H × 14 in W × 17 in D"
+    },
+    "weightLb": {
+      "value": 4.2,
+      "source": "https://inglesina.us/products/fast-table-chair"
+    },
+    "weightLimitLb": {
+      "value": 37,
+      "source": "https://inglesina.us/products/fast-table-chair"
+    },
+    "ageRange": {
+      "value": "From 6 months up to 37 lb (around 36 months)",
+      "source": "https://inglesina.us/products/fast-table-chair"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "https://inglesina.us/products/fast-table-chair"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://inglesina.us/products/fast-table-chair"
+    },
+    "trayIncluded": {
+      "value": false,
+      "source": "https://inglesina.us/products/fast-table-chair",
+      "note": "The Fast Dining Tray Plus is sold separately"
+    },
+    "material": {
+      "value": "Aluminum backrest bar, steel arms, polyester fabric",
+      "source": "https://inglesina.us/products/fast-table-chair"
+    }
+  },
+  "conflicts": []
+}

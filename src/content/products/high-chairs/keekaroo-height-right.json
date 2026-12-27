@@ -1,0 +1,58 @@
+{
+  "name": "Keekaroo Height Right High Chair",
+  "brand": "Keekaroo",
+  "model": "Height Right High Chair with Infant Insert and Tray",
+  "category": "high-chairs",
+  "subtype": "Full-size",
+  "summary": "A wooden chair with a wooden tray and an infant insert, for 6 months to 3 years. The seat plate moves from 16 to 24 in off the floor.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html",
+  "retailers": [
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/Keekaroo-Height-Right-High-Chair-with-Infant-Insert-and-Tray-Natural-Lime/17434811"
+    },
+    {
+      "name": "Keekaroo",
+      "url": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        17.75,
+        21.5,
+        33.5
+      ],
+      "source": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html",
+      "note": "Listed as overall width 17.75, depth 21.5, height 33.5 in"
+    },
+    "weightLb": {
+      "value": 14.5,
+      "source": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html"
+    },
+    "ageRange": {
+      "value": "6 months to 3 years",
+      "source": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html",
+      "note": "3-point removable pelvic belt"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html",
+      "note": "Wooden tray with a BPA-free plastic tray cover"
+    },
+    "material": {
+      "value": "Wood chair and tray; BPA-free plastic tray cover",
+      "source": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html"
+    }
+  },
+  "conflicts": []
+}

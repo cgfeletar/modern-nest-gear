@@ -1,0 +1,53 @@
+{
+  "name": "Peg Perego Poke High Chair",
+  "brand": "Peg Perego",
+  "model": "Poke",
+  "category": "high-chairs",
+  "subtype": "Full-size",
+  "summary": "An 8 lb high chair that goes together without tools, with a 5-point harness. The double tray comes off and goes in the dishwasher.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.pegperego.com/en_us/baby/poke-pcode-000000000677.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/peg-perego-poke-high-chair-frosty-green/-/A-91123577"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        25,
+        25,
+        33.5
+      ],
+      "source": "https://www.pegperego.com/en_us/baby/poke-pcode-000000000677.html",
+      "note": "Listed as 25 × 25 × 33.5 in (L × W × H)"
+    },
+    "weightLb": {
+      "value": 8,
+      "source": "https://www.pegperego.com/en_us/baby/poke-pcode-000000000677.html"
+    },
+    "ageRange": {
+      "value": "Adjustable from 6 to 24 months",
+      "source": "https://www.pegperego.com/en_us/baby/poke-pcode-000000000677.html"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.pegperego.com/en_us/baby/poke-pcode-000000000677.html"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://www.pegperego.com/en_us/baby/poke-pcode-000000000677.html",
+      "note": "Removable double tray"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://www.pegperego.com/en_us/baby/poke-pcode-000000000677.html"
+    }
+  },
+  "conflicts": []
+}

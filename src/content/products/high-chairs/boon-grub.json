@@ -1,0 +1,53 @@
+{
+  "name": "Boon GRUB Adjustable High Chair",
+  "brand": "Boon",
+  "model": "GRUB (B11329A2, white)",
+  "category": "high-chairs",
+  "subtype": "Convertible",
+  "summary": "A high chair whose seat and tray both go in the dishwasher, rated to 50 lb. It goes from table height to counter height and later turns into a toddler chair.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://booninc.com/grub-dishwasher-safe-adjustable-baby-high-chair-white/",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/boon-grub-2-in-1-convertible-high-chair-for-baby-38-toddler-chair-with-dishwasher-safe-seat-38-tray-white/-/A-80369234"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 50,
+      "source": "https://booninc.com/grub-dishwasher-safe-adjustable-baby-high-chair-white/"
+    },
+    "ageRange": {
+      "value": "6 months to 3 years in the spec list; the description says 6 months to 6 years as a toddler chair",
+      "source": "https://booninc.com/grub-dishwasher-safe-adjustable-baby-high-chair-white/"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://booninc.com/grub-dishwasher-safe-adjustable-baby-high-chair-white/",
+      "note": "Removable seat and tray"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://booninc.com/grub-dishwasher-safe-adjustable-baby-high-chair-white/",
+      "note": "Removable seat and tray"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://booninc.com/grub-dishwasher-safe-adjustable-baby-high-chair-white/"
+    },
+    "convertsTo": {
+      "value": "Toddler chair",
+      "source": "https://booninc.com/grub-dishwasher-safe-adjustable-baby-high-chair-white/"
+    },
+    "material": {
+      "value": "Polypropylene, aluminum, polyester, POM, TPE",
+      "source": "https://booninc.com/grub-dishwasher-safe-adjustable-baby-high-chair-white/"
+    }
+  },
+  "conflicts": []
+}

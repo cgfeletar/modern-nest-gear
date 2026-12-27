@@ -1,0 +1,66 @@
+{
+  "name": "Ingenuity Baby Base 2-in-1 Booster Seat",
+  "brand": "Ingenuity",
+  "model": "Baby Base 2-in-1 Seat, Slate (11576)",
+  "category": "high-chairs",
+  "subtype": "Booster",
+  "summary": "A booster that also works as a floor seat, for 6 to 36 months and up to 33 lb. Pull the foam insert for a toddler seat; the tray goes in the dishwasher.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://shop.kids2.com/products/ingenuity-baby-base-2-in-1-seat-slate",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/ingenuity-baby-base-2-in-1-booster-feeding-and-floor-seat-with-self-storing-tray/-/A-75649101"
+    },
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/Ingenuity-Baby-Base-2-in-1-Seat-Slate/693379167"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        17.25,
+        15.25,
+        11.75
+      ],
+      "source": "https://shop.kids2.com/products/ingenuity-baby-base-2-in-1-seat-slate",
+      "note": "Listed as 11.75 in (H) × 17.25 in (W) × 15.25 in (L)"
+    },
+    "weightLimitLb": {
+      "value": 33,
+      "source": "https://shop.kids2.com/products/ingenuity-baby-base-2-in-1-seat-slate"
+    },
+    "ageRange": {
+      "value": "6 to 36 months",
+      "source": "https://shop.kids2.com/products/ingenuity-baby-base-2-in-1-seat-slate"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/ingenuity-baby-base-2-in-1-seat-slate",
+      "note": "Removable BPA-free tray"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/ingenuity-baby-base-2-in-1-seat-slate"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/ingenuity-baby-base-2-in-1-seat-slate",
+      "note": "Remove the foam insert"
+    },
+    "convertsTo": {
+      "value": "Toddler seat; also works as a floor seat",
+      "source": "https://shop.kids2.com/products/ingenuity-baby-base-2-in-1-seat-slate"
+    },
+    "material": {
+      "value": "90% plastic, 10% EVA foam",
+      "source": "https://shop.kids2.com/products/ingenuity-baby-base-2-in-1-seat-slate"
+    }
+  },
+  "conflicts": []
+}

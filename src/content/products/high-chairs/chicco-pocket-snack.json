@@ -1,0 +1,50 @@
+{
+  "name": "Chicco Pocket Snack Booster Seat",
+  "brand": "Chicco",
+  "model": "Pocket Snack Booster Seat (79363)",
+  "category": "high-chairs",
+  "subtype": "Booster",
+  "summary": "A 5.5 lb booster on metal legs with three heights and a 3-point harness, rated to 50 lb. It folds compactly for the trip to grandma's.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/pocket-snack-booster-seat/79363.html",
+  "retailers": [
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/Chicco-Pocket-Snack-Booster-Seat-Grey/159818315"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 5.5,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/pocket-snack-booster-seat/79363.html",
+      "note": "Assembled"
+    },
+    "weightLimitLb": {
+      "value": 50,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/pocket-snack-booster-seat/79363.html"
+    },
+    "heightPositions": {
+      "value": 3,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/pocket-snack-booster-seat/79363.html"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/pocket-snack-booster-seat/79363.html"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/pocket-snack-booster-seat/79363.html",
+      "note": "Compact fold"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/pocket-snack-booster-seat/79363.html",
+      "note": "Removable tray with 3 positions"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,89 @@
+{
+  "name": "Inglesina My Time High Chair",
+  "brand": "Inglesina",
+  "model": "My Time Highchair",
+  "category": "high-chairs",
+  "subtype": "Full-size",
+  "summary": "Four heights, a three-position recline and rear wheels, from birth to 36 months. It folds to 11 in wide and stands up on its own.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://inglesina.us/products/my-time-highchair",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/inglesina-my-time-foldable-easy-clean-baby-high-chair-with-removable-tray/-/A-82584368"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/inglesina-my-time-high-chair-1742568622/17897/359030"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        22,
+        30.3,
+        33.5
+      ],
+      "source": "https://inglesina.us/products/my-time-highchair",
+      "note": "Listed as 30.3 in L × 22 in W × 33.5 in H at the lowest height; 41.5 in H at the highest"
+    },
+    "foldedIn": {
+      "value": [
+        11,
+        30.3,
+        38
+      ],
+      "source": "https://inglesina.us/products/my-time-highchair",
+      "note": "Listed as 30.3 in L × 11 in W × 38 in H"
+    },
+    "weightLb": {
+      "value": 24.2,
+      "source": "https://inglesina.us/products/my-time-highchair"
+    },
+    "ageRange": {
+      "value": "From birth up to 36 months",
+      "source": "https://inglesina.us/products/my-time-highchair"
+    },
+    "heightPositions": {
+      "value": 4,
+      "source": "https://inglesina.us/products/my-time-highchair"
+    },
+    "recline": {
+      "value": true,
+      "source": "https://inglesina.us/products/my-time-highchair",
+      "note": "3 positions"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://inglesina.us/products/my-time-highchair"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://inglesina.us/products/my-time-highchair",
+      "note": "Rear wheels"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://inglesina.us/products/my-time-highchair",
+      "note": "Stands on its own when folded"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://inglesina.us/products/my-time-highchair",
+      "note": "Removable tray with a drink holder"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://inglesina.us/products/my-time-highchair"
+    },
+    "material": {
+      "value": "Aluminum and painted steel frame; leatherette fabric",
+      "source": "https://inglesina.us/products/my-time-highchair"
+    }
+  },
+  "conflicts": []
+}
