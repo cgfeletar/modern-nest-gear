@@ -1,8 +1,8 @@
 CATEGORY = 'bassinets'
 PRODUCTS = {
  'newton-bassinet-bedside-sleeper': dict(
-  name='Newton Baby Bassinet & Bedside Sleeper', brand='Newton Baby', model='Bassinet & Bedside Sleeper', subtype='Bedside',
-  summary="A wood-frame bedside sleeper that straps to your bed frame, with 8 heights and a mattress that Newton says is 90% air. Comes with a carry bag for trips to Grandma's.",
+  name='Newton Baby Bedside Sleeper', brand='Newton Baby', model='Bassinet & Bedside Sleeper', subtype='Bedside',
+  summary="A wood-frame bedside sleeper that straps to your bed frame, with 8 heights and a mattress Newton says is 90% air. Comes with a carry bag for trips.",
   productUrl='https://www.newtonbaby.com/products/bassinet-bedside-sleeper',
   retailers=[{'name':'Babylist','url':'https://www.babylist.com/gp/newton-baby-bassinet-bedside-sleeper/38523/2790083'}],
   sources=dict(nb='https://www.newtonbaby.com/products/bassinet-bedside-sleeper'),
@@ -23,7 +23,7 @@ PRODUCTS = {
    power=('AC adapter with an 80 in cord','ns'), materials=('Metal frame with a faux-wood finish; mattress core 90% air; muslin cotton sheet','ns'),
    warranty=('12-month limited warranty','ns'), includes=('AC adapter, muslin cotton fitted sheet','ns'))),
  'ingenuity-dream-grow-bedside-bassinet': dict(
-  name='Ingenuity Dream & Grow Bedside Bassinet', brand='Ingenuity', model='Dream & Grow Bedside Bassinet', subtype='Bedside',
+  name='Ingenuity Dream & Grow Bassinet', brand='Ingenuity', model='Dream & Grow Bedside Bassinet', subtype='Bedside',
   summary="A bedside bassinet on 4 locking wheels with 3 heights, rated to 25 lb and 12 months. It has two modes: bedside bassinet, then crib alternative.",
   productUrl='https://www.kids2.com/products/26032-000-summer-by-ingenuity-dream-and-grow-bedside-bassinet',
   retailers=[{'name':'Target','url':'https://www.target.com/p/ingenuity-dream-38-grow-bedside-baby-bassinet-handstitch/-/A-94301287'}],
@@ -47,7 +47,7 @@ PRODUCTS = {
    storage=('Large attached storage bag','dk'), mattressIncluded=(True,'dk','Dual-sided 1 in mattress pad'),
    materials=('Lightweight aluminum frame','dk'), includes=('Mattress pad, adjustable double canopy, storage bag','dk'))),
  'guava-lotus-bassinet-crib-bundle': dict(
-  name='Guava Family Lotus Bassinet Kit + Crib Bundle', brand='Guava Family', model='Lotus Bassinet Kit & Crib Bundle', subtype='Travel',
+  name='Guava Lotus Bassinet + Crib Bundle', brand='Guava Family', model='Lotus Bassinet Kit & Crib Bundle', subtype='Travel',
   summary="A travel crib with a bassinet kit for the early months, and the whole thing packs into a backpack. The bassinet is done at 18 lb; the crib keeps going.",
   productUrl='https://www.guavafamily.com/products/lotus-bassinet',
   retailers=[{'name':'Amazon','url':'https://www.amazon.com/Lotus-Bassinet-Kit-Crib-Bundle/dp/B0HL61SN7G'},{'name':'Guava Family','url':'https://www.guavafamily.com/products/lotus-bassinet'}],
@@ -82,7 +82,7 @@ PRODUCTS = {
    mattressIncluded=(True,'hl','Sheets sold separately'), materials=('Fabric and fill 100% polyester; mattress pad shell 100% polyester; metal legs','hl'),
    includes=('Mattress pad','hl'))),
  'halo-bassinest-connected-swivel-sleeper-3-0': dict(
-  name='HALO BassiNest Connected Swivel Sleeper 3.0', brand='HALO', model='BassiNest Connected Swivel Sleeper 3.0 Smart Bassinet', subtype='Smart',
+  name='HALO BassiNest Connected 3.0', brand='HALO', model='BassiNest Connected Swivel Sleeper 3.0 Smart Bassinet', subtype='Smart',
   summary="The BassiNest swivel and lowering wall, plus rocking, vibration and sounds you run from the HALO app. Its AutoSoothe mode responds to crying.",
   productUrl='https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0',
   retailers=[{'name':'Target','url':'https://www.target.com/p/halo-innovations-bassinest-smart-swivel-sleeper-3-0-baby-bassinet-gray/-/A-89396059'},{'name':'Babylist','url':'https://www.babylist.com/gp/halo-bassinest-connected-swivel-sleeper-3-0/69906/2331182'}],
