@@ -36,7 +36,7 @@ PRODUCTS = {
    material=('Beech seat, footrest and backrest; aluminum and plastic frame','cl'))),
  'evenflo-eat-and-grow': dict(
   name='Evenflo Eat & Grow 4-Mode High Chair', brand='Evenflo', model='Eat & Grow 4-Mode High Chair', subtype='Convertible',
-  summary="A 12 lb high chair that turns into a toddler chair and a big kid table and chair, from 6 months to 50 lb. The tray stays out of the dishwasher.",
+  summary="A 12 lb high chair that turns into a toddler chair and a big kid table and chair, from 6 months to 50 lb. Hand-wash the tray.",
   productUrl='https://www.evenflo.com/products/eat-n-grow-high-chair',
   retailers=[{'name':'Walmart','url':'https://www.walmart.com/ip/Evenflo-Eat-Grow-4-in-1-Convertible-Toddler-High-Chair-Pop-Star-White/932056926'},{'name':'Babylist','url':'https://www.babylist.com/gp/evenflo-4-in-1-eat-grow-convertible-high-chair/20287/1261590'}],
   sources=dict(ev='https://www.evenflo.com/products/eat-n-grow-high-chair'),
