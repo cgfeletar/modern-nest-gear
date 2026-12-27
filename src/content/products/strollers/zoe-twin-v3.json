@@ -1,0 +1,115 @@
+{
+  "name": "Zoe Twin v3",
+  "brand": "Zoe",
+  "model": "Twin v3",
+  "category": "strollers",
+  "subtype": "Double",
+  "summary": "A side-by-side double that weighs 25 lb and takes up to 60 lb per seat. Both seats work from birth with the included Infant Cocoons, which is handy when there are two newborns.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://zoebaby.com/products/zoe-twin-double-stroller",
+  "retailers": [
+    {
+      "name": "Zoe",
+      "url": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 25,
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "seatLimitLb": {
+      "value": 60,
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller",
+      "note": "Per seat"
+    },
+    "basketLimitLb": {
+      "value": 22,
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "ageRange": {
+      "value": "From birth with the included Infant Cocoons or a car seat adapter",
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "flatForNewborn": {
+      "value": "Yes, both seats, with the included Infant Cocoons",
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "foldedIn": {
+      "value": [
+        27,
+        30,
+        11
+      ],
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller",
+      "note": "Without the belly bar; 33.25 in long with it"
+    },
+    "unfoldedIn": {
+      "value": [
+        33,
+        30,
+        42
+      ],
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller",
+      "note": "Listed as 42 H × 33 D × 30 W"
+    },
+    "handlebarMinIn": {
+      "value": 39,
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "handlebarMaxIn": {
+      "value": 42.5,
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller",
+      "note": "Three settings: 39, 41.5 and 42.5 in"
+    },
+    "seatWidthIn": {
+      "value": 11,
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "seatBackIn": {
+      "value": 18.5,
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "frontWheelIn": {
+      "value": 6,
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "rearWheelIn": {
+      "value": 7,
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "recline": {
+      "value": "155°",
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "harness": {
+      "value": "5-point, magnetic buckle, no-rethread",
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "canopy": {
+      "value": "4-panel expandable, UPF 50+",
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "foldType": {
+      "value": "One motion",
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "carSeatCompat": {
+      "value": "One seat at a time, with an adapter (sold separately) for UPPAbaby, Nuna or Graco/Chicco",
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "warranty": {
+      "value": "2 years; accessories 1 year",
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "includes": {
+      "value": "Double belly bar, two child cup holders, snack cup, harness pads, basket, Infant Cocoons",
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    }
+  },
+  "conflicts": []
+}

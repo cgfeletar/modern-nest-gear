@@ -1,0 +1,103 @@
+{
+  "name": "Baby Jogger City Select 2",
+  "brand": "Baby Jogger",
+  "model": "City Select 2",
+  "category": "strollers",
+  "subtype": "Single to double",
+  "summary": "A 26.71 lb single that turns into a double (second seat sold separately), with 45 lb per seat. Baby Jogger counts 24 ways to set it up, which is a lot of Tetris for one stroller.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.babyjogger.com/strollers/shop-all-strollers/all-terrain/city-select-2/city-select-2-stroller/SP_1397010.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-82689877"
+    },
+    {
+      "name": "Baby Jogger",
+      "url": "https://www.babyjogger.com/strollers/shop-all-strollers/all-terrain/city-select-2/city-select-2-stroller/SP_1397010.html"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 26.71,
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/all-terrain/city-select-2/city-select-2-stroller/SP_1397010.html"
+    },
+    "seatLimitLb": {
+      "value": 45,
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/all-terrain/city-select-2/city-select-2-stroller/SP_1397010.html",
+      "note": "Each seat"
+    },
+    "basketLimitLb": {
+      "value": 15,
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/all-terrain/city-select-2/city-select-2-stroller/SP_1397010.html"
+    },
+    "flatForNewborn": {
+      "value": "With the Pram (sold separately) or a compatible infant car seat",
+      "source": "https://www.babylist.com/gp/baby-jogger-city-select-2-stroller/22658/882947"
+    },
+    "foldedIn": {
+      "value": [
+        39.6,
+        23.8,
+        11.6
+      ],
+      "source": "https://www.target.com/p/-/A-82689877",
+      "note": "Listed as 11.6 H × 23.8 W × 39.6 D"
+    },
+    "unfoldedIn": {
+      "value": [
+        35,
+        23.8,
+        41.1
+      ],
+      "source": "https://www.target.com/p/-/A-82689877",
+      "note": "Listed as 41.1 H × 23.8 W × 35 D; Baby Jogger lists the same width and height"
+    },
+    "frontWheelIn": {
+      "value": 7.5,
+      "source": "https://www.target.com/p/-/A-82689877"
+    },
+    "rearWheelIn": {
+      "value": 11.5,
+      "source": "https://www.target.com/p/-/A-82689877"
+    },
+    "wheels": {
+      "value": "All-terrain, never-flat",
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/all-terrain/city-select-2/city-select-2-stroller/SP_1397010.html"
+    },
+    "suspension": {
+      "value": "Front-wheel",
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/all-terrain/city-select-2/city-select-2-stroller/SP_1397010.html"
+    },
+    "recline": {
+      "value": "Adjustable, with adjustable calf support",
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/all-terrain/city-select-2/city-select-2-stroller/SP_1397010.html"
+    },
+    "canopy": {
+      "value": "Extended, UV 50+, peekaboo window",
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/all-terrain/city-select-2/city-select-2-stroller/SP_1397010.html"
+    },
+    "foldType": {
+      "value": "One step",
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/all-terrain/city-select-2/city-select-2-stroller/SP_1397010.html"
+    },
+    "convertsToDouble": {
+      "value": true,
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/all-terrain/city-select-2/city-select-2-stroller/SP_1397010.html",
+      "note": "Second seat sold separately; 24 configurations including a triple with the glider board"
+    },
+    "carSeatCompat": {
+      "value": "Baby Jogger, Britax, Chicco, Graco, Nuna and UPPAbaby, with adapters",
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/all-terrain/city-select-2/city-select-2-stroller/SP_1397010.html"
+    },
+    "warranty": {
+      "value": "Limited lifetime on the frame",
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/all-terrain/city-select-2/city-select-2-stroller/SP_1397010.html"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,113 @@
+{
+  "name": "Chicco BravoFor2",
+  "brand": "Chicco",
+  "model": "BravoFor2",
+  "category": "strollers",
+  "subtype": "Double",
+  "summary": "A sit-and-stand double: one kid gets the front seat, the older one sits or stands in back. Each spot takes up to 40 lb, and the 34 lb frame still folds with one hand and stands up on its own.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html",
+  "retailers": [
+    {
+      "name": "Chicco",
+      "url": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 34.0,
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "seatLimitLb": {
+      "value": 40,
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html",
+      "note": "Each of the two children"
+    },
+    "childHeightMaxIn": {
+      "value": 43,
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html",
+      "note": "Each of the two children"
+    },
+    "foldedIn": {
+      "value": [
+        18.0,
+        23.3,
+        35.0
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "unfoldedIn": {
+      "value": [
+        45.7,
+        23.3,
+        42.8
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "frontWheelIn": {
+      "value": 7.0,
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "rearWheelIn": {
+      "value": 9.0,
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "wheels": {
+      "value": "Treaded rubber",
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "suspension": {
+      "value": "All-wheel",
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "brakes": {
+      "value": "One-touch rear brakes",
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "recline": {
+      "value": "Front seat 2 positions",
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "harness": {
+      "value": "Front seat 5-point; rear seat 3-point",
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "canopy": {
+      "value": "Large, adjustable, removable",
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "foldType": {
+      "value": "One hand; front wheels rotate in so it stands",
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "carSeatCompat": {
+      "value": "All Chicco infant car seats, on the front seat",
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "flatForNewborn": {
+      "value": "With a Chicco infant car seat on the front seat",
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "materials": {
+      "value": "Seat pad and canopy 100% polyester",
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "includes": {
+      "value": "Canopy, child tray that doubles as the infant car seat adapter",
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    }
+  },
+  "conflicts": []
+}

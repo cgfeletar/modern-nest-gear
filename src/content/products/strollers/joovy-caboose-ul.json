@@ -1,0 +1,104 @@
+{
+  "name": "Joovy Caboose UL",
+  "brand": "Joovy",
+  "model": "Caboose UL",
+  "category": "strollers",
+  "subtype": "Double",
+  "summary": "A 26.5 lb sit-and-stand: front seat for the little one, a bench or standing spot for the big one, 45 lb each. A universal car seat adapter comes in the box, so you can use it from day one.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller",
+  "retailers": [
+    {
+      "name": "Joovy",
+      "url": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 26.5,
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "seatLimitLb": {
+      "value": 45,
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller",
+      "note": "Front seat; the rear bench or standing platform also takes 45 lb"
+    },
+    "basketLimitLb": {
+      "value": 15,
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "childHeightMaxIn": {
+      "value": 44,
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "ageRange": {
+      "value": "3 months and up; from birth with an infant car seat",
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "flatForNewborn": {
+      "value": "With an infant car seat and the included adapter",
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "foldedIn": {
+      "value": [
+        45.25,
+        24.8,
+        16
+      ],
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "unfoldedIn": {
+      "value": [
+        40,
+        22.5,
+        42.5
+      ],
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "brakes": {
+      "value": "One-step",
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "recline": {
+      "value": "Multi-position",
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "harness": {
+      "value": "5-point with padded shoulder straps",
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "canopy": {
+      "value": "Slide-out extension",
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "foldType": {
+      "value": "One hand; locks automatically",
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "carSeatCompat": {
+      "value": "Most major infant car seat brands, with the included universal adapter",
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "materials": {
+      "value": "Fabric made from 100% recycled plastic bottles",
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "warranty": {
+      "value": "90-day limited",
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "includes": {
+      "value": "Universal car seat adapter, parent organizer",
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    }
+  },
+  "conflicts": []
+}
