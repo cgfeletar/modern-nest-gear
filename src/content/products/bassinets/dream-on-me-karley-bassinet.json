@@ -1,0 +1,84 @@
+{
+  "name": "Dream On Me Karley Bassinet",
+  "brand": "Dream On Me",
+  "model": "Karley Bassinet",
+  "category": "bassinets",
+  "subtype": "Travel",
+  "summary": "A 12 lb budget bassinet on an aluminum frame that quick-folds and stands up on its own. Double canopy and a big storage bag underneath.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.dreamonme.com/products/baby-gears/bassinets-carriers/karley-bassinet/",
+  "retailers": [
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/Dream-On-Me-Karley-Bassinet-Cool-Gray/706400876"
+    },
+    {
+      "name": "Amazon",
+      "url": "https://www.amazon.com/dp/B08MC3ZG7Z/"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 25,
+      "source": "https://www.dreamonme.com/products/baby-gears/bassinets-carriers/karley-bassinet/",
+      "note": "Recommended for newborns up to 25 lb"
+    },
+    "useLimit": {
+      "value": "Baby begins to push up on hands and knees, reaches 25 lb, or about 3 months, whichever comes first",
+      "source": "https://www.dreamonme.com/vt1/wp-content/uploads/Karley-Bassinet-AI-441-E-and-F.pdf",
+      "note": "From the Dream On Me manual (model 441)"
+    },
+    "dimsIn": {
+      "value": [
+        34.5,
+        19.5,
+        37
+      ],
+      "source": "https://www.dreamonme.com/products/baby-gears/bassinets-carriers/karley-bassinet/",
+      "note": "Height with the canopy; 27 in without. The features section lists 33 in long"
+    },
+    "mattressIn": {
+      "value": [
+        31.5,
+        15.5
+      ],
+      "source": "https://www.dreamonme.com/products/baby-gears/bassinets-carriers/karley-bassinet/"
+    },
+    "mattressThickIn": {
+      "value": 1,
+      "source": "https://www.dreamonme.com/products/baby-gears/bassinets-carriers/karley-bassinet/"
+    },
+    "weightLb": {
+      "value": 12.4,
+      "source": "https://www.dreamonme.com/products/baby-gears/bassinets-carriers/karley-bassinet/"
+    },
+    "foldsForTravel": {
+      "value": true,
+      "source": "https://www.dreamonme.com/products/baby-gears/bassinets-carriers/karley-bassinet/",
+      "note": "Quick fold; stands up when folded; folded 6 × 19.5 × 32 in"
+    },
+    "storage": {
+      "value": "Large attached storage bag",
+      "source": "https://www.dreamonme.com/products/baby-gears/bassinets-carriers/karley-bassinet/"
+    },
+    "mattressIncluded": {
+      "value": true,
+      "source": "https://www.dreamonme.com/products/baby-gears/bassinets-carriers/karley-bassinet/",
+      "note": "Dual-sided 1 in mattress pad"
+    },
+    "materials": {
+      "value": "Lightweight aluminum frame",
+      "source": "https://www.dreamonme.com/products/baby-gears/bassinets-carriers/karley-bassinet/"
+    },
+    "includes": {
+      "value": "Mattress pad, adjustable double canopy, storage bag",
+      "source": "https://www.dreamonme.com/products/baby-gears/bassinets-carriers/karley-bassinet/"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://www.dreamonme.com/vt1/wp-content/uploads/Karley-Bassinet-AI-441-E-and-F.pdf"
+}

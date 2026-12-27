@@ -1,0 +1,67 @@
+{
+  "name": "HALO BassiNest Lite Portable Bassinet",
+  "brand": "HALO",
+  "model": "BassiNest Lite Portable Bassinet",
+  "category": "bassinets",
+  "subtype": "Standalone",
+  "summary": "HALO's lighter, simpler bassinet: mesh walls that zip off for washing, two heights, and no tools to take it apart. No swivel and no carry tote.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.halosleep.com/products/portable-bassinet-bassinest-lite",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/halo-bassinest-lite/74861/2518545"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.halosleep.com/products/portable-bassinet-bassinest-lite"
+    },
+    "useLimit": {
+      "value": "Baby pushes up on hands and knees, or reaches 20 lb",
+      "source": "https://www.halosleep.com/products/portable-bassinet-bassinest-lite"
+    },
+    "dimsIn": {
+      "value": [
+        39,
+        28,
+        39.75
+      ],
+      "source": "https://www.halosleep.com/products/portable-bassinet-bassinest-lite",
+      "note": "HALO lists 28 in wide by 39 in long; 39.75 in tall at the high setting, 35.5 in at the low"
+    },
+    "weightLb": {
+      "value": 14.8,
+      "source": "https://www.halosleep.com/products/portable-bassinet-bassinest-lite",
+      "note": "From HALO's Q&A"
+    },
+    "heightPositions": {
+      "value": 2,
+      "source": "https://www.halosleep.com/products/portable-bassinet-bassinest-lite"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.halosleep.com/products/portable-bassinet-bassinest-lite",
+      "note": "Zips off for washing"
+    },
+    "mattressIncluded": {
+      "value": true,
+      "source": "https://www.halosleep.com/products/portable-bassinet-bassinest-lite",
+      "note": "Sheets sold separately"
+    },
+    "materials": {
+      "value": "Fabric and fill 100% polyester; mattress pad shell 100% polyester; metal legs",
+      "source": "https://www.halosleep.com/products/portable-bassinet-bassinest-lite"
+    },
+    "includes": {
+      "value": "Mattress pad",
+      "source": "https://www.halosleep.com/products/portable-bassinet-bassinest-lite"
+    }
+  },
+  "conflicts": []
+}
