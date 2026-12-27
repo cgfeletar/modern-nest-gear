@@ -1,0 +1,90 @@
+{
+  "name": "Nuna CUDL clik",
+  "brand": "Nuna",
+  "model": "CUDL clik",
+  "category": "carriers",
+  "subtype": "Structured",
+  "summary": "A mesh carrier from 8 to 35 lb with newborn, facing in, facing out and back carry. The belt fits 24 to 57 in, and a wristlet pouch rides along.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://nunababy.com/usa/cudl-clik-baby-carrier",
+  "retailers": [
+    {
+      "name": "Nuna",
+      "url": "https://nunababy.com/usa/cudl-clik-baby-carrier"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        8,
+        35
+      ],
+      "source": "https://nunababy.com/usa/cudl-clik-baby-carrier"
+    },
+    "ageRange": {
+      "value": "Newborn to 3 years",
+      "source": "https://nunababy.com/usa/cudl-clik-baby-carrier"
+    },
+    "waistIn": {
+      "value": [
+        24,
+        57
+      ],
+      "source": "https://nunababy.com/usa/cudl-clik-baby-carrier"
+    },
+    "carryPositions": {
+      "value": 4,
+      "source": "https://nunababy.com/usa/cudl-clik-baby-carrier"
+    },
+    "positions": {
+      "value": "Newborn mode, facing in, facing out, back",
+      "source": "https://nunababy.com/usa/cudl-clik-baby-carrier",
+      "note": "Facing out 20 to 30 lb and 6+ months; back carry 25 to 35 lb and 9+ months"
+    },
+    "facingOut": {
+      "value": true,
+      "source": "https://nunababy.com/usa/cudl-clik-baby-carrier"
+    },
+    "backCarry": {
+      "value": true,
+      "source": "https://nunababy.com/usa/cudl-clik-baby-carrier"
+    },
+    "weightLb": {
+      "value": 2.4,
+      "source": "https://nunababy.com/usa/cudl-clik-baby-carrier"
+    },
+    "fabric": {
+      "value": "Breathable mesh; mercerized cotton breeze cover",
+      "source": "https://nunababy.com/usa/cudl-clik-baby-carrier"
+    },
+    "meshPanel": {
+      "value": true,
+      "source": "https://nunababy.com/usa/cudl-clik-baby-carrier"
+    },
+    "hipHealthy": {
+      "value": true,
+      "source": "https://nunababy.com/usa/cudl-clik-baby-carrier"
+    },
+    "hood": {
+      "value": true,
+      "source": "https://nunababy.com/usa/cudl-clik-baby-carrier"
+    },
+    "pockets": {
+      "value": "Removable zippered wristlet pouch on the waistband",
+      "source": "https://nunababy.com/usa/cudl-clik-baby-carrier"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://nunababy.com/usa/cudl-clik-baby-carrier"
+    },
+    "includes": {
+      "value": "Two organic cotton bibs",
+      "source": "https://nunababy.com/usa/cudl-clik-baby-carrier"
+    }
+  },
+  "conflicts": []
+}

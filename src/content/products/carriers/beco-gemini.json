@@ -1,0 +1,79 @@
+{
+  "name": "Beco Gemini",
+  "brand": "Beco",
+  "model": "Gemini",
+  "category": "carriers",
+  "subtype": "Structured",
+  "summary": "A cotton carrier that does all four carries, front in, front out, hip and back, from 7 to 35 lb with no insert. There's a phone pocket on the belt.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey",
+  "retailers": [
+    {
+      "name": "Beco",
+      "url": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        7,
+        35
+      ],
+      "source": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey"
+    },
+    "ageRange": {
+      "value": "Newborn to toddler",
+      "source": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey"
+    },
+    "newbornNoInsert": {
+      "value": true,
+      "source": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey"
+    },
+    "wearerSizes": {
+      "value": "XS to XXL",
+      "source": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey"
+    },
+    "carryPositions": {
+      "value": 4,
+      "source": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey"
+    },
+    "positions": {
+      "value": "Front facing in, front facing out, hip, back",
+      "source": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey"
+    },
+    "facingOut": {
+      "value": true,
+      "source": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey"
+    },
+    "hipCarry": {
+      "value": true,
+      "source": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey"
+    },
+    "backCarry": {
+      "value": true,
+      "source": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey"
+    },
+    "fabric": {
+      "value": "100% cotton",
+      "source": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey"
+    },
+    "hipHealthy": {
+      "value": true,
+      "source": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey",
+      "note": "Listed as IHDI \"Hip-Friendly\""
+    },
+    "pockets": {
+      "value": "Waist belt pocket",
+      "source": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey"
+    }
+  },
+  "conflicts": []
+}

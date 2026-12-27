@@ -1,0 +1,61 @@
+{
+  "name": "Konny Dual Support Hip Seat",
+  "brand": "Konny",
+  "model": "Dual Support Hip Seat Carrier",
+  "category": "carriers",
+  "subtype": "Hip seat",
+  "summary": "An 8 oz hip seat with a shoulder strap, for kids who can sit up, 6 to 48 months. Side carry or face to face, on either hip.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://konnybaby.com/products/dual-support-hip-seat-carrier-color-matched-buckles-us",
+  "retailers": [
+    {
+      "name": "Konny",
+      "url": "https://konnybaby.com/products/dual-support-hip-seat-carrier-color-matched-buckles-us"
+    }
+  ],
+  "specs": {
+    "ageRange": {
+      "value": "6 to 48 months, once baby can sit up unassisted",
+      "source": "https://konnybaby.com/products/dual-support-hip-seat-carrier-color-matched-buckles-us"
+    },
+    "wearerSizes": {
+      "value": "One size, adjusts to fit XS to 4XL",
+      "source": "https://konnybaby.com/products/dual-support-hip-seat-carrier-color-matched-buckles-us"
+    },
+    "carryPositions": {
+      "value": 2,
+      "source": "https://konnybaby.com/products/dual-support-hip-seat-carrier-color-matched-buckles-us"
+    },
+    "positions": {
+      "value": "Side carry or face to face, on either hip",
+      "source": "https://konnybaby.com/products/dual-support-hip-seat-carrier-color-matched-buckles-us"
+    },
+    "hipCarry": {
+      "value": true,
+      "source": "https://konnybaby.com/products/dual-support-hip-seat-carrier-color-matched-buckles-us"
+    },
+    "weightLb": {
+      "value": 0.5,
+      "source": "https://konnybaby.com/products/dual-support-hip-seat-carrier-color-matched-buckles-us",
+      "note": "Listed as 8 oz (230 g)"
+    },
+    "fabric": {
+      "value": "Shell 60% cotton, 40% nylon; lining 100% polyester",
+      "source": "https://konnybaby.com/products/dual-support-hip-seat-carrier-color-matched-buckles-us"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://konnybaby.com/products/dual-support-hip-seat-carrier-color-matched-buckles-us",
+      "note": "Cold; do not machine dry"
+    },
+    "includes": {
+      "value": "Pouch for the hip seat, user manual",
+      "source": "https://konnybaby.com/products/dual-support-hip-seat-carrier-color-matched-buckles-us"
+    }
+  },
+  "conflicts": []
+}

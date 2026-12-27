@@ -1,0 +1,63 @@
+{
+  "name": "Ergobaby Aura Wrap",
+  "brand": "Ergobaby",
+  "model": "Aura Baby Wrap",
+  "category": "carriers",
+  "subtype": "Wrap",
+  "summary": "A stretchy knit wrap for the first year, 8 to 25 lb, worn facing in. It folds into its own pouch when you're done.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://ergobaby.com/en-us/products/the-aura-baby-wrap",
+  "retailers": [
+    {
+      "name": "Ergobaby",
+      "url": "https://ergobaby.com/en-us/products/the-aura-baby-wrap"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        8,
+        25
+      ],
+      "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap"
+    },
+    "ageRange": {
+      "value": "0 to 12 months",
+      "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap"
+    },
+    "wearerSizes": {
+      "value": "Petite to 4XL",
+      "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap"
+    },
+    "carryPositions": {
+      "value": 1,
+      "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap"
+    },
+    "positions": {
+      "value": "Front facing in",
+      "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap"
+    },
+    "fabric": {
+      "value": "Sustainable knit",
+      "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap"
+    },
+    "pockets": {
+      "value": "Built-in carrying pouch for storage",
+      "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap",
+      "note": "Cold, 86°F, delicate cycle; dry flat or hang"
+    },
+    "warranty": {
+      "value": "ErgoPromise lifetime guarantee",
+      "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap"
+    }
+  },
+  "conflicts": []
+}

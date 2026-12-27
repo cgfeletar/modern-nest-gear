@@ -1,0 +1,48 @@
+{
+  "name": "Boba Wrap",
+  "brand": "Boba",
+  "model": "Wrap",
+  "category": "carriers",
+  "subtype": "Wrap",
+  "summary": "A stretchy cotton-blend wrap, about 5.5 yards, one size. Boba rates it from birth to 35 lb, with 20 lb as the sweet spot.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://boba.com/products/boba-wrap-grey",
+  "retailers": [
+    {
+      "name": "Boba",
+      "url": "https://boba.com/products/boba-wrap-grey"
+    }
+  ],
+  "specs": {
+    "ageRange": {
+      "value": "From birth",
+      "source": "https://boba.com/products/boba-wrap-grey"
+    },
+    "wearerSizes": {
+      "value": "One size fits all",
+      "source": "https://boba.com/products/boba-wrap-grey"
+    },
+    "fabric": {
+      "value": "95% French terry cotton blend, 5% spandex",
+      "source": "https://boba.com/products/boba-wrap-grey"
+    },
+    "size": {
+      "value": "About 5.5 yards long",
+      "source": "https://boba.com/products/boba-wrap-grey"
+    },
+    "hipHealthy": {
+      "value": true,
+      "source": "https://boba.com/products/boba-wrap-grey"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://boba.com/products/boba-wrap-grey",
+      "note": "Dryer friendly"
+    }
+  },
+  "conflicts": []
+}

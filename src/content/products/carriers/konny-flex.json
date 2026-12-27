@@ -1,0 +1,59 @@
+{
+  "name": "Konny Flex",
+  "brand": "Konny",
+  "model": "Baby Carrier FLEX (SoftBreeze)",
+  "category": "carriers",
+  "subtype": "Wrap",
+  "summary": "A pull-on wrap carrier that weighs 7 oz and comes in two clothing-style sizes. 8.8 to 44 lb, with a newborn hold and an inward carry.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://konnybaby.com/products/konny-baby-carrier-flex-softbreeze",
+  "retailers": [
+    {
+      "name": "Konny",
+      "url": "https://konnybaby.com/products/konny-baby-carrier-flex-softbreeze"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        8.8,
+        44
+      ],
+      "source": "https://konnybaby.com/products/konny-baby-carrier-flex-softbreeze",
+      "note": "Listed as 8.8 lb (4 kg) to 44 lb (20 kg)"
+    },
+    "wearerSizes": {
+      "value": "Sized like clothing: XS to XL or M to 4XL",
+      "source": "https://konnybaby.com/products/konny-baby-carrier-flex-softbreeze"
+    },
+    "positions": {
+      "value": "Newborn hold, inward-facing carry",
+      "source": "https://konnybaby.com/products/konny-baby-carrier-flex-softbreeze",
+      "note": "Newborn hold for about the first 30 days"
+    },
+    "weightLb": {
+      "value": 0.4,
+      "source": "https://konnybaby.com/products/konny-baby-carrier-flex-softbreeze",
+      "note": "Listed as 7 oz (195 g)"
+    },
+    "fabric": {
+      "value": "Outer 62% polyester, 33% cotton, 5% spandex; lining 100% polyester",
+      "source": "https://konnybaby.com/products/konny-baby-carrier-flex-softbreeze"
+    },
+    "hipHealthy": {
+      "value": true,
+      "source": "https://konnybaby.com/products/konny-baby-carrier-flex-softbreeze",
+      "note": "Konny says it is certified by IHDI"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://konnybaby.com/products/konny-baby-carrier-flex-softbreeze",
+      "note": "Warm; do not machine dry"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,94 @@
+{
+  "name": "CYBEX Coya",
+  "brand": "CYBEX",
+  "model": "Coya",
+  "category": "carriers",
+  "subtype": "Structured",
+  "summary": "A compact mesh carrier that folds into its own crossbody bag. Birth to about 3 years, 7 to 33 lb, front in, front out and back.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html",
+  "retailers": [
+    {
+      "name": "CYBEX",
+      "url": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        7,
+        33
+      ],
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html"
+    },
+    "ageRange": {
+      "value": "Birth to about 3 years",
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html"
+    },
+    "waistIn": {
+      "value": [
+        29.5,
+        77.5
+      ],
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html",
+      "note": "Belt length including padding"
+    },
+    "carryPositions": {
+      "value": 3,
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html"
+    },
+    "positions": {
+      "value": "Front facing in, front facing out, back",
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html",
+      "note": "Facing out from about 4 to 6 months; back carry from 6 months"
+    },
+    "facingOut": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html"
+    },
+    "backCarry": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html"
+    },
+    "weightLb": {
+      "value": 2.2,
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html",
+      "note": "Listed for the carrier folded into its bag"
+    },
+    "fabric": {
+      "value": "Exterior and lining 100% polyester; 3D mesh on back panel, belt and straps",
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html"
+    },
+    "meshPanel": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html"
+    },
+    "lumbarSupport": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html"
+    },
+    "hood": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html",
+      "note": "UPF50+"
+    },
+    "pockets": {
+      "value": "Zip pocket on the waist belt",
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html"
+    },
+    "machineWashable": {
+      "value": false,
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html",
+      "note": "Hand wash only"
+    },
+    "includes": {
+      "value": "Carrier and user guide",
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html"
+    }
+  },
+  "conflicts": []
+}

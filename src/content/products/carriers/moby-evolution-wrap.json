@@ -1,0 +1,63 @@
+{
+  "name": "Moby Evolution Wrap",
+  "brand": "Moby",
+  "model": "Evolution Wrap",
+  "category": "carriers",
+  "subtype": "Wrap",
+  "summary": "Moby's softer stretchy wrap in a viscose and cotton knit. 8 to 33 lb, front facing in or on the hip.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://mobywrap.com/products/moby-wrap-evolution-caramel",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        8,
+        33
+      ],
+      "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586"
+    },
+    "ageRange": {
+      "value": "Newborn and up",
+      "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586"
+    },
+    "wearerSizes": {
+      "value": "Women XXS to XXL (00 to 20); men XS to XXL",
+      "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586"
+    },
+    "positions": {
+      "value": "Front facing in, hip",
+      "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586"
+    },
+    "hipCarry": {
+      "value": true,
+      "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586"
+    },
+    "fabric": {
+      "value": "70% viscose, 30% cotton knit",
+      "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586"
+    },
+    "hipHealthy": {
+      "value": true,
+      "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586",
+      "note": "Listed as meeting IHDI standards"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586"
+    },
+    "warranty": {
+      "value": "2 year limited",
+      "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586"
+    }
+  },
+  "conflicts": []
+}
