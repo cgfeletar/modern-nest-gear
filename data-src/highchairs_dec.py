@@ -36,7 +36,7 @@ PRODUCTS = {
    material=('Beech seat, footrest and backrest; aluminum and plastic frame','cl'))),
  'evenflo-eat-and-grow': dict(
   name='Evenflo Eat & Grow 4-Mode High Chair', brand='Evenflo', model='Eat & Grow 4-Mode High Chair', subtype='Convertible',
-  summary="Twelve pounds of high chair that turns into a toddler chair and a big kid table and chair, from 6 months to 50 lb. The tray stays out of the dishwasher.",
+  summary="A 12 lb high chair that turns into a toddler chair and a big kid table and chair, from 6 months to 50 lb. The tray stays out of the dishwasher.",
   productUrl='https://www.evenflo.com/products/eat-n-grow-high-chair',
   retailers=[{'name':'Walmart','url':'https://www.walmart.com/ip/Evenflo-Eat-Grow-4-in-1-Convertible-Toddler-High-Chair-Pop-Star-White/932056926'},{'name':'Babylist','url':'https://www.babylist.com/gp/evenflo-4-in-1-eat-grow-convertible-high-chair/20287/1261590'}],
   sources=dict(ev='https://www.evenflo.com/products/eat-n-grow-high-chair'),
@@ -66,7 +66,7 @@ PRODUCTS = {
    trayIncluded=(True,'bg','Removable seat and tray'), trayDishwasher=(True,'bg','Removable seat and tray'),
    convertsToToddler=(True,'bg'), convertsTo=('Toddler chair','bg'), material=('Polypropylene, aluminum, polyester, POM, TPE','bg'))),
  'graco-table2table-premier-fold-7-in-1': dict(
-  name='Graco Table2Table Premier Fold 7-in-1 High Chair', brand='Graco', model='Table2Table Premier Fold 7-in-1 (2156179)', subtype='Convertible',
+  name='Graco Table2Table Premier Fold 7-in-1', brand='Graco', model='Table2Table Premier Fold 7-in-1 (2156179)', subtype='Convertible',
   summary="Five heights, three recline positions and a fold, rated to 40 lb. It splits into boosters and a toddler table and chair, and can seat two kids at once.",
   productUrl='https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html',
   retailers=[{'name':'Walmart','url':'https://www.walmart.com/ip/Graco-Table2Table-Premier-Fold-7-in-1-Highchair-Maison/452625826'}],
@@ -76,7 +76,6 @@ PRODUCTS = {
    harnessPoints=(5,'gt','Converts between 3- and 5-point'), wheels=(True,'gt','Front wheels'), folds=(True,'gt'),
    trayIncluded=(True,'gt','Removable tray with pull-out insert'), trayDishwasher=(True,'gt','The removable tray insert'),
    convertsToToddler=(True,'gt'), convertsTo=('Infant booster, toddler booster, toddler chair, and toddler-sized table and chair; can seat two kids at once','gt')),
-  recall='resolved', recallUrl='https://www.cpsc.gov/Recalls/2018/Graco-Recalls-Highchairs-Due-to-Fall-Hazard-Sold-Exclusively-at-Walmart',
   recallNote='A 2018 recall covered the Table2Table 6-in-1 (model 1969721) sold at Walmart from October 2016 through December 2017, for rear legs that could pivot out of place. Graco sends a free repair kit. The 7-in-1 listed here is model 2156179.'),
  # ---------- Full-size ----------
  'keekaroo-height-right': dict(
@@ -184,7 +183,6 @@ PRODUCTS = {
   sources=dict(on='https://www.oxo.com/nest-booster-seat-2.html'),
   specs=dict(weightLb=(5.24,'on'), weightLimitLb=(50,'on'), ageRange=('From 9 months, up to 50 lb','on'), harnessPoints=(3,'on'),
    material=('BPA-, phthalate- and PVC-free removable cushion','on')),
-  recall='resolved', recallUrl='https://www.cpsc.gov/Recalls/2015/OXO-Recalls-Nest-Booster-Seats',
   recallNote='A 2015 recall covered the original Nest booster (models 6367200, 6367300, 6367400, 6367500 with date codes 0714 to 1214 on the underside), for strap stitching that could loosen. OXO sends a free repair kit. The 2.0 listed here is a newer version.'),
  'ingenuity-baby-base-2-in-1': dict(
   name='Ingenuity Baby Base 2-in-1 Booster Seat', brand='Ingenuity', model='Baby Base 2-in-1 Seat, Slate (11576)', subtype='Booster',
