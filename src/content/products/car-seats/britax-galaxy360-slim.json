@@ -1,0 +1,80 @@
+{
+  "name": "Britax Galaxy360 Slim",
+  "brand": "Britax",
+  "model": "Galaxy360 Slim Rotating Convertible",
+  "category": "car-seats",
+  "subtype": "Convertible",
+  "summary": "A convertible that turns 360 degrees for buckling, rear-facing to 50 lb and forward-facing to 65, with a ClickTight belt install that opens itself.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://us.britax.com/shop/car-seats/galaxy360-slim-rotating-convertible-car-seat",
+  "retailers": [
+    {
+      "name": "Britax",
+      "url": "https://us.britax.com/shop/car-seats/galaxy360-slim-rotating-convertible-car-seat"
+    }
+  ],
+  "specs": {
+    "rearFacingLb": {
+      "value": [
+        5,
+        50
+      ],
+      "source": "https://us.britax.com/press/archive/britax-introduces-galaxy360-slim-rotating-convertible-car-seat"
+    },
+    "forwardFacingLb": {
+      "value": [
+        30,
+        65
+      ],
+      "source": "https://us.britax.com/press/archive/britax-introduces-galaxy360-slim-rotating-convertible-car-seat"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://us.britax.com/shop/car-seats/galaxy360-slim-rotating-convertible-car-seat"
+    },
+    "installMethods": {
+      "value": "ClickTight seat belt install with an auto-opening seat; top tether at all times forward-facing",
+      "source": "https://us.britax.com/shop/car-seats/galaxy360-slim-rotating-convertible-car-seat"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://us.britax.com/shop/car-seats/galaxy360-slim-rotating-convertible-car-seat/variant/3865399",
+      "note": "ReboundReduce Stability Panel, rear-facing"
+    },
+    "rotating": {
+      "value": true,
+      "source": "https://us.britax.com/shop/car-seats/galaxy360-slim-rotating-convertible-car-seat/variant/3865399",
+      "note": "Turns 360 degrees"
+    },
+    "harnessPositions": {
+      "value": 11,
+      "source": "https://us.britax.com/shop/car-seats/galaxy360-slim-rotating-convertible-car-seat/variant/3865399",
+      "note": "Harness and headrest adjust together"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://us.britax.com/shop/car-seats/galaxy360-slim-rotating-convertible-car-seat/variant/3865399"
+    },
+    "reclinePositions": {
+      "value": 6,
+      "source": "https://us.britax.com/shop/car-seats/galaxy360-slim-rotating-convertible-car-seat/variant/3865399"
+    },
+    "frame": {
+      "value": "High-strength steel",
+      "source": "https://us.britax.com/shop/car-seats/galaxy360-slim-rotating-convertible-car-seat/variant/3865399"
+    },
+    "materials": {
+      "value": "Knit fabric with woven melange accents; naturally flame-retardant with no added FR chemicals; machine washable",
+      "source": "https://us.britax.com/shop/car-seats/galaxy360-slim-rotating-convertible-car-seat/variant/3865399"
+    },
+    "warranty": {
+      "value": "1 year manufacturer limited",
+      "source": "https://us.britax.com/shop/car-seats/galaxy360-slim-rotating-convertible-car-seat"
+    }
+  },
+  "conflicts": []
+}

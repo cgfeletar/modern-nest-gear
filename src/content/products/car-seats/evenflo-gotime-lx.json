@@ -1,0 +1,69 @@
+{
+  "name": "Evenflo GoTime LX",
+  "brand": "Evenflo",
+  "model": "GoTime LX Booster",
+  "category": "car-seats",
+  "subtype": "Booster",
+  "summary": "A 7.1 lb high-back booster that also goes backless, for kids 40 to 120 lb and 5 years and up.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.evenflo.com/products/gotime-lx-booster-car-seat",
+  "retailers": [
+    {
+      "name": "Evenflo",
+      "url": "https://www.evenflo.com/products/gotime-lx-booster-car-seat"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 19.49,
+      "source": "https://www.evenflo.com/products/gotime-lx-booster-car-seat"
+    },
+    "dimsIn": {
+      "value": [
+        15.2,
+        19.49,
+        28.19
+      ],
+      "source": "https://www.evenflo.com/products/gotime-lx-booster-car-seat",
+      "note": "Listed as 19.49 W x 15.2 D x 28.19 H in"
+    },
+    "weightLb": {
+      "value": 7.1,
+      "source": "https://www.evenflo.com/products/gotime-lx-booster-car-seat"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        120
+      ],
+      "source": "https://www.evenflo.com/products/gotime-lx-booster-car-seat",
+      "note": "High-back and backless modes"
+    },
+    "boosterMaxHeightIn": {
+      "value": 60,
+      "source": "https://www.evenflo.com/products/gotime-lx-booster-car-seat",
+      "note": "Listed as 44 to 60 in"
+    },
+    "ageRange": {
+      "value": "5 to 12 years",
+      "source": "https://www.evenflo.com/products/gotime-lx-booster-car-seat"
+    },
+    "materials": {
+      "value": "Cotton; GREENGUARD Gold Certified; machine washable",
+      "source": "https://www.evenflo.com/products/gotime-lx-booster-car-seat"
+    },
+    "warranty": {
+      "value": "90-day limited",
+      "source": "https://www.evenflo.com/products/gotime-lx-booster-car-seat"
+    },
+    "includes": {
+      "value": "1 car seat",
+      "source": "https://www.evenflo.com/products/gotime-lx-booster-car-seat"
+    }
+  },
+  "conflicts": []
+}

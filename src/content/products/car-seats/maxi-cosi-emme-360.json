@@ -1,0 +1,94 @@
+{
+  "name": "Maxi-Cosi Emme 360",
+  "brand": "Maxi-Cosi",
+  "model": "Emme 360 Rotating All-in-One",
+  "category": "car-seats",
+  "subtype": "All-in-one",
+  "summary": "An all-in-one that swivels in both rear- and forward-facing modes, from 5 lb rear-facing up to a 100 lb booster. Not for planes, per the label.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268",
+  "retailers": [
+    {
+      "name": "Maxi-Cosi",
+      "url": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268"
+    }
+  ],
+  "specs": {
+    "rearFacingLb": {
+      "value": [
+        5,
+        40
+      ],
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 40,
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268",
+      "note": "Listed as 19 to 40 in"
+    },
+    "forwardFacingLb": {
+      "value": [
+        30,
+        65
+      ],
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268",
+      "note": "Listed as 34.4 to 49 in"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        100
+      ],
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268"
+    },
+    "boosterMaxHeightIn": {
+      "value": 52,
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268",
+      "note": "Listed as 43.4 to 52 in"
+    },
+    "ageRange": {
+      "value": "Birth to 10 years",
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268"
+    },
+    "installMethods": {
+      "value": "Vehicle belt with a built-in lock-off arm; a connection cord keeps the base and seat together",
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268"
+    },
+    "rotating": {
+      "value": true,
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268",
+      "note": "360 degrees, in rear- and forward-facing modes"
+    },
+    "harnessPositions": {
+      "value": 10,
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268",
+      "note": "Headrest and harness positions"
+    },
+    "reclinePositions": {
+      "value": 5,
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268"
+    },
+    "faaApproved": {
+      "value": false,
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268",
+      "note": "Listed as \"Aircraft Use: No\""
+    },
+    "sideImpact": {
+      "value": "Meets the federal side impact standard",
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268"
+    },
+    "materials": {
+      "value": "PureCosi fabrics and foam with no added fire-retardant treatment; machine-washable and dryer-safe",
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268"
+    }
+  },
+  "conflicts": []
+}

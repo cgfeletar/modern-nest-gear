@@ -1,0 +1,75 @@
+{
+  "name": "Clek Ozzi",
+  "brand": "Clek",
+  "model": "Ozzi Backless Booster",
+  "category": "car-seats",
+  "subtype": "Booster",
+  "summary": "A 5 lb backless booster with rigid LATCH, good from 40 to 120 lb, and a 9-year life on the label.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-27",
+    "url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22C002-2517.PDF",
+    "note": "Recall 22C-002 covered Ozzi model OZ11U2 made March 1, 2020 to May 10, 2022, which was missing a required belt installation diagram label. Seats made since are not affected; the model and date are on the seat label."
+  },
+  "productUrl": "https://clekinc.com/products/ozzi",
+  "retailers": [
+    {
+      "name": "Clek",
+      "url": "https://clekinc.com/products/ozzi"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 18,
+      "source": "https://clekinc.com/products/ozzi",
+      "note": "Including armrests; the seat cushion is 12.75 in"
+    },
+    "weightLb": {
+      "value": 5,
+      "source": "https://clekinc.com/products/ozzi"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        120
+      ],
+      "source": "https://clekinc.com/products/ozzi"
+    },
+    "boosterMaxHeightIn": {
+      "value": 57,
+      "source": "https://clekinc.com/products/ozzi",
+      "note": "Listed as 40 to 57 in"
+    },
+    "ageRange": {
+      "value": "4 years and up",
+      "source": "https://clekinc.com/products/ozzi"
+    },
+    "expirationYears": {
+      "value": 9,
+      "source": "https://clekinc.com/products/ozzi"
+    },
+    "installMethods": {
+      "value": "Belt-positioning booster; Rigid-LATCH connectors lock it to the vehicle anchors",
+      "source": "https://clekinc.com/products/ozzi"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://clekinc.com/products/ozzi",
+      "note": "Rigid-LATCH"
+    },
+    "materials": {
+      "value": "Jersey knit; no added flame retardants; PFAS-free",
+      "source": "https://clekinc.com/products/ozzi"
+    },
+    "warranty": {
+      "value": "Lifetime extended warranty",
+      "source": "https://clekinc.com/products/ozzi"
+    },
+    "includes": {
+      "value": "Owner's manual and warranty registration card",
+      "source": "https://clekinc.com/products/ozzi"
+    }
+  },
+  "conflicts": []
+}

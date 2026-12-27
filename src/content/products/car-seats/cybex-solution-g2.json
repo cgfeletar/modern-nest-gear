@@ -1,0 +1,87 @@
+{
+  "name": "Cybex Solution G2",
+  "brand": "Cybex",
+  "model": "Solution G2 High-Back Booster",
+  "category": "car-seats",
+  "subtype": "Booster",
+  "summary": "A high-back booster with rigid LATCH and side-impact protection that folds down to 10.2 in wide for the trunk. No planes, per Cybex.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html",
+  "retailers": [
+    {
+      "name": "Cybex",
+      "url": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 23.2,
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html",
+      "note": "Unfolded; 10.2 in folded"
+    },
+    "dimsIn": {
+      "value": [
+        14.9,
+        23.2,
+        31.5
+      ],
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html",
+      "note": "Unfolded, headrest at its highest; height 21.7 to 31.5 in"
+    },
+    "weightLb": {
+      "value": 12.8,
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        120
+      ],
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html"
+    },
+    "boosterMaxHeightIn": {
+      "value": 60,
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html"
+    },
+    "ageRange": {
+      "value": "About 4 to 12 years",
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html"
+    },
+    "expirationYears": {
+      "value": 8,
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html",
+      "note": "From the date of manufacture"
+    },
+    "installMethods": {
+      "value": "Vehicle belt with rigid LATCH (recommended), or the 3-point vehicle belt alone",
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html",
+      "note": "Rigid LATCH"
+    },
+    "faaApproved": {
+      "value": false,
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html",
+      "note": "Cybex says it is not approved for use on an airplane"
+    },
+    "sideImpact": {
+      "value": "Linear Side-impact Protection System Plus",
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html"
+    },
+    "materials": {
+      "value": "Breathable mesh fabric; cover machine washable",
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html"
+    },
+    "includes": {
+      "value": "Seat and user guide; cup holder sold separately",
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html"
+    }
+  },
+  "conflicts": []
+}
