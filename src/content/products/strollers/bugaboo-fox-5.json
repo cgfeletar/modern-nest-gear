@@ -124,6 +124,24 @@
     "foldType": {
       "value": "One piece, self-standing",
       "source": "https://bugaboo.com/us-en/support/bugaboo-fox/"
+    },
+    "releasedYear": {
+      "value": 2023,
+      "source": "https://www.prnewswire.com/news-releases/bugaboo-updates-iconic-stroller-with-launch-of-fox-5-301772604.html",
+      "note": "March 2023"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007634.html",
+      "note": "The Fox 5 Renew: new bassinet design and mattress, more recycled materials"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://bugaboo.com/us-en/support/bugaboo-fox/"
+    },
+    "weightIncludes": {
+      "value": "With the seat",
+      "source": "https://www.bugaboo.com/jp-en/strollers/bugaboo-fox-5/refurbished-bugaboo-fox-5-RB100051MI.html"
     }
   },
   "conflicts": []

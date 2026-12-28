@@ -93,6 +93,24 @@
     "materials": {
       "value": "Aluminum frame, steel and nylon parts, polyester cover",
       "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101992"
+    },
+    "priceUsd": {
+      "value": 799.95,
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101986",
+      "asOf": "2026-09-07"
+    },
+    "releasedYear": {
+      "value": 2024,
+      "source": "https://www.thule.com/de-ch/press-room/press-room-thule-urban-glide3",
+      "note": "February 1, 2024"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.thule.com/en-us/strollers/jogging-strollers/thule-urban-glide-3-_-10101986"
+    },
+    "whatChanged": {
+      "value": "Built-in leg rest, longer canopy",
+      "source": "https://www.thule.com/en-ie/press-room/press-room-thule-urban-glide3"
     }
   },
   "conflicts": []

@@ -93,6 +93,14 @@
     "foldType": {
       "value": "One hand; handlebar slides to adjust",
       "source": "https://www.thule.com/en-ca/strollers/compact-strollers/thule-shine-_-11400204"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://babylist.com/gp/thule-shine-stroller/25844/1216618"
+    },
+    "rainCover": {
+      "value": true,
+      "source": "https://babylist.com/gp/thule-shine-stroller/25844/1216618"
     }
   },
   "conflicts": []

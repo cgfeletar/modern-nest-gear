@@ -89,6 +89,10 @@
     "includes": {
       "value": "LATCH base, infant insert, head support, vehicle seat protector",
       "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
+    },
+    "installNoBase": {
+      "value": true,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
     }
   },
   "conflicts": []

@@ -88,6 +88,14 @@
     "includes": {
       "value": "Infant positioning pillow, linen sun hood, carrying tote",
       "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory"
+    },
+    "facingOutFrom": {
+      "value": "6 months",
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory"
+    },
+    "hipCarryFrom": {
+      "value": "6 months",
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory"
     }
   },
   "conflicts": []

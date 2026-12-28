@@ -41,7 +41,9 @@ H. **What doesn't apply here:** house rules 1 (business facts and Google Busines
 
 I. **Copy voice** follows the brief: warm, a bit funny, straight to the point, like a friend who knows everything about baby gear. No cutesy baby talk. Humor never touches safety info, spec labels or disclosures.
 
-J. **Prices aren't stored.** Prices change daily, so buttons say "Check price" and link out. Don't show a price unless it comes from a live retailer API.
+J. **Prices are dated list prices.** (Changed by Caitlyn, Dec 2026.) `priceUsd` is the brand's own regular US price, with its source and the day we saw it (`asOf`); a major retailer's regular price only when the brand doesn't publish one. Never store a sale price, and never copy a price from Amazon: Amazon only allows prices served by its own links or API. The page always shows the date, buttons still say "Check price", and `check-site` warns when a price is over 120 days old. Prices stay out of the JSON-LD. `addOns` feed the add-it-up calculator and follow the same rules.
+
+K. **"No" needs a reason.** A yes/no spec is `false` only when a source says so, or when the maker's own list (carry positions, bed conversions) leaves it out, and then the note says that. Otherwise leave it blank.
 
 ## House rules
 

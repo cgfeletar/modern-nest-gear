@@ -58,6 +58,10 @@
     "greenguardGold": {
       "value": true,
       "source": "https://www.gracobaby.com/benton-convertible-crib-with-drawer/SP_5173846.html"
+    },
+    "conversionKits": {
+      "value": "Toddler guardrail and full-size kit sold separately",
+      "source": "https://www.gracobaby.com/benton-convertible-crib-with-drawer/SP_5173846.html"
     }
   },
   "conflicts": []

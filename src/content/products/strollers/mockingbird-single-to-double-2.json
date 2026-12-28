@@ -108,6 +108,14 @@
     "bassinet": {
       "value": "Sold separately",
       "source": "https://babylist.com/gp/mockingbird-mockingbird-single-to-double-stroller/19982"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://www.target.com/p/-/-/A-90365920"
+    },
+    "weightIncludes": {
+      "value": "One seat",
+      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
     }
   },
   "conflicts": [

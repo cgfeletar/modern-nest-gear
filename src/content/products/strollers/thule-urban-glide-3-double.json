@@ -74,7 +74,39 @@
     "materials": {
       "value": "Aluminum frame, steel and nylon parts, polyester cover",
       "source": "https://www.thule.com/en-us/strollers/double-jogging-strollers/thule-urban-glide-3-double-_-10101978"
+    },
+    "priceUsd": {
+      "value": 999.95,
+      "source": "https://www.thule.com/en-us/strollers/full-size-strollers/thule-urban-glide-3-double-baby-bundle-_-10101998b0",
+      "asOf": "2026-12-28"
+    },
+    "releasedYear": {
+      "value": 2024,
+      "source": "https://www.thule.com/de-ch/press-room/press-room-thule-urban-glide3",
+      "note": "February 1, 2024"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.thule.com/en-us/strollers/full-size-strollers/thule-urban-glide-3-double-baby-bundle-_-10101998b0"
+    },
+    "unfoldedIn": {
+      "value": [
+        48.8,
+        31.1,
+        44.5
+      ],
+      "source": "https://www.nordstrom.com/s/urban-glide-3-double-all-terrain-stroller/8599139"
     }
   },
-  "conflicts": []
+  "conflicts": [
+    {
+      "spec": "unfoldedIn",
+      "otherValue": [
+        41,
+        31.5,
+        45.75
+      ],
+      "source": "https://www.potterybarnkids.com/products/thule-urban-glide-3-double-stroller/"
+    }
+  ]
 }

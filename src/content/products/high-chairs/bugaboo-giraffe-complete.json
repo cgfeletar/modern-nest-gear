@@ -78,6 +78,10 @@
     "greenguardGold": {
       "value": true,
       "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html"
+    },
+    "newbornSeat": {
+      "value": "Sold separately",
+      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html"
     }
   },
   "conflicts": []

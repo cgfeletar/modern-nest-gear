@@ -96,6 +96,10 @@
     "includes": {
       "value": "Anti-rebound bar, rear-facing base",
       "source": "https://clekinc.com/foonf/"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://clekinc.com/products/foonf"
     }
   },
   "conflicts": []

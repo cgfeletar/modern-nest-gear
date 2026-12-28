@@ -73,6 +73,10 @@
     "greenguardGold": {
       "value": true,
       "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
+    },
+    "conversionKits": {
+      "value": "All kits sold separately",
+      "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
     }
   },
   "conflicts": []

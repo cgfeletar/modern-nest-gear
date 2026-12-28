@@ -64,6 +64,10 @@
     "includes": {
       "value": "Two removable, dishwasher-safe CupFolders; lap belt guides and a shoulder belt clip",
       "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/gofit-plus-backless-booster-car-seat/79835.html"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/gofit-plus-backless-booster-car-seat/79835.html"
     }
   },
   "conflicts": []

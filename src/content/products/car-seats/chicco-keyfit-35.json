@@ -67,6 +67,10 @@
     "strollerCompat": {
       "value": "All Chicco strollers except the Liteway",
       "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-35-cleartex-infant-car-seat/79737.html"
+    },
+    "installNoBase": {
+      "value": true,
+      "source": "https://chiccousa.com/on/demandware.store/Sites-Chicco-Site/default/Product-Variation?pid=79737"
     }
   },
   "conflicts": []

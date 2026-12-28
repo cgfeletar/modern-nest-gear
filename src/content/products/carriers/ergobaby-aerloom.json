@@ -53,6 +53,19 @@
     "warranty": {
       "value": "ErgoPromise lifetime guarantee",
       "source": "https://ergobaby.com/products/aerloom-baby-carrier"
+    },
+    "hipCarry": {
+      "value": false,
+      "source": "https://ergobaby.com/products/aerloom-baby-carrier",
+      "note": "Not one of the positions listed"
+    },
+    "facingOutFrom": {
+      "value": "Taller than 25 in",
+      "source": "https://ergobaby.com/products/aerloom-baby-carrier"
+    },
+    "backCarryFrom": {
+      "value": "Taller than 26 in and sitting unassisted",
+      "source": "https://ergobaby.com/products/aerloom-baby-carrier"
     }
   },
   "conflicts": []

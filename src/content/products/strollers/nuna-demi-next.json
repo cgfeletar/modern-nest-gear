@@ -116,6 +116,27 @@
     "includes": {
       "value": "Rider board, rain cover, ring and post adapters",
       "source": "https://nunababy.com/usa/strollers/demi-next-stroller"
+    },
+    "releasedYear": {
+      "value": 2023,
+      "source": "https://www.blossom.baby/tag/nuna",
+      "note": "October 20, 2023"
+    },
+    "replaces": {
+      "value": "DEMI grow",
+      "source": "https://www.blossom.baby/tag/nuna"
+    },
+    "whatChanged": {
+      "value": "Bigger basket and front wheels, calf support and footrest, more upright seat positions, rider board included",
+      "source": "https://www.blossom.baby/tag/nuna"
+    },
+    "rainCover": {
+      "value": true,
+      "source": "https://nunababy.com/usa/strollers/demi-next-stroller"
+    },
+    "weightIncludes": {
+      "value": "Not the insert, canopy or arm bar",
+      "source": "https://www.potterybarnkids.com/products/nuna-demi-grow-next-stroller/"
     }
   },
   "conflicts": []

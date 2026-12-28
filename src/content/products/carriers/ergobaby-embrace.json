@@ -65,6 +65,16 @@
     "warranty": {
       "value": "ErgoPromise lifetime guarantee",
       "source": "https://ergobaby.com/products/embrace-newborn-carrier"
+    },
+    "hipCarry": {
+      "value": false,
+      "source": "https://ergobaby.com/products/embrace-newborn-carrier",
+      "note": "Not one of the positions listed"
+    },
+    "backCarry": {
+      "value": false,
+      "source": "https://ergobaby.com/products/embrace-newborn-carrier",
+      "note": "Not one of the positions listed"
     }
   },
   "conflicts": []

@@ -71,6 +71,10 @@
     "includes": {
       "value": "2 dishwasher-safe cup holders",
       "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/kidfit-cleartex-plus-2-in-1-belt-positioning-booster-car-seat---drift/00079627120070.html"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/kidfit-cleartex-plus-2-in-1-belt-positioning-booster-car-seat---drift/00079627120070.html"
     }
   },
   "conflicts": []

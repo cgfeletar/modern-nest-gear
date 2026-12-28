@@ -106,7 +106,35 @@
     "includes": {
       "value": "Ring adapter for PIPA car seats",
       "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
+    },
+    "priceUsd": {
+      "value": 800,
+      "source": "https://www.modernnursery.com/blogs/all/nuna-triv-vs-mixx-vs-swiv-vs-demi-icon",
+      "note": "Store's regular price",
+      "asOf": "2026-09-05"
+    },
+    "releasedYear": {
+      "value": 2022,
+      "source": "https://www.blossom.baby/tag/nuna",
+      "note": "Late 2022"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.modernnursery.com/blogs/all/nuna-triv-vs-mixx-vs-swiv-vs-demi-icon"
+    },
+    "weightIncludes": {
+      "value": "Not the insert, canopy or arm bar",
+      "source": "https://www.potterybarnkids.com/products/nuna-triv-next-stroller/"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "SWIV & TRIV bassinet with stand",
+      "price": 500,
+      "source": "https://www.modernnursery.com/blogs/all/nuna-triv-vs-mixx-vs-swiv-vs-demi-icon",
+      "asOf": "2026-09-05",
+      "neededFor": "To use it from birth, unless you have a Nuna PIPA car seat"
+    }
+  ]
 }

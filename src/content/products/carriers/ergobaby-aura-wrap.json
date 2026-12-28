@@ -57,6 +57,21 @@
     "warranty": {
       "value": "ErgoPromise lifetime guarantee",
       "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap"
+    },
+    "facingOut": {
+      "value": false,
+      "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap",
+      "note": "Not one of the positions listed"
+    },
+    "hipCarry": {
+      "value": false,
+      "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap",
+      "note": "Not one of the positions listed"
+    },
+    "backCarry": {
+      "value": false,
+      "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap",
+      "note": "Not one of the positions listed"
     }
   },
   "conflicts": []

@@ -60,6 +60,15 @@
     "greenguardGold": {
       "value": true,
       "source": "https://babyletto.com/products/nifty-timber-3-in-1-crib"
+    },
+    "conversionKits": {
+      "value": "Toddler kit sold separately",
+      "source": "https://babyletto.com/products/nifty-timber-3-in-1-crib"
+    },
+    "bigKidBed": {
+      "value": false,
+      "source": "https://babyletto.com/products/nifty-timber-3-in-1-crib",
+      "note": "Not one of the beds listed"
     }
   },
   "conflicts": []

@@ -107,6 +107,19 @@
     "includes": {
       "value": "Base, infant insert",
       "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "fmvss213a": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "installNoBase": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/",
+      "note": "With a European belt path"
     }
   },
   "conflicts": []

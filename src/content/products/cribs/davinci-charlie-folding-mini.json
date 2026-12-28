@@ -69,6 +69,10 @@
     "greenguardGold": {
       "value": true,
       "source": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib"
+    },
+    "conversionKits": {
+      "value": "Twin kit sold separately",
+      "source": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib"
     }
   },
   "conflicts": []

@@ -62,6 +62,15 @@
       "value": true,
       "source": "https://babytula.com/products/kid-carrier-cotton-play",
       "note": "Cold; hang dry"
+    },
+    "hipCarry": {
+      "value": false,
+      "source": "https://babytula.com/products/kid-carrier-cotton-play",
+      "note": "Not one of the positions listed"
+    },
+    "backCarryFrom": {
+      "value": "32 in tall",
+      "source": "https://babytula.com/products/kid-carrier-cotton-play"
     }
   },
   "conflicts": []

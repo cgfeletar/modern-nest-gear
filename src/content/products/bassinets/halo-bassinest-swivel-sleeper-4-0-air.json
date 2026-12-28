@@ -63,6 +63,10 @@
     "includes": {
       "value": "Breathable pad, fitted sheet",
       "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-4-0-air-with-dreamweave-breathable-pad"
+    },
+    "sideFolds": {
+      "value": true,
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-4-0-air-with-dreamweave-breathable-pad"
     }
   },
   "conflicts": []

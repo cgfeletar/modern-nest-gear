@@ -90,6 +90,15 @@
       "value": true,
       "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check",
       "note": "Cold"
+    },
+    "hipCarry": {
+      "value": false,
+      "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check",
+      "note": "Not one of the positions listed"
+    },
+    "facingOutFrom": {
+      "value": "14 lb, up to 25 lb",
+      "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check"
     }
   },
   "conflicts": []

@@ -57,6 +57,16 @@
     "warranty": {
       "value": "2 year limited",
       "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586"
+    },
+    "facingOut": {
+      "value": false,
+      "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586",
+      "note": "Not one of the positions listed"
+    },
+    "backCarry": {
+      "value": false,
+      "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586",
+      "note": "Not one of the positions listed"
     }
   },
   "conflicts": []

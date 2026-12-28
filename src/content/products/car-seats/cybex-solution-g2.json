@@ -81,6 +81,10 @@
     "includes": {
       "value": "Seat and user guide; cup holder sold separately",
       "source": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html"
     }
   },
   "conflicts": []

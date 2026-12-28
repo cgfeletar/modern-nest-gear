@@ -27,7 +27,7 @@ const quick = cat.filters.filter((f) => !products.every((p) => meets(p, f)) && p
 const lists = await getPublishedLists(cat.slug);
 // A column no product on this page fills (rear-facing limits on the booster page) is left off.
 const filled = cat.fields.filter((f) => f.table && products.some((p) => p.data.specs[f.key]));
-const lead = view?.lead ?? [];
+const lead = ['priceUsd', ...(view?.lead ?? [])];
 const leadFields = lead.map((k) => filled.find((f) => f.key === k)).filter((f) => f !== undefined);
 const rest = filled.filter((f) => !lead.includes(f.key));
 const tableFields = [...rest.slice(0, 3), ...leadFields, ...rest.slice(3)];
@@ -54,7 +54,7 @@ const rows = products.map((p) => ({
   matches: Object.fromEntries(cat.filters.map((f) => [f.id, meets(p, f)])),
   buy: p.data.retailers[0],
 }));
-const columns = tableFields.map((f) => ({ key: f.key, label: f.short ?? f.label, unit: f.unit === 'years' ? 'yr' : f.unit, kind: f.type, dims: f.dims }));
+const columns = tableFields.map((f) => ({ key: f.key, label: f.short ?? f.label, unit: f.unit === 'years' ? 'yr' : f.unit === 'usd' ? undefined : f.unit, kind: f.type, dims: f.dims }));
 
 const heading = view ? view.name : cat.name;
 const long = `${heading} compared by the numbers`;
@@ -91,7 +91,7 @@ const itemList = {
         <Disclosure />
       </div>
       <CategoryTable client:visible noun={noun} columns={columns} rows={rows} filters={quick.map(({ id, label, spec }) => ({ id, label, spec }))} defaultSort={{ key: cat.defaultSort.spec, dir: cat.defaultSort.dir }} />
-      <p class="small muted">Open any {cat.singular} for every spec and a link to where each number came from.</p>
+      <p class="small muted">Open any {cat.singular} for every spec and a link to where each number came from. A dash means we haven't found it yet, not that the answer is no.</p>
     </section>
 
     {lists.length > 0 && (

@@ -106,6 +106,15 @@
     "includes": {
       "value": "Infant insert, car seat adapter, parent cup holder",
       "source": "https://www.chiccousa.com/shop-our-products/strollers/full-size/corso-le-modular-stroller/79557.html"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/full-size/corso-le-modular-stroller/79557.html",
+      "note": "For the parent"
+    },
+    "weightIncludes": {
+      "value": "Toddler setup",
+      "source": "https://chiccousa.com/on/demandware.store/Sites-Chicco-Site/default/Product-Variation?pid=79557"
     }
   },
   "conflicts": []

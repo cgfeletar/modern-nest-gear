@@ -127,6 +127,15 @@
     "recline": {
       "value": "Lay-flat to fully upright",
       "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://www.bugaboo.com/us-en/new-arrivals/",
+      "note": "The Butterfly 2 Plus"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
     }
   },
   "conflicts": []

@@ -60,6 +60,10 @@
     "greenguardGold": {
       "value": true,
       "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib"
+    },
+    "conversionKits": {
+      "value": "Toddler and full-size kits sold separately",
+      "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib"
     }
   },
   "conflicts": []

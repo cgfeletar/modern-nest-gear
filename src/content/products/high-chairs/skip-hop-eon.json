@@ -74,6 +74,10 @@
     "material": {
       "value": "FSC-certified wood legs; wipe-clean plastic seat",
       "source": "https://api.carters.com/skiphop-infant-feeding/194135799806.html"
+    },
+    "strapsRemovable": {
+      "value": true,
+      "source": "https://api.carters.com/skiphop-infant-feeding/194135799806.html"
     }
   },
   "conflicts": []

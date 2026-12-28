@@ -73,6 +73,10 @@
     "warranty": {
       "value": "1 year",
       "source": "https://tushbaby.com/products/tushbaby"
+    },
+    "facingOut": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/tushbaby-hip-seat/20377/475286.md"
     }
   },
   "conflicts": []

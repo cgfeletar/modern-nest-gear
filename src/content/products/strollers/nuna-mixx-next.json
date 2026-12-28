@@ -110,6 +110,15 @@
     "includes": {
       "value": "Ring adapter, canopy, arm bar, insert",
       "source": "https://www.potterybarnkids.com/products/nuna-mixx-next-stroller/?pkey=cnuna"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://www.potterybarnkids.com/products/nuna-mixx-next-stroller/?pkey=cnuna",
+      "note": "Nuna calls it an arm bar"
+    },
+    "weightIncludes": {
+      "value": "Not the arm bar or insert",
+      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/2210168"
     }
   },
   "conflicts": []

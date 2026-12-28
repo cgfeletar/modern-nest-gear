@@ -73,6 +73,10 @@
     "material": {
       "value": "ABS plastic seat; FSC-certified beechwood legs",
       "source": "https://potterybarnkids.com/products/lalo-the-chair-and-infant-bundle"
+    },
+    "soldSeparately": {
+      "value": "Booster seat and play chair kits",
+      "source": "https://www.target.com/p/lalo-high-chair-sage/-/A-93939076"
     }
   },
   "conflicts": []

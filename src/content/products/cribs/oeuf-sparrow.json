@@ -56,6 +56,15 @@
       "value": 60,
       "source": "https://oeufnyc.com/products/sparrow-crib",
       "note": "About one hour, two adults"
+    },
+    "conversionKits": {
+      "value": "Toddler kit sold separately",
+      "source": "https://oeufnyc.com/products/sparrow-crib"
+    },
+    "bigKidBed": {
+      "value": false,
+      "source": "https://oeufnyc.com/products/sparrow-crib",
+      "note": "Not one of the beds listed"
     }
   },
   "conflicts": []

@@ -52,6 +52,10 @@
     "material": {
       "value": "Wood chair and tray; BPA-free plastic tray cover",
       "source": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html"
+    },
+    "strapsRemovable": {
+      "value": true,
+      "source": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html"
     }
   },
   "conflicts": []

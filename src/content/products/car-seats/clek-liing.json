@@ -105,6 +105,19 @@
     "includes": {
       "value": "Base with load leg, headrest and newborn body support",
       "source": "https://clekinc.com/products/liing"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://clekinc.com/products/liing"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://clekinc.com/products/liing"
+    },
+    "installNoBase": {
+      "value": true,
+      "source": "https://clekinc.com/products/liing",
+      "note": "With a European belt path"
     }
   },
   "conflicts": []

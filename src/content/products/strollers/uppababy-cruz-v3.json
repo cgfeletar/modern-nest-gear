@@ -119,6 +119,32 @@
     "includes": {
       "value": "Infant insert, bug shield, rain shield",
       "source": "https://uppababy.com/strollers/full-size/cruz-v3/"
+    },
+    "releasedYear": {
+      "value": 2025,
+      "source": "https://www.prnewswire.com/news-releases/uppababys-new-cruz-v3-just-dropped-and-its-kind-of-a-big-deal-302518794.html",
+      "note": "Announced August 5, 2025"
+    },
+    "replaces": {
+      "value": "Cruz V2",
+      "source": "https://www.prnewswire.com/news-releases/uppababys-new-cruz-v3-just-dropped-and-its-kind-of-a-big-deal-302518794.html"
+    },
+    "whatChanged": {
+      "value": "Lay-flat seat usable from birth, one-hand leg rest and recline, footrest and bumper bar tuck in as it folds, new suspension",
+      "source": "https://www.prnewswire.com/news-releases/uppababys-new-cruz-v3-just-dropped-and-its-kind-of-a-big-deal-302518794.html"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://uppababy.com/strollers/full-size/cruz-v3/"
+    },
+    "rainCover": {
+      "value": true,
+      "source": "https://uppababy.com/strollers/full-size/cruz-v3/",
+      "note": "Rain shield"
+    },
+    "weightIncludes": {
+      "value": "Frame and seat",
+      "source": "https://www.babylist.com/gp/uppababy-cruz-v3-stroller/74891/2597102"
     }
   },
   "conflicts": []

@@ -81,6 +81,11 @@
       "value": true,
       "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/",
       "note": "Warm, 104°F"
+    },
+    "hipCarry": {
+      "value": false,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/",
+      "note": "Not one of the positions listed"
     }
   },
   "conflicts": []

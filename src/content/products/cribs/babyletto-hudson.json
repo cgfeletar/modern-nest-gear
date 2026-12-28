@@ -61,6 +61,15 @@
     "greenguardGold": {
       "value": true,
       "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "conversionKits": {
+      "value": "Toddler kit included",
+      "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "bigKidBed": {
+      "value": false,
+      "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit",
+      "note": "Not one of the beds listed"
     }
   },
   "conflicts": []

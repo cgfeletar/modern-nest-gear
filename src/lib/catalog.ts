@@ -26,20 +26,23 @@ const metricOf: Record<string, (n: number) => string> = {
   lb: (n) => `${(n * 0.4536).toFixed(1)} kg`,
 };
 
+/** $1,099 for whole dollars, $999.95 otherwise. */
+export const usd = (n: number) => `$${n.toLocaleString('en-US', { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 })}`;
+
 /** The value as text, without its unit. */
 export function formatValue(field: SpecField, v: Value | undefined): string {
   if (v === undefined) return '–';
   if (field.type === 'bool') return v ? 'Yes' : 'No';
   if (field.type === 'range' && Array.isArray(v)) return `${num(v[0])} to ${num(v[1])}`;
   if (field.type === 'dims' && Array.isArray(v)) return v.map(num).join(' × ');
-  if (typeof v === 'number') return num(v);
+  if (typeof v === 'number') return field.unit === 'usd' ? usd(v) : num(v);
   return String(v);
 }
 
 /** The value with its unit, for prose and the spec sheet. */
 export function formatWithUnit(field: SpecField, v: Value | undefined): string {
   const text = formatValue(field, v);
-  if (v === undefined || !field.unit) return text;
+  if (v === undefined || !field.unit || field.unit === 'usd') return text;
   if (field.unit === 'years') return `${text} years`;
   return `${text} ${field.unit}`;
 }
@@ -56,6 +59,13 @@ export function sortValue(field: SpecField | undefined, v: Value | undefined): n
   if (Array.isArray(v)) return field.type === 'range' ? v[1] : v.reduce((a, b) => a * b, 1);
   if (typeof v === 'boolean') return v ? 1 : 0;
   return v;
+}
+
+/** Worth an empty row? No when the spec doesn't apply to this kind of product. */
+export function applies(field: SpecField, p: Product): boolean {
+  if (field.only && !field.only.includes(p.data.subtype)) return false;
+  if (field.unless && p.data.specs[field.unless]?.value === false) return false;
+  return true;
 }
 
 export function fieldOf(category: string, key: string) {

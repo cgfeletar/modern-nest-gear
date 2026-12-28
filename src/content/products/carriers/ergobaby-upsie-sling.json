@@ -65,6 +65,11 @@
     "warranty": {
       "value": "ErgoPromise lifetime guarantee",
       "source": "https://ergobaby.com/en-us/products/the-upsie-sling-carrier"
+    },
+    "facingOut": {
+      "value": false,
+      "source": "https://ergobaby.com/en-us/products/the-upsie-sling-carrier",
+      "note": "Not one of the positions listed"
     }
   },
   "conflicts": []

@@ -86,6 +86,10 @@
     "warranty": {
       "value": "ErgoPromise lifetime guarantee",
       "source": "https://ergobaby.com/products/omni-deluxe-baby-carrier"
+    },
+    "facingOutFrom": {
+      "value": "Taller than 25 in",
+      "source": "https://ergobaby.com/products/omni-deluxe-baby-carrier"
     }
   },
   "conflicts": []

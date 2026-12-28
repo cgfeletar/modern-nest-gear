@@ -89,6 +89,10 @@
     "includes": {
       "value": "Anti-rebound bar",
       "source": "https://clekinc.com/fllo"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://clekinc.com/products/fllo"
     }
   },
   "conflicts": []

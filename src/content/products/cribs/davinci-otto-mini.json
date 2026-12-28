@@ -60,6 +60,15 @@
     "greenguardGold": {
       "value": true,
       "source": "https://davincibaby.com/products/otto-3-in-1-convertible-mini-crib-with-4-mattress"
+    },
+    "conversionKits": {
+      "value": "Toddler kit sold separately",
+      "source": "https://davincibaby.com/products/otto-3-in-1-convertible-mini-crib-with-4-mattress"
+    },
+    "bigKidBed": {
+      "value": false,
+      "source": "https://davincibaby.com/products/otto-3-in-1-convertible-mini-crib-with-4-mattress",
+      "note": "Not one of the beds listed"
     }
   },
   "conflicts": []

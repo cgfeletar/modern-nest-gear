@@ -104,6 +104,19 @@
     "includes": {
       "value": "Carrier, base, two-piece infant insert, All-Weather FootCover",
       "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "fmvss213a": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+    },
+    "installNoBase": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/",
+      "note": "With a European belt path"
     }
   },
   "conflicts": []

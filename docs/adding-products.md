@@ -20,7 +20,7 @@ cd data-src
 python3 build.py strollers_[0-9].py strollers_x*.py carseats_*.py carriers_*.py bassinets_*.py
 ```
 
-Each spec is `(value, sourceKey[, note])`. Edit the Python file, not the JSON, or the next build overwrites your change. `build.py` doesn't delete JSON for a product you remove; delete that file by hand.
+Each spec is `(value, sourceKey[, note[, asOf]])`. `priceUsd` must have `asOf` (`'YYYY-MM-DD'`). A source key of `'@includes'` means "the same source as this product's `includes` spec". Add-ons for the calculator are `addOns=[(name, price, sourceKey, asOf[, neededFor])]`; give `neededFor` only when the product can't do something it's sold for without it. The `*_z1_buyer_stats.py` files load last and hold the buyer stats added in December 2026. Edit the Python file, not the JSON, or the next build overwrites your change. `build.py` doesn't delete JSON for a product you remove; delete that file by hand.
 
 ## Investigations that aren't recalls
 

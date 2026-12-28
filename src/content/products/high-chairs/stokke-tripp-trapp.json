@@ -52,6 +52,14 @@
     "material": {
       "value": "Beech or oak",
       "source": "https://www.stokke.com/USA/en-us/high-chairs/tripp-trapp/stokke-tripp-trapp-highchair.html"
+    },
+    "newbornSeat": {
+      "value": "Sold separately",
+      "source": "https://www.stokke.com/USA/en-us/high-chairs/tripp-trapp/stokke-tripp-trapp-highchair.html"
+    },
+    "soldSeparately": {
+      "value": "Tray and Newborn Set",
+      "source": "https://www.stokke.com/USA/en-us/high-chairs/tripp-trapp/stokke-tripp-trapp-highchair.html"
     }
   },
   "conflicts": []

@@ -115,6 +115,10 @@
     "includes": {
       "value": "Canopy, carry bag",
       "source": "https://potterybarnkids.com/products/nuna-trvl-stroller"
+    },
+    "weightIncludes": {
+      "value": "Not the canopy or arm bar",
+      "source": "https://potterybarnkids.com/products/nuna-trvl-stroller"
     }
   },
   "conflicts": []

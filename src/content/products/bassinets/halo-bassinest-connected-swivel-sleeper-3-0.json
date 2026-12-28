@@ -64,6 +64,14 @@
     "materials": {
       "value": "Fitted sheet 100% cotton; mesh walls 100% polyester; mattress pad polyester with foam core",
       "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0"
+    },
+    "sideFolds": {
+      "value": true,
+      "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0"
+    },
+    "bedHeightMaxIn": {
+      "value": 30,
+      "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0"
     }
   },
   "conflicts": []

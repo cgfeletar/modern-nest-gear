@@ -88,6 +88,19 @@
     "includes": {
       "value": "Carrier and user guide",
       "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html"
+    },
+    "hipCarry": {
+      "value": false,
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html",
+      "note": "Not one of the positions listed"
+    },
+    "facingOutFrom": {
+      "value": "About 4 to 6 months",
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html"
+    },
+    "backCarryFrom": {
+      "value": "6 months",
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html"
     }
   },
   "conflicts": []

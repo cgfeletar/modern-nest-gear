@@ -69,6 +69,11 @@
     "warranty": {
       "value": "2 years",
       "source": "https://mobywrap.com/products/wrap-classic-black"
+    },
+    "backCarry": {
+      "value": false,
+      "source": "https://www.target.com/p/-/-/A-77526766",
+      "note": "Not one of the positions listed"
     }
   },
   "conflicts": []

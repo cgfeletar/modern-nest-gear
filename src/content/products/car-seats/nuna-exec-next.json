@@ -112,6 +112,14 @@
     "materials": {
       "value": "Moisture-wicking fabric, merino wool infant inserts, no added fire-retardant chemicals; GREENGUARD Gold; machine washable",
       "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat"
     }
   },
   "conflicts": []

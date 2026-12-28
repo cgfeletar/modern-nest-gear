@@ -86,6 +86,10 @@
     "warranty": {
       "value": "1 year limited",
       "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat"
     }
   },
   "conflicts": []

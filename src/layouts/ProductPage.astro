@@ -5,10 +5,11 @@ import Disclosure from '../components/Disclosure.astro';
 import BuyButtons from '../components/BuyButtons.astro';
 import Stat from '../components/Stat.astro';
 import SpecSheet from '../components/SpecSheet.astro';
+import AddItUp from '../components/AddItUp.astro';
 import CategoryIcon from '../components/CategoryIcon.astro';
 import JsonLd from '../components/JsonLd.astro';
 import { categoryBySlug } from '../lib/categories';
-import { getProducts, getPublishedLists, productHref, productSlug, bestHref, formatValue, formatWithUnit, fullDate, fieldOf, type Product } from '../lib/catalog';
+import { getProducts, getPublishedLists, productHref, productSlug, bestHref, formatValue, formatWithUnit, fullDate, fieldOf, usd, type Product } from '../lib/catalog';
 
 interface Props { product: Product }
 const { product } = Astro.props;
@@ -21,6 +22,7 @@ const lists = (await getPublishedLists(p.category)).filter(({ products }) => pro
 const siblings = (await getProducts(p.category)).filter((x) => x.id !== product.id);
 const similar = [...siblings.filter((x) => x.data.subtype === p.subtype), ...siblings.filter((x) => x.data.subtype !== p.subtype)].slice(0, 3);
 const tableFields = cat.fields.filter((f) => f.table && f.type !== 'bool').slice(0, 3);
+const price = p.specs.priceUsd;
 const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
 
 // Keep the full title (with " | Modern Nest Gear") at 60 characters or less.
@@ -71,6 +73,9 @@ const productLd = {
         )}
         {p.recall.status !== 'open' && (
           <Fragment>
+            {price && (
+              <p class="price"><span class="price-n num">{usd(price.value as number)}</span> <span class="small muted">list price at <a href={price.source} rel="nofollow noopener" target="_blank">{host(price.source)}</a> on {fullDate(price.asOf!)}{price.note ? `. ${price.note}.` : "."}</span></p>
+            )}
             <Disclosure />
             <BuyButtons retailers={p.retailers} label={p.name} />
           </Fragment>
@@ -122,6 +127,8 @@ const productLd = {
       </div>
     </section>
 
+    {p.recall.status !== 'open' && <AddItUp product={product} />}
+
     {(lists.length > 0 || views.length > 0) && (
       <section aria-labelledby="lists-h" class="stack-sm">
         <h2 id="lists-h">Compare it with others</h2>
@@ -157,6 +164,8 @@ const productLd = {
   .head h1 { margin-bottom: 0.75rem; }
   .head .lede { margin: 0; }
   .stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); gap: 0.75rem; }
+  .price { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.75rem; }
+  .price-n { font-family: var(--font-display); font-size: 1.75rem; line-height: 1.2; }
   .section-head { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: baseline; justify-content: space-between; }
   .section-head h2, .section-head p { margin: 0; }
   .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--color-sage); margin-right: 0.5rem; }

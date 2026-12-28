@@ -47,6 +47,15 @@
     "material": {
       "value": "Beech wood; curved parts beech laminate; plates beech plywood",
       "source": "https://www.stokke.com/USA/en-us/591602.html"
+    },
+    "conversionKits": {
+      "value": "No kit needed; remove one side",
+      "source": "https://www.stokke.com/USA/en-us/591602.html"
+    },
+    "bigKidBed": {
+      "value": false,
+      "source": "https://www.stokke.com/USA/en-us/591602.html",
+      "note": "Not one of the beds listed"
     }
   },
   "conflicts": []

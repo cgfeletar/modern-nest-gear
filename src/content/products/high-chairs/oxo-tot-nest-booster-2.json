@@ -38,6 +38,10 @@
     "material": {
       "value": "BPA-, phthalate- and PVC-free removable cushion",
       "source": "https://www.oxo.com/nest-booster-seat-2.html"
+    },
+    "cushionIncluded": {
+      "value": true,
+      "source": "https://www.oxo.com/nest-booster-seat-2.html"
     }
   },
   "conflicts": []

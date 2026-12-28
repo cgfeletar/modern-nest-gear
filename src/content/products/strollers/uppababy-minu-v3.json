@@ -115,6 +115,11 @@
     "warranty": {
       "value": "3 years",
       "source": "https://uppababy.com/minu/"
+    },
+    "releasedYear": {
+      "value": 2025,
+      "source": "https://prnewswire.com/news-releases/uppababy-debuts-minu-v3-minu-duo--updates-to-warranty-and-travelsafe-programs-302349486.html",
+      "note": "On sale from March 2025"
     }
   },
   "conflicts": []

@@ -70,6 +70,10 @@
     "material": {
       "value": "Aluminum backrest bar, steel arms, polyester fabric",
       "source": "https://inglesina.us/products/fast-table-chair"
+    },
+    "soldSeparately": {
+      "value": "Fast Dining Tray Plus",
+      "source": "https://inglesina.us/products/fast-table-chair"
     }
   },
   "conflicts": []

@@ -60,8 +60,8 @@
       "source": "https://canary.babylist.com/gp/bugaboo-kangaroo-stroller/80467/2927288"
     },
     "basketLimitLb": {
-      "value": 28.75,
-      "source": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/"
+      "value": 28.6,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-PM008140.html"
     },
     "oneHandFold": {
       "value": true,
@@ -127,6 +127,24 @@
     "bassinet": {
       "value": "Bassinet version available; holds up to 20 lb",
       "source": "https://albeebaby.com/products/bugaboo-kangaroo-complete-single-to-double-stroller-black-midnight-black-midnight-black"
+    },
+    "priceUsd": {
+      "value": 1099,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-PM008140.html",
+      "note": "One seat",
+      "asOf": "2026-10-27"
+    },
+    "releasedYear": {
+      "value": 2024,
+      "source": "https://www.bugaboo.com/nl-en/impactreport2024/"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-PM008140.html"
+    },
+    "basketSize": {
+      "value": "70 L",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-PM008140.html"
     }
   },
   "conflicts": [

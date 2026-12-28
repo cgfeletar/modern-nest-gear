@@ -98,6 +98,14 @@
     "includes": {
       "value": "Infant insert, cup holders",
       "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
     }
   },
   "conflicts": []

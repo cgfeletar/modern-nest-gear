@@ -2,7 +2,7 @@
 // sheet, the category table, filters and "best for" rules all read from here.
 
 export type SpecType = 'number' | 'range' | 'dims' | 'bool' | 'text';
-export type Unit = 'lb' | 'in' | 'years' | 'min';
+export type Unit = 'lb' | 'in' | 'years' | 'min' | 'usd';
 
 export interface SpecField {
   key: string;
@@ -18,6 +18,10 @@ export interface SpecField {
   short?: string;
   /** For a stat card on the product page. */
   stat?: boolean;
+  /** Subtypes this spec makes sense for. Others don't show an empty row for it. */
+  only?: string[];
+  /** Leave the empty row out when this yes/no spec is "no" (a facing-out minimum on a carrier that never faces out). */
+  unless?: string;
 }
 
 export interface Filter {
@@ -61,7 +65,18 @@ export interface Category {
 
 const f = (key: string, label: string, group: string, type: SpecType, extra: Partial<SpecField> = {}): SpecField => ({ key, label, group, type, ...extra });
 
-export const categories: Category[] = [
+/** Shown in every category. The price is the brand's list price on a date, never a live price (project rule J). */
+export const PRICE_GROUP = 'Price and version';
+const common: SpecField[] = [
+  f('priceUsd', 'List price', PRICE_GROUP, 'number', { unit: 'usd', table: true, short: 'List price' }),
+  f('releasedYear', 'This version came out', PRICE_GROUP, 'number', { table: true, short: 'This version' }),
+  f('lineSinceYear', 'First one came out', PRICE_GROUP, 'number', { table: true, short: 'Line since' }),
+  f('replaces', 'Replaced', PRICE_GROUP, 'text'),
+  f('whatChanged', 'What changed', PRICE_GROUP, 'text'),
+  f('status', 'Still current?', PRICE_GROUP, 'text', { table: true, short: 'Status' }),
+];
+
+const base: Category[] = [
   {
     slug: 'strollers',
     name: 'Strollers',
@@ -74,6 +89,7 @@ export const categories: Category[] = [
       f('seatLimitLb', 'Seat weight limit', 'Weight and limits', 'number', { unit: 'lb', table: true, short: 'Seat limit', stat: true }),
       f('basketLimitLb', 'Basket weight limit', 'Weight and limits', 'number', { unit: 'lb', table: true, short: 'Basket limit', stat: true }),
       f('childHeightMaxIn', 'Child height limit', 'Weight and limits', 'number', { unit: 'in', table: true, short: 'Child height max' }),
+      f('weightIncludes', 'What the weight counts', 'Weight and limits', 'text'),
       f('ageRange', 'Age range', 'Weight and limits', 'text', { table: true, short: 'Age range' }),
       f('flatForNewborn', 'Newborn use', 'Weight and limits', 'text'),
       f('foldedIn', 'Folded size', 'Size and fit', 'dims', { unit: 'in', dims: 'L × W × H', table: true, short: 'Folded', stat: true }),
@@ -82,6 +98,7 @@ export const categories: Category[] = [
       f('handlebarMaxIn', 'Handlebar height, highest', 'Size and fit', 'number', { unit: 'in', table: true, short: 'Handlebar max', stat: true }),
       f('seatWidthIn', 'Seat width', 'Size and fit', 'number', { unit: 'in', table: true, short: 'Seat width' }),
       f('seatBackIn', 'Seat back height', 'Size and fit', 'number', { unit: 'in' }),
+      f('basketSize', 'Basket size', 'Size and fit', 'text', { table: true, short: 'Basket size' }),
       f('frontWheelIn', 'Front wheels', 'Wheels and ride', 'number', { unit: 'in', table: true, short: 'Front wheels', stat: true }),
       f('rearWheelIn', 'Rear wheels', 'Wheels and ride', 'number', { unit: 'in', table: true, short: 'Rear wheels', stat: true }),
       f('wheels', 'Tires', 'Wheels and ride', 'text', { table: true, short: 'Tires' }),
@@ -94,10 +111,14 @@ export const categories: Category[] = [
       f('oneHandFold', 'One-hand fold', 'Fold and travel', 'bool', { table: true, short: 'One-hand fold' }),
       f('selfStanding', 'Stands when folded', 'Fold and travel', 'bool', { table: true, short: 'Stands folded' }),
       f('foldType', 'How it folds', 'Fold and travel', 'text'),
+      f('foldsWithBothSeats', 'Folds with both seats on', 'Fold and travel', 'bool', { table: true, short: 'Folds with both seats', only: ['Double', 'Single to double'] }),
       f('carryOn', 'Carry-on size (maker says)', 'Fold and travel', 'bool', { table: true, short: 'Carry-on' }),
       f('carSeatCompat', 'Infant car seats', 'Add-ons', 'text'),
       f('bassinet', 'Bassinet', 'Add-ons', 'text', { table: true, short: 'Bassinet' }),
-      f('convertsToDouble', 'Converts to a double', 'Add-ons', 'bool', { table: true, short: 'Double' }),
+      f('convertsToDouble', 'Converts to a double', 'Add-ons', 'bool', { table: true, short: 'Double', only: ['Full-size', 'Compact', 'Travel', 'Jogging', 'All-terrain', 'Single to double'] }),
+      f('cupHolder', 'Cup holder included', 'Add-ons', 'bool', { table: true, short: 'Cup holder' }),
+      f('rainCover', 'Rain cover included', 'Add-ons', 'bool', { table: true, short: 'Rain cover' }),
+      f('bumperBar', 'Bumper bar included', 'Add-ons', 'bool', { table: true, short: 'Bumper bar' }),
       f('includes', 'In the box', 'Add-ons', 'text'),
       f('materials', 'Materials', 'Materials and warranty', 'text', { table: true, short: 'Materials' }),
       f('warranty', 'Warranty', 'Materials and warranty', 'text', { table: true, short: 'Warranty' }),
@@ -144,29 +165,35 @@ export const categories: Category[] = [
       f('widthIn', 'Width at widest point', 'Size and weight', 'number', { unit: 'in', table: true, short: 'Width', stat: true }),
       f('dimsIn', 'Seat size', 'Size and weight', 'dims', { unit: 'in', dims: 'L × W × H', table: true, short: 'Size' }),
       f('weightLb', 'Seat weight', 'Size and weight', 'number', { unit: 'lb', table: true, short: 'Weight', stat: true }),
-      f('carrierWeightLb', 'Carrier weight (without base)', 'Size and weight', 'number', { unit: 'lb', table: true, short: 'Carrier' }),
-      f('baseWeightLb', 'Base weight', 'Size and weight', 'number', { unit: 'lb' }),
+      f('carrierWeightLb', 'Carrier weight (without base)', 'Size and weight', 'number', { unit: 'lb', table: true, short: 'Carrier', only: ['Infant'] }),
+      f('baseWeightLb', 'Base weight', 'Size and weight', 'number', { unit: 'lb', only: ['Infant'] }),
+      f('rearFacingSpaceIn', 'Front-to-back space, rear-facing', 'Size and weight', 'number', { unit: 'in', table: true, short: 'RF front-to-back', only: ['Infant', 'Convertible', 'All-in-one'] }),
       f('ageRange', 'Age range', 'Limits from the label', 'text', { table: true, short: 'Age range' }),
-      f('rearFacingLb', 'Rear-facing weight range', 'Limits from the label', 'range', { unit: 'lb', table: true, short: 'Rear-facing', stat: true }),
-      f('rearFacingMaxHeightIn', 'Rear-facing height limit', 'Limits from the label', 'number', { unit: 'in', table: true, short: 'RF height max' }),
-      f('forwardFacingLb', 'Forward-facing weight range', 'Limits from the label', 'range', { unit: 'lb', table: true, short: 'Forward-facing', stat: true }),
-      f('forwardFacingMaxHeightIn', 'Forward-facing height limit', 'Limits from the label', 'number', { unit: 'in', table: true, short: 'FF height max' }),
-      f('boosterLb', 'Booster weight range', 'Limits from the label', 'range', { unit: 'lb', table: true, short: 'Booster', stat: true }),
-      f('boosterMaxHeightIn', 'Booster height limit', 'Limits from the label', 'number', { unit: 'in' }),
+      f('rearFacingLb', 'Rear-facing weight range', 'Limits from the label', 'range', { unit: 'lb', table: true, short: 'Rear-facing', stat: true, only: ['Infant', 'Convertible', 'All-in-one'] }),
+      f('rearFacingMaxHeightIn', 'Rear-facing height limit', 'Limits from the label', 'number', { unit: 'in', table: true, short: 'RF height max', only: ['Infant', 'Convertible', 'All-in-one'] }),
+      f('forwardFacingLb', 'Forward-facing weight range', 'Limits from the label', 'range', { unit: 'lb', table: true, short: 'Forward-facing', stat: true, only: ['Convertible', 'All-in-one'] }),
+      f('forwardFacingMaxHeightIn', 'Forward-facing height limit', 'Limits from the label', 'number', { unit: 'in', table: true, short: 'FF height max', only: ['Convertible', 'All-in-one'] }),
+      f('boosterLb', 'Booster weight range', 'Limits from the label', 'range', { unit: 'lb', table: true, short: 'Booster', stat: true, only: ['All-in-one', 'Booster'] }),
+      f('boosterMaxHeightIn', 'Booster height limit', 'Limits from the label', 'number', { unit: 'in', only: ['All-in-one', 'Booster'] }),
       f('expirationYears', 'Expires after', 'Limits from the label', 'number', { unit: 'years', table: true, short: 'Expires' }),
       f('installMethods', 'Install methods', 'Install and travel', 'text', { table: true, short: 'Install' }),
       f('latch', 'LATCH install', 'Install and travel', 'bool', { table: true, short: 'LATCH' }),
-      f('loadLeg', 'Load leg', 'Install and travel', 'bool', { table: true, short: 'Load leg' }),
-      f('antiRebound', 'Anti-rebound bar', 'Install and travel', 'bool', { table: true, short: 'Anti-rebound' }),
-      f('rotating', 'Rotates for loading', 'Install and travel', 'bool', { table: true, short: 'Rotates' }),
-      f('baseIncluded', 'Base included', 'Install and travel', 'bool', { table: true, short: 'Base' }),
+      f('loadLeg', 'Load leg', 'Install and travel', 'bool', { table: true, short: 'Load leg', only: ['Infant'] }),
+      f('antiRebound', 'Anti-rebound bar', 'Install and travel', 'bool', { table: true, short: 'Anti-rebound', only: ['Infant', 'Convertible', 'All-in-one'] }),
+      f('rotating', 'Rotates for loading', 'Install and travel', 'bool', { table: true, short: 'Rotates', only: ['Infant', 'Convertible', 'All-in-one'] }),
+      f('baseIncluded', 'Base included', 'Install and travel', 'bool', { table: true, short: 'Base', only: ['Infant'] }),
+      f('installNoBase', 'Installs without the base', 'Install and travel', 'bool', { table: true, short: 'No-base install', only: ['Infant'] }),
       f('faaApproved', 'FAA approved for aircraft', 'Install and travel', 'bool', { table: true, short: 'FAA approved' }),
-      f('strollerCompat', 'Strollers it clicks into', 'Install and travel', 'text'),
-      f('harnessPositions', 'Harness height positions', 'Comfort and adjustments', 'number', { table: true, short: 'Harness heights' }),
-      f('noRethread', 'No-rethread harness', 'Comfort and adjustments', 'bool', { table: true, short: 'No-rethread' }),
+      f('strollerCompat', 'Strollers it clicks into', 'Install and travel', 'text', { only: ['Infant'] }),
+      f('harnessPositions', 'Harness height positions', 'Comfort and adjustments', 'number', { table: true, short: 'Harness heights', only: ['Infant', 'Convertible', 'All-in-one'] }),
+      f('noRethread', 'No-rethread harness', 'Comfort and adjustments', 'bool', { table: true, short: 'No-rethread', only: ['Infant', 'Convertible', 'All-in-one'] }),
       f('reclinePositions', 'Recline positions', 'Comfort and adjustments', 'number', { table: true, short: 'Recline' }),
+      f('fmvss213a', 'Meets the federal side impact standard (FMVSS 213a)', 'Safety features', 'bool', { table: true, short: 'Meets 213a' }),
       f('sideImpact', 'Side impact protection', 'Safety features', 'text'),
       f('frame', 'Frame', 'Safety features', 'text'),
+      f('noAddedFr', 'No added flame retardants', 'Materials and warranty', 'bool', { table: true, short: 'No added FR' }),
+      f('coverWashable', 'Machine-washable cover', 'Materials and warranty', 'bool', { table: true, short: 'Washable cover' }),
+      f('coverOffInstalled', 'Cover comes off without uninstalling', 'Materials and warranty', 'bool', { table: true, short: 'Cover off installed' }),
       f('materials', 'Materials and fabric', 'Materials and warranty', 'text', { table: true, short: 'Materials' }),
       f('warranty', 'Warranty', 'Materials and warranty', 'text', { table: true, short: 'Warranty' }),
       f('includes', 'In the box', 'Materials and warranty', 'text'),
@@ -174,6 +201,7 @@ export const categories: Category[] = [
     filters: [
       { id: 'narrow', label: '17 in wide or less', spec: 'widthIn', op: 'lte', value: 17 },
       { id: 'faa', label: 'FAA approved', spec: 'faaApproved', op: 'eq', value: true },
+      { id: 'nofr', label: 'No added flame retardants', spec: 'noAddedFr', op: 'eq', value: true },
       { id: 'light', label: 'Carrier 10 lb or less', spec: 'carrierWeightLb', op: 'lte', value: 10 },
     ],
     defaultSort: { spec: 'widthIn', dir: 'asc' },
@@ -188,6 +216,8 @@ export const categories: Category[] = [
       { term: 'Width', text: 'The widest point of the seat, as the manufacturer lists it. Cup holders and side-impact pods can add to it.' },
       { term: 'Limits from the label', text: 'Weight and height limits are copied from the manufacturer. Your seat\'s own label and manual always win.' },
       { term: 'Expires after', text: 'How many years the manufacturer says the seat can be used. Most count from the date of manufacture on the label; a few count from purchase. The manual says which.' },
+      { term: 'Meets 213a', text: 'FMVSS 213a is the federal side impact test for seats made for kids up to 40 lb. It applies to seats built on or after December 5, 2026. We mark yes only when the manufacturer says the seat meets it. A dash means we haven\'t found a statement either way.' },
+      { term: 'No added FR', text: 'The manufacturer says the fabrics are made without added flame retardants. Every seat still has to pass the federal flammability standard.' },
       { term: 'FAA approved', text: 'The label says the seat is certified for use in aircraft. Check your airline\'s rules too.' },
     ],
   },
@@ -203,13 +233,18 @@ export const categories: Category[] = [
       f('childHeightIn', 'Child height range', 'Fit', 'range', { unit: 'in', table: true, short: 'Child height' }),
       f('ageRange', 'Age range', 'Fit', 'text', { table: true, short: 'Age' }),
       f('newbornNoInsert', 'Newborns without an insert', 'Fit', 'bool', { table: true, short: 'No insert needed' }),
-      f('waistIn', 'Waist belt range', 'Fit', 'range', { unit: 'in', table: true, short: 'Waist', stat: true }),
+      f('waistIn', 'Waist belt range', 'Fit', 'range', { unit: 'in', table: true, short: 'Waist', stat: true, only: ['Structured', 'Hybrid', 'Hip seat'] }),
+      f('seatWidthIn', 'Seat width range', 'Fit', 'range', { unit: 'in', table: true, short: 'Seat width' }),
+      f('seatAdjusts', 'Seat width adjusts', 'Fit', 'bool', { table: true, short: 'Seat adjusts' }),
       f('wearerSizes', 'Fits wearers', 'Fit', 'text', { table: true, short: 'Wearer sizes' }),
       f('carryPositions', 'Carry positions', 'Positions', 'number', { table: true, short: 'Positions', stat: true }),
       f('positions', 'Ways to carry', 'Positions', 'text', { table: true, short: 'Ways to carry' }),
       f('facingOut', 'Facing out', 'Positions', 'bool', { table: true, short: 'Facing out' }),
+      f('facingOutFrom', 'Facing out starts at', 'Positions', 'text', { table: true, short: 'Facing out from', unless: 'facingOut' }),
       f('hipCarry', 'Hip carry', 'Positions', 'bool', { table: true, short: 'Hip' }),
+      f('hipCarryFrom', 'Hip carry starts at', 'Positions', 'text', { unless: 'hipCarry' }),
       f('backCarry', 'Back carry', 'Positions', 'bool', { table: true, short: 'Back' }),
+      f('backCarryFrom', 'Back carry starts at', 'Positions', 'text', { table: true, short: 'Back carry from', unless: 'backCarry' }),
       f('weightLb', 'Carrier weight', 'Build', 'number', { unit: 'lb', table: true, short: 'Weight', stat: true }),
       f('fabric', 'Fabric', 'Build', 'text', { table: true }),
       f('size', 'Fabric size', 'Build', 'text'),
@@ -250,9 +285,12 @@ export const categories: Category[] = [
       f('dimsIn', 'Overall size', 'Size', 'dims', { unit: 'in', dims: 'L × W × H', table: true, short: 'Size' }),
       f('mattressIn', 'Mattress size', 'Size', 'dims', { unit: 'in', dims: 'L × W', table: true, short: 'Mattress' }),
       f('mattressThickIn', 'Mattress thickness', 'Size', 'number', { unit: 'in' }),
+      f('mattressHeightIn', 'Mattress height from the floor', 'Size', 'range', { unit: 'in', table: true, short: 'Mattress height' }),
+      f('bedHeightMaxIn', 'Fits beds up to', 'Size', 'number', { unit: 'in', table: true, short: 'Beds up to' }),
       f('weightLb', 'Bassinet weight', 'Size', 'number', { unit: 'lb', table: true, short: 'Weight', stat: true }),
       f('heightPositions', 'Height positions', 'Features', 'number', { table: true, short: 'Heights' }),
       f('bedside', 'Attaches to the bed', 'Features', 'bool', { table: true, short: 'Bedside' }),
+      f('sideFolds', 'Side folds down', 'Features', 'bool', { table: true, short: 'Side folds' }),
       f('swivels', 'Swivels or slides over the bed', 'Features', 'bool', { table: true, short: 'Swivels' }),
       f('rocks', 'Rocks or moves', 'Features', 'text', { table: true, short: 'Motion' }),
       f('meshSides', 'Mesh sides', 'Features', 'bool', { table: true, short: 'Mesh' }),
@@ -271,11 +309,12 @@ export const categories: Category[] = [
       { id: 'mesh', label: 'Mesh sides', spec: 'meshSides', op: 'eq', value: true },
       { id: 'travel', label: 'Folds for travel', spec: 'foldsForTravel', op: 'eq', value: true },
       { id: 'wheels', label: 'Wheels', spec: 'wheels', op: 'eq', value: true },
-      { id: 'big-kid-bed', label: 'Becomes a twin or full bed', spec: 'bigKidBed', op: 'eq', value: true },
+      { id: 'side', label: 'Side folds down', spec: 'sideFolds', op: 'eq', value: true },
     ],
     defaultSort: { spec: 'weightLimitLb', dir: 'desc' },
     glossary: [
       { term: 'Stop using when', text: 'The manufacturer\'s developmental limit, such as when a baby can roll over or push up. It often comes before the weight limit.' },
+      { term: 'Mattress height', text: 'From the floor to the top of the mattress, lowest to highest setting. Folding the side down doesn\'t change it. We leave it blank when the maker only lists the overall height.' },
       { term: 'Weight limit', text: 'Copied from the manufacturer. Your bassinet\'s own label and manual always win.' },
       { term: 'Safe sleep', text: 'We list specs, not sleep advice. For how to set up a safe sleep space, see the American Academy of Pediatrics at healthychildren.org.' },
     ],
@@ -292,15 +331,18 @@ export const categories: Category[] = [
       f('mattressSize', 'Mattress size', 'Size', 'text', { table: true, short: 'Mattress' }),
       f('interiorIn', 'Interior size', 'Size', 'dims', { unit: 'in', dims: 'L × W' }),
       f('mattressPositions', 'Mattress heights', 'Size', 'number', { table: true, short: 'Heights' }),
+      f('lowestMattressIn', 'Lowest mattress support, from the floor', 'Size', 'number', { unit: 'in', table: true, short: 'Lowest height' }),
       f('weightLb', 'Crib weight', 'Size', 'number', { unit: 'lb', table: true, short: 'Weight' }),
       f('weightLimitLb', 'Weight limit', 'Limits from the manual', 'number', { unit: 'lb', table: true, short: 'Limit', stat: true }),
       f('useLimit', 'Stop using when', 'Limits from the manual', 'text', { table: true, short: 'Stop using when' }),
       f('convertsTo', 'Converts to', 'Converts', 'text', { table: true, short: 'Converts to', stat: true }),
-      f('bigKidBed', 'Converts to a twin or full-size bed', 'Converts', 'bool'),
+      f('bigKidBed', 'Converts to a twin or full-size bed', 'Converts', 'bool', { table: true, short: 'Big kid bed' }),
+      f('conversionKits', 'Conversion kits', 'Converts', 'text', { table: true, short: 'Kits' }),
       f('wheels', 'Wheels', 'Build', 'bool', { table: true }),
       f('material', 'Material', 'Build', 'text', { table: true, short: 'Material', stat: true }),
       f('greenguardGold', 'GREENGUARD Gold certified', 'Certifications', 'bool', { table: true, short: 'GREENGUARD Gold' }),
       f('assemblyMin', 'Assembly time (manufacturer estimate)', 'Build', 'number', { unit: 'min' }),
+      f('warranty', 'Warranty', 'Build', 'text', { table: true }),
     ],
     filters: [
       { id: 'greenguard', label: 'GREENGUARD Gold', spec: 'greenguardGold', op: 'eq', value: true },
@@ -330,15 +372,28 @@ export const categories: Category[] = [
       f('ageRange', 'Age range', 'Limits from the manual', 'text'),
       f('heightPositions', 'Height positions', 'Adjustments', 'number'),
       f('recline', 'Reclines', 'Adjustments', 'bool'),
+      f('sitsUpright', 'Sits fully upright', 'Adjustments', 'bool', { table: true, short: 'Fully upright' }),
+      f('seatAngle', 'Seat angle', 'Adjustments', 'text'),
+      f('footrestAdjusts', 'Adjustable footrest', 'Adjustments', 'bool', { table: true, short: 'Footrest adjusts' }),
+      f('footrestRange', 'Footrest range', 'Adjustments', 'text'),
       f('harnessPoints', 'Harness points', 'Adjustments', 'number'),
       f('wheels', 'Wheels', 'Adjustments', 'bool'),
       f('folds', 'Folds', 'Size', 'bool', { table: true, short: 'Folds' }),
       f('trayIncluded', 'Tray included', 'Tray and cleaning', 'bool'),
       f('trayDishwasher', 'Dishwasher-safe tray', 'Tray and cleaning', 'bool', { table: true, short: 'Dishwasher tray' }),
+      f('strapsRemovable', 'Straps come off', 'Tray and cleaning', 'bool', { table: true, short: 'Straps come off' }),
+      f('strapsWashable', 'Machine-washable straps', 'Tray and cleaning', 'bool', { table: true, short: 'Washable straps' }),
+      f('strapMaterial', 'Strap material', 'Tray and cleaning', 'text'),
+      f('cushionIncluded', 'Cushion included', 'Tray and cleaning', 'bool', { table: true, short: 'Cushion' }),
+      f('cushionWashable', 'Cushion comes off to wash', 'Tray and cleaning', 'bool', { table: true, short: 'Washable cushion' }),
+      f('newbornSeat', 'Newborn seat', 'In the box', 'text', { table: true, short: 'Newborn seat' }),
+      f('includes', 'In the box', 'In the box', 'text'),
+      f('soldSeparately', 'Sold separately', 'In the box', 'text'),
       f('convertsToToddler', 'Converts to a toddler chair', 'Converts', 'bool', { table: true, short: 'Grows with child' }),
       f('convertsTo', 'Converts to', 'Converts', 'text'),
       f('material', 'Material', 'Materials', 'text'),
       f('greenguardGold', 'GREENGUARD Gold certified', 'Materials', 'bool'),
+      f('warranty', 'Warranty', 'Materials', 'text', { table: true }),
     ],
     filters: [
       { id: 'grows', label: 'Grows with child', spec: 'convertsToToddler', op: 'eq', value: true },
@@ -378,6 +433,15 @@ export const categories: Category[] = [
     glossary: [],
   },
 ];
+
+export const categories: Category[] = base.map((c) => ({
+  ...c,
+  fields: [...c.fields, ...common],
+  glossary: [
+    ...c.glossary,
+    { term: 'List price', text: 'The brand\'s own US price on the day we checked, before sales. When the brand doesn\'t list one, a major store\'s regular price. Stores change prices all the time, so tap through for today\'s.' },
+  ],
+}));
 
 export const categoryBySlug = Object.fromEntries(categories.map((c) => [c.slug, c])) as Record<string, Category>;
 export const categorySlugs = categories.map((c) => c.slug) as [string, ...string[]];

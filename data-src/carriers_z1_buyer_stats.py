@@ -1,0 +1,21 @@
+"""Buyer stats added Dec 28, 2026. A position is "no" only when the maker lists the ways to carry and leaves it out."""
+CATEGORY = 'carriers'
+EXTRA = {}
+def put(slug, **k): EXTRA.setdefault(slug, dict(specs={}))['specs'].update(k)
+NO = (False, '@positions', 'Not one of the positions listed')
+for s in 'babybjorn-harmony cybex-coya ergobaby-aerloom infantino-flip-4-in-1 nuna-cudl-clik tula-explore tula-kid-carrier tula-original'.split(): put(s, hipCarry=NO)
+for s in 'ergobaby-aura-wrap konny-flex'.split(): put(s, facingOut=NO, hipCarry=NO, backCarry=NO)
+put('ergobaby-embrace', hipCarry=NO, backCarry=NO)
+put('ergobaby-upsie-sling', facingOut=NO)
+put('konny-dual-support-hip-seat', facingOut=NO, backCarry=NO)
+put('moby-classic-wrap', backCarry=NO)
+put('moby-evolution-wrap', facingOut=NO, backCarry=NO)
+put('wildbird-ring-sling', backCarry=NO)
+put('tushbaby-hip-seat', facingOut=(True, '@positions'))
+put('cybex-coya', facingOutFrom=('About 4 to 6 months', '@positions'), backCarryFrom=('6 months', '@positions'))
+put('ergobaby-aerloom', facingOutFrom=('Taller than 25 in', '@positions'), backCarryFrom=('Taller than 26 in and sitting unassisted', '@positions'))
+put('ergobaby-omni-deluxe', facingOutFrom=('Taller than 25 in', '@positions'))
+put('lillebaby-elevate', facingOutFrom=('6 months', '@positions'), hipCarryFrom=('6 months', '@positions'))
+put('nuna-cudl-clik', facingOutFrom=('6 months and 20 lb, up to 30 lb', '@positions'), backCarryFrom=('9 months and 25 lb, up to 35 lb', '@positions'))
+put('tula-explore', facingOutFrom=('14 lb, up to 25 lb', '@positions'))
+put('tula-kid-carrier', backCarryFrom=('32 in tall', '@positions'))

@@ -47,6 +47,15 @@
     "material": {
       "value": "Solid wood with acrylic paint; bed rail in solid wood and fiberboard",
       "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-80248525/"
+    },
+    "conversionKits": {
+      "value": "Toddler kit included",
+      "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-80248525/"
+    },
+    "bigKidBed": {
+      "value": false,
+      "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-80248525/",
+      "note": "Not one of the beds listed"
     }
   },
   "conflicts": []
