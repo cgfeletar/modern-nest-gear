@@ -1,0 +1,70 @@
+{
+  "name": "HALO BassiNest Connected 3.0",
+  "brand": "HALO",
+  "model": "BassiNest Connected Swivel Sleeper 3.0 Smart Bassinet",
+  "category": "bassinets",
+  "subtype": "Smart",
+  "summary": "The BassiNest swivel and lowering wall, plus rocking, vibration and sounds you run from the HALO app. Its AutoSoothe mode responds to crying.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/halo-innovations-bassinest-smart-swivel-sleeper-3-0-baby-bassinet-gray/-/A-89396059"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/halo-bassinest-connected-swivel-sleeper-3-0/69906/2331182"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0"
+    },
+    "useLimit": {
+      "value": "Baby begins to push up on hands and knees, or reaches 20 lb, whichever comes first",
+      "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0"
+    },
+    "ageRange": {
+      "value": "0 to 5 months",
+      "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0"
+    },
+    "dimsIn": {
+      "value": [
+        34,
+        34,
+        26
+      ],
+      "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0",
+      "note": "HALO lists 34 in W × 26 in H × 34 in D"
+    },
+    "weightLb": {
+      "value": 30,
+      "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0"
+    },
+    "swivels": {
+      "value": true,
+      "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0",
+      "note": "360°, with a lowering wall; for beds up to 30 in tall"
+    },
+    "rocks": {
+      "value": "Rocking, vibration and sounds from the HALO app or a panel on the bassinet; AutoSoothe responds to crying",
+      "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0",
+      "note": "Zip-off, machine washable"
+    },
+    "materials": {
+      "value": "Fitted sheet 100% cotton; mesh walls 100% polyester; mattress pad polyester with foam core",
+      "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0"
+    }
+  },
+  "conflicts": []
+}

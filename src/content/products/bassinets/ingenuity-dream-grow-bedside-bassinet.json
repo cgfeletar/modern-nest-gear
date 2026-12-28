@@ -1,0 +1,65 @@
+{
+  "name": "Ingenuity Dream & Grow Bassinet",
+  "brand": "Ingenuity",
+  "model": "Dream & Grow Bedside Bassinet",
+  "category": "bassinets",
+  "subtype": "Bedside",
+  "summary": "A bedside bassinet on 4 locking wheels with 3 heights, rated to 25 lb and 12 months. It has two modes: bedside bassinet, then crib alternative.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.kids2.com/products/26032-000-summer-by-ingenuity-dream-and-grow-bedside-bassinet",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/ingenuity-dream-38-grow-bedside-baby-bassinet-handstitch/-/A-94301287"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 25,
+      "source": "https://www.kids2.com/products/26032-000-summer-by-ingenuity-dream-and-grow-bedside-bassinet"
+    },
+    "ageRange": {
+      "value": "0 to 12 months",
+      "source": "https://www.kids2.com/products/26032-000-summer-by-ingenuity-dream-and-grow-bedside-bassinet"
+    },
+    "dimsIn": {
+      "value": [
+        29.5,
+        37.0,
+        31.9
+      ],
+      "source": "https://www.kids2.com/products/26032-000-summer-by-ingenuity-dream-and-grow-bedside-bassinet",
+      "note": "Kids2 lists 31.9 in (H) × 37.0 in (W) × 29.5 in (L)"
+    },
+    "heightPositions": {
+      "value": 3,
+      "source": "https://www.kids2.com/products/26032-000-summer-by-ingenuity-dream-and-grow-bedside-bassinet"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.kids2.com/products/26032-000-summer-by-ingenuity-dream-and-grow-bedside-bassinet"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://www.kids2.com/products/26032-000-summer-by-ingenuity-dream-and-grow-bedside-bassinet",
+      "note": "4 locking wheels"
+    },
+    "storage": {
+      "value": "2 storage pockets",
+      "source": "https://www.kids2.com/products/26032-000-summer-by-ingenuity-dream-and-grow-bedside-bassinet"
+    },
+    "materials": {
+      "value": "50% metal, 35% plastic, 15% plastic",
+      "source": "https://www.kids2.com/products/26032-000-summer-by-ingenuity-dream-and-grow-bedside-bassinet"
+    },
+    "includes": {
+      "value": "Machine-washable mattress sheet",
+      "source": "https://www.kids2.com/products/26032-000-summer-by-ingenuity-dream-and-grow-bedside-bassinet"
+    }
+  },
+  "conflicts": []
+}

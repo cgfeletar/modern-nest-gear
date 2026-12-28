@@ -1,0 +1,70 @@
+{
+  "name": "Newton Baby Bedside Sleeper",
+  "brand": "Newton Baby",
+  "model": "Bassinet & Bedside Sleeper",
+  "category": "bassinets",
+  "subtype": "Bedside",
+  "summary": "A wood-frame bedside sleeper that straps to your bed frame, with 8 heights and a mattress Newton says is 90% air. Comes with a carry bag for trips.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/newton-baby-bassinet-bedside-sleeper/38523/2790083"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper"
+    },
+    "useLimit": {
+      "value": "Baby can push up on hands and knees, or roll over front and back, or reaches 20 lb, whichever comes first",
+      "source": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper"
+    },
+    "ageRange": {
+      "value": "Newborn to about 6 months",
+      "source": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper"
+    },
+    "weightLb": {
+      "value": 20,
+      "source": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper",
+      "note": "From Newton's comparison chart"
+    },
+    "heightPositions": {
+      "value": 8,
+      "source": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper",
+      "note": "Height adjusts from 26 to 31.75 in"
+    },
+    "bedside": {
+      "value": true,
+      "source": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper",
+      "note": "Safety straps secure it to the bed frame"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper"
+    },
+    "mattressIncluded": {
+      "value": true,
+      "source": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper"
+    },
+    "materials": {
+      "value": "Laminated solid wood frame; birch wood base; mattress core 90% air, 10% food-grade polymer",
+      "source": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper"
+    },
+    "warranty": {
+      "value": "12-month limited warranty",
+      "source": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper"
+    },
+    "includes": {
+      "value": "Mattress, breathable cotton muslin sheet, travel carry bag, safety straps",
+      "source": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper"
+    }
+  },
+  "conflicts": []
+}

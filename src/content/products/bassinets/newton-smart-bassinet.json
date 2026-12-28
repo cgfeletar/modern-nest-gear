@@ -1,0 +1,65 @@
+{
+  "name": "Newton Baby Smart Bassinet",
+  "brand": "Newton Baby",
+  "model": "Smart Bassinet",
+  "category": "bassinets",
+  "subtype": "Smart",
+  "summary": "Newton's plug-in bassinet: a gentle sway, vibration and six sounds, each with three levels, plus timers. Mesh all the way around, done at 20 lb.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.newtonbaby.com/products/smart-bassinet",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/newton-baby-smart-bassinet/88945/4070237"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.newtonbaby.com/products/smart-bassinet"
+    },
+    "useLimit": {
+      "value": "Baby can push up on hands and knees, or roll over front to back, or reaches 20 lb, whichever comes first",
+      "source": "https://www.newtonbaby.com/products/smart-bassinet"
+    },
+    "ageRange": {
+      "value": "Newborn to about 6 months",
+      "source": "https://www.newtonbaby.com/products/smart-bassinet"
+    },
+    "weightLb": {
+      "value": 23,
+      "source": "https://www.newtonbaby.com/products/smart-bassinet",
+      "note": "Assembled"
+    },
+    "rocks": {
+      "value": "Sway in 3 levels, vibration in 3 levels, 6 sounds at 3 volumes; 15, 30 or 60 minute timers",
+      "source": "https://www.newtonbaby.com/products/smart-bassinet"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.newtonbaby.com/products/smart-bassinet",
+      "note": "360° mesh sides"
+    },
+    "power": {
+      "value": "AC adapter with an 80 in cord",
+      "source": "https://www.newtonbaby.com/products/smart-bassinet"
+    },
+    "materials": {
+      "value": "Metal frame with a faux-wood finish; mattress core 90% air; muslin cotton sheet",
+      "source": "https://www.newtonbaby.com/products/smart-bassinet"
+    },
+    "warranty": {
+      "value": "12-month limited warranty",
+      "source": "https://www.newtonbaby.com/products/smart-bassinet"
+    },
+    "includes": {
+      "value": "AC adapter, muslin cotton fitted sheet",
+      "source": "https://www.newtonbaby.com/products/smart-bassinet"
+    }
+  },
+  "conflicts": []
+}
