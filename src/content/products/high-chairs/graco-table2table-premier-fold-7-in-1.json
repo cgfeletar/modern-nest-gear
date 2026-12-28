@@ -1,0 +1,86 @@
+{
+  "name": "Graco Table2Table Premier Fold 7-in-1",
+  "brand": "Graco",
+  "model": "Table2Table Premier Fold 7-in-1 (2156179)",
+  "category": "high-chairs",
+  "subtype": "Convertible",
+  "summary": "Five heights, three recline positions and a fold, rated to 40 lb. It splits into boosters and a toddler table and chair, and can seat two kids at once.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27",
+    "note": "A 2018 recall covered the Table2Table 6-in-1 (model 1969721) sold at Walmart from October 2016 through December 2017, for rear legs that could pivot out of place. Graco sends a free repair kit. The 7-in-1 listed here is model 2156179."
+  },
+  "productUrl": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html",
+  "retailers": [
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/Graco-Table2Table-Premier-Fold-7-in-1-Highchair-Maison/452625826"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        27,
+        24,
+        44
+      ],
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html",
+      "note": "Listed as product width 27 in, depth 24 in, height 44 in"
+    },
+    "weightLb": {
+      "value": 25.04,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html"
+    },
+    "weightLimitLb": {
+      "value": 40,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html"
+    },
+    "ageRange": {
+      "value": "Up to 6 years",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html"
+    },
+    "heightPositions": {
+      "value": 5,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html"
+    },
+    "recline": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html",
+      "note": "3 recline positions"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html",
+      "note": "Converts between 3- and 5-point"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html",
+      "note": "Front wheels"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html",
+      "note": "Removable tray with pull-out insert"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html",
+      "note": "The removable tray insert"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html"
+    },
+    "convertsTo": {
+      "value": "Infant booster, toddler booster, toddler chair, and toddler-sized table and chair; can seat two kids at once",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html"
+    }
+  },
+  "conflicts": []
+}

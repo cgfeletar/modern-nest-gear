@@ -1,0 +1,44 @@
+{
+  "name": "OXO Tot Nest Booster Seat 2.0",
+  "brand": "OXO Tot",
+  "model": "Nest Booster Seat 2.0",
+  "category": "high-chairs",
+  "subtype": "Booster",
+  "summary": "A 5.24 lb chair booster with a 3-point harness, from 9 months up to 50 lb. The cushion comes off for cleaning.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27",
+    "note": "A 2015 recall covered the original Nest booster (models 6367200, 6367300, 6367400, 6367500 with date codes 0714 to 1214 on the underside), for strap stitching that could loosen. OXO sends a free repair kit. The 2.0 listed here is a newer version."
+  },
+  "productUrl": "https://www.oxo.com/nest-booster-seat-2.html",
+  "retailers": [
+    {
+      "name": "OXO",
+      "url": "https://www.oxo.com/nest-booster-seat-2.html"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 5.24,
+      "source": "https://www.oxo.com/nest-booster-seat-2.html"
+    },
+    "weightLimitLb": {
+      "value": 50,
+      "source": "https://www.oxo.com/nest-booster-seat-2.html"
+    },
+    "ageRange": {
+      "value": "From 9 months, up to 50 lb",
+      "source": "https://www.oxo.com/nest-booster-seat-2.html"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "https://www.oxo.com/nest-booster-seat-2.html"
+    },
+    "material": {
+      "value": "BPA-, phthalate- and PVC-free removable cushion",
+      "source": "https://www.oxo.com/nest-booster-seat-2.html"
+    }
+  },
+  "conflicts": []
+}

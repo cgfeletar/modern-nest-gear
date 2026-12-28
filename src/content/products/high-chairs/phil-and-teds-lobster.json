@@ -1,0 +1,63 @@
+{
+  "name": "phil&teds lobster Portable High Chair",
+  "brand": "phil&teds",
+  "model": "lobster",
+  "category": "high-chairs",
+  "subtype": "Hook-on",
+  "summary": "A 4 lb clip-on seat with a 5-point harness, rated to 37 lb, for tables 0.8 to 3.75 in thick. It packs down to about 3 in tall.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://us.philandteds.com/shop/lobster-portable-high-chair-12010",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/phil-teds-lobster-portable-clip-on-high-chair-in-black/-/A-1002468265"
+    },
+    {
+      "name": "Amazon",
+      "url": "https://www.amazon.com/phil-teds-Lobster-Highchair-Black/dp/B004854WM0"
+    }
+  ],
+  "specs": {
+    "foldedIn": {
+      "value": [
+        14,
+        13,
+        3
+      ],
+      "source": "https://us.philandteds.com/shop/lobster-portable-high-chair-12010",
+      "note": "Listed as 34 × 35 × 8 cm / 13 × 14 × 3 in (L × W × H)"
+    },
+    "weightLb": {
+      "value": 4,
+      "source": "https://us.philandteds.com/shop/lobster-portable-high-chair-12010",
+      "note": "Listed as 1.8 kg / 4 lbs"
+    },
+    "weightLimitLb": {
+      "value": 37,
+      "source": "https://us.philandteds.com/shop/lobster-portable-high-chair-12010",
+      "note": "Listed as 17 kg / 37 lbs"
+    },
+    "ageRange": {
+      "value": "6 months to 3 years, as a guide",
+      "source": "https://us.philandteds.com/shop/lobster-portable-high-chair-12010"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://us.philandteds.com/shop/lobster-portable-high-chair-12010"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://us.philandteds.com/shop/lobster-portable-high-chair-12010",
+      "note": "Packs flat"
+    },
+    "material": {
+      "value": "Aluminum frame; fabric seat",
+      "source": "https://us.philandteds.com/shop/lobster-portable-high-chair-12010"
+    }
+  },
+  "conflicts": []
+}

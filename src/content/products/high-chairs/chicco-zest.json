@@ -1,0 +1,62 @@
+{
+  "name": "Chicco Zest 4-in-1 Folding High Chair",
+  "brand": "Chicco",
+  "model": "Zest 4-in-1 Folding High Chair (87108)",
+  "category": "high-chairs",
+  "subtype": "Compact",
+  "summary": "A 9.5 lb fabric-free chair that folds and stores its tray on the back legs. It turns into a feeding chair, toddler chair and youth stool, up to 60 lb.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/zest-4-in-1-folding-high-chair/87108.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/chicco-zest-high-chair-seasalt/-/A-90708730"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/chicco-zest-4-in-1-folding-high-chair/47010/1883192"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 9.5,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/zest-4-in-1-folding-high-chair/87108.html"
+    },
+    "chairLimitLb": {
+      "value": 60,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/zest-4-in-1-folding-high-chair/87108.html",
+      "note": "As the youth stool"
+    },
+    "ageRange": {
+      "value": "From 6 months, up to 60 lb",
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/zest-4-in-1-folding-high-chair/87108.html"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/zest-4-in-1-folding-high-chair/87108.html"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/zest-4-in-1-folding-high-chair/87108.html",
+      "note": "Tray stores on the rear legs"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/zest-4-in-1-folding-high-chair/87108.html",
+      "note": "BPA-free removable tray"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/zest-4-in-1-folding-high-chair/87108.html"
+    },
+    "convertsTo": {
+      "value": "Feeding chair, toddler chair and youth stool",
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/zest-4-in-1-folding-high-chair/87108.html"
+    }
+  },
+  "conflicts": []
+}

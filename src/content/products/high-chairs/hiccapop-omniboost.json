@@ -1,0 +1,57 @@
+{
+  "name": "hiccapop OmniBoost Travel Booster Seat",
+  "brand": "hiccapop",
+  "model": "OmniBoost Travel Booster Seat",
+  "category": "high-chairs",
+  "subtype": "Booster",
+  "summary": "A 4 lb booster that folds into its own carry bag, for 6 months to 3 years. The swivel tray goes in the dishwasher and the cover goes in the washer.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.hiccapop.com/products/hiccapop-omniboost-travel-booster-seat",
+  "retailers": [
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/hiccapop-OmniBoost-Foldable-Travel-Booster-Chair-with-Tray-Slate-Gray-HPR-OBOOST-GY/14697155109"
+    },
+    {
+      "name": "Amazon",
+      "url": "https://www.amazon.com/clp/B078K1W9B3"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 4,
+      "source": "https://www.hiccapop.com/products/hiccapop-omniboost-travel-booster-seat"
+    },
+    "ageRange": {
+      "value": "6 months to 3 years",
+      "source": "https://www.hiccapop.com/products/hiccapop-omniboost-travel-booster-seat"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "https://www.hiccapop.com/products/hiccapop-omniboost-travel-booster-seat"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://www.hiccapop.com/products/hiccapop-omniboost-travel-booster-seat",
+      "note": "Into its own carry bag"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://www.hiccapop.com/products/hiccapop-omniboost-travel-booster-seat",
+      "note": "Removable swivel tray"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://www.hiccapop.com/products/hiccapop-omniboost-travel-booster-seat"
+    },
+    "material": {
+      "value": "Machine-washable fabric cover; BPA-free tray",
+      "source": "https://www.hiccapop.com/products/hiccapop-omniboost-travel-booster-seat"
+    }
+  },
+  "conflicts": []
+}

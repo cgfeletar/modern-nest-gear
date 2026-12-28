@@ -1,0 +1,62 @@
+{
+  "name": "Maxi-Cosi Moa 8-in-1 High Chair",
+  "brand": "Maxi-Cosi",
+  "model": "Moa 8-in-1 High Chair (HC272)",
+  "category": "high-chairs",
+  "subtype": "Convertible",
+  "summary": "Eight modes, from infant high chair to boosters to a little stool and table. Rated to 30 lb as a high chair and 50 lb as a stool, and the tray insert goes in the dishwasher.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://maxicosi.com/products/moa-8-in-1-high-chair-hc272",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/maxi-cosi-moa-8-in-1-high-chair/-/A-91235067"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/maxi-cosi-moa-8-in-1-high-chair/36171/1550994"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 30,
+      "source": "https://maxicosi.com/products/moa-8-in-1-high-chair-hc272",
+      "note": "High chair mode"
+    },
+    "chairLimitLb": {
+      "value": 50,
+      "source": "https://maxicosi.com/products/moa-8-in-1-high-chair-hc272",
+      "note": "Stool modes, from 3 years"
+    },
+    "ageRange": {
+      "value": "From 6 months in the chair and booster modes; stool modes from 3 years",
+      "source": "https://maxicosi.com/products/moa-8-in-1-high-chair-hc272"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://maxicosi.com/products/moa-8-in-1-high-chair-hc272"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://maxicosi.com/products/moa-8-in-1-high-chair-hc272"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://maxicosi.com/products/moa-8-in-1-high-chair-hc272",
+      "note": "The removable insert tray"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://maxicosi.com/products/moa-8-in-1-high-chair-hc272"
+    },
+    "convertsTo": {
+      "value": "Toddler high chair, high and low feeding boosters, high and low booster seats, low stool and table, and stool",
+      "source": "https://maxicosi.com/products/moa-8-in-1-high-chair-hc272"
+    }
+  },
+  "conflicts": []
+}

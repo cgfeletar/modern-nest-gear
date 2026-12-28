@@ -1,0 +1,77 @@
+{
+  "name": "Maxi-Cosi Minla 6-in-1 High Chair",
+  "brand": "Maxi-Cosi",
+  "model": "Minla 6-in-1 High Chair (HC258)",
+  "category": "high-chairs",
+  "subtype": "Convertible",
+  "summary": "Nine heights, five recline positions and a slim fold, rated to 40 lb as a high chair. It later works as a booster and a stool up to 50 lb.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/maxi-cosi-minla-6-in-1-high-chair/20005/2230601"
+    },
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/Maxi-Cosi-Minla-6-in-1-High-Chair/5539498823"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 40,
+      "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258",
+      "note": "High chair mode, up to 3 years"
+    },
+    "chairLimitLb": {
+      "value": 50,
+      "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258",
+      "note": "Child stool mode, from 3 years"
+    },
+    "ageRange": {
+      "value": "Newborn to 5 years",
+      "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258"
+    },
+    "heightPositions": {
+      "value": 9,
+      "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258"
+    },
+    "recline": {
+      "value": true,
+      "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258",
+      "note": "5 recline positions"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258",
+      "note": "Rear-locking wheels"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258",
+      "note": "Meal tray with 4 positions"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258",
+      "note": "The snack tray insert"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258"
+    },
+    "convertsTo": {
+      "value": "Feeding booster, dining booster, dining high chair and stool",
+      "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258"
+    }
+  },
+  "conflicts": []
+}

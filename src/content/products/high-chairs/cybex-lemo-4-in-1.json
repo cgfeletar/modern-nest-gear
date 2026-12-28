@@ -1,0 +1,77 @@
+{
+  "name": "CYBEX Lemo 4-in-1 High Chair Set",
+  "brand": "CYBEX",
+  "model": "Lemo 4-in-1 (chair, Baby Set, Tray and Bouncer Nest)",
+  "category": "high-chairs",
+  "subtype": "Convertible",
+  "summary": "A beech and aluminum chair that comes with a newborn bouncer, a baby set and a tray. Once those come off, it holds up to 265 lb.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/cybex-lemo-2-high-chair-4-in-1-set/40284/1511405"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        21.5,
+        22,
+        32.1
+      ],
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html",
+      "note": "Listed as length 22 in, width 21.5 in, height 32.1 in, for the set"
+    },
+    "weightLb": {
+      "value": 19.6,
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html",
+      "note": "The set"
+    },
+    "weightLimitLb": {
+      "value": 33,
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html",
+      "note": "Listed as approx. 33 lbs, 6 months to 3 years with the Baby Set"
+    },
+    "chairLimitLb": {
+      "value": 265,
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html",
+      "note": "Listed as user weight max"
+    },
+    "ageRange": {
+      "value": "Birth to 6 months in the Bouncer Nest; 6 months to 3 years with the Baby Set; 3 to 99 years as a chair",
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html",
+      "note": "Castors on the rear legs"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html",
+      "note": "Tray and Baby Set"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html"
+    },
+    "convertsTo": {
+      "value": "Stand-alone kid and adult chair, up to 265 lb",
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html"
+    },
+    "material": {
+      "value": "Beech seat, footrest and backrest; aluminum and plastic frame",
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html"
+    }
+  },
+  "conflicts": []
+}
