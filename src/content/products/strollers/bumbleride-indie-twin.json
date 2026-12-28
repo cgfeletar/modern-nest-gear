@@ -1,0 +1,99 @@
+{
+  "name": "Bumbleride Indie Twin",
+  "brand": "Bumbleride",
+  "model": "Indie Twin",
+  "category": "strollers",
+  "subtype": "Double",
+  "summary": "A side-by-side double on four 12 in air-filled tires with all-wheel suspension, so the sidewalk cracks are less of a plot twist. It weighs 36 lb and both seats recline for newborns with no extra parts.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-27",
+    "url": "https://www.cpsc.gov/Recalls/2012/bumbleride-recalls-indie-indie-twin-strollers-due-to-fall-hazard",
+    "note": "In February 2012, Bumbleride recalled Indie Twin models IT-108, IT-111 and IT-305 made January 2009 to August 2011 (front wheel). The date sticker is under the handle."
+  },
+  "productUrl": "https://bumbleride.com/products/indie-twin-double-stroller",
+  "retailers": [
+    {
+      "name": "Bumbleride",
+      "url": "https://bumbleride.com/products/indie-twin-double-stroller"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 36,
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "basketLimitLb": {
+      "value": 20,
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "ageRange": {
+      "value": "From birth",
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "flatForNewborn": {
+      "value": "Yes; seats convert to infant mode with no attachments",
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "handlebarMinIn": {
+      "value": 26,
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller",
+      "note": "Listed as \"Handle range: 26 - 46 in.\""
+    },
+    "handlebarMaxIn": {
+      "value": 46,
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller",
+      "note": "Listed as \"Handle range: 26 - 46 in.\""
+    },
+    "frontWheelIn": {
+      "value": 12,
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "rearWheelIn": {
+      "value": 12,
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "wheels": {
+      "value": "Air-filled",
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "suspension": {
+      "value": "All-wheel",
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "canopy": {
+      "value": "UPF 45+",
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "foldType": {
+      "value": "One step",
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "carSeatCompat": {
+      "value": "Clek, Maxi-Cosi, Cybex and Nuna; fits two car seats",
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "bassinet": {
+      "value": "Indie Twin Bassinet sold separately; fits two",
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "materials": {
+      "value": "Cork handlebar; OEKO-TEX Standard 100 fabric from 100% recycled PET; half the plastic frame parts from recycled fishing nets",
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "warranty": {
+      "value": "Lifetime on the frame; 1 year on fabric, tires and inner tubes",
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "includes": {
+      "value": "Air pump, wrist strap",
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    }
+  },
+  "conflicts": []
+}
