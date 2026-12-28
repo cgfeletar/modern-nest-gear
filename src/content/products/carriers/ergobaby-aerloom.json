@@ -1,0 +1,59 @@
+{
+  "name": "Ergobaby Aerloom",
+  "brand": "Ergobaby",
+  "model": "Aerloom",
+  "category": "carriers",
+  "subtype": "Structured",
+  "summary": "Ergo's stretchy-knit structured carrier: 7 to 35 lb, facing in, facing out and back carry, with a newborn mode instead of an insert.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://ergobaby.com/products/aerloom-baby-carrier",
+  "retailers": [
+    {
+      "name": "Ergobaby",
+      "url": "https://ergobaby.com/products/aerloom-baby-carrier"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        7,
+        35
+      ],
+      "source": "https://ergobaby.com/products/aerloom-baby-carrier"
+    },
+    "ageRange": {
+      "value": "0 to 36 months",
+      "source": "https://ergobaby.com/products/aerloom-baby-carrier"
+    },
+    "carryPositions": {
+      "value": 3,
+      "source": "https://ergobaby.com/products/aerloom-baby-carrier"
+    },
+    "positions": {
+      "value": "Front facing in, front facing out, back",
+      "source": "https://ergobaby.com/products/aerloom-baby-carrier",
+      "note": "Facing out once taller than 25 in; back carry once taller than 26 in and sitting unassisted"
+    },
+    "facingOut": {
+      "value": true,
+      "source": "https://ergobaby.com/products/aerloom-baby-carrier"
+    },
+    "backCarry": {
+      "value": true,
+      "source": "https://ergobaby.com/products/aerloom-baby-carrier"
+    },
+    "fabric": {
+      "value": "FormaKnit fabric",
+      "source": "https://ergobaby.com/products/aerloom-baby-carrier"
+    },
+    "warranty": {
+      "value": "ErgoPromise lifetime guarantee",
+      "source": "https://ergobaby.com/products/aerloom-baby-carrier"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Boba Bliss",
+  "brand": "Boba",
+  "model": "Bliss",
+  "category": "carriers",
+  "subtype": "Hybrid",
+  "summary": "A wrap with a buckled waistband, so there's less to tie. 7 to 35 lb, birth to 18 months, and the belt fits 25 to 58 in.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://boba.com/products/boba-bliss-navy",
+  "retailers": [
+    {
+      "name": "Boba",
+      "url": "https://boba.com/products/boba-bliss-navy"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        7,
+        35
+      ],
+      "source": "https://boba.com/products/boba-bliss-navy"
+    },
+    "ageRange": {
+      "value": "Birth to 18 months",
+      "source": "https://boba.com/products/boba-bliss-navy"
+    },
+    "wearerSizes": {
+      "value": "One size fits all",
+      "source": "https://boba.com/products/boba-bliss-navy"
+    },
+    "waistIn": {
+      "value": [
+        25,
+        58
+      ],
+      "source": "https://boba.com/products/boba-bliss-navy",
+      "note": "Extender sold separately"
+    },
+    "fabric": {
+      "value": "92% cotton, 8% spandex",
+      "source": "https://boba.com/products/boba-bliss-navy"
+    },
+    "hipHealthy": {
+      "value": true,
+      "source": "https://boba.com/products/boba-bliss-navy"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://boba.com/products/boba-bliss-navy"
+    }
+  },
+  "conflicts": []
+}

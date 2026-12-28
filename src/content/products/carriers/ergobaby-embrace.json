@@ -1,0 +1,71 @@
+{
+  "name": "Ergobaby Embrace",
+  "brand": "Ergobaby",
+  "model": "Embrace",
+  "category": "carriers",
+  "subtype": "Hybrid",
+  "summary": "A soft knit newborn carrier with buckles, 7 to 25 lb, no insert needed. Faces in or out, and comes with a hood for nap time.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://ergobaby.com/products/embrace-newborn-carrier",
+  "retailers": [
+    {
+      "name": "Ergobaby",
+      "url": "https://ergobaby.com/products/embrace-newborn-carrier"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        7,
+        25
+      ],
+      "source": "https://ergobaby.com/products/embrace-newborn-carrier"
+    },
+    "ageRange": {
+      "value": "0 to 12 months",
+      "source": "https://ergobaby.com/products/embrace-newborn-carrier"
+    },
+    "newbornNoInsert": {
+      "value": true,
+      "source": "https://ergobaby.com/products/embrace-newborn-carrier"
+    },
+    "wearerSizes": {
+      "value": "Petite to 4XL",
+      "source": "https://ergobaby.com/products/embrace-newborn-carrier"
+    },
+    "carryPositions": {
+      "value": 2,
+      "source": "https://ergobaby.com/products/embrace-newborn-carrier"
+    },
+    "positions": {
+      "value": "Front facing in, front facing out",
+      "source": "https://ergobaby.com/products/embrace-newborn-carrier"
+    },
+    "facingOut": {
+      "value": true,
+      "source": "https://ergobaby.com/products/embrace-newborn-carrier"
+    },
+    "fabric": {
+      "value": "79% polyester, 17% viscose, 4% spandex knit",
+      "source": "https://ergobaby.com/products/embrace-newborn-carrier"
+    },
+    "hood": {
+      "value": true,
+      "source": "https://ergobaby.com/products/embrace-newborn-carrier",
+      "note": "Sun and privacy hood"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://ergobaby.com/products/embrace-newborn-carrier"
+    },
+    "warranty": {
+      "value": "ErgoPromise lifetime guarantee",
+      "source": "https://ergobaby.com/products/embrace-newborn-carrier"
+    }
+  },
+  "conflicts": []
+}

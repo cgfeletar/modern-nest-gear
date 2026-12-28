@@ -1,0 +1,94 @@
+{
+  "name": "LÍLLÉbaby Elevate",
+  "brand": "LÍLLÉbaby",
+  "model": "Elevate 6-in-1",
+  "category": "carriers",
+  "subtype": "Structured",
+  "summary": "Six positions from 7 to 45 lb in a linen blend with vegan leather trim. Comes with a sun hood, an infant pillow and a tote.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/lillebaby-elevate-6-in-1-carrier-w-tote-infant-pillow/40457/1854224"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        7,
+        45
+      ],
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory"
+    },
+    "newbornNoInsert": {
+      "value": true,
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory",
+      "note": "Narrow inward seat; LÍLLÉbaby says not to use the pillow in it"
+    },
+    "waistIn": {
+      "value": [
+        24,
+        48
+      ],
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory",
+      "note": "LÍLLÉbaby also says the waistband extends to 52 in"
+    },
+    "carryPositions": {
+      "value": 6,
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory"
+    },
+    "positions": {
+      "value": "Fetal, facing in (narrow seat), facing in (wide seat), facing out, hip, back",
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory",
+      "note": "Facing out and hip from 6 months"
+    },
+    "facingOut": {
+      "value": true,
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory"
+    },
+    "hipCarry": {
+      "value": true,
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory"
+    },
+    "backCarry": {
+      "value": true,
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory"
+    },
+    "fabric": {
+      "value": "Linen-blend exterior, 100% cotton lining, vegan leather details",
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory"
+    },
+    "hipHealthy": {
+      "value": true,
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory"
+    },
+    "lumbarSupport": {
+      "value": true,
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory"
+    },
+    "hood": {
+      "value": true,
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory",
+      "note": "Removable linen sun hood"
+    },
+    "pockets": {
+      "value": "Front storage pocket plus a smaller pocket on the lumbar support",
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory",
+      "note": "Cold, gentle; hang dry"
+    },
+    "includes": {
+      "value": "Infant positioning pillow, linen sun hood, carrying tote",
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory"
+    }
+  },
+  "conflicts": []
+}

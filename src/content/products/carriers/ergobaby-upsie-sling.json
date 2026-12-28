@@ -1,0 +1,71 @@
+{
+  "name": "Ergobaby Upsie Sling",
+  "brand": "Ergobaby",
+  "model": "Upsie Sling",
+  "category": "carriers",
+  "subtype": "Sling",
+  "summary": "A small cotton sling with a wide seat for the up-and-down toddler years, 6 to 48 months. Front or hip, and it packs down small.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://ergobaby.com/en-us/products/the-upsie-sling-carrier",
+  "retailers": [
+    {
+      "name": "Ergobaby",
+      "url": "https://ergobaby.com/en-us/products/the-upsie-sling-carrier"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        17,
+        45
+      ],
+      "source": "https://ergobaby.com/en-us/products/the-upsie-sling-carrier",
+      "note": "The FAQ on the same page says 17 to 40 lb"
+    },
+    "ageRange": {
+      "value": "6 to 48 months",
+      "source": "https://ergobaby.com/en-us/products/the-upsie-sling-carrier"
+    },
+    "wearerSizes": {
+      "value": "Petite to 4XL",
+      "source": "https://ergobaby.com/en-us/products/the-upsie-sling-carrier"
+    },
+    "carryPositions": {
+      "value": 2,
+      "source": "https://ergobaby.com/en-us/products/the-upsie-sling-carrier"
+    },
+    "positions": {
+      "value": "Front facing in, hip",
+      "source": "https://ergobaby.com/en-us/products/the-upsie-sling-carrier"
+    },
+    "hipCarry": {
+      "value": true,
+      "source": "https://ergobaby.com/en-us/products/the-upsie-sling-carrier"
+    },
+    "backCarry": {
+      "value": false,
+      "source": "https://ergobaby.com/en-us/products/the-upsie-sling-carrier"
+    },
+    "fabric": {
+      "value": "100% cotton",
+      "source": "https://ergobaby.com/en-us/products/the-upsie-sling-carrier"
+    },
+    "pockets": {
+      "value": "Front storage pocket for phone and keys",
+      "source": "https://ergobaby.com/en-us/products/the-upsie-sling-carrier"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://ergobaby.com/en-us/products/the-upsie-sling-carrier"
+    },
+    "warranty": {
+      "value": "ErgoPromise lifetime guarantee",
+      "source": "https://ergobaby.com/en-us/products/the-upsie-sling-carrier"
+    }
+  },
+  "conflicts": []
+}

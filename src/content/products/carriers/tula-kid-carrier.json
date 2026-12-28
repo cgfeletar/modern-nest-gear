@@ -1,0 +1,68 @@
+{
+  "name": "Tula Kid Carrier",
+  "brand": "Tula",
+  "model": "Kid Carrier (formerly Toddler Carrier)",
+  "category": "carriers",
+  "subtype": "Structured",
+  "summary": "For the big kid who still wants a lift: 25 to 60 lb, 2 to 6 years, front facing in or on your back. Not for babies.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://babytula.com/products/kid-carrier-cotton-play",
+  "retailers": [
+    {
+      "name": "Tula",
+      "url": "https://babytula.com/products/kid-carrier-cotton-play"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        25,
+        60
+      ],
+      "source": "https://babytula.com/products/kid-carrier-cotton-play"
+    },
+    "ageRange": {
+      "value": "2 to 6 years",
+      "source": "https://babytula.com/products/kid-carrier-cotton-play"
+    },
+    "wearerSizes": {
+      "value": "Petite to 4XL",
+      "source": "https://babytula.com/products/kid-carrier-cotton-play"
+    },
+    "carryPositions": {
+      "value": 2,
+      "source": "https://babytula.com/products/kid-carrier-cotton-play"
+    },
+    "positions": {
+      "value": "Front facing in, back",
+      "source": "https://babytula.com/products/kid-carrier-cotton-play",
+      "note": "From 32 in tall"
+    },
+    "facingOut": {
+      "value": false,
+      "source": "https://babytula.com/products/kid-carrier-cotton-play"
+    },
+    "backCarry": {
+      "value": true,
+      "source": "https://babytula.com/products/kid-carrier-cotton-play"
+    },
+    "fabric": {
+      "value": "100% cotton",
+      "source": "https://babytula.com/products/kid-carrier-cotton-play"
+    },
+    "hood": {
+      "value": true,
+      "source": "https://babytula.com/products/kid-carrier-cotton-play"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://babytula.com/products/kid-carrier-cotton-play",
+      "note": "Cold; hang dry"
+    }
+  },
+  "conflicts": []
+}

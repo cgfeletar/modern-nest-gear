@@ -1,0 +1,79 @@
+{
+  "name": "Ergobaby Alta Hip Seat",
+  "brand": "Ergobaby",
+  "model": "Alta Hip Seat",
+  "category": "carriers",
+  "subtype": "Hip seat",
+  "summary": "A full carrier built on a foam hip seat, 12 to 45 lb from 4 months. Front, back and hip carry, plus a hood and a big pocket.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier",
+  "retailers": [
+    {
+      "name": "Ergobaby",
+      "url": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        12,
+        45
+      ],
+      "source": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier"
+    },
+    "ageRange": {
+      "value": "4 to 48 months",
+      "source": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier"
+    },
+    "wearerSizes": {
+      "value": "Petite to 4XL",
+      "source": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier"
+    },
+    "positions": {
+      "value": "Front facing in, front facing out, back, hip",
+      "source": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier"
+    },
+    "facingOut": {
+      "value": true,
+      "source": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier"
+    },
+    "hipCarry": {
+      "value": true,
+      "source": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier"
+    },
+    "backCarry": {
+      "value": true,
+      "source": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier"
+    },
+    "fabric": {
+      "value": "Main fabric, lining and hood 100% polyester; mesh",
+      "source": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier"
+    },
+    "meshPanel": {
+      "value": true,
+      "source": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier"
+    },
+    "hood": {
+      "value": true,
+      "source": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier"
+    },
+    "pockets": {
+      "value": "Large storage pocket for phone or keys",
+      "source": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier",
+      "note": "Take out the foam seat base first"
+    },
+    "warranty": {
+      "value": "ErgoPromise lifetime guarantee",
+      "source": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier"
+    }
+  },
+  "conflicts": []
+}

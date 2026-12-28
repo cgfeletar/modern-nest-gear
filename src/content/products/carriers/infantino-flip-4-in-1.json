@@ -1,0 +1,51 @@
+{
+  "name": "Infantino Flip 4-in-1",
+  "brand": "Infantino",
+  "model": "Flip 4-in-1 Convertible Carrier",
+  "category": "carriers",
+  "subtype": "Structured",
+  "summary": "The budget classic: 8 to 32 lb, four ways to carry including facing out and back. A bib comes in the box for the drool.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27",
+    "note": "Infantino's 2020 carrier recall covered the Go Forward, Flip Front2back and Up Close models, not the Flip 4-in-1."
+  },
+  "productUrl": "https://infantino.com/products/flip-4-in-1-convertible-carrier",
+  "retailers": [
+    {
+      "name": "Infantino",
+      "url": "https://infantino.com/products/flip-4-in-1-convertible-carrier"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        8,
+        32
+      ],
+      "source": "https://infantino.com/products/flip-4-in-1-convertible-carrier"
+    },
+    "carryPositions": {
+      "value": 4,
+      "source": "https://infantino.com/products/flip-4-in-1-convertible-carrier"
+    },
+    "positions": {
+      "value": "Facing in (narrow seat), facing in (wide seat), facing out, back",
+      "source": "https://infantino.com/products/flip-4-in-1-convertible-carrier"
+    },
+    "facingOut": {
+      "value": true,
+      "source": "https://infantino.com/products/flip-4-in-1-convertible-carrier"
+    },
+    "backCarry": {
+      "value": true,
+      "source": "https://infantino.com/products/flip-4-in-1-convertible-carrier"
+    },
+    "includes": {
+      "value": "Wonder Cover bib",
+      "source": "https://infantino.com/products/flip-4-in-1-convertible-carrier"
+    }
+  },
+  "conflicts": []
+}

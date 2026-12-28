@@ -1,0 +1,55 @@
+{
+  "name": "Sakura Bloom Basics Linen Ring Sling",
+  "brand": "Sakura Bloom",
+  "model": "Basics Linen Ring Sling",
+  "category": "carriers",
+  "subtype": "Sling",
+  "summary": "A 100% linen ring sling for 7 to 35 lb, in standard or extra length. Front, hip or back, and it's hand wash only.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://sakurabloom.com/products/basics-ring-sling",
+  "retailers": [
+    {
+      "name": "Sakura Bloom",
+      "url": "https://sakurabloom.com/products/basics-ring-sling"
+    }
+  ],
+  "specs": {
+    "childWeightLb": {
+      "value": [
+        7,
+        35
+      ],
+      "source": "https://sakurabloom.com/products/basics-ring-sling"
+    },
+    "wearerSizes": {
+      "value": "One size, fully adjustable; standard 75 in or extra length 82 in",
+      "source": "https://sakurabloom.com/products/basics-ring-sling"
+    },
+    "positions": {
+      "value": "Front, hip, back",
+      "source": "https://sakurabloom.com/products/basics-ring-sling"
+    },
+    "hipCarry": {
+      "value": true,
+      "source": "https://sakurabloom.com/products/basics-ring-sling"
+    },
+    "backCarry": {
+      "value": true,
+      "source": "https://sakurabloom.com/products/basics-ring-sling"
+    },
+    "fabric": {
+      "value": "100% linen",
+      "source": "https://sakurabloom.com/products/basics-ring-sling"
+    },
+    "machineWashable": {
+      "value": false,
+      "source": "https://sakurabloom.com/products/basics-ring-sling",
+      "note": "Hand wash cold, hang to dry"
+    }
+  },
+  "conflicts": []
+}
