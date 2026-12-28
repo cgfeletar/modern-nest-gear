@@ -1,0 +1,63 @@
+{
+  "name": "Dream On Me Aden 4-in-1 Mini Crib",
+  "brand": "Dream On Me",
+  "model": "Aden 4 in 1 Convertible Mini Crib (628)",
+  "category": "cribs",
+  "subtype": "Mini",
+  "summary": "A pine mini crib with a 1 in pad in the box. Three heights and 40 lb; later it becomes a mini daybed or a twin bed with parts sold separately.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.dreamonme.com/products/cribs/mini-cribs/aden-convertible-4-in-1-mini-crib/",
+  "retailers": [
+    {
+      "name": "Amazon",
+      "url": "https://www.amazon.com/Dream-Me-Aden-Convertible-Natural/dp/B006Z2BZN8"
+    },
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/Dream-On-Me-Aden-4-in-1-Convertible-Mini-Crib-In-Cherry-Greenguard-Gold-Certified/19526127"
+    }
+  ],
+  "specs": {
+    "footprintIn": {
+      "value": [
+        39,
+        28,
+        38
+      ],
+      "source": "https://www.dreamonme.com/products/cribs/mini-cribs/aden-convertible-4-in-1-mini-crib/"
+    },
+    "mattressSize": {
+      "value": "Mini crib mattress, at least 37 3/4 × 23 3/4 in and no more than 2 in thick (1 in pad included)",
+      "source": "https://www.dreamonme.com/vt1/wp-content/uploads/manuals/mini-cribs/Aden-4-in-1-Convertible-Mini-Crib-Manual.pdf"
+    },
+    "mattressPositions": {
+      "value": 3,
+      "source": "https://www.dreamonme.com/products/cribs/mini-cribs/aden-convertible-4-in-1-mini-crib/"
+    },
+    "weightLb": {
+      "value": 40,
+      "source": "https://www.dreamonme.com/products/cribs/mini-cribs/aden-convertible-4-in-1-mini-crib/"
+    },
+    "useLimit": {
+      "value": "When your child can climb out or reaches 35 in (89 cm)",
+      "source": "https://www.dreamonme.com/vt1/wp-content/uploads/manuals/mini-cribs/Aden-4-in-1-Convertible-Mini-Crib-Manual.pdf"
+    },
+    "bigKidBed": {
+      "value": true,
+      "source": "https://www.dreamonme.com/products/cribs/mini-cribs/aden-convertible-4-in-1-mini-crib/"
+    },
+    "convertsTo": {
+      "value": "Mini daybed and twin bed (twin rails and bed frame sold separately)",
+      "source": "https://www.dreamonme.com/products/cribs/mini-cribs/aden-convertible-4-in-1-mini-crib/"
+    },
+    "material": {
+      "value": "New Zealand pinewood",
+      "source": "https://www.dreamonme.com/products/cribs/mini-cribs/aden-convertible-4-in-1-mini-crib/"
+    }
+  },
+  "conflicts": []
+}
