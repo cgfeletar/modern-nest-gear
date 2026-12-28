@@ -325,10 +325,11 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 - [ ] **Base weight.** The product page says 12.8 lb; UPPAbaby's travel system pages say 12.6 lb. The product page value is used.
 
 ### Doona+ (`doona-plus`)
-- [ ] **Open NHTSA investigation, not a recall.** PE26005 (July 2026) is looking at carry handles separating on 2020 to 2024 Doona seats. The product page doesn't show investigations, only recalls. Decide whether it should.
+- [x] **Open NHTSA investigation, not a recall.** PE26005 (opened July 6, 2026), about carry handles separating on 2020 to 2024 Doona+ seats. Decided Dec 28: the product page shows it as a note and the seat stays in lists. Remove the `investigation` entry in `data-src/carseats_5.py` when NHTSA closes it.
 
 ### Nuna REVV (`nuna-revv`)
-- [ ] **Open NHTSA investigation, not a recall.** PE24-026 covers harness complaints on the Rava, REVV and Exec. Same question as Doona.
+- [x] **Open NHTSA investigation, not a recall.** PE24-026 (opened October 24, 2024) covers harness complaints on the Rava, REVV and Exec. Now shown as a note on the page.
+- [ ] **Is PE24-026 still open?** Nuna recalled some Rava seats under it in November 2024, and NHTSA may have closed it since. Check nhtsa.gov (search PE24026). If it's closed, remove the `investigation` entry for `nuna-revv`.
 - [ ] **Limits.** The product page says rear-facing to 30 lb and 34 in, forward-facing 30 to 40 lb and 43 in. The manual's table is harder to read; confirm the label matches.
 - [ ] **Width** isn't on Nuna's page. Add it from the manual if listed.
 

@@ -9,7 +9,12 @@
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-17",
-    "note": "Not recalled. In July 2026 NHTSA opened an investigation (PE26005) into carry handles separating on 2020 to 2024 Doona seats."
+    "investigation": {
+      "id": "PE26005",
+      "opened": "2026-07-06",
+      "about": "into reports that the carry handle can separate from the seat on 2020 to 2024 Doona+ Car Seat & Strollers.",
+      "url": "https://static.nhtsa.gov/odi/inv/2026/INOA-PE26005-14415.pdf"
+    }
   },
   "productUrl": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green",
   "retailers": [

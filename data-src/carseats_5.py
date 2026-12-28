@@ -50,7 +50,7 @@ PRODUCTS = {
  'doona-plus': dict(
   name='Doona+ Car Seat & Stroller', brand='Doona', model='Doona+', subtype='Infant',
   summary="An infant seat with wheels that fold out of the bottom, so it becomes its own stroller. That makes it heavy to carry: 17.2 lb before the baby.",
-  recallNote='Not recalled. In July 2026 NHTSA opened an investigation (PE26005) into carry handles separating on 2020 to 2024 Doona seats.',
+  investigation=dict(id='PE26005', opened='2026-07-06', about='into reports that the carry handle can separate from the seat on 2020 to 2024 Doona+ Car Seat & Strollers.', url='https://static.nhtsa.gov/odi/inv/2026/INOA-PE26005-14415.pdf'),
   productUrl='https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green',
   retailers=[{'name':'Doona','url':'https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green'}],
   sources=dict(dn='https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green'),
@@ -99,7 +99,7 @@ PRODUCTS = {
  'nuna-revv': dict(
   name='Nuna REVV', brand='Nuna', model='REVV Rotating Convertible', subtype='Convertible',
   summary="A convertible that spins 360 degrees on its base, so you can buckle in facing the door. Rear-facing to 30 lb, forward-facing to 40, with a 10-position recline.",
-  recallNote='Not recalled. NHTSA investigation PE24-026 (opened 2024) is looking at harness complaints on several Nuna seats, including the REVV.',
+  investigation=dict(id='PE24-026', opened='2024-10-24', about='into harness complaints on Nuna car seats, including the Rava, REVV and Exec. Nuna recalled some Rava seats under it in November 2024; the REVV was not recalled.', url='https://static.nhtsa.gov/odi/inv/2024/INFG-DP24003-20605.pdf'),
   productUrl='https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat',
   retailers=[{'name':'Nuna','url':'https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat'}],
   manualUrl='https://nunababy.com/media/catalog/product/N/u/Nuna_REVV_UserManual_US_ac2b.pdf',
