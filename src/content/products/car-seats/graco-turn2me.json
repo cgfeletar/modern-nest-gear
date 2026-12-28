@@ -1,0 +1,119 @@
+{
+  "name": "Graco Turn2Me",
+  "brand": "Graco",
+  "model": "Turn2Me 3-in-1 Rotating",
+  "category": "car-seats",
+  "subtype": "All-in-one",
+  "summary": "A 3-in-1 that rotates in rear-facing mode for easier buckling, then works forward-facing to 65 lb and as a highback booster to 100.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html",
+  "retailers": [
+    {
+      "name": "Graco",
+      "url": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 19.13,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html"
+    },
+    "dimsIn": {
+      "value": [
+        20.75,
+        19.13,
+        24.4
+      ],
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html",
+      "note": "Listed as depth 20.75, width 19.13, height 24.4 in"
+    },
+    "weightLb": {
+      "value": 30,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        40
+      ],
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html",
+      "note": "Head at least 1 in below the headrest adjustment handle"
+    },
+    "forwardFacingLb": {
+      "value": [
+        26.5,
+        65
+      ],
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        100
+      ],
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html"
+    },
+    "boosterMaxHeightIn": {
+      "value": 57,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html",
+      "note": "Highback booster, 43 to 57 in"
+    },
+    "ageRange": {
+      "value": "Booster from at least 4 years",
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html",
+      "note": "From the date of manufacture"
+    },
+    "installMethods": {
+      "value": "SnugLock with the vehicle seat belt, or push-button InRight LATCH",
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html"
+    },
+    "rotating": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html",
+      "note": "Rotates in rear-facing mode only"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html",
+      "note": "Forward-facing harness mode, used without the lock-off"
+    },
+    "harnessPositions": {
+      "value": 10,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html",
+      "note": "Headrest positions"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html"
+    },
+    "reclinePositions": {
+      "value": 4,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html"
+    },
+    "sideImpact": {
+      "value": "Side-impact tested for occupant retention with the 5-point harness",
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html"
+    },
+    "frame": {
+      "value": "Steel-reinforced, with EPP energy-absorbing foam",
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/turn2me-3-in-1-rotating-car-seat/SP_1891616.html"
+    }
+  },
+  "conflicts": []
+}

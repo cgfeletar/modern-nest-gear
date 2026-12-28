@@ -85,6 +85,13 @@ const productLd = {
       </div>
     )}
 
+    {p.recall.investigation && p.recall.status !== 'open' && (
+      <div class="card notice disagree">
+        <p class="notice-title">Under {agency} investigation, not recalled</p>
+        <p>{agency} opened investigation {p.recall.investigation.id} on {fullDate(p.recall.investigation.opened)} {p.recall.investigation.about} An investigation is not a recall or a finding of a defect. <a href={p.recall.investigation.url}>Read what {agency} is looking into</a></p>
+      </div>
+    )}
+
     {p.recall.status === 'open' && (
       <div class="card notice alert">
         <p class="notice-title">This product has an open recall</p>

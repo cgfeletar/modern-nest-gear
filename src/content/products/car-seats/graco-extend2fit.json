@@ -1,0 +1,97 @@
+{
+  "name": "Graco Extend2Fit",
+  "brand": "Graco",
+  "model": "Extend2Fit Convertible",
+  "category": "car-seats",
+  "subtype": "Convertible",
+  "summary": "A convertible with a 4-position legroom panel and a 50 lb rear-facing limit, for kids who stay rear-facing a long time.",
+  "lastChecked": "2026-12-17",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-17",
+    "url": "https://static.nhtsa.gov/odi/rcl/2016/RCONL-16C002-6824.pdf",
+    "note": "Recall 16C-002 covered model 1954477 made November 27, 2015 to January 20, 2016, which had a wrong recline label. Graco sent free replacement labels. Seats made since are not affected."
+  },
+  "productUrl": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html",
+  "retailers": [
+    {
+      "name": "Graco",
+      "url": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 19.5,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html"
+    },
+    "dimsIn": {
+      "value": [
+        21.5,
+        19.5,
+        23.5
+      ],
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html"
+    },
+    "weightLb": {
+      "value": 19,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        50
+      ],
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html",
+      "note": "Head at least 1 in below the headrest handle"
+    },
+    "forwardFacingLb": {
+      "value": [
+        26.5,
+        65
+      ],
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html"
+    },
+    "installMethods": {
+      "value": "Push-button InRight LATCH",
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html",
+      "note": "Forward-facing aircraft seats only"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html"
+    },
+    "reclinePositions": {
+      "value": 6,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html"
+    },
+    "sideImpact": {
+      "value": "Side-impact tested with the 5-point harness",
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html"
+    },
+    "frame": {
+      "value": "Steel-reinforced",
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html"
+    },
+    "includes": {
+      "value": "Two cup holders, head and body inserts",
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html"
+    }
+  },
+  "conflicts": []
+}

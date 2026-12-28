@@ -1,0 +1,92 @@
+{
+  "name": "Chicco KeyFit 30",
+  "brand": "Chicco",
+  "model": "KeyFit 30",
+  "category": "car-seats",
+  "subtype": "Infant",
+  "summary": "The classic infant seat: a 9.5 lb carrier, a 7 lb base with a spring-loaded leveling foot, and FAA approval for the plane.",
+  "lastChecked": "2026-12-17",
+  "recall": {
+    "status": "resolved",
+    "checkedAt": "2026-12-17",
+    "url": "https://static.nhtsa.gov/odi/rcl/2008/RCAK-08C007-8822.pdf",
+    "note": "Recall 08C-007 covered KeyFit and KeyFit 30 bases made between February 26 and March 17, 2008, which could slip when installed with LATCH. Seats that old are long past their use-by date. Newer seats are not affected."
+  },
+  "productUrl": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/product/-/A-83685436"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 16.5,
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html"
+    },
+    "dimsIn": {
+      "value": [
+        26.5,
+        16.5,
+        24
+      ],
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html"
+    },
+    "carrierWeightLb": {
+      "value": 9.5,
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html"
+    },
+    "baseWeightLb": {
+      "value": 7,
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        30
+      ],
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 30,
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html"
+    },
+    "installMethods": {
+      "value": "Base with LATCH (SuperCinch tightener) or the seat belt with a lock-off",
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html"
+    },
+    "baseIncluded": {
+      "value": true,
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html"
+    },
+    "harnessPositions": {
+      "value": 3,
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html"
+    },
+    "reclinePositions": {
+      "value": 5,
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html"
+    },
+    "strollerCompat": {
+      "value": "All Chicco strollers except the Liteway",
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html"
+    },
+    "sideImpact": {
+      "value": "EPS energy-absorbing foam in the shell",
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html"
+    },
+    "includes": {
+      "value": "Stay-in-car base, head and body support, removable canopy",
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html"
+    }
+  },
+  "conflicts": []
+}

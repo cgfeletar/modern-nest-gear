@@ -1,0 +1,111 @@
+{
+  "name": "Evenflo All4Stages Slim",
+  "brand": "Evenflo",
+  "model": "All4Stages Slim 4-in-1 Convertible",
+  "category": "car-seats",
+  "subtype": "All-in-one",
+  "summary": "A 16.9 in wide 4-in-1 that starts rear-facing at 4 lb and ends as a no-back booster to 120 lb. Narrow enough to try three across.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat",
+  "retailers": [
+    {
+      "name": "Evenflo",
+      "url": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 16.9,
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat"
+    },
+    "dimsIn": {
+      "value": [
+        22,
+        16.9,
+        24.3
+      ],
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat",
+      "note": "Listed as 16.9 W x 22 D x 24.3 H in"
+    },
+    "weightLb": {
+      "value": 23.6,
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        40
+      ],
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 43,
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat",
+      "note": "Listed as 17 to 43 in"
+    },
+    "forwardFacingLb": {
+      "value": [
+        30,
+        65
+      ],
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat",
+      "note": "Listed as 35 to 49 in"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        120
+      ],
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat",
+      "note": "No-back booster; high-back booster is 40 to 100 lb"
+    },
+    "boosterMaxHeightIn": {
+      "value": 60,
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat",
+      "note": "No-back booster, 44 to 60 in; high-back booster is 44 to 57 in"
+    },
+    "ageRange": {
+      "value": "From birth; no-back booster from at least 5 years",
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat",
+      "note": "Listed as \"can be used for up to 10 years\""
+    },
+    "installMethods": {
+      "value": "SecureTight installation",
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat"
+    },
+    "harnessPositions": {
+      "value": 12,
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat",
+      "note": "Headrest positions"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat"
+    },
+    "sideImpact": {
+      "value": "Side impact protection",
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat"
+    },
+    "materials": {
+      "value": "Polyester; GREENGUARD Gold Certified",
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat"
+    },
+    "includes": {
+      "value": "1 car seat",
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat"
+    }
+  },
+  "conflicts": []
+}

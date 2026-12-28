@@ -1,0 +1,70 @@
+{
+  "name": "Nuna PIPA urbn",
+  "brand": "Nuna",
+  "model": "PIPA urbn",
+  "category": "car-seats",
+  "subtype": "Infant",
+  "summary": "A 7 lb infant seat with no base at all: the rigid lower anchors are built into the seat itself. Sold only as part of a Nuna travel system.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://nunababy.com/usa/pipa-urbn",
+  "retailers": [
+    {
+      "name": "Nuna",
+      "url": "https://nunababy.com/usa/pipa-urbn"
+    }
+  ],
+  "specs": {
+    "carrierWeightLb": {
+      "value": 7,
+      "source": "https://nunababy.com/usa/pipa-urbn"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        30
+      ],
+      "source": "https://nunababy.com/usa/pipa-urbn"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 29,
+      "source": "https://nunababy.com/usa/pipa-urbn",
+      "note": "Listed as 16 to 29 in"
+    },
+    "installMethods": {
+      "value": "No base: built-in pipaFIX rigid lower anchors, the vehicle seat belt, or both",
+      "source": "https://nunababy.com/usa/pipa-urbn"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://nunababy.com/usa/pipa-urbn",
+      "note": "Built-in pipaFIX rigid latch"
+    },
+    "baseIncluded": {
+      "value": false,
+      "source": "https://nunababy.com/usa/pipa-urbn",
+      "note": "Baseless design"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://nunababy.com/usa/pipa-urbn",
+      "note": "Listed as \"aircraft-certified\""
+    },
+    "strollerCompat": {
+      "value": "All Nuna strollers designed for PIPA series car seats",
+      "source": "https://nunababy.com/usa/pipa-urbn"
+    },
+    "sideImpact": {
+      "value": "Side-impact protection",
+      "source": "https://nunababy.com/usa/pipa-urbn"
+    },
+    "includes": {
+      "value": "Sold only in a travel system, with a Nuna stroller",
+      "source": "https://nunababy.com/usa/pipa-urbn"
+    }
+  },
+  "conflicts": []
+}

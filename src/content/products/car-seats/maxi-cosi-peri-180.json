@@ -1,0 +1,85 @@
+{
+  "name": "Maxi-Cosi Peri 180",
+  "brand": "Maxi-Cosi",
+  "model": "Peri 180 Rotating Infant Car Seat",
+  "category": "car-seats",
+  "subtype": "Infant",
+  "summary": "An infant seat that swivels 180 degrees on its base, so you can buckle in facing the door, with a load leg and an anti-rebound bar doing the steadying.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364",
+  "retailers": [
+    {
+      "name": "Maxi-Cosi",
+      "url": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    }
+  ],
+  "specs": {
+    "rearFacingLb": {
+      "value": [
+        4,
+        30
+      ],
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 32,
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "installMethods": {
+      "value": "Stay-in-car base with LATCH connectors and a TensionFix indicator, or the carrier alone with the vehicle belt",
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "loadLeg": {
+      "value": true,
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "rotating": {
+      "value": true,
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364",
+      "note": "180 degrees (FlexiSpin)"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364",
+      "note": "Listed as \"Aircraft Use: Yes\""
+    },
+    "strollerCompat": {
+      "value": "Select Maxi-Cosi strollers, including the Siena CP, Zelia, Tayla Max and Gia XP",
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "harnessPositions": {
+      "value": 6,
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364",
+      "note": "Headrest positions"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "reclinePositions": {
+      "value": 5,
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "sideImpact": {
+      "value": "Meets the federal side impact standard",
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "materials": {
+      "value": "PureCosi fabrics with no added fire retardant treatment; vegan leather accents",
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    }
+  },
+  "conflicts": []
+}

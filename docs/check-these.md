@@ -315,3 +315,27 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 - [ ] **Inglesina Fast Table Chair:** a hook-on chair (6 to 36 months, 37 lb, 4.2 lb), but I couldn't find Inglesina's own US page, only retailers.
 - [ ] **Maxi-Cosi Minla and Keekaroo Height Right:** good retailer data, no brand page found yet.
 - [ ] **OXO Tot and 4moms:** not researched yet; 4moms' high chair may be discontinued.
+
+## Car seats added Dec 17, 2026
+
+### Cybex Cloud T (`cybex-cloud-t`)
+- [ ] **Weight.** Cybex lists "Weight 12 lbs" without saying whether that's the carrier. It's shown as the carrier weight with a note. Check the manual.
+
+### UPPAbaby Aria V2 (`uppababy-aria-v2`)
+- [ ] **Base weight.** The product page says 12.8 lb; UPPAbaby's travel system pages say 12.6 lb. The product page value is used.
+
+### Doona+ (`doona-plus`)
+- [x] **Open NHTSA investigation, not a recall.** PE26005 (opened July 6, 2026), about carry handles separating on 2020 to 2024 Doona+ seats. Decided Dec 28: the product page shows it as a note and the seat stays in lists. Remove the `investigation` entry in `data-src/carseats_5.py` when NHTSA closes it.
+
+### Nuna REVV (`nuna-revv`)
+- [x] **Open NHTSA investigation, not a recall.** PE24-026 (opened October 24, 2024) covers harness complaints on the Rava, REVV and Exec. Now shown as a note on the page.
+- [ ] **Is PE24-026 still open?** Nuna recalled some Rava seats under it in November 2024, and NHTSA may have closed it since. Check nhtsa.gov (search PE24026). If it's closed, remove the `investigation` entry for `nuna-revv`.
+- [ ] **Limits.** The product page says rear-facing to 30 lb and 34 in, forward-facing 30 to 40 lb and 43 in. The manual's table is harder to read; confirm the label matches.
+- [ ] **Width** isn't on Nuna's page. Add it from the manual if listed.
+
+### Britax One4Life ClickTight (`britax-one4life-clicktight`)
+- [ ] **Width.** Britax lists 20.5 x 19.5 x 25 in without saying which is the width, so the width column is blank. Check the manual.
+
+### Chicco NextFit (`chicco-nextfit`)
+- [ ] **Width.** Chicco lists 21 x 19 x 29.2 in without labels. Check which is the width.
+- [ ] **Headrest positions.** One Chicco page says 6, another says 9. Left out until confirmed.

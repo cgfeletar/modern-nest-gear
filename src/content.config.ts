@@ -32,6 +32,10 @@ const products = defineCollection({
         checkedAt: z.coerce.date(),
         url: z.url().optional(),
         note: z.string().optional(),
+        // An open NHTSA or CPSC investigation with no recall: shown as a note, product stays listed.
+        investigation: z
+          .object({ id: z.string(), opened: z.coerce.date(), about: z.string().min(10), url: z.url() })
+          .optional(),
       }),
       manualUrl: z.url().optional(),
       productUrl: z.url(),

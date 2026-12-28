@@ -1,0 +1,100 @@
+{
+  "name": "Cybex Cloud T",
+  "brand": "Cybex",
+  "model": "Cloud T with SensorSafe",
+  "category": "car-seats",
+  "subtype": "Infant",
+  "summary": "An infant seat with a load leg and anti-rebound base, a near-flat recline for stroller naps, and a SensorSafe chest clip that pings your phone.",
+  "lastChecked": "2026-12-17",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-17"
+  },
+  "productUrl": "https://cybex-online.com/en/us/p/10104179.html",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/cybex-cloud-t-comfort-extend-infant-car-seat-with-sensorsafe-1794526271/58039/3316452"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 17.6,
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "dimsIn": {
+      "value": [
+        30,
+        17.6,
+        23
+      ],
+      "source": "https://cybex-online.com/en/us/p/10104179.html",
+      "note": "Listed as 26.5 to 30 in long and 15.8 to 23 in high; the largest is shown"
+    },
+    "carrierWeightLb": {
+      "value": 12,
+      "source": "https://cybex-online.com/en/us/p/10104179.html",
+      "note": "Cybex lists \"Weight 12 lbs\" without saying whether that is the carrier"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        30
+      ],
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 32,
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "ageRange": {
+      "value": "Newborn to about 18 months",
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "expirationYears": {
+      "value": 6,
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "installMethods": {
+      "value": "Base with rigid LATCH, flexible LATCH or a locking seat belt; carrier alone with the seat belt",
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "loadLeg": {
+      "value": true,
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "baseIncluded": {
+      "value": true,
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "strollerCompat": {
+      "value": "Any Cybex stroller, with the adapters that come with it; select other brands with their own adapters",
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "sideImpact": {
+      "value": "Linear Side-impact Protection (L.S.P.)",
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "materials": {
+      "value": "Naturally flame-resistant fabric with no added fire retardants; machine-washable covers",
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "includes": {
+      "value": "Cloud T base, infant insert, SensorSafe chest clip",
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    }
+  },
+  "conflicts": []
+}

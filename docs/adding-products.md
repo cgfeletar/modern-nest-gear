@@ -21,3 +21,7 @@ python3 build.py strollers_[0-9].py strollers_x*.py carseats_*.py carriers_*.py 
 ```
 
 Each spec is `(value, sourceKey[, note])`. Edit the Python file, not the JSON, or the next build overwrites your change. `build.py` doesn't delete JSON for a product you remove; delete that file by hand.
+
+## Investigations that aren't recalls
+
+If NHTSA or CPSC has an open investigation into a product but no recall, add `investigation=dict(id=..., opened='YYYY-MM-DD', about='into ...', url=...)` to the product in its data file. The page shows it as a note and the product stays in "best for" lists. Link the agency's own document (for NHTSA, the opening resume PDF on static.nhtsa.gov). Remove the entry when the investigation closes.

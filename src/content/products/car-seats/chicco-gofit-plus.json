@@ -1,0 +1,70 @@
+{
+  "name": "Chicco GoFit Plus",
+  "brand": "Chicco",
+  "model": "GoFit Plus Backless Booster",
+  "category": "car-seats",
+  "subtype": "Booster",
+  "summary": "A 6 lb backless booster with quick-release LATCH and two cup holders that go in the dishwasher, which will matter more than you think.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.chiccousa.com/shop-our-products/car-seats/booster/gofit-plus-backless-booster-car-seat/79835.html",
+  "retailers": [
+    {
+      "name": "Chicco",
+      "url": "https://www.chiccousa.com/shop-our-products/car-seats/booster/gofit-plus-backless-booster-car-seat/79835.html"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 17,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/gofit-plus-backless-booster-car-seat/79835.html"
+    },
+    "dimsIn": {
+      "value": [
+        15,
+        17,
+        8.5
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/gofit-plus-backless-booster-car-seat/79835.html"
+    },
+    "weightLb": {
+      "value": 6,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/gofit-plus-backless-booster-car-seat/79835.html"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        110
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/gofit-plus-backless-booster-car-seat/79835.html"
+    },
+    "boosterMaxHeightIn": {
+      "value": 57,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/gofit-plus-backless-booster-car-seat/79835.html"
+    },
+    "ageRange": {
+      "value": "At least 4 years",
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/gofit-plus-backless-booster-car-seat/79835.html"
+    },
+    "installMethods": {
+      "value": "Quick Release LATCH",
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/gofit-plus-backless-booster-car-seat/79835.html"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/gofit-plus-backless-booster-car-seat/79835.html"
+    },
+    "materials": {
+      "value": "Machine-washable fabrics; no intentionally added brominated or chlorinated fire retardants, PFAS, BPA or phthalates",
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/gofit-plus-backless-booster-car-seat/79835.html"
+    },
+    "includes": {
+      "value": "Two removable, dishwasher-safe CupFolders; lap belt guides and a shoulder belt clip",
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/gofit-plus-backless-booster-car-seat/79835.html"
+    }
+  },
+  "conflicts": []
+}

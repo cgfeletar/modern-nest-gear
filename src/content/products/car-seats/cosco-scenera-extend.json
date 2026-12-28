@@ -1,0 +1,72 @@
+{
+  "name": "Cosco Scenera Extend",
+  "brand": "Cosco",
+  "model": "Scenera Extend Convertible (CC341)",
+  "category": "car-seats",
+  "subtype": "Convertible",
+  "summary": "A no-frills convertible that goes rear-facing to 40 lb and forward-facing to 50, and is certified for planes. The one people pack for trips.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341",
+  "retailers": [
+    {
+      "name": "Cosco",
+      "url": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341"
+    }
+  ],
+  "specs": {
+    "rearFacingLb": {
+      "value": [
+        5,
+        40
+      ],
+      "source": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 40,
+      "source": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341",
+      "note": "Listed as 19 to 40 in"
+    },
+    "forwardFacingLb": {
+      "value": [
+        30,
+        50
+      ],
+      "source": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 44,
+      "source": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341",
+      "note": "Listed as 34.4 to 44 in"
+    },
+    "installMethods": {
+      "value": "LATCH, usable for the whole life of the seat",
+      "source": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341",
+      "note": "Listed as \"Certified for use on an aircraft\""
+    },
+    "harnessPositions": {
+      "value": 5,
+      "source": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341"
+    },
+    "sideImpact": {
+      "value": "Meets the federal side impact standard",
+      "source": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341"
+    },
+    "materials": {
+      "value": "Machine-washable, dryer-safe seat pad",
+      "source": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341"
+    }
+  },
+  "conflicts": []
+}

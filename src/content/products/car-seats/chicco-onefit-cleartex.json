@@ -1,0 +1,106 @@
+{
+  "name": "Chicco OneFit ClearTex",
+  "brand": "Chicco",
+  "model": "OneFit ClearTex All-in-One",
+  "category": "car-seats",
+  "subtype": "All-in-one",
+  "summary": "Chicco's all-in-one: rear-facing to 40 lb, harnessed forward to 65, then a booster to 100, with a 9-position recline and FAA certification.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html",
+  "retailers": [
+    {
+      "name": "Chicco",
+      "url": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 19,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "dimsIn": {
+      "value": [
+        21.5,
+        19,
+        27
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "weightLb": {
+      "value": 25,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "rearFacingLb": {
+      "value": [
+        5,
+        40
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 43,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "forwardFacingLb": {
+      "value": [
+        25,
+        65
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 54,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        100
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "boosterMaxHeightIn": {
+      "value": 57,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html",
+      "note": "Listed as 38 to 57 in"
+    },
+    "installMethods": {
+      "value": "LATCH with the SuperCinch tightener, or the seat belt with LockSure lock-offs",
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "harnessPositions": {
+      "value": 10,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html",
+      "note": "Listed as \"Height Adjust Positions: 10\""
+    },
+    "reclinePositions": {
+      "value": 9,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "frame": {
+      "value": "Steel-reinforced frame with EPS energy-absorbing foam (DuoGuard)",
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "materials": {
+      "value": "ClearTex fabrics, made without added flame retardants; machine washable",
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "includes": {
+      "value": "Removable head and body insert for newborns 5 to 11 lb",
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    }
+  },
+  "conflicts": []
+}

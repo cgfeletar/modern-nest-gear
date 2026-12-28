@@ -1,0 +1,118 @@
+{
+  "name": "Nuna EXEC next",
+  "brand": "Nuna",
+  "model": "EXEC next All-in-One",
+  "category": "car-seats",
+  "subtype": "All-in-one",
+  "summary": "An all-in-one with a steel frame, an anti-rebound panel that slides out 2 in for legroom, and a 50 lb rear-facing limit with the seat belt. It grows to 25 in wide at its tallest setting.",
+  "lastChecked": "2026-12-27",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-27"
+  },
+  "productUrl": "https://nunababy.com/usa/exec-next-all-in-one-car-seat",
+  "retailers": [
+    {
+      "name": "Nuna",
+      "url": "https://nunababy.com/usa/exec-next-all-in-one-car-seat"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 25,
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat",
+      "note": "At its highest position; 17.4 in at its lowest"
+    },
+    "dimsIn": {
+      "value": [
+        26,
+        25,
+        34
+      ],
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat",
+      "note": "Highest position; lowest is 23 x 17.4 x 26.5 in"
+    },
+    "weightLb": {
+      "value": 26.8,
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat"
+    },
+    "rearFacingLb": {
+      "value": [
+        5,
+        50
+      ],
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat",
+      "note": "With the seat belt; 5 to 35 lb with the lower anchors"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat",
+      "note": "Listed as 18 to 49 in"
+    },
+    "forwardFacingLb": {
+      "value": [
+        30,
+        65
+      ],
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat",
+      "note": "With the seat belt; 30 to 40 lb with the lower anchors"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat",
+      "note": "Listed as 34 to 49 in"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        110
+      ],
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat"
+    },
+    "boosterMaxHeightIn": {
+      "value": 57,
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat",
+      "note": "Listed as 43 to 57 in"
+    },
+    "ageRange": {
+      "value": "Booster from 4 years",
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat"
+    },
+    "installMethods": {
+      "value": "Vehicle seat belt or push-on lower anchor connectors; integrated tether forward-facing",
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat",
+      "note": "Push-on lower anchor attachments"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat",
+      "note": "Panel extends 2 in for rear-facing legroom"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat",
+      "note": "Harnessed modes"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat"
+    },
+    "sideImpact": {
+      "value": "Energy-absorbing foam and Aeroflex side impact pods",
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat"
+    },
+    "frame": {
+      "value": "All-steel frame, reinforced belt path",
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat"
+    },
+    "materials": {
+      "value": "Moisture-wicking fabric, merino wool infant inserts, no added fire-retardant chemicals; GREENGUARD Gold; machine washable",
+      "source": "https://nunababy.com/usa/exec-next-all-in-one-car-seat"
+    }
+  },
+  "conflicts": []
+}
