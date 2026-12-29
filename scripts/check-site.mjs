@@ -70,7 +70,8 @@ for (const file of pages) {
   const h1s = (html.match(/<h1[\s>]/g) || []).length;
   if (h1s !== 1) fail(page, `has ${h1s} <h1> elements (need exactly 1)`);
   for (const img of html.match(/<img\b[^>]*>/g) || []) {
-    if (!/\balt=/.test(img)) fail(page, `image without alt: ${img.slice(0, 80)}`);
+    // Astro writes an empty alt (decorative image) as a bare `alt`, which is valid.
+    if (!/\salt(?=[=\s>/])/.test(img)) fail(page, `image without alt: ${img.slice(0, 80)}`);
     if (!/\bwidth=/.test(img) || !/\bheight=/.test(img)) warn(page, `image without width/height (layout shift): ${img.slice(0, 80)}`);
   }
   if (page === '/index.html' && !html.includes('application/ld+json')) fail(page, 'home page has no JSON-LD');

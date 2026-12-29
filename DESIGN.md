@@ -40,7 +40,7 @@ From the kiwi palette, with navy from the ginkgo palette for text. Contrast chec
 | Line | `#E3E1D8` | Card borders, row dividers |
 | Alert | `#A4423A` on `#F8E5E1` | Recall flags only |
 
-Rules: rust appears only on buy buttons, so the money click is the one warm thing on a screen of sage. One match tint per table. No pure white page background and no pure black text.
+Rules: rust is for buy buttons, so the money click stands out on a screen of sage. The only other rust is inside Caitlyn's artwork: one small detail per line icon, and the paintings. One match tint per table. No pure white page background and no pure black text.
 
 ## 3. Typography
 
@@ -89,8 +89,11 @@ Source: Google Fonts, self-hosted through Astro's font API. Two families only.
 ## 6. Imagery
 
 - No scraped product photos. Manufacturer images are copyrighted.
-- Launch: each product card uses a simple line drawing for its category (stroller, car seat, crib and so on), drawn once in the brand's sage line style. Product photos come later through the retailer's approved product image API.
-- One illustration style: thin sage line art with a single tan fill accent. No stock photos.
+- Category icons (Caitlyn's own set, Dec 2026): line drawings in primary green (`#476055`) with one rust detail (`#B15F2D`), in `src/assets/icons/<slug>.svg`. `CategoryIcon.astro` picks the file. The `-small` files are the same drawings with a heavier line, for 40px and under. `strollers-double.svg` is the stroller drawn twice.
+- Category paintings (same set): the painted version of each item on cream paper, in `src/assets/home/categories/<slug>.jpg` at 16:10. Used on the home page tiles and on Pinterest pins. Product photos come later through the retailer's approved product image API.
+- Which to use: line icons for small or repeated spots (chips, list cards, product pages), paintings where the picture is the point.
+- Cribs and bassinets are always shown empty: no blankets, pillows or toys. The crib painting had its blanket removed for this.
+- One line style and one painted style. No other icon sets, no stock photos.
 - Pinterest images: 1000 x 1500, cream background, Fraunces title, the key number large ("Folds to 30 in"), wordmark at the bottom.
 
 ### Home page exceptions (approved by Caitlyn, Dec 2026)
@@ -100,7 +103,7 @@ The data pages stay calm. The home page is allowed to draw people in:
 - Phones use their own crop (`hero-phone.jpg`): the stroller parent and the carrier parent, with the same plain wall above.
 - `public/og.jpg` (social share image) is the same illustration, cropped to 1200 × 630.
 - A full-image hero: Caitlyn's illustration (`src/assets/home/hero.jpg`) runs edge to edge, with the headline, ruler, short intro and category buttons centered on its plain wall, above the awnings. Text never sits on leaves or people. Nothing overlaps the art. Right under it, a row of four standout numbers (lightest, narrowest, shortest) is picked from the data at build time; choose which ones in `standouts` in `src/data/home.json`. Alt text is in `src/data/home.json`.
-- Category tiles can take photos at `src/assets/home/categories/<slug>.(jpg|png|webp)`: Caitlyn's own photos or images from an approved retailer image API only, never scraped. Without a photo the tile shows the line drawing on a tint.
+- Category tiles can take photos at `src/assets/home/categories/<slug>.(jpg|png|webp)`: Caitlyn's own photos or images from an approved retailer image API only, never scraped. They now hold Caitlyn's category paintings. Without a file the tile shows the line icon on a tint.
 - A full-width primary green band for "how this works".
 - One hero entrance (a 600ms fade and rise), off under reduced motion.
 - Rust still only on Check price. Home buttons are primary green or cream.
@@ -126,7 +129,7 @@ Plain and friendly. "Check price", "Show specs", "Clear filters", "Compare these
 | Show units small and muted | Repeat units in every header and cell |
 | Use cream, sage and air | Use pure white and gray gridlines |
 | Use rust only on "Check price" | Use rust for headings or decoration |
-| Draw categories in one line style | Mix icon sets or use stock photos |
+| Use the one category icon set | Mix icon sets or use stock photos |
 | Show sources and dates quietly | Hide where numbers came from |
 
 ## References
