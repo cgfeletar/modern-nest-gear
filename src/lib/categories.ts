@@ -230,6 +230,7 @@ const base: Category[] = [
     subtypes: ['Structured', 'Wrap', 'Hybrid', 'Hip seat', 'Sling'],
     fields: [
       f('childWeightLb', 'Child weight range', 'Fit', 'range', { unit: 'lb', table: true, short: 'Child weight', stat: true }),
+      f('minHeightIn', 'Minimum child height', 'Fit', 'number', { unit: 'in', table: true, short: 'Min height' }),
       f('childHeightIn', 'Child height range', 'Fit', 'range', { unit: 'in', table: true, short: 'Child height' }),
       f('ageRange', 'Age range', 'Fit', 'text', { table: true, short: 'Age' }),
       f('newbornNoInsert', 'Newborns without an insert', 'Fit', 'bool', { table: true, short: 'No insert needed' }),
