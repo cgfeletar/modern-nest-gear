@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Full-size",
   "summary": "Four heights, a three-position recline and rear wheels, from birth to 36 months. It folds to 11 in wide and stands up on its own.",
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-27"
@@ -83,6 +83,24 @@
     "material": {
       "value": "Aluminum and painted steel frame; leatherette fabric",
       "source": "https://inglesina.us/products/my-time-highchair"
+    },
+    "priceUsd": {
+      "value": 299,
+      "source": "https://inglesina.us/products/my-time-highchair",
+      "asOf": "2026-12-28"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://inglesina.us/products/my-time-highchair"
+    },
+    "footrestRange": {
+      "value": "3 positions",
+      "source": "https://inglesina.us/products/my-time-highchair"
+    },
+    "cushionWashable": {
+      "value": true,
+      "source": "https://inglesina.us/products/my-time-highchair",
+      "note": "Removable, washable seat cover"
     }
   },
   "conflicts": []

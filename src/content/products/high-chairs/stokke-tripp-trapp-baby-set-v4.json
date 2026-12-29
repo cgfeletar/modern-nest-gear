@@ -1,0 +1,97 @@
+{
+  "name": "Stokke Tripp Trapp (Baby Set V4)",
+  "brand": "Stokke",
+  "model": "Tripp Trapp High Chair with Baby Set V4 and harness",
+  "category": "high-chairs",
+  "subtype": "Convertible",
+  "summary": "The Tripp Trapp sold from December 2018 to June 2024, with its harness built into the backrest of the Baby Set. It weighs 19.5 lb, and the tray and cushion are extra.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://support.stokke.com/hc/en-us/articles/44742537284113-Versions-compatibility-Tripp-Trapp-Baby-Set-Harness-US-CA-only",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/stokke-tripp-trapp-high-chair-walnut/-/A-76150898"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 19.5,
+      "source": "https://www.target.com/p/stokke-tripp-trapp-high-chair-walnut/-/A-76150898"
+    },
+    "chairLimitLb": {
+      "value": 300,
+      "source": "https://www.target.com/p/stokke-tripp-trapp-high-chair-walnut/-/A-76150898"
+    },
+    "ageRange": {
+      "value": "From about 6 months with the Baby Set",
+      "source": "https://www.target.com/p/stokke-tripp-trapp-high-chair-walnut/-/A-76150898"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://www.target.com/p/stokke-tripp-trapp-high-chair-walnut/-/A-76150898",
+      "note": "Seat and footplate both move in height and depth"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.target.com/p/stokke-tripp-trapp-high-chair-walnut/-/A-76150898"
+    },
+    "trayIncluded": {
+      "value": false,
+      "source": "https://www.target.com/p/stokke-tripp-trapp-high-chair-walnut/-/A-76150898",
+      "note": "Sold separately"
+    },
+    "cushionIncluded": {
+      "value": false,
+      "source": "https://www.target.com/p/stokke-tripp-trapp-high-chair-walnut/-/A-76150898",
+      "note": "Sold separately"
+    },
+    "includes": {
+      "value": "Chair, Baby Set with harness, and gliders",
+      "source": "https://www.target.com/p/stokke-tripp-trapp-high-chair-walnut/-/A-76150898"
+    },
+    "soldSeparately": {
+      "value": "Tray and cushion",
+      "source": "https://www.target.com/p/stokke-tripp-trapp-high-chair-walnut/-/A-76150898"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://www.target.com/p/stokke-tripp-trapp-high-chair-walnut/-/A-76150898"
+    },
+    "convertsTo": {
+      "value": "Youth seat",
+      "source": "https://www.target.com/p/stokke-tripp-trapp-high-chair-walnut/-/A-76150898"
+    },
+    "material": {
+      "value": "Wood and plastic",
+      "source": "https://www.target.com/p/stokke-tripp-trapp-high-chair-walnut/-/A-76150898"
+    },
+    "releasedYear": {
+      "value": 2018,
+      "source": "https://support.stokke.com/hc/en-us/articles/44742537284113-Versions-compatibility-Tripp-Trapp-Baby-Set-Harness-US-CA-only",
+      "note": "Baby Set V4, from December 2018"
+    },
+    "lineSinceYear": {
+      "value": 1972,
+      "source": "https://support.stokke.com/hc/en-us/articles/44732744693137-Versions-compatibility-Tripp-Trapp-Chair",
+      "note": "Stokke says about 1972"
+    },
+    "replaces": {
+      "value": "The chair with Baby Set V3 (June 2012 to November 2018)",
+      "source": "https://support.stokke.com/hc/en-us/articles/44742537284113-Versions-compatibility-Tripp-Trapp-Baby-Set-Harness-US-CA-only"
+    },
+    "whatChanged": {
+      "value": "Harness built into the backrest, crotch strap built into the front rail",
+      "source": "https://support.stokke.com/hc/en-us/articles/44742537284113-Versions-compatibility-Tripp-Trapp-Baby-Set-Harness-US-CA-only"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://support.stokke.com/hc/en-us/articles/44742537284113-Versions-compatibility-Tripp-Trapp-Baby-Set-Harness-US-CA-only",
+      "note": "Baby Set² and Harness², from July 2024"
+    }
+  },
+  "conflicts": []
+}

@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Full-size",
   "summary": "A wooden chair with a wooden tray and an infant insert, for 6 months to 3 years. The seat plate moves from 16 to 24 in off the floor.",
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-27"
@@ -53,8 +53,30 @@
       "value": "Wood chair and tray; BPA-free plastic tray cover",
       "source": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html"
     },
+    "priceUsd": {
+      "value": 229.95,
+      "source": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html",
+      "note": "With infant insert and tray",
+      "asOf": "2026-12-28"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html"
+    },
+    "footrestRange": {
+      "value": "4 to 21.25 in from the floor",
+      "source": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html"
+    },
     "strapsRemovable": {
       "value": true,
+      "source": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html"
+    },
+    "includes": {
+      "value": "Infant insert, 3-point belt, wooden tray and plastic tray cover",
+      "source": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html"
+    },
+    "warranty": {
+      "value": "5 years",
       "source": "https://www.keekaroo.com/height-right-high-chair-with-infant-insert-1.html"
     }
   },

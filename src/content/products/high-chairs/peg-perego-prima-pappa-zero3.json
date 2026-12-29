@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Full-size",
   "summary": "Seven heights, five recline positions and wheels, from newborn to 3 years. The double tray goes in the dishwasher, and the chair stands when folded.",
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "resolved",
     "checkedAt": "2026-12-27",
@@ -61,6 +61,19 @@
     },
     "trayDishwasher": {
       "value": true,
+      "source": "https://www.pegperego.com/en_us/baby/prima-pappa-zero-3-pcode-000000000485.html"
+    },
+    "priceUsd": {
+      "value": 279.99,
+      "source": "https://www.pegperego.com/en_us/baby/prima-pappa-zero-3-pcode-000000000485.html",
+      "asOf": "2026-12-28"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://www.pegperego.com/en_us/baby/prima-pappa-zero-3-pcode-000000000485.html"
+    },
+    "soldSeparately": {
+      "value": "Booster Cushion",
       "source": "https://www.pegperego.com/en_us/baby/prima-pappa-zero-3-pcode-000000000485.html"
     }
   },

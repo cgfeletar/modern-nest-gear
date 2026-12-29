@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Convertible",
   "summary": "Eight modes, from infant high chair to boosters to a little stool and table. Rated to 30 lb as a high chair and 50 lb as a stool, and the tray insert goes in the dishwasher.",
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-27"
@@ -56,6 +56,24 @@
     "convertsTo": {
       "value": "Toddler high chair, high and low feeding boosters, high and low booster seats, low stool and table, and stool",
       "source": "https://maxicosi.com/products/moa-8-in-1-high-chair-hc272"
+    },
+    "priceUsd": {
+      "value": 189.99,
+      "source": "https://maxicosi.com/products/moa-8-in-1-high-chair-hc272",
+      "asOf": "2026-12-28"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://maxicosi.com/products/moa-8-in-1-high-chair-hc272"
+    },
+    "footrestRange": {
+      "value": "2 levels",
+      "source": "https://maxicosi.com/products/moa-8-in-1-high-chair-hc272"
+    },
+    "cushionWashable": {
+      "value": true,
+      "source": "https://maxicosi.com/products/moa-8-in-1-high-chair-hc272",
+      "note": "Machine-washable inlay"
     }
   },
   "conflicts": []

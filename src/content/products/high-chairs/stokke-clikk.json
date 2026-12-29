@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Compact",
   "summary": "About 10 lb, put together without tools, and it comes with its tray and 5-point harness. For 6 months to 3 years, up to 33 lb.",
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "resolved",
     "checkedAt": "2026-12-27",
@@ -57,6 +57,20 @@
     "material": {
       "value": "PP-TC/PA plastics; FSC-certified wood legs",
       "source": "https://www.babylist.com/gp/stokke-clikk-high-chair/16192/312121"
+    },
+    "priceUsd": {
+      "value": 149,
+      "source": "https://www.stokke.com/USA/en-us/high-chairs/clikk-highchairs/5521.html",
+      "note": "Chair, tray and harness",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.stokke.com/USA/en-us/high-chairs/clikk-highchairs/5521.html"
+    },
+    "includes": {
+      "value": "Chair, tray and harness",
+      "source": "https://www.stokke.com/USA/en-us/high-chairs/clikk-highchairs/5521.html"
     }
   },
   "conflicts": []

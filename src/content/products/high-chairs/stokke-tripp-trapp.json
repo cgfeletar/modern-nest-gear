@@ -1,11 +1,11 @@
 {
-  "name": "Stokke Tripp Trapp High Chair",
+  "name": "Stokke Tripp Trapp High Chair²",
   "brand": "Stokke",
-  "model": "Tripp Trapp High Chair (chair, Baby Set and harness)",
+  "model": "Tripp Trapp High Chair² (chair, Baby Set² and Harness²)",
   "category": "high-chairs",
   "subtype": "Convertible",
   "summary": "The wooden grow-with-me chair, sold with its Baby Set and harness. The tray is extra, and without the Baby Set it carries on as a kid and adult chair.",
-  "lastChecked": "2026-12-07",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-07"
@@ -53,14 +53,109 @@
       "value": "Beech or oak",
       "source": "https://www.stokke.com/USA/en-us/high-chairs/tripp-trapp/stokke-tripp-trapp-highchair.html"
     },
+    "priceUsd": {
+      "value": 349,
+      "source": "https://www.stokke.com/USA/en-us/high-chairs/tripp-trapp/stokke-tripp-trapp-highchair.html",
+      "note": "Chair, Baby Set and harness",
+      "asOf": "2026-12-28"
+    },
+    "releasedYear": {
+      "value": 2024,
+      "source": "https://support.stokke.com/hc/en-us/articles/44742537284113-Versions-compatibility-Tripp-Trapp-Baby-Set-Harness-US-CA-only",
+      "note": "Baby Set² and Harness², from July 2024"
+    },
+    "lineSinceYear": {
+      "value": 1972,
+      "source": "https://support.stokke.com/hc/en-us/articles/44732744693137-Versions-compatibility-Tripp-Trapp-Chair",
+      "note": "Stokke says about 1972"
+    },
+    "replaces": {
+      "value": "The chair with Baby Set V4 (December 2018 to June 2024)",
+      "source": "https://support.stokke.com/hc/en-us/articles/44742537284113-Versions-compatibility-Tripp-Trapp-Baby-Set-Harness-US-CA-only"
+    },
+    "whatChanged": {
+      "value": "Harness comes off fully and goes in the washing machine, buckles in two clicks with one release button, and the Baby Set has a spot for the Allen wrench",
+      "source": "https://prnewswire.com/news-releases/stokke-introduces-enhanced-tripp-trapp-high-chair-with-new-babyset-and-harness-302211810.html"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://support.stokke.com/hc/en-us/articles/44742537284113-Versions-compatibility-Tripp-Trapp-Baby-Set-Harness-US-CA-only"
+    },
+    "chairLimitLb": {
+      "value": 300,
+      "source": "https://www.babylist.com/gp/stokke-tripp-trapp-high-chair-2/54545/2022493"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://support.stokke.com/hc/en-us/articles/44742537284113-Versions-compatibility-Tripp-Trapp-Baby-Set-Harness-US-CA-only"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/stokke-tripp-trapp-high-chair-2/54545/2022493",
+      "note": "Seat and footplate both move in height and depth"
+    },
+    "footrestRange": {
+      "value": "Height and depth; no number of positions given",
+      "source": "https://www.babylist.com/gp/stokke-tripp-trapp-high-chair-2/54545/2022493"
+    },
+    "strapsRemovable": {
+      "value": true,
+      "source": "https://prnewswire.com/news-releases/stokke-introduces-enhanced-tripp-trapp-high-chair-with-new-babyset-and-harness-302211810.html"
+    },
+    "strapsWashable": {
+      "value": true,
+      "source": "https://prnewswire.com/news-releases/stokke-introduces-enhanced-tripp-trapp-high-chair-with-new-babyset-and-harness-302211810.html"
+    },
+    "cushionIncluded": {
+      "value": false,
+      "source": "https://www.stokke.com/USA/en-us/category/accessories/tripp-trapp-accessories",
+      "note": "Stokke sells it on its own"
+    },
     "newbornSeat": {
       "value": "Sold separately",
       "source": "https://www.stokke.com/USA/en-us/high-chairs/tripp-trapp/stokke-tripp-trapp-highchair.html"
     },
+    "includes": {
+      "value": "Chair and Baby Set with harness",
+      "source": "https://www.babylist.com/gp/stokke-tripp-trapp-high-chair-2/54545/2022493"
+    },
     "soldSeparately": {
-      "value": "Tray and Newborn Set",
-      "source": "https://www.stokke.com/USA/en-us/high-chairs/tripp-trapp/stokke-tripp-trapp-highchair.html"
+      "value": "Tray, Newborn Set, cushion and storage",
+      "source": "https://www.stokke.com/USA/en-us/category/accessories/tripp-trapp-accessories"
+    },
+    "warranty": {
+      "value": "7 years",
+      "source": "https://www.babylist.com/gp/stokke-tripp-trapp-high-chair-2/54545/2022493",
+      "note": "As Babylist lists it. Stokke advertises an extended warranty of up to 7 years on select items"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "previousVersion": "stokke-tripp-trapp-baby-set-v4",
+  "addOns": [
+    {
+      "name": "Stokke Tray",
+      "price": 79,
+      "source": "https://www.stokke.com/USA/en-us/category/accessories/tripp-trapp-accessories",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Newborn Set",
+      "price": 169,
+      "source": "https://www.stokke.com/USA/en-us/category/accessories/tripp-trapp-accessories",
+      "asOf": "2026-12-28",
+      "neededFor": "To use it from birth, before the Baby Set"
+    },
+    {
+      "name": "Tripp Trapp Cushion",
+      "price": 69,
+      "source": "https://www.stokke.com/USA/en-us/category/accessories/tripp-trapp-accessories",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Tripp Trapp Storage",
+      "price": 40,
+      "source": "https://www.stokke.com/USA/en-us/category/accessories/tripp-trapp-accessories",
+      "asOf": "2026-12-28"
+    }
+  ]
 }

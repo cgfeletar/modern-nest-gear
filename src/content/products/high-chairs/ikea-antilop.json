@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Full-size",
   "summary": "A plastic seat on steel legs with a tray, rated to 33 lb. About as simple as high chairs get, and it comes apart to bring along.",
-  "lastChecked": "2026-12-07",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "resolved",
     "checkedAt": "2026-12-07",
@@ -44,7 +44,42 @@
     "material": {
       "value": "Polypropylene seat and tray; powder-coated steel legs",
       "source": "https://www.ikea.com/us/en/p/antilop-high-chair-with-tray-white-white-s39597517/"
+    },
+    "priceUsd": {
+      "value": 24.99,
+      "source": "https://www.ikea.com/us/en/p/antilop-high-chair-with-tray-white-white-s39597517/",
+      "asOf": "2026-12-24"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.ikea.com/us/en/p/antilop-high-chair-with-tray-white-white-s39597517/"
+    },
+    "footrestAdjusts": {
+      "value": false,
+      "source": "https://www.ikea.com/us/en/p/antilop-high-chair-with-tray-white-white-s39597517/",
+      "note": "IKEA's parts are the seat shell, tray and legs, with no footrest among them"
+    },
+    "cushionIncluded": {
+      "value": false,
+      "source": "https://www.ikea.com/us/en/p/antilop-high-chair-with-tray-white-white-s39597517/",
+      "note": "Not among IKEA's parts; the supporting cushion is sold on its own"
+    },
+    "includes": {
+      "value": "Seat shell with safety belt, tray and legs",
+      "source": "https://www.ikea.com/us/en/p/antilop-high-chair-with-tray-white-white-s39597517/"
+    },
+    "soldSeparately": {
+      "value": "Supporting cushion and cover",
+      "source": "https://www.ikea.com/us/en/p/-00573697/"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "ANTILOP supporting cushion and cover",
+      "price": 9.99,
+      "source": "https://www.ikea.com/us/en/p/-00573697/",
+      "asOf": "2026-12-28"
+    }
+  ]
 }

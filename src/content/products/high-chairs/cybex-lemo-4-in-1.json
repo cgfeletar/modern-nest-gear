@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Convertible",
   "summary": "A beech and aluminum chair that comes with a newborn bouncer, a baby set and a tray. Once those come off, it holds up to 265 lb.",
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-27"
@@ -70,6 +70,33 @@
     },
     "material": {
       "value": "Beech seat, footrest and backrest; aluminum and plastic frame",
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html"
+    },
+    "priceUsd": {
+      "value": 499.95,
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html",
+      "note": "The 4-in-1 set",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html",
+      "note": "Seat board and footrest each adjust without extra tools; the footrest also comes off"
+    },
+    "newbornSeat": {
+      "value": "Included (Bouncer Nest)",
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html"
+    },
+    "includes": {
+      "value": "Chair, Bouncer Nest with newborn inlay and head hugger, bouncer adapter, Baby Set, tray and leg extensions",
+      "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html"
+    },
+    "soldSeparately": {
+      "value": "Bouncer Stand, Comfort Inlay and Gold Harness",
       "source": "https://www.cybex-online.com/en/us/p/ho-go-lemo-gold-4in1-2.html"
     }
   },
