@@ -1,0 +1,129 @@
+{
+  "title": "Baby registry checklist: the big gear",
+  "description": "A baby registry checklist with only the big gear: six items, the one number to check on each, small-space sizes and how long you'll use them.",
+  "h1": "Baby registry checklist: just the big gear",
+  "lede": "Six big buys, and the one number to check on each before you add it. No bottles, no wipes, no 90-item list. Those are easy to buy later. A 30 lb box is annoying to return.",
+  "checklistHeading": "The checklist",
+  "checklistNote": "Each range runs from the lowest to the highest number we list. Tap a number to see the product it belongs to and the source.",
+  "items": [
+    {
+      "id": "strollers", "name": "Stroller", "question": "Can you lift it?",
+      "spec": "weightLb", "unit": "lb", "lowest": "lightest", "highest": "heaviest",
+      "href": "/strollers", "linkText": "Compare {n} strollers",
+      "does": "Carries the kid, the bag and whatever you picked up on the way. Weight tells you about stairs. Folded size tells you about your trunk, so check that next.",
+      "when": "The first walk",
+      "overlap": "Some seats start at birth and some at 3 or 6 months. Check the age range, or whether it takes your infant car seat.",
+      "lists": ["lightweight-strollers", "strollers-for-tall-parents"]
+    },
+    {
+      "id": "car-seats", "name": "Infant car seat", "question": "What does it weigh without the base?",
+      "subtypes": ["Infant"], "spec": "carrierWeightLb", "unit": "lb", "lowest": "lightest", "highest": "heaviest",
+      "href": "/car-seats/infant", "linkText": "Compare {n} infant car seats",
+      "does": "Rides rear-facing in the car. The seat lifts out with a handle, so you're carrying that weight plus the baby.",
+      "when": "The first ride home",
+      "overlap": "You can also start with a convertible seat, which stays in the car. {convertible} of the {convertibleAll} convertible and all-in-one seats we list start at 4 or 5 lb.",
+      "lists": ["car-seats-three-across"]
+    },
+    {
+      "id": "bassinets", "name": "Bassinet", "question": "What's the weight limit?",
+      "spec": "weightLimitLb", "unit": "lb", "lowest": "lowest limit", "highest": "highest limit",
+      "href": "/bassinets", "linkText": "Compare {n} bassinets",
+      "does": "A small bed that fits next to yours for the first few months. It has the shortest run of anything here, so check the limit before the price.",
+      "when": "The first night home",
+      "overlap": "It overlaps with the crib. Some families go straight to a crib and skip this one.",
+      "lists": []
+    },
+    {
+      "id": "cribs", "name": "Crib", "question": "How long is it along the wall?",
+      "spec": "footprintIn", "dim": 0, "unit": "in", "lowest": "shortest", "highest": "longest",
+      "href": "/cribs", "linkText": "Compare {n} cribs",
+      "does": "The bed after the bassinet, or instead of it. Mini cribs are over a foot shorter and take a smaller mattress.",
+      "when": "Day one, or when the bassinet is outgrown",
+      "overlap": "Many turn into a toddler bed or bigger later. Check whether the kit is sold separately.",
+      "lists": ["cribs-for-small-spaces", "cribs-that-become-a-big-kid-bed"]
+    },
+    {
+      "id": "carriers", "name": "Carrier", "question": "What's the minimum weight for baby?",
+      "spec": "childWeightLb", "dim": 0, "unit": "lb", "lowest": "lowest minimum", "highest": "highest minimum",
+      "href": "/carriers", "linkText": "Compare {n} carriers",
+      "does": "Holds the baby on you so you get both hands back. Check the waist and wearer sizes too, since you're wearing half of it.",
+      "when": "Once baby reaches the minimum weight, usually 7 or 8 lb",
+      "overlap": "It won't replace the stroller, but there's nothing to fold and nothing to fit in a trunk.",
+      "lists": ["carriers-for-toddlers"]
+    },
+    {
+      "id": "high-chairs", "name": "High chair", "question": "Can you carry it?",
+      "spec": "weightLb", "unit": "lb", "lowest": "lightest", "highest": "heaviest",
+      "href": "/high-chairs", "linkText": "Compare {n} high chairs",
+      "does": "Gets the kid up to the table once solids start. The lightest ones clamp to the table or strap to a chair you already own.",
+      "when": "Around 6 months",
+      "overlap": "It's the one thing here that can wait. Put it at the bottom of the registry.",
+      "lists": ["narrow-high-chairs", "high-chairs-with-a-dishwasher-safe-tray"]
+    }
+  ],
+  "whatHeading": "What each one does, and when you'll need it",
+  "small": {
+    "heading": "If you're in a small apartment",
+    "lede": "These are here because they measure smallest, not because we picked favorites. We ranked everything still sold that has a listed size.",
+    "planCaption": "A 12 × 10 ft room with a queen bed, drawn to scale. Each square is one foot. This shows size, not where to put things.",
+    "total": "The crib, bassinet and high chair together cover about {sqft} square feet of floor.",
+    "groups": [
+      { "id": "cribs", "name": "Crib", "href": "/best/cribs-for-small-spaces", "linkText": "All cribs 41 in or shorter", "note": "Length × width. Minis take a mini mattress." },
+      { "id": "bassinets", "name": "Bassinet", "href": "/bassinets", "linkText": "All bassinet sizes", "note": "Length × width, on its stand or legs." },
+      { "id": "high-chairs", "name": "High chair", "href": "/best/narrow-high-chairs", "linkText": "All high chairs 24 in or narrower", "note": "Width × depth, for chairs that stand on the floor. Makers don't always count the tray. Hook-ons and boosters take no floor at all." },
+      { "id": "strollers", "name": "Stroller, folded", "href": "/strollers/single", "linkText": "All folded sizes", "note": "Length × width × height, ranked by total folded size. Some travel strollers start at 6 months without an add-on, so check the age range." }
+    ]
+  },
+  "timeline": {
+    "heading": "How long you'll use each one",
+    "lede": "These are the makers' own limits, not our guess at when your kid will be done. Babies hit weight and height limits at different ages, so go by the label.",
+    "months": 60,
+    "rows": [
+      {
+        "id": "bassinets", "all": [0, 3], "some": [0, 12],
+        "text": "Weight limits run {min} to {max} lb, and {mode} lb is the most common. Most makers also say to stop once baby pushes up on hands and knees. When they give an age for the bassinet, it's usually 5 or 6 months. A few models keep going as a crib or playard.",
+        "refs": [
+          { "product": "bassinets/dream-on-me-karley-bassinet", "spec": "useLimit", "says": "about 3 months", "label": "Shortest" },
+          { "product": "bassinets/ingenuity-dream-grow-bedside-bassinet", "spec": "useLimit", "says": "12 months", "label": "Longest" }
+        ]
+      },
+      {
+        "id": "car-seats", "all": [0, 12], "some": [0, 18],
+        "text": "Rear-facing limits run {min} to {max} lb and {minHeight} to {maxHeight} in tall. Whichever one your baby reaches first is the end of it.",
+        "refs": [
+          { "product": "car-seats/uppababy-aria-v2", "spec": "ageRange", "says": "about 1 year", "label": "Shortest" },
+          { "product": "car-seats/cybex-aton-g2", "spec": "ageRange", "says": "about 18 months", "label": "Longest" }
+        ]
+      },
+      {
+        "id": "carriers", "all": [0, 9], "some": [0, 48],
+        "text": "This covers carriers that start with newborns. Top weight limits across every carrier we list run {min} to {max} lb. Kid-size carriers start later and go longer.",
+        "refs": [
+          { "product": "carriers/solly-baby-wrap", "spec": "ageRange", "says": "9 to 12 months", "label": "Shortest" },
+          { "product": "carriers/ergobaby-omni-deluxe", "spec": "ageRange", "says": "48 months", "label": "Longest" }
+        ]
+      },
+      {
+        "id": "cribs", "open": true,
+        "text": "Makers usually go by height, not age. Every crib we have a stopping point for says 35 in tall, or when your child can climb out. After that, many convert to a toddler bed or bigger.",
+        "refs": []
+      },
+      {
+        "id": "high-chairs", "all": [9, 24], "some": [0, 60],
+        "text": "Most start at 6 months, or when a child can sit up unaided. A few take newborns, sometimes with a seat sold separately. Some keep going as a kid's chair.",
+        "refs": [
+          { "product": "high-chairs/oxo-tot-nest-booster-2", "spec": "ageRange", "says": "From 9 months", "label": "Latest start" },
+          { "product": "high-chairs/peg-perego-poke", "spec": "ageRange", "says": "24 months", "label": "Earliest finish" }
+        ]
+      },
+      {
+        "id": "strollers", "all": [6, 48], "some": [0, 60],
+        "text": "Seat limits run {min} to {max} lb, and most stop at {mode} lb. The starting age is the part that varies: birth for some, 3 or 6 months for others.",
+        "refs": [
+          { "product": "strollers/bugaboo-kangaroo", "spec": "ageRange", "says": "about 6 months to 4 years", "label": "Shortest" },
+          { "product": "strollers/evenflo-pivot-xpand", "spec": "ageRange", "says": "Birth to 5 years", "label": "Longest" }
+        ]
+      }
+    ]
+  }
+}

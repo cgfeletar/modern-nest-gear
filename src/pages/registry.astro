@@ -1,0 +1,319 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import JsonLd from '../components/JsonLd.astro';
+import { getPublishedLists, bestHref } from '../lib/catalog';
+import { getChecklist, getConvertibles, getSmallest, getTimeline, fillIn } from '../lib/registry';
+import data from '../data/registry.json';
+import site from '../data/site.json';
+
+const art = import.meta.glob<ImageMetadata>('../assets/home/categories/*.jpg', { eager: true, import: 'default' });
+const painting = (slug: string) => art[`../assets/home/categories/${slug}.jpg`];
+const num = (n: number) => String(Math.round(n * 100) / 100);
+const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
+
+const items = await getChecklist();
+const conv = await getConvertibles();
+const smallest = await getSmallest();
+const timeline = await getTimeline();
+const lists = await getPublishedLists();
+const listOf = (id: string) => lists.find((x) => x.list.id === id)?.list;
+
+// Floor plan, in inches. The room and bed are fixed; the four items use the smallest sizes above.
+const room = { w: 144, h: 120 };
+const bed = { x: 42, y: 1, w: 60, h: 80 };
+const dimsOf = (id: string) => smallest.find((g) => g.id === id)!.ranked[0].dims;
+const [cribL, cribW] = dimsOf('cribs');
+const [basL, basW] = dimsOf('bassinets');
+const [chairW, chairD] = dimsOf('high-chairs');
+const [strL, strW] = dimsOf('strollers');
+const plan = [
+  { id: 'cribs', x: room.w - cribW - 1, y: 1, w: cribW, h: cribL },
+  { id: 'bassinets', x: bed.x - basW - 4, y: 4, w: basW, h: basL },
+  { id: 'high-chairs', x: room.w - chairW - 6, y: room.h - chairD - 6, w: chairW, h: chairD },
+  { id: 'strollers', x: 6, y: room.h - strL - 4, w: strW, h: strL },
+];
+const badge = (id: string) => plan.findIndex((p) => p.id === id) + 1;
+const sqft = Math.round((cribL * cribW + basL * basW + chairW * chairD) / 144);
+
+const pct = (m: number) => `${(m / data.timeline.months) * 100}%`;
+const ticks = [{ m: 0, t: 'Birth' }, { m: 12, t: '1 yr' }, { m: 24, t: '2' }, { m: 36, t: '3' }, { m: 48, t: '4' }, { m: 60, t: '5 yrs' }];
+const age = (m: number) => (m === 0 ? 'birth' : m < 24 ? `${m} months` : `${m / 12} years`);
+
+const itemList = {
+  '@context': 'https://schema.org', '@type': 'ItemList', name: data.h1, numberOfItems: items.length,
+  itemListElement: items.map((i, n) => ({ '@type': 'ListItem', position: n + 1, name: i.name, url: new URL(i.href, Astro.site).toString() })),
+};
+---
+<Base title={data.title} description={data.description}>
+  <JsonLd slot="head" data={itemList} />
+  <div class="wrap page">
+    <div class="no-print"><Breadcrumbs items={[{ label: 'Baby registry checklist' }]} /></div>
+
+    <section class="intro">
+      <h1>{data.h1}</h1>
+      <p class="lede no-print">{data.lede}</p>
+      <nav class="chips no-print" aria-label="On this page">
+        <a class="chip" href="#when">When you'll need it</a>
+        <a class="chip" href="#small">Small spaces</a>
+        <a class="chip" href="#how-long">How long it lasts</a>
+      </nav>
+    </section>
+
+    <section aria-labelledby="list-h">
+      <div class="head no-print">
+        <h2 id="list-h">{data.checklistHeading}</h2>
+        <button type="button" class="btn btn-outline" id="print" hidden>Print the checklist</button>
+      </div>
+      <ul class="card list" role="list">
+        {items.map((i) => (
+          <li class="row">
+            <input type="checkbox" id={`c-${i.id}`} autocomplete="off" />
+            <Image src={painting(i.id)} alt="" width={176} height={176} fit="cover" class="thumb" loading="eager" />
+            <div class="what">
+              <label for={`c-${i.id}`}>{i.name}</label>
+              <span class="muted">{i.question}</span>
+              <span class="write" aria-hidden="true">Ours:</span>
+            </div>
+            <p class="range num">
+              <a href={i.min.href} title={`${i.min.name}, ${i.lowest}`} aria-label={`${num(i.min.value)} ${i.unit}, ${i.lowest}: ${i.min.name}`}>{num(i.min.value)}</a>
+              <span class="to"> to </span>
+              <a href={i.max.href} title={`${i.max.name}, ${i.highest}`} aria-label={`${num(i.max.value)} ${i.unit}, ${i.highest}: ${i.max.name}`}>{num(i.max.value)}</a>
+              <span class="unit">{i.unit}</span>
+            </p>
+          </li>
+        ))}
+      </ul>
+      <p class="small muted no-print after">{data.checklistNote}</p>
+      <p class="print-only">{site.name} · modernnestgear.com/registry. Ranges come from the gear we list. Check your product's label and manual.</p>
+    </section>
+
+    <section id="when" class="no-print" aria-labelledby="when-h">
+      <h2 id="when-h">{data.whatHeading}</h2>
+      <div class="cards">
+        {items.map((i) => (
+          <article class="card item">
+            <Image src={painting(i.id)} alt="" widths={[400, 700]} sizes="(min-width: 60rem) 24rem, 100vw" />
+            <div class="body">
+              <h3>{i.name}</h3>
+              <p class="when"><span class="when-label">You'll need it</span> {i.when}</p>
+              <p>{i.does}</p>
+              <p>{fillIn(i.overlap, { convertible: conv.early, convertibleAll: conv.all })}</p>
+              <ul class="links" role="list">
+                <li><a href={i.href}>{fillIn(i.linkText, { n: i.count })}</a></li>
+                {i.lists.map(listOf).map((l) => l && <li><a href={bestHref(l)}>{l.data.title}</a></li>)}
+              </ul>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section id="small" class="no-print" aria-labelledby="small-h">
+      <h2 id="small-h">{data.small.heading}</h2>
+      <p class="sub">{data.small.lede}</p>
+      <div class="space">
+        <figure class="card plan">
+          <svg viewBox={`-2 -2 ${room.w + 4} ${room.h + 4}`} role="img" aria-label={`Floor plan of a 12 by 10 foot room with a queen bed and, to scale, ${smallest.map((g) => `the smallest ${g.name.toLowerCase()} at ${g.ranked[0].dims.slice(0, 2).map(num).join(' by ')} inches`).join(', ')}.`}>
+            <rect class="floor" x="0" y="0" width={room.w} height={room.h} />
+            {Array.from({ length: 11 }, (_, i) => <line class="grid" x1={(i + 1) * 12} x2={(i + 1) * 12} y1="0" y2={room.h} />)}
+            {Array.from({ length: 9 }, (_, i) => <line class="grid" y1={(i + 1) * 12} y2={(i + 1) * 12} x1="0" x2={room.w} />)}
+            <rect class="wall" x="0" y="0" width={room.w} height={room.h} />
+            <rect class="bed" x={bed.x} y={bed.y} width={bed.w} height={bed.h} rx="2" />
+            <rect class="pillow" x={bed.x + 4} y="4" width="24" height="13" rx="3" />
+            <rect class="pillow" x={bed.x + 32} y="4" width="24" height="13" rx="3" />
+            <text class="bed-label" x={bed.x + 30} y="50">Queen bed</text>
+            {plan.map((p, n) => (
+              <g>
+                <rect class="thing" x={p.x} y={p.y} width={p.w} height={p.h} rx="1.5" />
+                {p.id === 'strollers'
+                  ? <text class="n out" x={p.x + p.w + 5} y={p.y + p.h / 2}>{n + 1}</text>
+                  : <text class="n" x={p.x + p.w / 2} y={p.y + p.h / 2}>{n + 1}</text>}
+              </g>
+            ))}
+          </svg>
+          <figcaption class="small muted">{data.small.planCaption}</figcaption>
+          <p class="total">{fillIn(data.small.total, { sqft })}</p>
+        </figure>
+        <div class="groups">
+          {plan.map(({ id }) => smallest.find((g) => g.id === id)!).map((g) => (
+            <div class="card group">
+              <h3><span class="dot num" aria-hidden="true">{badge(g.id)}</span>{g.name}</h3>
+              <ol>
+                {g.ranked.map((r) => (
+                  <li><a href={r.href}>{r.name}</a><span class="dims num">{r.dims.map(num).join(' × ')}<span class="unit">in</span><a class="src" href={r.source} rel="nofollow noopener" target="_blank" title={`Source: ${host(r.source)}`}><span class="visually-hidden">Source for {r.name} size</span></a></span></li>
+                ))}
+              </ol>
+              <p class="small muted">{g.note} <a href={g.href}>{g.linkText}</a></p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section id="how-long" class="no-print" aria-labelledby="long-h">
+      <h2 id="long-h">{data.timeline.heading}</h2>
+      <p class="sub">{data.timeline.lede}</p>
+      <div class="card time">
+        <ul class="key small" role="list">
+          <li><span class="sw all"></span>Every maker that gives an age covers this</li>
+          <li><span class="sw some"></span>Some do</li>
+          <li><span class="sw open"></span>No age given</li>
+        </ul>
+        <div class="axis small muted num" aria-hidden="true"><span></span><div>{ticks.map((t) => <span style={`left:${pct(t.m)}`}>{t.t}</span>)}</div></div>
+        <ul class="bars" role="list">
+          {timeline.map((r) => (
+            <li>
+              <h3>{r.name}</h3>
+              <div class="track" aria-hidden="true">
+                {r.open || !r.some || !r.all
+                  ? <span class="bar open" style="left:0;width:100%"></span>
+                  : <Fragment>
+                      <span class="bar some" style={`left:${pct(r.some[0])};width:${pct(r.some[1] - r.some[0])}`}></span>
+                      <span class="bar all" style={`left:${pct(r.all[0])};width:${pct(r.all[1] - r.all[0])}`}></span>
+                    </Fragment>}
+              </div>
+              <div class="say">
+                {r.all && r.some && <p class="visually-hidden">Every maker that gives an age covers {age(r.all[0])} to {age(r.all[1])}. Some cover {age(r.some[0])} to {age(r.some[1])}{r.some[1] === data.timeline.months && ' or longer'}.</p>}
+                <p>{r.text}</p>
+                {r.refs.length > 0 && <p class="refs muted">{r.refs.map((x, n) => <Fragment>{n > 0 && ' · '}{x.label}: <a href={x.href}>{x.name}</a>, "{x.says}"</Fragment>)}</p>}
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <p class="after">Your product's own label and manual always win. For sleep questions, see the <a href="https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx" rel="noopener">AAP's safe sleep guide</a>. For car seats, see <a href="https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats" rel="noopener">NHTSA's car seat resources</a>. For everything else, here's <a href="/how-we-get-our-numbers">how we get our numbers</a>.</p>
+    </section>
+  </div>
+</Base>
+<script>
+  const button = document.getElementById('print');
+  if (button) { button.hidden = false; button.addEventListener('click', () => window.print()); }
+</script>
+<style>
+  .page { padding-top: 0.5rem; display: flex; flex-direction: column; gap: clamp(3rem, 2rem + 3vw, 5rem); }
+  .page > :first-child { margin-bottom: calc(-1 * clamp(1.5rem, 1rem + 2vw, 3rem)); }
+  section { scroll-margin-top: 1.5rem; }
+  .intro { max-width: 46rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.625rem; }
+  .sub { margin-bottom: 1.5rem; }
+  .after { margin: 1rem 0 0; }
+  .head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem 1.5rem; margin-bottom: 1rem; }
+  .head h2 { margin: 0; }
+  .print-only, .write { display: none; }
+  [hidden] { display: none; }
+
+  .list { list-style: none; margin: 0; padding: 0.5rem 1.75rem; }
+  .row { display: grid; grid-template-columns: 1.75rem 5.5rem minmax(0, 1fr) auto; align-items: center; gap: 0 1.25rem; padding: 0.875rem 0; }
+  .row + .row { border-top: 1px solid var(--color-line); }
+  .row input { appearance: none; width: 1.75rem; height: 1.75rem; margin: 0; border: 2px solid var(--color-primary); border-radius: 7px; background: var(--color-surface); cursor: pointer; display: grid; place-items: center; }
+  .row input::after { content: ''; width: 0.4375rem; height: 0.8125rem; margin-top: -0.1875rem; border: solid var(--color-bg); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); opacity: 0; }
+  .row input:checked { background: var(--color-primary); }
+  .row input:checked::after { opacity: 1; }
+  .thumb { width: 5.5rem; height: 5.5rem; object-fit: cover; border-radius: 12px; }
+  .what { display: flex; flex-direction: column; }
+  .what label { font-family: var(--font-display); font-size: 1.5rem; line-height: 1.25; cursor: pointer; }
+  .range { margin: 0; font-family: var(--font-display); font-size: 1.75rem; white-space: nowrap; }
+  .range a { color: var(--color-ink); text-decoration-color: var(--color-sage); text-decoration-thickness: 1px; }
+  .range a:hover { color: var(--color-primary); }
+  .range .unit { font-family: var(--font-body); font-size: 0.9375rem; margin-left: 0.375rem; }
+
+  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
+  .item { overflow: hidden; display: flex; flex-direction: column; }
+  .item :global(img) { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; border-bottom: 1px solid var(--color-line); }
+  .body { padding: 1.5rem; display: flex; flex-direction: column; flex: 1; gap: 0.75rem; }
+  .body h3 { margin: 0; font-size: 1.5rem; }
+  .body p { margin: 0; font-size: 1rem; }
+  .when { background: var(--color-surface-soft); border-radius: 10px; padding: 0.625rem 0.875rem; font-weight: 500; }
+  .when-label { display: block; font-size: 0.8125rem; font-weight: 400; color: var(--color-muted); }
+  .links { list-style: none; margin: auto 0 0; padding: 0.25rem 0 0; }
+  .links a { display: inline-block; padding: 0.25rem 0; font-size: 0.9375rem; }
+
+  .space { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 1.5rem; align-items: start; }
+  .plan { margin: 0; padding: 1.5rem; }
+  .plan svg { display: block; width: 100%; }
+  .floor { fill: var(--color-bg); }
+  .grid { stroke: var(--color-line); stroke-width: 0.4; }
+  .wall { fill: none; stroke: var(--color-ink); stroke-width: 1.5; }
+  .bed { fill: var(--color-surface); stroke: var(--color-sage); stroke-width: 0.8; }
+  .pillow { fill: var(--color-surface-soft); stroke: var(--color-sage); stroke-width: 0.5; }
+  .bed-label { font: 400 5.5px var(--font-body); fill: var(--color-muted); text-anchor: middle; }
+  .thing { fill: var(--color-primary); }
+  .n { font: 500 9px var(--font-display); fill: var(--color-bg); text-anchor: middle; dominant-baseline: central; }
+  .n.out { fill: var(--color-primary); }
+  figcaption { margin-top: 1rem; }
+  .total { margin: 0.75rem 0 0; font-family: var(--font-display); font-size: 1.25rem; line-height: 1.35; }
+  .groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .group { padding: 1.25rem 1.375rem; }
+  .group h3 { display: flex; align-items: center; gap: 0.625rem; font-size: 1.25rem; margin: 0 0 0.75rem; }
+  .dot { flex: none; display: grid; place-items: center; width: 1.75rem; height: 1.75rem; border-radius: 6px; background: var(--color-primary); color: var(--color-bg); font-size: 1rem; }
+  .group ol { list-style: none; margin: 0 0 0.75rem; padding: 0; font-size: 0.9375rem; }
+  .group li { padding: 0.5rem 0; border-top: 1px solid var(--color-line); display: flex; flex-direction: column; line-height: 1.4; }
+  .group li > a { color: var(--color-ink); font-weight: 500; text-decoration: none; }
+  .group li > a:hover { color: var(--color-primary); text-decoration: underline; }
+  .group p { margin: 0; }
+  .src { display: inline-block; width: 24px; height: 24px; margin: -7px -7px -7px 2px; vertical-align: middle; position: relative; }
+  .src::after { content: ''; position: absolute; inset: 8px; border-radius: 50%; background: var(--color-sage); }
+  .src:hover::after, .src:focus-visible::after { background: var(--color-primary); }
+
+  .time { padding: 1.5rem 1.75rem 0.5rem; }
+  .key { display: flex; flex-wrap: wrap; gap: 0.375rem 1.5rem; list-style: none; margin: 0 0 1.25rem; padding: 0; }
+  .key li { display: flex; align-items: center; gap: 0.5rem; }
+  .sw { width: 1.75rem; height: 0.75rem; border-radius: 4px; }
+  .all { background: var(--color-primary); }
+  .some { background: #C5CFC3; }
+  .open { background: repeating-linear-gradient(135deg, #C5CFC3 0 4px, var(--color-surface) 4px 8px); }
+  .axis, .bars li { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 0 1.5rem; }
+  .axis div { position: relative; height: 1.5rem; }
+  .axis div span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+  .axis div span:first-child { transform: none; }
+  .axis div span:last-child { transform: translateX(-100%); }
+  .bars { list-style: none; margin: 0; padding: 0; }
+  .bars li { padding: 1.125rem 0 1.25rem; border-top: 1px solid var(--color-line); align-items: center; }
+  .bars h3 { margin: 0; font-size: 1.1875rem; }
+  .track { position: relative; height: 1.375rem; border-radius: 6px; overflow: hidden; background: linear-gradient(to right, var(--color-line) 1px, transparent 1px) 0 0 / 20% 100%, var(--color-bg); }
+  .bar { position: absolute; top: 0; bottom: 0; border-radius: 6px; }
+  .say { grid-column: 2; margin-top: 0.625rem; }
+  .say p { margin: 0; font-size: 1rem; }
+  .say .refs { margin-top: 0.25rem; font-size: 0.875rem; }
+
+  @media (max-width: 64rem) {
+    .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .space { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 40rem) {
+    .list { padding: 0.25rem 1rem; }
+    .row { grid-template-columns: 1.75rem 4rem minmax(0, 1fr); gap: 0 0.875rem; }
+    .row input, .thumb { grid-row: 1 / 3; }
+    .thumb { width: 4rem; height: 4rem; }
+    .what label { font-size: 1.25rem; }
+    .what .muted { font-size: 0.9375rem; line-height: 1.4; }
+    .range { grid-column: 3; font-size: 1.375rem; }
+    .cards, .groups { grid-template-columns: 1fr; }
+    .plan { padding: 1rem; }
+    .time { padding: 1.25rem 1rem 0.25rem; }
+    .axis, .bars li { grid-template-columns: 1fr; }
+    .axis > span { display: none; }
+    .bars h3 { margin-bottom: 0.5rem; }
+    .say { grid-column: 1; }
+  }
+
+  @media print {
+    @page { margin: 0.6in; }
+    :global(body) { background: #fff; }
+    :global(.site-header), :global(.site-footer), :global(.skip-link), .no-print { display: none !important; }
+    .page { display: block; padding: 0; width: 100%; }
+    .print-only { display: block; margin-top: 1rem; font-size: 0.8125rem; max-width: none; }
+    h1 { font-size: 2.25rem; }
+    .list { border-color: #999; }
+    .row { grid-template-columns: 1.75rem 4.5rem minmax(0, 1fr) auto; padding: 0.625rem 0; break-inside: avoid; }
+    .row input:checked { print-color-adjust: exact; }
+    .thumb { width: 4.5rem; height: 4.5rem; }
+    .what .muted { font-size: 0.9375rem; }
+    .write { display: block; margin-top: 0.875rem; margin-right: 1.5rem; border-bottom: 1px solid #777; font-size: 0.875rem; }
+    .range { min-width: 10.5rem; text-align: right; font-size: 1.5rem; }
+    .range a { text-decoration: none; }
+  }
+</style>
