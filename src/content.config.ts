@@ -125,4 +125,32 @@ const best = defineCollection({
   }),
 });
 
-export const collections = { products, best };
+// A head-to-head of two products (/compare/<slug>). Numbers in the copy are tokens filled from the specs.
+const side = z.object({ product: z.string(), short: z.string() });
+const fitLine = z.object({
+  text: z.string(),
+  source: z.url().optional(),
+  /** The build fails if this stops being true, so the line can't outlive the numbers. */
+  check: z.object({ spec: z.string(), is: z.enum(['more', 'less']) }).optional(),
+});
+const compare = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/compare' }),
+  schema: z.object({
+    category: z.enum(categorySlugs),
+    a: side,
+    b: side,
+    title: z.string(),
+    description: z.string(),
+    intro: z.string(),
+    /** What a setup costs: the list price plus the named add-ons on each product. */
+    setups: z.array(z.object({ id: z.string(), label: z.string(), note: z.string().optional(), a: z.array(z.string()), b: z.array(z.string()) })).default([]),
+    setupNote: z.string().optional(),
+    headline: z.array(z.object({ label: z.string(), spec: z.string().optional(), setup: z.string().optional(), text: z.string() })).min(2).max(4),
+    same: z.string(),
+    fit: z.object({ a: z.array(fitLine).min(1), b: z.array(fitLine).min(1) }),
+    /** Written specs to tint as different. Measurements and yes/no answers are compared automatically. */
+    differs: z.array(z.string()).default([]),
+  }),
+});
+
+export const collections = { products, best, compare };

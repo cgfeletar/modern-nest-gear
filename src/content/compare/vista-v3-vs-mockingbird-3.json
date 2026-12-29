@@ -1,0 +1,34 @@
+{
+  "category": "strollers",
+  "a": { "product": "uppababy-vista-v3", "short": "Vista V3" },
+  "b": { "product": "mockingbird-single-to-double-3", "short": "Mockingbird 3.0" },
+  "title": "Vista V3 vs. Mockingbird 3.0 compared",
+  "description": "UPPAbaby Vista V3 vs. Mockingbird Single-to-Double 3.0: price with one and two seats, weight, folded size and limits, with a source for each number.",
+  "intro": "Two full-size strollers that take a second seat when you need one. They weigh about the same and fold to about the same size. The price doesn't come close.",
+  "setups": [
+    { "id": "one", "label": "One seat", "note": "From 3 months", "a": [], "b": [] },
+    { "id": "two", "label": "Two seats", "note": "Both kids 3 months or older", "a": ["RumbleSeat V3 (second seat)"], "b": ["2nd Seat Kit 3.0"] },
+    { "id": "newborn", "label": "One seat plus the bassinet", "note": "One way to use it from birth", "a": ["Bassinet V3"], "b": ["Bassinet"] }
+  ],
+  "setupNote": "UPPAbaby also sells adapters for some two-kid setups. The product pages list every add-on, with a calculator.",
+  "headline": [
+    { "label": "List price, one seat", "setup": "one", "text": "The Mockingbird is {gap.setup.one} less." },
+    { "label": "List price, two seats", "setup": "two", "text": "Add the second seat and the gap grows to {gap.setup.two}." },
+    { "label": "Basket limit", "spec": "basketLimitLb", "text": "The Vista's basket is rated for {gap.basketLimitLb} more." },
+    { "label": "Warranty", "spec": "warranty", "text": "Read the terms before you count on either one." }
+  ],
+  "same": "Weight is {a.weightLb} for the Vista and {b.weightLb} for the Mockingbird, each with one seat. Width is within half an inch. Both fold standing up, both seats face you or out, and both start at 3 months unless you add something for a newborn.",
+  "fit": {
+    "a": [
+      { "text": "You load up the basket. It holds {a.basketLimitLb}, against {b.basketLimitLb}.", "check": { "spec": "basketLimitLb", "is": "more" } },
+      { "text": "You have an UPPAbaby Mesa or Aria car seat. Both click on with no adapter. The Mockingbird needs one, sold separately." },
+      { "text": "You want rain and bug shields in the box. UPPAbaby includes both. Mockingbird's list doesn't mention either." }
+    ],
+    "b": [
+      { "text": "Price decides it. It's {gap.setup.one} less with one seat and {gap.setup.two} less with two.", "check": { "spec": "priceUsd", "is": "less" } },
+      { "text": "Your kid is tall. The height limit is {b.childHeightMaxIn}, against {a.childHeightMaxIn}.", "check": { "spec": "childHeightMaxIn", "is": "more" } },
+      { "text": "You'll have two bigger kids riding. Each seat takes 45 lb as a double. The Vista's second seat stops at 40 lb.", "source": "https://uppababy.com/bundles/vista-configurations/vista-v3-toddler-seat-upper-adapters-and-rumbleseat-v3-bundle/" }
+    ]
+  },
+  "differs": ["warranty"]
+}

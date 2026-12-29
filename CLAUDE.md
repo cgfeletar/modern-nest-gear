@@ -99,5 +99,6 @@ These win over any installed skill. Third-party skills are written for general u
 - URLs have no trailing slash and pages build as `page.html`. Link to `/strollers`, never `/strollers/`.
 - Analytics: Plausible, on when `PUBLIC_PLAUSIBLE_DOMAIN` is set in Netlify. "Check price" clicks are tracked as `check_price`.
 - Hosting: GitHub repo deployed by Netlify (`netlify.toml`).
+- Head-to-heads: `/compare/<slug>`, one JSON file each in `src/content/compare/`, built by `src/lib/compare.ts`. Numbers in the copy are tokens (`{a.weightLb}`, `{gap.setup.two}`) filled from the specs. "Look at this one if" lines never name a winner, and a `check` fails the build when the numbers stop backing the line up. A product with an open recall takes its pages down.
 - Registry checklist: `/registry`. Copy in `src/data/registry.json`, numbers worked out from the product data in `src/lib/registry.ts`. The build fails if a product stops saying what a timeline row quotes; update the JSON when that happens.
 - Pinterest pins: `src/data/pins.json` feeds one RSS feed per board through `netlify/functions/pin-feed.ts`. How it works: `docs/pins.md`.
