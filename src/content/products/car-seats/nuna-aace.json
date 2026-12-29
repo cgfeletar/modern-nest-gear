@@ -84,6 +84,10 @@
     "noAddedFr": {
       "value": true,
       "source": "https://nunababy.com/usa/aace-high-back-booster-seat"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://nunababy.com/usa/car-seats"
     }
   },
   "conflicts": []

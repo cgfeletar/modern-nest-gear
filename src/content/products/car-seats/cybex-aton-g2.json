@@ -104,6 +104,16 @@
     "installNoBase": {
       "value": true,
       "source": "https://www.cybex-online.com/en/us/p/cs-go-aton-g-2.html"
+    },
+    "priceUsd": {
+      "value": 399.95,
+      "source": "https://cybex-online.com/en-us/car-seats",
+      "note": "With the load leg base",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://cybex-online.com/en-us/car-seats"
     }
   },
   "conflicts": []

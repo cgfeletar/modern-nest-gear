@@ -1,0 +1,128 @@
+{
+  "name": "UPPAbaby Mesa V2",
+  "brand": "UPPAbaby",
+  "model": "Mesa V2",
+  "category": "car-seats",
+  "subtype": "Infant",
+  "summary": "The Mesa before the V3. Same carrier size, same 9 lb base and same limits: 4 to 30 lb and up to 32 in. No load leg on the base.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://uppababy.com/car-seats/infant/mesa-v2/",
+  "retailers": [
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://www.potterybarnkids.com/products/uppababy-mesa-v2-infant-car-seat/"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/uppababy-mesa-v2/24450/1052656"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 17,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/"
+    },
+    "dimsIn": {
+      "value": [
+        25.8,
+        17,
+        23
+      ],
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/",
+      "note": "Carrier; 28 × 17 × 25 in on the base"
+    },
+    "carrierWeightLb": {
+      "value": 9.9,
+      "source": "https://www.albeebaby.com/blogs/from-the-cradle/uppababy-mesa-v2-vs-the-mesa-v3-whats-new",
+      "note": "UPPAbaby says \"under 10 lbs\""
+    },
+    "baseWeightLb": {
+      "value": 9,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        30
+      ],
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 32,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/"
+    },
+    "ageRange": {
+      "value": "From birth, about 0 to 1 year",
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/"
+    },
+    "installMethods": {
+      "value": "Base with auto-retracting LATCH; carrier alone with European belt routing",
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/"
+    },
+    "loadLeg": {
+      "value": false,
+      "source": "https://strolleria.com/pages/all-new-updated-uppababy-mesa-v3"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/",
+      "note": "Carry handle has an anti-rebound position"
+    },
+    "baseIncluded": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/"
+    },
+    "installNoBase": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/",
+      "note": "With European belt routing"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/"
+    },
+    "harnessPositions": {
+      "value": 25,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/",
+      "note": "Headrest positions"
+    },
+    "strollerCompat": {
+      "value": "Clicks onto Vista and Cruz; adapters for Minu and Ridge",
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/"
+    },
+    "fmvss213a": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/"
+    },
+    "materials": {
+      "value": "Fabric free from flame-retardant chemicals; GREENGUARD Gold; removable, washable seat fabric",
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/"
+    },
+    "warranty": {
+      "value": "Product lifetime warranty",
+      "source": "https://uppababy.com/car-seats/infant/mesa-v2/"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://strolleria.com/pages/all-new-updated-uppababy-mesa-v3",
+      "note": "The Mesa V3, 2025"
+    }
+  },
+  "conflicts": []
+}

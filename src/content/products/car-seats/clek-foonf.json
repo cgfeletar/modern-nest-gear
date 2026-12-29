@@ -100,6 +100,34 @@
     "noAddedFr": {
       "value": true,
       "source": "https://clekinc.com/products/foonf"
+    },
+    "priceUsd": {
+      "value": 699.99,
+      "source": "https://clekinc.com/products/foonf",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://clekinc.com/products/foonf"
+    },
+    "harnessPositions": {
+      "value": 6,
+      "source": "https://clekinc.com/products/foonf"
+    },
+    "rearFacingSpaceIn": {
+      "value": 33,
+      "source": "https://clekinc.com/products/foonf",
+      "note": "Clek's fore-aft measurement"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://clekinc.com/products/foonf",
+      "note": "Listed for the Ziip covers"
+    },
+    "coverOffInstalled": {
+      "value": true,
+      "source": "https://clekinc.com/products/foonf",
+      "note": "Clek says the seat cushion comes off"
     }
   },
   "conflicts": []

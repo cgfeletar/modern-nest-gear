@@ -68,6 +68,11 @@
     "installNoBase": {
       "value": true,
       "source": "https://nunababy.com/usa/pipa-urbn"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://nunababy.com/usa/car-seats",
+      "note": "Sold in travel systems"
     }
   },
   "conflicts": []
