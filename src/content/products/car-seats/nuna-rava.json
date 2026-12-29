@@ -30,15 +30,15 @@
         19,
         25
       ],
-      "source": "https://nunababy.com/nz/rava-convertible-car-seat"
+      "source": "https://nunababy.com/usa/rava-convertible-car-seat?color_ref=16366"
     },
     "widthIn": {
       "value": 19,
-      "source": "https://nunababy.com/nz/rava-convertible-car-seat"
+      "source": "https://nunababy.com/usa/rava-convertible-car-seat?color_ref=16366"
     },
     "weightLb": {
       "value": 27.9,
-      "source": "https://nunababy.com/nz/rava-convertible-car-seat"
+      "source": "https://nunababy.com/usa/rava-convertible-car-seat?color_ref=16366"
     },
     "rearFacingLb": {
       "value": [
@@ -49,7 +49,8 @@
     },
     "rearFacingMaxHeightIn": {
       "value": 49,
-      "source": "https://bloomingdales.com/shop/product/nuna-rava-convertible-car-seat?ID=4479741"
+      "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_RAVA_UserManual_US_IM_001397A_a56b.pdf",
+      "note": "From 18 in"
     },
     "forwardFacingLb": {
       "value": [
@@ -60,7 +61,7 @@
     },
     "forwardFacingMaxHeightIn": {
       "value": 49,
-      "source": "https://www.babylist.com/gp/nuna-rava-convertible-car-seat/14782/1847018",
+      "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_RAVA_UserManual_US_IM_001397A_a56b.pdf",
       "note": "From 34 in"
     },
     "ageRange": {
@@ -112,12 +113,13 @@
     },
     "faaApproved": {
       "value": true,
-      "source": "https://www.modernnursery.com/blogs/all/nuna-rava-vs-rava-next"
+      "source": "https://nunababy.com/usa/rava-convertible-car-seat?color_ref=16366"
     },
     "noAddedFr": {
       "value": true,
       "source": "https://www.modernnursery.com/blogs/all/nuna-rava-vs-rava-next"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://nunababy.com/media/catalog/product/N/u/Nuna_RAVA_UserManual_US_IM_001397A_a56b.pdf"
 }

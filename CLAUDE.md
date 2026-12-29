@@ -45,6 +45,8 @@ J. **Prices are dated list prices.** (Changed by Caitlyn, Dec 2026.) `priceUsd` 
 
 K. **"No" needs a reason.** A yes/no spec is `false` only when a source says so, or when the maker's own list (carry positions, bed conversions) leaves it out, and then the note says that. Otherwise leave it blank.
 
+L. **Weight is the base product.** (Caitlyn, Dec 29, 2026.) `weightLb` on a stroller is the stroller with its main seat, never with accessories like a bassinet or cup holder. `weightDoubleLb` is the weight with two seats on a single-to-double, and the double strollers page shows that instead. Only fill it when the brand or a store states the two-seat weight, or the brand states both the stroller and the second seat (then the note says so). Never add up store numbers; leave it blank.
+
 ## House rules
 
 These win over any installed skill. Third-party skills are written for general use; this file is written for these clients.

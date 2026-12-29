@@ -36,11 +36,11 @@
     },
     "seatLimitLb": {
       "value": 48.5,
-      "source": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2073006"
+      "source": "https://www.stokke.com/on/demandware.static/-/Sites-stokke-master-catalog/default/dw47dc6afd/documents/inriverdocuments/1063380%20YOYO3%206%20PLUS%20user%20guide%20US%20-%20WEB.pdf"
     },
     "basketLimitLb": {
       "value": 22,
-      "source": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2073006"
+      "source": "https://www.stokke.com/on/demandware.static/-/Sites-stokke-master-catalog/default/dw47dc6afd/documents/inriverdocuments/1063380%20YOYO3%206%20PLUS%20user%20guide%20US%20-%20WEB.pdf"
     },
     "selfStanding": {
       "value": true,
@@ -135,7 +135,12 @@
       "value": false,
       "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences",
       "note": "Stokke doesn't make one for it"
+    },
+    "childHeightMaxIn": {
+      "value": 40,
+      "source": "https://www.stokke.com/on/demandware.static/-/Sites-stokke-master-catalog/default/dw47dc6afd/documents/inriverdocuments/1063380%20YOYO3%206%20PLUS%20user%20guide%20US%20-%20WEB.pdf"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://www.stokke.com/on/demandware.static/-/Sites-stokke-master-catalog/default/dw47dc6afd/documents/inriverdocuments/1063380%20YOYO3%206%20PLUS%20user%20guide%20US%20-%20WEB.pdf"
 }

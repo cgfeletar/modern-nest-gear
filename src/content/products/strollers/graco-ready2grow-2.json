@@ -36,8 +36,8 @@
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://www.gracobaby.com/strollers/double-strollers/ready2grow-2.0-double-stroller/SAP_2140042.html",
-      "note": "Front seat; rear seat holds 40 lb"
+      "source": "https://manuals.plus/graco/ready2grow-series-stroller-manual",
+      "note": "Front seat, bench and platform; the rear seat holds 40 lb"
     },
     "flatForNewborn": {
       "value": "No. From birth with a Graco infant car seat",
@@ -74,7 +74,13 @@
     "foldsWithBothSeats": {
       "value": true,
       "source": "https://www.target.com/p/graco-ready2grow-2-0-double-stroller/-/A-88940072"
+    },
+    "childHeightMaxIn": {
+      "value": 45,
+      "source": "https://manuals.plus/graco/ready2grow-series-stroller-manual",
+      "note": "Front seat, bench and platform; 43 in for the rear seat"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://manuals.plus/graco/ready2grow-series-stroller-manual"
 }

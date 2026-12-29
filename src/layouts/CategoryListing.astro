@@ -6,7 +6,7 @@ import Stat from '../components/Stat.astro';
 import JsonLd from '../components/JsonLd.astro';
 import CategoryTable from '../components/CategoryTable';
 import type { Category, View } from '../lib/categories';
-import { getProducts, getPublishedLists, productHref, bestHref, formatValue, sortValue, meets, monthYear } from '../lib/catalog';
+import { getProducts, inView, getPublishedLists, productHref, bestHref, formatValue, sortValue, meets, monthYear } from '../lib/catalog';
 
 // Headline numbers for the top of each hub: [spec, min or max, label].
 const highlights: Record<string, [string, 'min' | 'max', string][]> = {
@@ -20,7 +20,7 @@ const highlights: Record<string, [string, 'min' | 'max', string][]> = {
 interface Props { cat: Category; view?: View }
 const { cat, view } = Astro.props;
 const all = await getProducts(cat.slug);
-const products = view ? all.filter((p) => view.includes(p.data)) : all;
+const products = view ? inView(all, view) : all;
 const noun = products.length === 1 ? cat.singular : view ? view.name.toLowerCase() : cat.plural;
 // A quick filter every product passes (like "converts to a double" on the double page), or none does, is noise.
 const quick = cat.filters.filter((f) => !products.every((p) => meets(p, f)) && products.some((p) => meets(p, f)));
@@ -55,7 +55,7 @@ const rows = products.map((p) => ({
   buy: p.data.retailers.at(0),
   old: ['Newer version out', 'Discontinued'].includes(String(p.data.specs.status?.value)) ? String(p.data.specs.status.value) : undefined,
 }));
-const columns = tableFields.map((f) => ({ key: f.key, label: f.short ?? f.label, unit: f.unit === 'years' ? 'yr' : f.unit === 'usd' ? undefined : f.unit, kind: f.type, dims: f.dims }));
+const columns = tableFields.map((f) => ({ key: f.key, label: view?.swap?.find((s) => s.spec === f.key)?.short ?? f.short ?? f.label, unit: f.unit === 'years' ? 'yr' : f.unit === 'usd' ? undefined : f.unit, kind: f.type, dims: f.dims }));
 
 const heading = view ? view.name : cat.name;
 const long = `${heading} compared by the numbers`;

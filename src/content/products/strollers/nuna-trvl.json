@@ -24,8 +24,8 @@
   "specs": {
     "weightLb": {
       "value": 13.6,
-      "source": "https://potterybarnkids.com/products/nuna-trvl-stroller",
-      "note": "Without canopy and arm bar (about 1 lb more with them)"
+      "source": "https://nunababy.com/usa/trvl-easy-fold-compact-stroller",
+      "note": "Without canopy and arm bar"
     },
     "foldedIn": {
       "value": [
@@ -46,11 +46,11 @@
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://potterybarnkids.com/products/nuna-trvl-stroller"
+      "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_TRVL_UserManual_NA_IM_000291H_9334.pdf"
     },
     "basketLimitLb": {
       "value": 10,
-      "source": "https://potterybarnkids.com/products/nuna-trvl-stroller"
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/TRVL/Nuna_TRVL_UserManual_US.pdf"
     },
     "selfStanding": {
       "value": true,
@@ -61,8 +61,8 @@
       "source": "https://babylist.com/gp/nuna-trvl-easy-fold-compact-stroller-carry-bag/24317/1211155"
     },
     "flatForNewborn": {
-      "value": "No. Seat from when baby can sit up; from birth with a Nuna PIPA car seat",
-      "source": "https://babylist.com/hello-baby/nuna-trvl-strollers-comparison-video-flowchart"
+      "value": "No. Seat from when baby can sit up, around 6 months; from birth with a Nuna PIPA car seat",
+      "source": "https://nunababy.com/usa/trvl-easy-fold-compact-stroller"
     },
     "wheels": {
       "value": "EVA, quick-release; swivel-lock front",
@@ -118,8 +118,13 @@
     },
     "weightIncludes": {
       "value": "Not the canopy or arm bar",
-      "source": "https://potterybarnkids.com/products/nuna-trvl-stroller"
+      "source": "https://nunababy.com/usa/trvl-easy-fold-compact-stroller"
+    },
+    "childHeightMaxIn": {
+      "value": 45,
+      "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_TRVL_UserManual_NA_IM_000291H_9334.pdf"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://nunababy.com/media/catalog/product/N/u/Nuna_TRVL_UserManual_NA_IM_000291H_9334.pdf"
 }

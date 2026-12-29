@@ -54,12 +54,11 @@
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002",
-      "note": "Listed as overall weight capacity"
+      "source": "https://back.prod.uppababy.com/media/fe/b6/e3/1746301355/0420-CRZ_CruzV2Manual_090822.pdf"
     },
     "basketLimitLb": {
       "value": 30,
-      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002"
+      "source": "https://back.prod.uppababy.com/media/fe/b6/e3/1746301355/0420-CRZ_CruzV2Manual_090822.pdf"
     },
     "frontWheelIn": {
       "value": 7,
@@ -109,7 +108,20 @@
     "includes": {
       "value": "Seat, bumper bar, rain shield, bug shield",
       "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002"
+    },
+    "childHeightMaxIn": {
+      "value": 40,
+      "source": "https://back.prod.uppababy.com/media/fe/b6/e3/1746301355/0420-CRZ_CruzV2Manual_090822.pdf"
+    },
+    "ageRange": {
+      "value": "3 months to 50 lb or 40 in; from birth with the Infant SnugSeat",
+      "source": "https://back.prod.uppababy.com/media/fe/b6/e3/1746301355/0420-CRZ_CruzV2Manual_090822.pdf"
+    },
+    "flatForNewborn": {
+      "value": "With the Infant SnugSeat (sold separately)",
+      "source": "https://back.prod.uppababy.com/media/fe/b6/e3/1746301355/0420-CRZ_CruzV2Manual_090822.pdf"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://back.prod.uppababy.com/media/fe/b6/e3/1746301355/0420-CRZ_CruzV2Manual_090822.pdf"
 }

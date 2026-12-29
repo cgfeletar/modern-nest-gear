@@ -6,7 +6,7 @@ import Stat from '../components/Stat.astro';
 import JsonLd from '../components/JsonLd.astro';
 import CategoryIcon from '../components/CategoryIcon.astro';
 import { categories, categoryBySlug } from '../lib/categories';
-import { getProducts, getPublishedLists, bestHref, formatValue, sortValue, monthYear } from '../lib/catalog';
+import { inView, getProducts, getPublishedLists, bestHref, formatValue, sortValue, monthYear } from '../lib/catalog';
 
 export async function getStaticPaths() {
   const out = [];
@@ -26,7 +26,7 @@ const lastChecked = new Date(Math.max(...products.map((p) => p.data.lastChecked.
 const weight = cat.fields.find((f) => f.key === 'weightLb');
 
 const cards = views.filter((v) => products.some((p) => v.includes(p.data))).map((v) => {
-  const ps = products.filter((p) => v.includes(p.data));
+  const ps = inView(products, v);
   const ws = weight ? (ps.map((p) => sortValue(weight, p.data.specs.weightLb?.value)).filter((x) => typeof x === 'number') as number[]) : [];
   return { v, count: ps.length, lightest: ws.length ? formatValue(weight!, Math.min(...ws)) : undefined, both: ps.filter((p) => views.filter((o) => o.includes(p.data)).length > 1).length };
 });

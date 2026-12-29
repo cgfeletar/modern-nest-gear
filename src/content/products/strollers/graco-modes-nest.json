@@ -24,11 +24,11 @@
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://babylist.com/gp/graco-modes-nest-travel-system/16765/2260528"
+      "source": "https://static.pcrichard.com/docs/2170910_Owners-Manual_01.pdf"
     },
     "childHeightMaxIn": {
       "value": 45,
-      "source": "https://babylist.com/gp/graco-modes-nest-travel-system/16765/2260528"
+      "source": "https://static.pcrichard.com/docs/2170910_Owners-Manual_01.pdf"
     },
     "selfStanding": {
       "value": true,
@@ -71,5 +71,6 @@
       "source": "https://www.babylist.com/gp/graco-modes-nest-travel-system/16765/1317038"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://static.pcrichard.com/docs/2170910_Owners-Manual_01.pdf"
 }

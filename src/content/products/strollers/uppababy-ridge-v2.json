@@ -46,11 +46,11 @@
     },
     "seatLimitLb": {
       "value": 55,
-      "source": "https://www.target.com/p/-/A-95126968"
+      "source": "https://back.prod.uppababy.com/media/6b/04/ab/1772548603/NA_1403-RDG-NA_RidgeV2Manual_251216.pdf"
     },
     "basketLimitLb": {
       "value": 20,
-      "source": "https://www.babylist.com/gp/uppababy-ridge-v2-stroller/79450/2839938.md"
+      "source": "https://back.prod.uppababy.com/media/6b/04/ab/1772548603/NA_1403-RDG-NA_RidgeV2Manual_251216.pdf"
     },
     "oneHandFold": {
       "value": true,
@@ -69,8 +69,9 @@
       "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
     },
     "flatForNewborn": {
-      "value": "No. Seat from 3 months; from birth with UPPAbaby bassinet or an infant car seat",
-      "source": "https://www.babylist.com/gp/uppababy-ridge-v2-stroller/79450/2839938.md"
+      "value": "No. Seat from 3 months; from birth with the bassinet or an UPPAbaby infant car seat",
+      "source": "https://back.prod.uppababy.com/media/6b/04/ab/1772548603/NA_1403-RDG-NA_RidgeV2Manual_251216.pdf",
+      "note": "UPPAbaby recommends waiting until 6 months to run or go off-road"
     },
     "carSeatCompat": {
       "value": "UPPAbaby MESA with RIDGE adapter; select Nuna, Maxi-Cosi and CYBEX with adapters",
@@ -78,7 +79,7 @@
     },
     "childHeightMaxIn": {
       "value": 40,
-      "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
+      "source": "https://back.prod.uppababy.com/media/6b/04/ab/1772548603/NA_1403-RDG-NA_RidgeV2Manual_251216.pdf"
     },
     "ageRange": {
       "value": "3 months to 55 lb; from birth with bassinet or infant car seat",
@@ -125,5 +126,6 @@
       "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://back.prod.uppababy.com/media/6b/04/ab/1772548603/NA_1403-RDG-NA_RidgeV2Manual_251216.pdf"
 }
