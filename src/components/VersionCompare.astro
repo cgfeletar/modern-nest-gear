@@ -6,18 +6,22 @@ interface Props { product: Product }
 const { product } = Astro.props;
 const pair = await getVersionPair(product);
 const cat = categoryBySlug[product.data.category];
-// These describe the version itself, so they always differ. They're in the spec sheet.
-const skip = new Set(['replaces', 'whatChanged', 'lineSinceYear', 'status']);
-const both = pair ? cat.fields.filter((f) => !skip.has(f.key) && pair.newer.data.specs[f.key] && pair.older.data.specs[f.key]) : [];
+// Measurements and yes/no answers only: written specs often differ just because two pages word them differently.
+const skip = new Set(['lineSinceYear']);
+const both = pair ? cat.fields.filter((f) => f.type !== 'text' && !skip.has(f.key) && pair.newer.data.specs[f.key] && pair.older.data.specs[f.key]) : [];
 const text = (f: (typeof both)[number], p: Product) => formatWithUnit(f, p.data.specs[f.key].value);
 const differ = pair ? both.filter((f) => text(f, pair.newer) !== text(f, pair.older)) : [];
 const same = both.length - differ.length;
 const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
 ---
-{pair && differ.length > 0 && (
+{pair && (
   <section aria-labelledby="ver-h" class="stack-sm">
-    <h2 id="ver-h">{pair.newer.data.name} next to the {pair.older.data.name}</h2>
+    <h2 id="ver-h">{pair.newer.data.name} vs {pair.older.data.name}</h2>
     {pair.newer.data.specs.whatChanged && <p>What changed: {String(pair.newer.data.specs.whatChanged.value)}. <a href={pair.newer.data.specs.whatChanged.source} rel="nofollow noopener" target="_blank">Source</a></p>}
+    {differ.length === 0 ? (
+      <p>All {same} measurements and yes/no answers we have for both of them match. See the <a href={productHref(pair.newer.id === product.id ? pair.older : pair.newer)}>{(pair.newer.id === product.id ? pair.older : pair.newer).data.name}</a>.</p>
+    ) : (
+    <Fragment>
     <div class="card scroll" tabindex="0" role="region" aria-labelledby="ver-h">
       <table>
         <thead>
@@ -31,14 +35,16 @@ const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
             <tr>
               <th scope="row">{f.short ?? f.label}{f.dims && <span class="dims">{f.dims}</span>}</th>
               {[pair.newer, pair.older].map((v) => (
-                <td class="num">{text(f, v)}<a class="src" href={v.data.specs[f.key].source} rel="nofollow noopener" target="_blank" title={`Source: ${host(v.data.specs[f.key].source)}`}><span class="visually-hidden">Source for {v.data.name} {f.label.toLowerCase()}</span></a></td>
+                <td class="num">{text(f, v)}<a class="src" href={v.data.specs[f.key].source} rel="nofollow noopener" target="_blank" title={`Source: ${host(v.data.specs[f.key].source)}`}><span class="visually-hidden">Source for {v.data.name} {f.label.toLowerCase()}</span></a>{v.data.specs[f.key].note && <span class="note">{v.data.specs[f.key].note}</span>}</td>
               ))}
             </tr>
           ))}
         </tbody>
       </table>
     </div>
-    <p class="small muted">Only the specs that differ{same > 0 && `; ${same} more match`}. Specs we have for just one of them are left out.</p>
+    <p class="small muted">Only the measurements and yes/no answers that differ{same > 0 && `; ${same} more match`}. Anything we have for just one of them is left out.</p>
+    </Fragment>
+    )}
   </section>
 )}
 <style>
@@ -51,6 +57,7 @@ const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
   tbody tr + tr { border-top: 1px solid var(--color-line); }
   tbody th { color: var(--color-muted); width: 24%; }
   td { width: 38%; }
+  .note { display: block; font-size: 0.8125rem; color: var(--color-muted); }
   .dims { display: block; font-size: 0.8125rem; }
   .src { display: inline-block; width: 24px; height: 24px; margin: -7px -7px -7px 2px; vertical-align: middle; position: relative; }
   .src::after { content: ''; position: absolute; inset: 8px; border-radius: 50%; background: var(--color-sage); }

@@ -328,8 +328,8 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 - [x] **Open NHTSA investigation, not a recall.** PE26005 (opened July 6, 2026), about carry handles separating on 2020 to 2024 Doona+ seats. Decided Dec 28: the product page shows it as a note and the seat stays in lists. Remove the `investigation` entry in `data-src/carseats_5.py` when NHTSA closes it.
 
 ### Nuna REVV (`nuna-revv`)
-- [x] **Open NHTSA investigation, not a recall.** PE24-026 (opened October 24, 2024) covers harness complaints on the Rava, REVV and Exec. Now shown as a note on the page.
-- [ ] **Is PE24-026 still open?** Nuna recalled some Rava seats under it in November 2024, and NHTSA may have closed it since. Check nhtsa.gov (search PE24026). If it's closed, remove the `investigation` entry for `nuna-revv`.
+- [x] **Open NHTSA investigation, not a recall.** PE24-026 (opened October 24, 2024) covers harness complaints on the Rava, REVV and Exec. Was shown as a note on the page until it closed.
+- [x] **PE24-026 is closed.** NHTSA closed it April 22, 2025 (https://static.nhtsa.gov/odi/inv/2024/INCLA-PE24026-61750.pdf). The closing document covers 2020 to 2022 RAVA seats and doesn't name the REVV, so the note came off the REVV page on Dec 28, 2026.
 - [ ] **Limits.** The product page says rear-facing to 30 lb and 34 in, forward-facing 30 to 40 lb and 43 in. The manual's table is harder to read; confirm the label matches.
 - [ ] **Width** isn't on Nuna's page. Add it from the manual if listed.
 
