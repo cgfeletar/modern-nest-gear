@@ -8,7 +8,7 @@
 
 ## Needs a look
 
-- [ ] **Stokke Tripp Trapp, 2018 to 2024.** Its specs come from a Target listing where one answer says "previous model" and another says "most updated version." Target's $254.15 may be a sale price, so price is blank. Target's size (30 H × 19.5 W × 18 D) looks like it has width and depth swapped, so that's blank too.
+- [ ] **Stokke Tripp Trapp, 2018 to 2024 (Baby Set V4) isn't listed as its own chair.** Stokke explains what changed, and that's on the current chair's page. But the only store page we found has answers that disagree about which version it is, so its specs can't be trusted. A V4 manual would settle it.
 - [ ] **Stokke Tripp Trapp warranty.** Babylist says 7 years. Stokke only says "up to 7-year extended warranty on select items."
 - [ ] **Stokke Tripp Trapp Newborn Set.** Stokke Australia has a safety notice about a newborn set upgrade. I found no US recall, and I didn't open that notice.
 - [ ] **Lalo The Chair straps.** The help page says machine washable. The product page says wipeable silicone. We say washable, with a note.
@@ -23,6 +23,6 @@
 
 - [ ] Not looked up for new stats: Ingenuity Baby Base, phil&teds lobster, hiccapop OmniBoost.
 - [ ] Joovy Nook and Chicco Pocket Snack: their pages had no price and none of the new stats.
-- [ ] Release years: only the two Tripp Trapps have one.
+- [ ] Release years: only the current Tripp Trapp has one.
 - [ ] Versions not looked up: Stokke Steps, Graco Blossom and Table2Table, Inglesina Fast, Ingenuity Trio. A search for Peg Perego and Abiie turned up no clear pair.
 - [ ] Sizes that brands list without saying which number is width, depth or height are still blank (Chicco, Peg Perego Zero3, OXO).
