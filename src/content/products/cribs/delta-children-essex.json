@@ -64,6 +64,10 @@
       "value": false,
       "source": "https://www.deltachildren.com/products/essex-4-in-1-convertible-crib",
       "note": "Not one of the beds listed"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.deltachildren.com/products/essex-4-in-1-convertible-crib"
     }
   },
   "conflicts": []

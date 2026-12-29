@@ -77,7 +77,30 @@
     "conversionKits": {
       "value": "All kits sold separately",
       "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://support.babyletto.com/hc/en-us/articles/360057830774-What-is-your-warranty-policy"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://babyletto.com/collections/cribs"
+    },
+    "priceUsd": {
+      "value": 329,
+      "source": "https://babyletto.com/collections/cribs",
+      "note": "Up to $349, depending on the finish",
+      "asOf": "2026-12-28"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Gelato Mini toddler bed kit",
+      "price": 99,
+      "source": "https://babyletto.com/collections/conversion-kits",
+      "asOf": "2026-12-28",
+      "neededFor": "To turn it into a toddler bed"
+    }
+  ]
 }

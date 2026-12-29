@@ -62,6 +62,18 @@
     "conversionKits": {
       "value": "Toddler guardrail and full-size kit sold separately",
       "source": "https://www.gracobaby.com/benton-convertible-crib-with-drawer/SP_5173846.html"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.storkcraft.com/products/graco%C2%AE-benton-convertible-crib-with-drawer"
+    },
+    "warranty": {
+      "value": "1 year, limited",
+      "source": "https://www.storkcraft.com/products/graco%C2%AE-benton-convertible-crib-with-drawer"
+    },
+    "useLimit": {
+      "value": "Child can easily climb out or reaches 35 in (89 cm)",
+      "source": "https://www.storkcraft.com/products/graco%C2%AE-benton-convertible-crib-with-drawer"
     }
   },
   "conflicts": []

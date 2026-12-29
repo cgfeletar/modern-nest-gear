@@ -56,7 +56,25 @@
       "value": false,
       "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-80248525/",
       "note": "Not one of the beds listed"
+    },
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-80248525/",
+      "asOf": "2026-12-27"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-80248525/"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "KRUMMELUR foam crib mattress",
+      "price": 99,
+      "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-80248525/",
+      "asOf": "2026-12-27",
+      "neededFor": "Every crib needs one; it's not included"
+    }
+  ]
 }
