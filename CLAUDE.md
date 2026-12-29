@@ -95,7 +95,7 @@ These win over any installed skill. Third-party skills are written for general u
 - Views: a category can split into views (`views` in `categories.ts`), like `/strollers/single` and `/strollers/double`. A product can sit in more than one view (single-to-doubles are on both). The category page becomes a short hub; views share the `[category]/[slug]` route with product pages, and the build fails if a view slug matches a product slug.
 - Filters: every table column has a filter in the "All filters" panel (ranges for numbers, max L/W/H for sizes, yes/no for features, word search for text). Quick-filter chips come from `filters` in `categories.ts`; a chip every product passes is hidden.
 - Navigation only links categories that have products, and a "best for" list only builds with 5+ non-recalled matches.
-- Fonts: Fraunces and DM Sans from `@fontsource` packages, registered with Astro's local font provider in `astro.config.mjs`. No font CDN.
+- Fonts: Solway (500 only, no italic) and DM Sans from `@fontsource` packages, registered with Astro's local font provider in `astro.config.mjs`. No font CDN.
 - URLs have no trailing slash and pages build as `page.html`. Link to `/strollers`, never `/strollers/`.
 - Analytics: Plausible, on when `PUBLIC_PLAUSIBLE_DOMAIN` is set in Netlify. "Check price" clicks are tracked as `check_price`.
 - Hosting: GitHub repo deployed by Netlify (`netlify.toml`).
