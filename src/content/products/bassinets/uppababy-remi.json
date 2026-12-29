@@ -1,0 +1,81 @@
+{
+  "name": "UPPAbaby Remi Playard",
+  "brand": "UPPAbaby",
+  "model": "Remi Playard",
+  "category": "bassinets",
+  "subtype": "Travel",
+  "summary": "The first Remi: a 20 lb playard with a zip-on bassinet that packs into a storage bag. The changing station was an extra; the V2 includes it.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://uppababy.com/at-home/playard/remi/",
+  "retailers": [
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://www.potterybarnkids.com/products/uppababy-remi-playard/"
+    }
+  ],
+  "specs": {
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://www.babylist.com/gp/uppababy-remi-travel-crib-playard/24435/1052638",
+      "note": "From Babylist, which no longer sells it",
+      "asOf": "2026-12-24"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://uppababy.com/at-home/playard/remi/",
+      "note": "The Remi V2"
+    },
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://uppababy.com/at-home/playard/remi/",
+      "note": "Bassinet; playard to 35 in tall"
+    },
+    "useLimit": {
+      "value": "Bassinet: baby can push up on hands and knees or roll over, or reaches 20 lb",
+      "source": "https://www.babylist.com/gp/uppababy-remi-travel-crib-playard/24435/1052638"
+    },
+    "dimsIn": {
+      "value": [
+        40.5,
+        26,
+        28.5
+      ],
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "weightLb": {
+      "value": 20,
+      "source": "https://uppababy.com/at-home/playard/remi/",
+      "note": "Playard and mattress"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/uppababy-remi-travel-crib-playard/24435/1052638"
+    },
+    "foldsForTravel": {
+      "value": true,
+      "source": "https://uppababy.com/at-home/playard/remi/",
+      "note": "Folds to 11 × 10 × 28.5 in"
+    },
+    "mattressIncluded": {
+      "value": true,
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "materials": {
+      "value": "Triple-layer air mesh mattress; organic cotton mattress cover",
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "warranty": {
+      "value": "3 years",
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "includes": {
+      "value": "Playard, zip-on bassinet, mattress, organic cotton mattress cover, storage bag",
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    }
+  },
+  "conflicts": []
+}

@@ -63,6 +63,11 @@
     "includes": {
       "value": "100% organic cotton sheet",
       "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/smartsense-soothing-bassinet/SAP_2203031.html"
+    },
+    "priceUsd": {
+      "value": 399.99,
+      "source": "https://gracobaby.com/home-and-gear/bassinets",
+      "asOf": "2026-12-28"
     }
   },
   "conflicts": []

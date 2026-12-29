@@ -61,6 +61,15 @@
     "includes": {
       "value": "Play yard frame, mattress, carry bag, zip-in bassinet",
       "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
+    },
+    "priceUsd": {
+      "value": 349,
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
     }
   },
   "conflicts": []

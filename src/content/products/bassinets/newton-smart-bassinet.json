@@ -59,7 +59,30 @@
     "includes": {
       "value": "AC adapter, muslin cotton fitted sheet",
       "source": "https://www.newtonbaby.com/products/smart-bassinet"
+    },
+    "priceUsd": {
+      "value": 499.99,
+      "source": "https://www.newtonbaby.com/collections/bassinets",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.newtonbaby.com/collections/bassinets"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Extra sheets",
+      "price": 39.99,
+      "source": "https://www.newtonbaby.com/collections/bassinets",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Extra mattress cover",
+      "price": 49.99,
+      "source": "https://www.newtonbaby.com/collections/bassinets",
+      "asOf": "2026-12-28"
+    }
+  ]
 }

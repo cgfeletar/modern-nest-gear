@@ -64,7 +64,44 @@
     "includes": {
       "value": "Mattress, breathable cotton muslin sheet, travel carry bag, safety straps",
       "source": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper"
+    },
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper"
+    },
+    "sideFolds": {
+      "value": true,
+      "source": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper",
+      "note": "One side has a zip-down opening"
+    },
+    "dimsIn": {
+      "value": [
+        41.5,
+        22,
+        31.8
+      ],
+      "source": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper",
+      "note": "26.1 in tall at the lowest setting"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Extra sheets",
+      "price": 39.99,
+      "source": "https://www.newtonbaby.com/collections/bassinets",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Extra mattress cover",
+      "price": 49.99,
+      "source": "https://www.newtonbaby.com/collections/bassinets",
+      "asOf": "2026-12-28"
+    }
+  ]
 }

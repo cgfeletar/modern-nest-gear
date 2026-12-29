@@ -77,6 +77,15 @@
     "includes": {
       "value": "Mattress pad, adjustable double canopy, storage bag",
       "source": "https://www.dreamonme.com/products/baby-gears/bassinets-carriers/karley-bassinet/"
+    },
+    "priceUsd": {
+      "value": 59.99,
+      "source": "https://dreamonme.com/karley-bassinet",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://dreamonme.com/karley-bassinet"
     }
   },
   "conflicts": [],

@@ -61,6 +61,20 @@
     "includes": {
       "value": "Mattress pad",
       "source": "https://www.halosleep.com/products/portable-bassinet-bassinest-lite"
+    },
+    "priceUsd": {
+      "value": 149.99,
+      "source": "https://www.halosleep.com/shop/bassinests",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.halosleep.com/shop/bassinests"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://www.halosleep.com/pages/halo-1-year-warranty",
+      "note": "Register it with HALO when you buy it, or the coverage is void"
     }
   },
   "conflicts": []
