@@ -24,7 +24,7 @@
   "specs": {
     "weightLb": {
       "value": 27.6,
-      "source": "https://babylist.com/gp/uppababy-vista-v3-stroller/54909",
+      "source": "https://uppababy.com/strollers/full-size/vista-v3/",
       "note": "Frame and seat"
     },
     "foldedIn": {
@@ -42,11 +42,11 @@
         25.7,
         39.5
       ],
-      "source": "https://bloomingdales.com/shop/product/uppababy-vista-v3-stroller?ID=5209811"
+      "source": "https://uppababy.com/bundles/vista-configurations/vista-v3-toddler-seat-upper-adapters-and-rumbleseat-v3-bundle/"
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://www.rei.com/product/2475800001"
+      "source": "https://uppababy.com/strollers/full-size/vista-v3/"
     },
     "childHeightMaxIn": {
       "value": 40,
@@ -61,8 +61,8 @@
       "source": "https://www.target.com/p/uppababy-vista-v3-full-size-stroller/-/A-95053982"
     },
     "flatForNewborn": {
-      "value": "With UPPAbaby bassinet (sold separately)",
-      "source": "https://bloomingdales.com/shop/product/uppababy-vista-v3-stroller?ID=5209811"
+      "value": "With the bassinet or the Infant SnugSeat (sold separately)",
+      "source": "https://uppababy.com/strollers/full-size/vista-v3/"
     },
     "suspension": {
       "value": "All-wheel",
@@ -159,7 +159,7 @@
     },
     "weightIncludes": {
       "value": "Frame and seat",
-      "source": "https://babylist.com/gp/uppababy-vista-v3-stroller/54909"
+      "source": "https://uppababy.com/strollers/full-size/vista-v3/"
     }
   },
   "conflicts": [],

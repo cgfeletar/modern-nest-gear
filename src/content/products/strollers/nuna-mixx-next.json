@@ -24,16 +24,16 @@
   "specs": {
     "weightLb": {
       "value": 28.3,
-      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/2210168",
+      "source": "https://usasupport.nunababy.com/hc/en-us/articles/12836208311311-MIXX-Next-FAQ",
       "note": "Without arm bar and insert"
     },
     "foldedIn": {
       "value": [
-        19,
-        23.6,
-        27.5
+        27.5,
+        23.5,
+        19
       ],
-      "source": "https://www.bloomingdales.com/shop/product/?ID=3946391"
+      "source": "https://usasupport.nunababy.com/hc/en-us/articles/12836208311311-MIXX-Next-FAQ"
     },
     "unfoldedIn": {
       "value": [
@@ -41,19 +41,19 @@
         23.6,
         45.3
       ],
-      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/2210168"
+      "source": "https://usasupport.nunababy.com/hc/en-us/articles/12836208311311-MIXX-Next-FAQ"
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/2210168"
+      "source": "https://usasupport.nunababy.com/hc/en-us/articles/12836208311311-MIXX-Next-FAQ"
     },
     "selfStanding": {
       "value": true,
       "source": "https://www.potterybarnkids.com/products/nuna-mixx-next-stroller/?pkey=cnuna"
     },
     "flatForNewborn": {
-      "value": "Yes, true-flat recline",
-      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/731997"
+      "value": "Yes. Nuna says from birth",
+      "source": "https://usasupport.nunababy.com/hc/en-us/articles/12836208311311-MIXX-Next-FAQ"
     },
     "wheels": {
       "value": "Rubber foam-filled tires",
@@ -118,7 +118,7 @@
     },
     "weightIncludes": {
       "value": "Not the arm bar or insert",
-      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/2210168"
+      "source": "https://usasupport.nunababy.com/hc/en-us/articles/12836208311311-MIXX-Next-FAQ"
     },
     "priceUsd": {
       "value": 900,
@@ -129,7 +129,13 @@
     "status": {
       "value": "Current",
       "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/2323349.md"
+    },
+    "childHeightMaxIn": {
+      "value": 45,
+      "source": "https://manualslib.mx/manual/902513/Nuna-Mixx-Next.html?page=3",
+      "note": "From a public copy of Nuna's manual"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://cdn.shopify.com/s/files/1/0136/6074/9882/files/Nuna_Mixx_Next_Assembly_Instructions.pdf"
 }

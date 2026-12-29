@@ -137,6 +137,11 @@
     "warranty": {
       "value": "2 years, plus 2 on the chassis, seat frames, plastic seat parts and wheels if registered",
       "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-6-single/bugaboo-donkey-6-2-in-1-stroller-PM007807.html"
+    },
+    "weightDoubleLb": {
+      "value": 39.8,
+      "source": "https://strolleria.com/blogs/news/bugaboo-donkey-6-new-product-comparison",
+      "note": "Two seats. Bugaboo's own page lists 42.1 lb with a bassinet and a seat"
     }
   },
   "conflicts": [],

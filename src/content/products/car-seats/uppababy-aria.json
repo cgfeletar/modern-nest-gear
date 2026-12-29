@@ -45,11 +45,11 @@
         4,
         30
       ],
-      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+      "source": "https://back.uppababy.com/media/b2/28/87/1745851420/1001-ARI-MANUAL_240304_US-EN-1.pdf?ts=1745851420"
     },
     "rearFacingMaxHeightIn": {
       "value": 30,
-      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+      "source": "https://back.uppababy.com/media/b2/28/87/1745851420/1001-ARI-MANUAL_240304_US-EN-1.pdf?ts=1745851420"
     },
     "installMethods": {
       "value": "Base with auto-retracting LATCH, or the carrier without the base",
@@ -78,7 +78,8 @@
     },
     "faaApproved": {
       "value": true,
-      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+      "source": "https://back.uppababy.com/media/b2/28/87/1745851420/1001-ARI-MANUAL_240304_US-EN-1.pdf?ts=1745851420",
+      "note": "Carrier only, without the base"
     },
     "noRethread": {
       "value": true,
@@ -131,5 +132,6 @@
       "note": "The Aria V2, 2025"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://back.uppababy.com/media/b2/28/87/1745851420/1001-ARI-MANUAL_240304_US-EN-1.pdf?ts=1745851420"
 }

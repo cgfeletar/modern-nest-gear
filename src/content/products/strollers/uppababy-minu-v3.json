@@ -44,15 +44,15 @@
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://www.albeebaby.com/collections/dc_oos/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
+      "source": "https://back.prod.uppababy.com/media/d6/b5/0a/1745851419/0803-MIN-NA-CN_MinuV3_Manual_250127.pdf"
     },
     "childHeightMaxIn": {
       "value": 40,
-      "source": "https://www.albeebaby.com/collections/dc_oos/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
+      "source": "https://back.prod.uppababy.com/media/d6/b5/0a/1745851419/0803-MIN-NA-CN_MinuV3_Manual_250127.pdf"
     },
     "basketLimitLb": {
       "value": 20,
-      "source": "https://www.albeebaby.com/collections/uppababy/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
+      "source": "https://back.prod.uppababy.com/media/d6/b5/0a/1745851419/0803-MIN-NA-CN_MinuV3_Manual_250127.pdf"
     },
     "oneHandFold": {
       "value": true,
@@ -63,8 +63,8 @@
       "source": "https://www.albeebaby.com/collections/uppababy/products/uppababy-minu-v3-compact-stroller-jake-charcoal-carbon-frame-black-leather"
     },
     "flatForNewborn": {
-      "value": "Usable from birth without accessories (deep recline, foot barrier)",
-      "source": "https://www.babylist.com/gp/uppababy-minu-v3-stroller/70504/2348685"
+      "value": "Yes. From birth, with the seat fully reclined",
+      "source": "https://back.prod.uppababy.com/media/d6/b5/0a/1745851419/0803-MIN-NA-CN_MinuV3_Manual_250127.pdf"
     },
     "suspension": {
       "value": "All-wheel, independent rear",
@@ -132,5 +132,6 @@
       "source": "https://www.target.com/p/-/A-95019207"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://back.prod.uppababy.com/media/d6/b5/0a/1745851419/0803-MIN-NA-CN_MinuV3_Manual_250127.pdf"
 }

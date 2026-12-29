@@ -20,15 +20,17 @@
   "specs": {
     "weightLb": {
       "value": 21.6,
-      "source": "https://babylist.com/gp/thule-shine-stroller/25844/1216621"
+      "source": "https://www.thule.com/en-au/strollers/compact-strollers/thule-shine-_-11400202",
+      "note": "Listed as 9.8 kg"
     },
     "foldedIn": {
       "value": [
-        27,
+        27.2,
         20.5,
         13.8
       ],
-      "source": "https://www.altitude-sports.com/p/thule-shine-stroller-thu-11400204"
+      "source": "https://www.thule.com/en-au/strollers/compact-strollers/thule-shine-_-11400202",
+      "note": "Listed as 69 × 52 × 35 cm"
     },
     "unfoldedIn": {
       "value": [
@@ -39,12 +41,14 @@
       "source": "https://www.altitude-sports.com/p/thule-shine-stroller-thu-11400204"
     },
     "seatLimitLb": {
-      "value": 48.5,
-      "source": "https://babylist.com/gp/thule-shine-stroller/25844/1216621"
+      "value": 49,
+      "source": "https://www.thule.com/-/s/approved/std.lang.all/67/38/1316738.pdf?rev=3.3",
+      "note": "Listed as 22 kg / 49 lb"
     },
     "basketLimitLb": {
       "value": 22,
-      "source": "https://babylist.com/gp/thule-shine-stroller/25844/1216621"
+      "source": "https://www.thule.com/en-au/strollers/compact-strollers/thule-shine-_-11400202",
+      "note": "Listed as 10 kg"
     },
     "oneHandFold": {
       "value": true,
@@ -59,12 +63,12 @@
       "source": "https://babylist.com/gp/thule-shine-stroller/25844/1216621"
     },
     "flatForNewborn": {
-      "value": "With Thule accessories (sold separately)",
-      "source": "https://babylist.com/gp/thule-shine-stroller/25844/1216621"
+      "value": "With the Thule bassinet or another Thule newborn accessory (sold separately)",
+      "source": "https://www.thule.com/-/s/approved/std.lang.all/67/38/1316738.pdf?rev=3.3"
     },
     "ageRange": {
-      "value": "Birth to 48.5 lb with newborn accessories (sold separately)",
-      "source": "https://www.dillards.com/p/THULE-SHINE-LIGHTWEIGHT-STROLLER--CUPHOLDER-BUNDLE/519445735"
+      "value": "6 months, once baby sits unaided, to 49 lb; from birth with the Thule bassinet or another Thule newborn accessory",
+      "source": "https://www.thule.com/-/s/approved/std.lang.all/67/38/1316738.pdf?rev=3.3"
     },
     "wheels": {
       "value": "Solid foam rubber",
@@ -103,5 +107,6 @@
       "source": "https://babylist.com/gp/thule-shine-stroller/25844/1216618"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://www.thule.com/-/s/approved/std.lang.all/67/38/1316738.pdf?rev=3.3"
 }

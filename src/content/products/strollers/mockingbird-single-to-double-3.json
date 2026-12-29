@@ -47,8 +47,7 @@
     },
     "weightLb": {
       "value": 28,
-      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3",
-      "note": "36 lb with two seats"
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
     },
     "weightIncludes": {
       "value": "One seat",
@@ -160,6 +159,10 @@
     },
     "warranty": {
       "value": "Lifetime",
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "weightDoubleLb": {
+      "value": 36,
       "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
     }
   },

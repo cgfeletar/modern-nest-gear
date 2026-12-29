@@ -119,7 +119,7 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 - [ ] Britax's page has no weight or size. The 12 lb comes from Albee Baby and the 21.5 in width from Baby Cubby. Check the manual.
 
 ### Poplar (`britax-poplar`)
-- [ ] **Forward-facing range left blank.** Britax's page gives only "up to 65 lb". Its FAQ mentions 22 to 65 lb for harness pads, and Car Seats for the Littles says the 2025 update changed it to 30 to 65 lb. Check the current manual and fill in `forwardFacingLb` and `forwardFacingMaxHeightIn`.
+- [x] **Forward-facing range.** The current user guide says 30 to 65 lb and 35 to 49 in. Older Poplar guides say 22 to 65 lb, so the page tells people to go by their label.
 - [ ] Size (20.5 × 17 × 23.5 in) is from buybuy BABY. Britax lists the width only.
 - [ ] FAA approval isn't on Britax's page. Check the manual.
 
@@ -171,8 +171,8 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 ## Nuna
 
 ### RAVA (`nuna-rava`)
-- [ ] Size and weight (16 × 19 × 25 in, 27.9 lb) come from Nuna's New Zealand page. Nuna's US page wouldn't load. Check the US numbers.
-- [ ] Rear-facing height (49 in) and the 2-year warranty come from Bloomingdale's. Recline (10) and forward-facing from 34 in come from Babylist.
+- [x] Size and weight (16 × 19 × 25 in, 27.9 lb) confirmed on Nuna's US page, Dec 29.
+- [ ] Height limits now come from Nuna's manual. The 2-year warranty is still from Bloomingdale's, recline (10) from Babylist, and the 10-year expiration from Modern Nursery.
 
 ### AACE (`nuna-aace`)
 - [ ] No expiration on Nuna's US page. Nuna's global page lists 38 to 60 in, the US page 43 to 60 in. We use the US page.

@@ -112,11 +112,12 @@
         30,
         65
       ],
-      "source": "https://www.target.com/p/britax-poplar-convertible-car-seat-slim-17-34-design-clicktight-technology-stone-onyx/-/A-94586798"
+      "source": "https://manuals.plus/britax/poplar-car-seat-manual",
+      "note": "Poplars made before the 2025 update list a different range, so go by your label"
     },
     "forwardFacingMaxHeightIn": {
       "value": 49,
-      "source": "https://www.target.com/p/britax-poplar-convertible-car-seat-slim-17-34-design-clicktight-technology-stone-onyx/-/A-94586798",
+      "source": "https://manuals.plus/britax/poplar-car-seat-manual",
       "note": "From 35 in"
     },
     "latch": {
@@ -124,5 +125,6 @@
       "source": "https://www.target.com/p/britax-poplar-convertible-car-seat-slim-17-34-design-clicktight-technology-stone-onyx/-/A-94586798"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://manuals.plus/britax/poplar-car-seat-manual"
 }

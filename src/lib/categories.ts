@@ -43,6 +43,9 @@ export interface View {
   includes: (p: { subtype: string; specs: Record<string, { value: unknown }> }) => boolean;
   /** Table columns this view moves up front, after the first three. */
   lead?: string[];
+  /** Show one spec in place of another here, like the two-seat weight on the double page.
+   *  Subtypes in `except` already mean it that way and keep their own number. No value shows as a dash. */
+  swap?: { spec: string; from: string; short: string; except?: string[] }[];
 }
 
 export interface Category {
@@ -89,6 +92,7 @@ const base: Category[] = [
       f('seatLimitLb', 'Seat weight limit', 'Weight and limits', 'number', { unit: 'lb', table: true, short: 'Seat limit', stat: true }),
       f('basketLimitLb', 'Basket weight limit', 'Weight and limits', 'number', { unit: 'lb', table: true, short: 'Basket limit', stat: true }),
       f('childHeightMaxIn', 'Child height limit', 'Weight and limits', 'number', { unit: 'in', table: true, short: 'Child height max' }),
+      f('weightDoubleLb', 'Weight with two seats', 'Weight and limits', 'number', { unit: 'lb', only: ['Single to double'] }),
       f('weightIncludes', 'What the weight counts', 'Weight and limits', 'text'),
       f('ageRange', 'Age range', 'Weight and limits', 'text', { table: true, short: 'Age range' }),
       f('flatForNewborn', 'Newborn use', 'Weight and limits', 'text'),
@@ -143,11 +147,13 @@ const base: Category[] = [
         slug: 'double',
         name: 'Double strollers',
         short: 'Double',
-        intro: 'Strollers that carry two kids now, or can once you add a second seat. Single-to-doubles show up here and on the single page.',
+        intro: 'Strollers that carry two kids now, or can once you add a second seat. Single-to-doubles show up here and on the single page. Weights here are with two seats on.',
         includes: (p) => p.subtype === 'Double' || p.specs.convertsToDouble?.value === true,
+        swap: [{ spec: 'weightLb', from: 'weightDoubleLb', short: 'Weight, two seats', except: ['Double'] }],
       },
     ],
     glossary: [
+      { term: 'Stroller weight', text: 'The stroller with its main seat, without add-ons like a bassinet or cup holder. Some brands also leave out the canopy or arm bar; the product page says when. On the double page, it is the weight with two seats.' },
       { term: 'Folded size', text: 'Length, width and height with the stroller folded, as the manufacturer measures it. Compare it to your trunk with a tape measure, not a guess.' },
       { term: 'Handlebar height', text: 'Measured from the ground to the top of the handlebar at its lowest and highest settings.' },
       { term: 'Seat weight limit', text: 'The most a child can weigh in the main seat, from the manual. Check your label too.' },

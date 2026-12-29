@@ -20,7 +20,7 @@
   "specs": {
     "weightLb": {
       "value": 14.3,
-      "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383"
+      "source": "https://joolz-pdf-manuals.s3.eu-central-1.amazonaws.com/Manuals+2025/Joolz+Aer2+-+Manual+-+Buggy+-+A5+-+INT+-+20260519+-+LR.pdf"
     },
     "foldedIn": {
       "value": [
@@ -42,7 +42,7 @@
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383"
+      "source": "https://joolz-pdf-manuals.s3.eu-central-1.amazonaws.com/Manuals+2025/Joolz+Aer2+-+Manual+-+Buggy+-+A5+-+INT+-+20260519+-+LR.pdf"
     },
     "oneHandFold": {
       "value": true,
@@ -57,12 +57,13 @@
       "source": "https://www.babylist.com/gp/joolz-aer2-stroller/75214"
     },
     "ageRange": {
-      "value": "Birth (lie-flat) to 50 lb",
-      "source": "https://www.babylist.com/gp/joolz-aer2-stroller/75214"
+      "value": "Birth to 50 lb or 4 years, whichever comes first",
+      "source": "https://joolz-pdf-manuals.s3.eu-central-1.amazonaws.com/Manuals+2025/Joolz+Aer2+-+Manual+-+Buggy+-+A5+-+INT+-+20260519+-+LR.pdf"
     },
     "basketLimitLb": {
-      "value": 17.6,
-      "source": "https://www.albeebaby.com/collections/test-fb-ter-do-not-delete/products/joolz-aer2-lightweight-compact-stroller-space-black"
+      "value": 17,
+      "source": "https://joolz-pdf-manuals.s3.eu-central-1.amazonaws.com/Manuals+2025/Joolz+Aer2+-+Manual+-+Buggy+-+A5+-+INT+-+20260519+-+LR.pdf",
+      "note": "Listed as 8 kg / 17 lb"
     },
     "recline": {
       "value": "3 positions, one hand, lies flat",
@@ -118,5 +119,6 @@
       "source": "https://www.cpsc.gov/recalls/2026/joolz-recalls-aer2-car-seat-adapters-for-strollers-due-to-risk-of-serious-injury-from-fall-hazard"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://joolz-pdf-manuals.s3.eu-central-1.amazonaws.com/Manuals+2025/Joolz+Aer2+-+Manual+-+Buggy+-+A5+-+INT+-+20260519+-+LR.pdf"
 }

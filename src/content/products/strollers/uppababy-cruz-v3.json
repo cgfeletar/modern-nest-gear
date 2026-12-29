@@ -46,23 +46,23 @@
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://www.bloomingdales.com/shop/product/p?ID=5664009"
+      "source": "https://back.uppababy.com/media/d4/ec/95/1755268188/NA_0403-CRZ_CruzV3Manual_250711_a11y.pdf"
     },
     "childHeightMaxIn": {
       "value": 40,
-      "source": "https://www.bloomingdales.com/shop/product/p?ID=5664009"
+      "source": "https://back.uppababy.com/media/d4/ec/95/1755268188/NA_0403-CRZ_CruzV3Manual_250711_a11y.pdf"
     },
     "basketLimitLb": {
       "value": 30,
-      "source": "https://www.bloomingdales.com/shop/product/p?ID=5664009"
+      "source": "https://back.uppababy.com/media/d4/ec/95/1755268188/NA_0403-CRZ_CruzV3Manual_250711_a11y.pdf"
     },
     "selfStanding": {
       "value": true,
       "source": "https://www.bloomingdales.com/shop/product/p?ID=5664009"
     },
     "flatForNewborn": {
-      "value": "Yes, seat converts to carriage mode",
-      "source": "https://www.bloomingdales.com/shop/product/p?ID=5664009"
+      "value": "Yes. From birth, with the seat fully reclined",
+      "source": "https://back.uppababy.com/media/d4/ec/95/1755268188/NA_0403-CRZ_CruzV3Manual_250711_a11y.pdf"
     },
     "wheels": {
       "value": "Never-flat, front wheel lock",
@@ -158,6 +158,7 @@
     }
   },
   "conflicts": [],
+  "manualUrl": "https://back.uppababy.com/media/d4/ec/95/1755268188/NA_0403-CRZ_CruzV3Manual_250711_a11y.pdf",
   "previousVersion": "uppababy-cruz-v2",
   "addOns": [
     {

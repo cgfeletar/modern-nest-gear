@@ -1,5 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
-import { categories, categoryBySlug, type Filter, type SpecField } from './categories';
+import { categories, categoryBySlug, type Filter, type SpecField, type View } from './categories';
 
 export type Product = CollectionEntry<'products'>;
 export type BestList = CollectionEntry<'best'>;
@@ -17,6 +17,19 @@ export async function getProducts(category?: string) {
   return all
     .filter((p) => !category || p.data.category === category)
     .sort((a, b) => a.data.name.localeCompare(b.data.name));
+}
+
+/** The products on a view's page, with that view's spec swaps applied (two-seat weight on the double page). */
+export function inView(products: Product[], view: View): Product[] {
+  return products.filter((p) => view.includes(p.data)).map((p) => {
+    const specs = { ...p.data.specs };
+    for (const s of view.swap ?? []) {
+      if (s.except?.includes(p.data.subtype)) continue;
+      if (specs[s.from]) specs[s.spec] = specs[s.from];
+      else delete specs[s.spec];
+    }
+    return { ...p, data: { ...p.data, specs } };
+  });
 }
 
 // Show the number as the source gives it (up to 2 decimals): 16.73 stays 16.73, never rounded to 16.7.

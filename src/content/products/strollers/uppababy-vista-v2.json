@@ -58,7 +58,7 @@
     },
     "basketLimitLb": {
       "value": 30,
-      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+      "source": "https://back.prod.uppababy.com/media/01/5e/3c/1746301567/VistaV2_Manual_230831.pdf"
     },
     "suspension": {
       "value": "All-wheel",
@@ -85,8 +85,9 @@
       "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
     },
     "flatForNewborn": {
-      "value": "With the bassinet (included)",
-      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+      "value": "With the bassinet, or the Infant SnugSeat (sold separately)",
+      "source": "https://back.prod.uppababy.com/media/01/5e/3c/1746301567/VistaV2_Manual_230831.pdf",
+      "note": "Bassinet to 20 lb, or until baby pushes up on hands and knees"
     },
     "bassinet": {
       "value": "Included",
@@ -113,7 +114,24 @@
     "includes": {
       "value": "Seat with bumper bar, bassinet, bug shields, seat rain shield, bassinet storage bag",
       "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://back.prod.uppababy.com/media/01/5e/3c/1746301567/VistaV2_Manual_230831.pdf"
+    },
+    "childHeightMaxIn": {
+      "value": 40,
+      "source": "https://back.prod.uppababy.com/media/01/5e/3c/1746301567/VistaV2_Manual_230831.pdf"
+    },
+    "ageRange": {
+      "value": "3 months to 50 lb or 40 in; from birth with the bassinet or the Infant SnugSeat",
+      "source": "https://back.prod.uppababy.com/media/01/5e/3c/1746301567/VistaV2_Manual_230831.pdf"
+    },
+    "warranty": {
+      "value": "2 years, plus 1 if you register within 3 months",
+      "source": "https://back.prod.uppababy.com/media/01/5e/3c/1746301567/VistaV2_Manual_230831.pdf"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://back.prod.uppababy.com/media/01/5e/3c/1746301567/VistaV2_Manual_230831.pdf"
 }

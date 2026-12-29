@@ -89,8 +89,8 @@
       "source": "https://www.babylist.com/gp/bugaboo-kangaroo-stroller/80467/2927292"
     },
     "ageRange": {
-      "value": "Seat from 6 months to about 4 years (50 lb); from birth with bassinet or infant car seat",
-      "source": "https://www.albeebaby.com/collections/bugaboo-kangaroo-strollers"
+      "value": "Main seat from about 6 months to 4 years (50 lb); sibling seat from about 6 to 40 months (40 lb)",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-and-sibling-seat-bundle-PM008139.html"
     },
     "frontWheelIn": {
       "value": 8.5,
@@ -154,6 +154,10 @@
     "warranty": {
       "value": "4 years, extended",
       "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-PM008140.html"
+    },
+    "weightDoubleLb": {
+      "value": 36.5,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-and-sibling-seat-bundle-PM008139.html"
     }
   },
   "conflicts": []

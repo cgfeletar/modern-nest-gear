@@ -26,8 +26,7 @@
   "specs": {
     "weightLb": {
       "value": 27,
-      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-bloom",
-      "note": "35 lb with two seats"
+      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-bloom"
     },
     "foldedIn": {
       "value": [
@@ -121,6 +120,10 @@
       "value": "Newer version out",
       "source": "https://help.hellomockingbird.com/en_us/what-updates-have-happened-to-the-mockingbird-stroller-rJVjq9Vla.md",
       "note": "The 3.0"
+    },
+    "weightDoubleLb": {
+      "value": 35,
+      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-bloom"
     }
   },
   "conflicts": []

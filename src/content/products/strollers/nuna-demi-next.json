@@ -45,11 +45,12 @@
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://www.potterybarnkids.com/products/nuna-demi-grow-next-stroller/"
+      "source": "https://www.elfe.com/common/sitemedia/Demi%20Next%20EN_FR%20IM-00064E%20(North%20American)-19508814-1.pdf",
+      "note": "Each seat"
     },
     "basketLimitLb": {
-      "value": 22,
-      "source": "https://www.potterybarnkids.com/products/nuna-demi-grow-next-stroller/"
+      "value": 20,
+      "source": "https://www.elfe.com/common/sitemedia/Demi%20Next%20EN_FR%20IM-00064E%20(North%20American)-19508814-1.pdf"
     },
     "carSeatCompat": {
       "value": "Nuna PIPA series, ring and post adapters included",
@@ -152,7 +153,17 @@
     "bumperBar": {
       "value": true,
       "source": "https://www.babylist.com/gp/nuna-demi-next-stroller-1730394523/45001/3571879"
+    },
+    "childHeightMaxIn": {
+      "value": 45,
+      "source": "https://www.elfe.com/common/sitemedia/Demi%20Next%20EN_FR%20IM-00064E%20(North%20American)-19508814-1.pdf"
+    },
+    "weightDoubleLb": {
+      "value": 36,
+      "source": "https://nunababy.com/usa/demi-next-trio-system-pipa-aire-rx-travel-system",
+      "note": "The 26 lb stroller plus the 10 lb sibling seat. The 26 lb leaves out the canopy, insert and arm bar"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://www.elfe.com/common/sitemedia/Demi%20Next%20EN_FR%20IM-00064E%20(North%20American)-19508814-1.pdf"
 }
