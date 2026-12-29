@@ -95,8 +95,8 @@
     },
     "expirationYears": {
       "value": 10,
-      "source": "https://www.modernnursery.com/blogs/all/nuna-rava-vs-rava-next",
-      "note": "From the date of manufacture"
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/RAVA-next/Nuna_RAVAnext_UserManual_US.pdf",
+      "note": "Nuna says not to use it past 10 years, and stamps a \"do not use after\" date on the base"
     },
     "installMethods": {
       "value": "Seat belt, or push-on lower anchors; integrated tether forward-facing",

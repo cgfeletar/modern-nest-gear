@@ -19,11 +19,21 @@ Limits below now come from the maker's manual or product page, and the manual is
 - New: expiration for Doona X (6 years), TurboBooster 2.0 (10) and KidFit (8). Doona+ counts from manufacture, not purchase.
 - New basket limits: GT2 Double 10 lb, Joovy Zoom 360 15 lb.
 
-**Still to do**
-- Strollers: Mockingbird 2.0 limits, City Select 2, YOYO5, TAVO next, Priam, Spring 2, Corso LE.
-- Car seats: RAVA and RAVA next expiration (Nuna doesn't state it anywhere we found), Doona X weight limit, REVV maxx aircraft approval, SlimFit3 LX, Fllo aircraft approval.
-- Carriers: Solly, Tushbaby, BabyBjörn One Air weight range.
-- Others: Lalo The Chair and The Chair II, Beside Me Dreamer, Delta Essex.
+**Last batch:** Mockingbird 2.0, City Select 2, YOYO3 and YOYO5 (open size), TAVO next, Priam, Corso LE, RAVA and RAVA next (expiration), SlimFit3 LX, Fllo, Solly, Tushbaby, BabyBjörn One Air, Lalo The Chair and The Chair II, Beside Me Dreamer, Delta Essex.
+
+**Numbers that changed in the last batch**
+- YOYO3 and YOYO5 open size: a store had length and height swapped. Now 33.9 × 17.3 × 41.7 in and 31.9 × 17.7 × 41.7 in.
+- City Select 2 open length: 44.4 in (was 35 from Target).
+- New basket limits: Mockingbird 2.0 25 lb, Corso LE 10 lb. New "stop using when" for the Essex and the Dreamer.
+- RAVA and RAVA next: 10 years now comes from Nuna's manuals.
+- Tushbaby: back carry is blank. A store said no, but Tushbaby says older kids can ride piggyback.
+
+**Looked, and the maker doesn't publish it (or we couldn't find it)**
+- YOYO5 seat limit and open size: stores only. No YOYO5 manual found.
+- Thule Spring 2 open size, and what it needs from birth: Target only.
+- Nuna REVV maxx aircraft use: Albee Baby and others quote the manual, but we couldn't find the manual itself. Same for its expiration, which is blank.
+- Doona X weight limit (4 to 30 lb): Babylist. Every other source agrees.
+- Priam handlebar: we show 45 in from Pottery Barn Kids. One Cybex frame page says 39.1 to 42.9 in, but the open size from Cybex goes to 44.9.
 
 **Check**
 - [x] **BOB Alterrain Pro, 75 lb.** BOB says the 75 lb is child plus luggage. The page now says so.
@@ -37,3 +47,6 @@ Limits below now come from the maker's manual or product page, and the manual is
 - [ ] **City Mini GT2 Double weight.** Baby Jogger's US pages don't give one. Its European and Australian sites say 16 kg (35.3 lb), but their models can differ from ours.
 - [ ] **Moby Evolution.** The US page says up to 33 lb. An instruction sheet hosted by a UK sling library says 8 to 30 lb.
 - [ ] **Stokke Clikk legs.** The page says FSC-certified wood, from a store. Stokke's older guide says beech and its 2026 guide says bamboo.
+- [ ] **Beside Me Dreamer limit.** Baby Delight's product page says 20 lb. Its newer manuals say 30 lb. We show 20 and tell people to go by their label.
+- [ ] **Beside Me Dreamer sizes** are for the Charcoal Tweed. Baby Delight's Tan Sherpa page lists a taller, 22 lb version, so there may be two versions on sale.
+- [ ] **Manual links on other sites.** Some manuals are copies on manualslib, manuals.plus or manualzz because we couldn't find them on the maker's site. Swap them if the maker posts its own.

@@ -41,8 +41,8 @@
     },
     "weightLimitLb": {
       "value": 50,
-      "source": "https://www.kohls.com/product/prd-4438210/delta-children-essex-4-in-1-convertible-crib.jsp",
-      "note": "Delta's page doesn't list it; from Kohl's listing"
+      "source": "https://manualzz.com/doc/54767202/delta-children-essex-4-in-1-convertible-crib-assembly-ins...",
+      "note": "Crib and toddler bed"
     },
     "convertsTo": {
       "value": "Toddler bed, daybed and sofa (daybed rail included; toddler guardrail 0094 sold separately)",
@@ -68,6 +68,10 @@
     "status": {
       "value": "Current",
       "source": "https://www.deltachildren.com/products/essex-4-in-1-convertible-crib"
+    },
+    "useLimit": {
+      "value": "Crib: child begins to climb out, or reaches 35 in",
+      "source": "https://manualzz.com/doc/54767202/delta-children-essex-4-in-1-convertible-crib-assembly-ins..."
     }
   },
   "conflicts": []

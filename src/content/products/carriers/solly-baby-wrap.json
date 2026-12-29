@@ -23,15 +23,15 @@
         8,
         25
       ],
-      "source": "https://sollybaby.com/collections/wraps%20"
+      "source": "https://sollybaby.com/pages/faq"
     },
     "ageRange": {
       "value": "Newborn to 9 to 12 months",
       "source": "https://babylist.com/gp/solly-baby-wrap-carrier/14574/31609"
     },
     "wearerSizes": {
-      "value": "One size",
-      "source": "https://babylist.com/gp/solly-baby-wrap-carrier/14574/31609"
+      "value": "One size, XXS to XXL+",
+      "source": "https://sollybaby.com/products/wrap-duo"
     },
     "carryPositions": {
       "value": 1,
@@ -43,7 +43,7 @@
     },
     "facingOut": {
       "value": false,
-      "source": "https://babylist.com/gp/solly-baby-wrap-carrier/14574/31609"
+      "source": "https://sollybaby.com/pages/faq"
     },
     "hipCarry": {
       "value": false,
@@ -51,7 +51,7 @@
     },
     "backCarry": {
       "value": false,
-      "source": "https://babylist.com/gp/solly-baby-wrap-carrier/14574/31609"
+      "source": "https://sollybaby.com/pages/faq"
     },
     "fabric": {
       "value": "100% TENCEL Modal",
@@ -75,6 +75,10 @@
     "status": {
       "value": "Current",
       "source": "https://sollybaby.com/collections/wraps"
+    },
+    "hipHealthy": {
+      "value": true,
+      "source": "https://sollybaby.com/products/wrap-duo"
     }
   },
   "conflicts": []
