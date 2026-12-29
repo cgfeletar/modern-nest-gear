@@ -1,0 +1,135 @@
+{
+  "name": "UPPAbaby Aria",
+  "brand": "UPPAbaby",
+  "model": "Aria (first version)",
+  "category": "car-seats",
+  "subtype": "Infant",
+  "summary": "The first Aria, before the V2. A 6 lb carrier on a 12.6 lb base with a load leg and an anti-rebound panel, for 4 to 30 lb and up to 30 in.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://uppababy.com/support/manuals/",
+  "retailers": [
+    {
+      "name": "Bloomingdale's",
+      "url": "https://www.bloomingdales.com/shop/product/uppababy-aria-v1-infant-car-seat?ID=5038307"
+    }
+  ],
+  "specs": {
+    "widthIn": {
+      "value": 17,
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "dimsIn": {
+      "value": [
+        25.8,
+        17,
+        23.7
+      ],
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482",
+      "note": "Carrier"
+    },
+    "carrierWeightLb": {
+      "value": 6,
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482",
+      "note": "Without canopy and insert"
+    },
+    "baseWeightLb": {
+      "value": 12.6,
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        30
+      ],
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 30,
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "installMethods": {
+      "value": "Base with auto-retracting LATCH, or the carrier without the base",
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "loadLeg": {
+      "value": true,
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482",
+      "note": "Anti-Rebound+ Panel"
+    },
+    "baseIncluded": {
+      "value": true,
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "installNoBase": {
+      "value": true,
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "reclinePositions": {
+      "value": 4,
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "strollerCompat": {
+      "value": "Vista and Cruz directly; Minu and Ridge with adapters",
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "sideImpact": {
+      "value": "Side impact protection with energy-absorbing EPP foam",
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482",
+      "note": "Seat and canopy fabrics"
+    },
+    "materials": {
+      "value": "Flame-retardant-free DualTech fabrics; GREENGUARD Gold",
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "warranty": {
+      "value": "Lifetime",
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "includes": {
+      "value": "Carrier and base",
+      "source": "https://babylist.com/gp/uppababy-aria-lightweight-infant-car-seat/46330/1879482"
+    },
+    "releasedYear": {
+      "value": 2024,
+      "source": "https://strolleria.com/blogs/news/all-new-uppababy-aria-v2-car-seat-spotlight"
+    },
+    "lineSinceYear": {
+      "value": 2024,
+      "source": "https://strolleria.com/blogs/news/all-new-uppababy-aria-v2-car-seat-spotlight"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://strolleria.com/blogs/news/all-new-uppababy-aria-v2-car-seat-spotlight",
+      "note": "The Aria V2, 2025"
+    }
+  },
+  "conflicts": []
+}

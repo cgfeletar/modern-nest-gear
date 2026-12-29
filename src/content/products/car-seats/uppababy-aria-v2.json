@@ -4,7 +4,7 @@
   "model": "Aria V2",
   "category": "car-seats",
   "subtype": "Infant",
-  "summary": "A 6 lb carrier, the lightest infant seat we list, on a base with a load leg and an anti-rebound panel. Clicks straight onto a Vista, Cruz or Kona.",
+  "summary": "A 6 lb carrier on a base with a load leg and an anti-rebound panel. Clicks straight onto a Vista, Cruz or Kona.",
   "lastChecked": "2026-12-17",
   "recall": {
     "status": "none",
@@ -117,7 +117,43 @@
       "value": true,
       "source": "https://uppababy.com/car-seats/infant/aria-v2/",
       "note": "With a European belt path"
+    },
+    "releasedYear": {
+      "value": 2025,
+      "source": "https://www.macrobaby.com/blogs/newborn-baby-blogs/uppababy-aria-vs-aria-v2-what-s-the-difference-and-which-one-is-right-for-you"
+    },
+    "lineSinceYear": {
+      "value": 2024,
+      "source": "https://www.macrobaby.com/blogs/newborn-baby-blogs/uppababy-aria-vs-aria-v2-what-s-the-difference-and-which-one-is-right-for-you"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://uppababy.com/car-seat-comparison/"
+    },
+    "replaces": {
+      "value": "Aria (2024)",
+      "source": "https://strolleria.com/blogs/news/all-new-uppababy-aria-v2-car-seat-spotlight"
+    },
+    "whatChanged": {
+      "value": "Slightly longer seat, new ventilation panels, redesigned base",
+      "source": "https://strolleria.com/blogs/news/all-new-uppababy-aria-v2-car-seat-spotlight"
+    },
+    "expirationYears": {
+      "value": 7,
+      "source": "https://strolleria.com/blogs/news/all-new-uppababy-aria-v2-car-seat-spotlight",
+      "note": "From the date of manufacture"
+    },
+    "reclinePositions": {
+      "value": 4,
+      "source": "https://strolleria.com/blogs/news/all-new-uppababy-aria-v2-car-seat-spotlight",
+      "note": "On the base"
+    },
+    "harnessPositions": {
+      "value": 25,
+      "source": "https://uppababy.com/car-seat-comparison/",
+      "note": "Headrest positions"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "previousVersion": "uppababy-aria"
 }

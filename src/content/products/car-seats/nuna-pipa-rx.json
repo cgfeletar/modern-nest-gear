@@ -104,6 +104,10 @@
     "installNoBase": {
       "value": true,
       "source": "https://nunababy.com/usa/car-seats/pipa-rx-infant-car-seat-with-relx-base"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://nunababy.com/usa/car-seats"
     }
   },
   "conflicts": []

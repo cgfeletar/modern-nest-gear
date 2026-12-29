@@ -91,6 +91,19 @@
     "installNoBase": {
       "value": true,
       "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "priceUsd": {
+      "value": 499.99,
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
     }
   },
   "conflicts": []

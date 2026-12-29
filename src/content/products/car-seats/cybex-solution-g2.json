@@ -85,6 +85,15 @@
     "coverWashable": {
       "value": true,
       "source": "https://www.cybex-online.com/en/us/p/cs-go-solution-g2.html"
+    },
+    "priceUsd": {
+      "value": 299.95,
+      "source": "https://cybex-online.com/en-us/car-seats",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://cybex-online.com/en-us/car-seats"
     }
   },
   "conflicts": []

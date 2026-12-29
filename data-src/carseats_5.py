@@ -99,7 +99,7 @@ PRODUCTS = {
  'nuna-revv': dict(
   name='Nuna REVV', brand='Nuna', model='REVV Rotating Convertible', subtype='Convertible',
   summary="A convertible that spins 360 degrees on its base, so you can buckle in facing the door. Rear-facing to 30 lb, forward-facing to 40, with a 10-position recline.",
-  investigation=dict(id='PE24-026', opened='2024-10-24', about='into harness complaints on Nuna car seats, including the Rava, REVV and Exec. Nuna recalled some Rava seats under it in November 2024; the REVV was not recalled.', url='https://static.nhtsa.gov/odi/inv/2024/INFG-DP24003-20605.pdf'),
+  recallChecked='2026-12-28',
   productUrl='https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat',
   retailers=[{'name':'Nuna','url':'https://nunababy.com/usa/car-seats/convertible-car-seats/revv-rotating-convertible-car-seat'}],
   manualUrl='https://nunababy.com/media/catalog/product/N/u/Nuna_REVV_UserManual_US_ac2b.pdf',

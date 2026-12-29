@@ -86,6 +86,11 @@
     "includes": {
       "value": "Stay-in-car base, head and body support, removable canopy",
       "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-infant-car-seat/79679.html"
+    },
+    "installNoBase": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-cleartex-infant-car-seat/87002.html",
+      "note": "Chicco has a video on it for the KeyFit and KeyFit 30"
     }
   },
   "conflicts": []
