@@ -10,7 +10,7 @@
     "status": "none",
     "checkedAt": "2026-12-05"
   },
-  "productUrl": "https://bugaboo.com/us-en/strollers/bugaboo-butterfly",
+  "productUrl": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html",
   "retailers": [
     {
       "name": "Target",
@@ -117,8 +117,9 @@
       "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
     },
     "warranty": {
-      "value": "2 years",
-      "source": "https://www.babylist.com/gp/bugaboo-butterfly-2-complete-stroller/74320/2491085"
+      "value": "4 years, extended",
+      "source": "https://bugaboo.com/us-en/strollers/bugaboo-butterfly",
+      "note": "Bugaboo says this covers all new strollers"
     },
     "includes": {
       "value": "Bumper bar, sun canopy, underseat basket",
@@ -126,6 +127,15 @@
     },
     "recline": {
       "value": "Lay-flat to fully upright",
+      "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://www.bugaboo.com/us-en/new-arrivals/",
+      "note": "The Butterfly 2 Plus"
+    },
+    "bumperBar": {
+      "value": true,
       "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
     }
   },

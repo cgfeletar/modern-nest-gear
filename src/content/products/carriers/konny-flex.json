@@ -53,6 +53,21 @@
       "value": true,
       "source": "https://konnybaby.com/products/konny-baby-carrier-flex-softbreeze",
       "note": "Warm; do not machine dry"
+    },
+    "facingOut": {
+      "value": false,
+      "source": "https://konnybaby.com/products/konny-baby-carrier-flex-softbreeze",
+      "note": "Not one of the positions listed"
+    },
+    "hipCarry": {
+      "value": false,
+      "source": "https://konnybaby.com/products/konny-baby-carrier-flex-softbreeze",
+      "note": "Not one of the positions listed"
+    },
+    "backCarry": {
+      "value": false,
+      "source": "https://konnybaby.com/products/konny-baby-carrier-flex-softbreeze",
+      "note": "Not one of the positions listed"
     }
   },
   "conflicts": []

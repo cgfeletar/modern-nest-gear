@@ -89,6 +89,28 @@
     "includes": {
       "value": "LATCH base, infant insert, head support, vehicle seat protector",
       "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
+    },
+    "installNoBase": {
+      "value": true,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://www.doona.com/en-us/parenting-tips/comparing-doona-and-doona-x-product-features",
+      "note": "The Doona X. Doona still sells both"
+    },
+    "noRethread": {
+      "value": false,
+      "source": "https://www.doona.com/en-us/parenting-tips/comparing-doona-and-doona-x-product-features"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://www.dillards.com/p/doona-infant-convertible-car-seat-and-stroller/508697834?googleShop=Y"
+    },
+    "expirationYears": {
+      "value": 6,
+      "source": "https://www.dillards.com/p/doona-infant-convertible-car-seat-and-stroller/508697834?googleShop=Y",
+      "note": "From the date of purchase, on Dillard's listing"
     }
   },
   "conflicts": []

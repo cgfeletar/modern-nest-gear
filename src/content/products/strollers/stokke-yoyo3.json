@@ -22,8 +22,8 @@
   "specs": {
     "weightLb": {
       "value": 13.7,
-      "source": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2073006",
-      "note": "6+ version"
+      "source": "https://support.stokke.com/hc/en-us/articles/45371116881041-Versions-compatibility-Stokke-YOYO",
+      "note": "Stokke lists 6.2 kg for the frame before the YOYO5"
     },
     "foldedIn": {
       "value": [
@@ -91,6 +91,50 @@
     "includes": {
       "value": "Carry bag, shoulder strap, basket",
       "source": "https://www.albeebaby.com/collections/uppababy-strollers/products/stokke-yoyo3-ultra-compact-6-stroller-one-box-black-black"
+    },
+    "weightIncludes": {
+      "value": "The 6+ setup",
+      "source": "https://support.stokke.com/hc/en-us/articles/45371116881041-Versions-compatibility-Stokke-YOYO"
+    },
+    "releasedYear": {
+      "value": 2024,
+      "source": "https://support.stokke.com/hc/en-us/articles/45371116881041-Versions-compatibility-Stokke-YOYO",
+      "note": "August 2024"
+    },
+    "lineSinceYear": {
+      "value": 2012,
+      "source": "https://support.stokke.com/hc/en-us/articles/45371116881041-Versions-compatibility-Stokke-YOYO",
+      "note": "About 2012, as the Babyzen YOYO"
+    },
+    "replaces": {
+      "value": "YOYO2",
+      "source": "https://support.stokke.com/hc/en-us/articles/45371116881041-Versions-compatibility-Stokke-YOYO"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://support.stokke.com/hc/en-us/articles/45371116881041-Versions-compatibility-Stokke-YOYO",
+      "note": "The YOYO5"
+    },
+    "whatChanged": {
+      "value": "Basket limit doubled to 22 lb, ventilated seat and back, fourth shoulder strap height, reflective wheel rims, sold as Stokke instead of Babyzen",
+      "source": "https://support.stokke.com/hc/en-us/articles/45371116881041-Versions-compatibility-Stokke-YOYO"
+    },
+    "recline": {
+      "value": "Multi-position",
+      "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences"
+    },
+    "harness": {
+      "value": "5-point",
+      "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences"
+    },
+    "foldType": {
+      "value": "Two steps, one hand on the second",
+      "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences"
+    },
+    "bumperBar": {
+      "value": false,
+      "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences",
+      "note": "Stokke doesn't make one for it"
     }
   },
   "conflicts": []

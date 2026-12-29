@@ -72,6 +72,14 @@
     "warranty": {
       "value": "1 year limited",
       "source": "https://us.britax.com/shop/car-seats/highpoint-2-stage-belt-positioning-booster-seat"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://us.britax.com/shop/car-seats/highpoint-2-stage-belt-positioning-booster-seat"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://us.britax.com/shop/car-seats/highpoint-2-stage-belt-positioning-booster-seat"
     }
   },
   "conflicts": []

@@ -59,6 +59,15 @@
     "includes": {
       "value": "Machine-washable mattress sheet",
       "source": "https://www.kids2.com/products/26032-000-summer-by-ingenuity-dream-and-grow-bedside-bassinet"
+    },
+    "priceUsd": {
+      "value": 149.99,
+      "source": "https://shop.kids2.com/products/ingenuity-dream-and-grow-bedside-bassinet",
+      "asOf": "2026-12-28"
+    },
+    "useLimit": {
+      "value": "Baby reaches 12 months or 25 lb, whichever comes first",
+      "source": "https://shop.kids2.com/products/ingenuity-dream-and-grow-bedside-bassinet"
     }
   },
   "conflicts": []

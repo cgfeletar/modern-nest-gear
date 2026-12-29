@@ -1,0 +1,191 @@
+{
+  "name": "Mockingbird Single-to-Double 3.0",
+  "brand": "Mockingbird",
+  "model": "Single-to-Double 3.0",
+  "category": "strollers",
+  "subtype": "Single to double",
+  "summary": "The 2026 update adds a built-in leg shade, a magnetic buckle and a canopy with two height settings. It's 28 lb with one seat, 36 lb with two, and the second seat is a $175 add-on.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://hellomockingbird.com/products/mockingbird-double-stroller-3",
+  "retailers": [
+    {
+      "name": "Mockingbird",
+      "url": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-3-0/77456/2715264"
+    },
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/mockingbird-modular-single-to-double-full-size-stroller-3-0/-/A-1009859885"
+    }
+  ],
+  "specs": {
+    "priceUsd": {
+      "value": 549,
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3",
+      "note": "One seat",
+      "asOf": "2026-12-28"
+    },
+    "releasedYear": {
+      "value": 2026,
+      "source": "https://help.hellomockingbird.com/en_us/what-updates-have-happened-to-the-mockingbird-stroller-rJVjq9Vla.md",
+      "note": "Mockingbird calls it new for 2026"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "whatChanged": {
+      "value": "Built-in UPF 50+ leg shade, two canopy heights, reversible seat liner, magnetic buckle and longer straps, more pockets",
+      "source": "https://help.hellomockingbird.com/en_us/what-updates-have-happened-to-the-mockingbird-stroller-rJVjq9Vla.md"
+    },
+    "weightLb": {
+      "value": 28,
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3",
+      "note": "36 lb with two seats"
+    },
+    "weightIncludes": {
+      "value": "One seat",
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "foldedIn": {
+      "value": [
+        34,
+        26,
+        18
+      ],
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "unfoldedIn": {
+      "value": [
+        33,
+        26,
+        40
+      ],
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3",
+      "note": "Length is front to back wheel"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3",
+      "note": "45 lb in each seat as a double"
+    },
+    "childHeightMaxIn": {
+      "value": 42,
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "basketLimitLb": {
+      "value": 25,
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "frontWheelIn": {
+      "value": 7,
+      "source": "https://www.target.com/p/mockingbird-modular-single-to-double-full-size-stroller-3-0/-/A-1009859885"
+    },
+    "rearWheelIn": {
+      "value": 9,
+      "source": "https://www.target.com/p/mockingbird-modular-single-to-double-full-size-stroller-3-0/-/A-1009859885"
+    },
+    "wheels": {
+      "value": "Never-flat",
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "suspension": {
+      "value": "All-wheel",
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "harness": {
+      "value": "Magnetic buckle, no-rethread",
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "recline": {
+      "value": "5 positions",
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "reversibleSeat": {
+      "value": true,
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "canopy": {
+      "value": "UPF 50+, two height settings",
+      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-3-0/77456/3991287.md"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "foldType": {
+      "value": "One hand; locks itself and stands",
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "convertsToDouble": {
+      "value": true,
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3",
+      "note": "With the 2nd Seat Kit (sold separately)"
+    },
+    "ageRange": {
+      "value": "3 months to 50 lb (42 in); from birth with the infant insert, bassinet or car seat adapter",
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "flatForNewborn": {
+      "value": "With the bassinet, infant insert or a car seat (sold separately)",
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "bassinet": {
+      "value": "Sold separately",
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "carSeatCompat": {
+      "value": "Most major infant car seats, with adapter (sold separately)",
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3",
+      "note": "Mockingbird calls it a child bar"
+    },
+    "includes": {
+      "value": "Seat with canopy, leg shade, child bar",
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    },
+    "warranty": {
+      "value": "Lifetime",
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3"
+    }
+  },
+  "conflicts": [],
+  "previousVersion": "mockingbird-single-to-double-2",
+  "addOns": [
+    {
+      "name": "2nd Seat Kit 3.0",
+      "price": 175,
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3",
+      "asOf": "2026-12-28",
+      "neededFor": "To seat a second child"
+    },
+    {
+      "name": "Bassinet",
+      "price": 160,
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3",
+      "asOf": "2026-12-28",
+      "neededFor": "One of the ways to use it from birth"
+    },
+    {
+      "name": "Car seat adapter",
+      "price": 50,
+      "source": "https://hellomockingbird.com/products/mockingbird-double-stroller-3",
+      "asOf": "2026-12-28",
+      "neededFor": "To click in an infant car seat"
+    }
+  ]
+}

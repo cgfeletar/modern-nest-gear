@@ -1,0 +1,163 @@
+{
+  "name": "Doona X Car Seat & Stroller",
+  "brand": "Doona",
+  "model": "Doona X",
+  "category": "car-seats",
+  "subtype": "Infant",
+  "summary": "Doona's next generation of the car seat that turns into a stroller. The stroller now reclines in three positions, and the seat weighs 19.6 lb.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/doona-doona-x-infant-car-seat-stroller/84621/3404300"
+    },
+    {
+      "name": "Doona",
+      "url": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage"
+    }
+  ],
+  "specs": {
+    "priceUsd": {
+      "value": 850,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.doona.com/en-us/parenting-tips/comparing-doona-and-doona-x-product-features"
+    },
+    "whatChanged": {
+      "value": "Three-position recline as a stroller, headrest and harness adjust together, two handlebar heights instead of one, longer canopy, storage baskets that attach",
+      "source": "https://www.doona.com/en-us/parenting-tips/comparing-doona-and-doona-x-product-features"
+    },
+    "widthIn": {
+      "value": 17.3,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage"
+    },
+    "dimsIn": {
+      "value": [
+        28.5,
+        17.3,
+        18
+      ],
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage",
+      "note": "Folded"
+    },
+    "carrierWeightLb": {
+      "value": 19.6,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage",
+      "note": "Includes the built-in wheels"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        30
+      ],
+      "source": "https://www.babylist.com/gp/doona-doona-x-infant-car-seat-stroller/84621/3404300"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 32,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage",
+      "note": "From 17 in"
+    },
+    "installMethods": {
+      "value": "LATCH base",
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage",
+      "note": "The handlebar doubles as the anti-rebound bar"
+    },
+    "baseIncluded": {
+      "value": true,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://www.doona.com/en-us/parenting-tips/comparing-doona-and-doona-x-product-features"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage"
+    },
+    "reclinePositions": {
+      "value": 3,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage",
+      "note": "As a stroller"
+    },
+    "strollerCompat": {
+      "value": "It is the stroller: the wheels fold out of the seat",
+      "source": "https://www.babylist.com/gp/doona-doona-x-infant-car-seat-stroller/84621/3404300"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/doona-doona-x-infant-car-seat-stroller/84621/3404300"
+    },
+    "includes": {
+      "value": "LATCH base, infant insert, vehicle seat protector",
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage"
+    }
+  },
+  "conflicts": [],
+  "previousVersion": "doona-plus",
+  "addOns": [
+    {
+      "name": "Rain cover",
+      "price": 50,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Winter cover",
+      "price": 85,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Footmuff",
+      "price": 145,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Storage basket",
+      "price": 75,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Pack & Go basket",
+      "price": 130,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Essentials bag",
+      "price": 75,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Travel bag",
+      "price": 60,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Padded travel bag",
+      "price": 125,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-x-dusty-sage",
+      "asOf": "2026-12-28"
+    }
+  ]
+}

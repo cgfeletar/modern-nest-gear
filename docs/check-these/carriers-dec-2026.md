@@ -3,7 +3,7 @@
 Open questions from the 17 carriers added on Dec 27, 2026. The brand is the source of truth; these are spots where the brand was unclear, silent, or contradicted itself. Edit `data-src/carriers_dec.py`, then rebuild.
 
 ## Ergobaby Aerloom (`ergobaby-aerloom`)
-- [ ] Newborn mode threads the panel through the belt instead of using an insert. Ergobaby doesn't say "no insert needed", so `newbornNoInsert` is left out. Confirm and add.
+- [x] Newborn mode threads the panel through the belt instead of using an insert. Ergobaby doesn't say "no insert needed", so `newbornNoInsert` is left out. Confirm and add. Done Dec 28: Ergobaby's comparison post says no insert needed.
 - [ ] No waist range, wearer sizes, carrier weight, machine-wash or IHDI info on the page. Check the manual.
 
 ## Ergobaby Embrace (`ergobaby-embrace`)
@@ -20,7 +20,7 @@ Open questions from the 17 carriers added on Dec 27, 2026. The brand is the sour
 - [ ] IHDI logo with no text. `hipHealthy` left out.
 
 ## Ergobaby Aura Wrap (`ergobaby-aura-wrap`)
-- [ ] Fabric is only "Sustainable knit", no fiber content. Fabric length and width not listed.
+- [ ] Fabric is only "Sustainable knit", no fiber content. Fabric length and width not listed. Fiber done Dec 28 (100% TENCEL Lyocell). Length and width still open.
 - [ ] IHDI logo with no text. `hipHealthy` left out.
 
 ## Infantino Flip 4-in-1 (`infantino-flip-4-in-1`)
@@ -48,7 +48,7 @@ Open questions from the 17 carriers added on Dec 27, 2026. The brand is the sour
 - [ ] Brand product data lists a weight of 2504 with no unit. Carrier weight left out.
 
 ## Boba Wrap (`boba-wrap`)
-- [ ] Boba says "from birth up to 35 pounds" with no minimum weight, so the weight range is left out (the field needs both ends). Find the minimum in the manual.
+- [x] Boba says "from birth up to 35 pounds" with no minimum weight, so the weight range is left out (the field needs both ends). Find the minimum in the manual. Done Dec 28: Boba's page says from 7 lb.
 - [ ] Width of the fabric not listed.
 
 ## Boba Bliss (`boba-bliss`)

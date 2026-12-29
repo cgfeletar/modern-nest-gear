@@ -42,8 +42,8 @@
       "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap"
     },
     "fabric": {
-      "value": "Sustainable knit",
-      "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap"
+      "value": "100% TENCEL Lyocell",
+      "source": "https://ergobaby.com/en-us/blogs/tiny-adventures/ergobaby-carriers-whats-the-difference"
     },
     "pockets": {
       "value": "Built-in carrying pouch for storage",
@@ -57,6 +57,30 @@
     "warranty": {
       "value": "ErgoPromise lifetime guarantee",
       "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap"
+    },
+    "facingOut": {
+      "value": false,
+      "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap",
+      "note": "Not one of the positions listed"
+    },
+    "hipCarry": {
+      "value": false,
+      "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap",
+      "note": "Not one of the positions listed"
+    },
+    "backCarry": {
+      "value": false,
+      "source": "https://ergobaby.com/en-us/products/the-aura-baby-wrap",
+      "note": "Not one of the positions listed"
+    },
+    "priceUsd": {
+      "value": 59,
+      "source": "https://ergobaby.com/en-us/collections/baby-carriers",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://ergobaby.com/en-us/collections/baby-carriers"
     }
   },
   "conflicts": []

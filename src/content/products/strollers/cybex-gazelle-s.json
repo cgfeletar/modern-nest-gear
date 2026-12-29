@@ -103,6 +103,22 @@
     "includes": {
       "value": "Shopping basket, shopper, bumper bar, canopy, car seat adapters, cup holder, rain cover",
       "source": "https://www.cybex-online.com/en/us/p/10077350.html"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/10077350.html"
+    },
+    "rainCover": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/10077350.html"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/10077350.html"
+    },
+    "foldsWithBothSeats": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/10077350.html"
     }
   },
   "conflicts": []

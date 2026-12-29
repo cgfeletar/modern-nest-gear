@@ -99,6 +99,24 @@
     "includes": {
       "value": "Infant head and body inserts, two cup holders",
       "source": "https://nunababy.com/usa/rava-convertible-car-seat?color_ref=16867"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://www.modernnursery.com/blogs/all/nuna-rava-vs-rava-next",
+      "note": "The RAVA next, January 2026"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://www.modernnursery.com/blogs/all/nuna-rava-vs-rava-next",
+      "note": "From the date of manufacture"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://www.modernnursery.com/blogs/all/nuna-rava-vs-rava-next"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://www.modernnursery.com/blogs/all/nuna-rava-vs-rava-next"
     }
   },
   "conflicts": []

@@ -61,7 +61,39 @@
     "greenguardGold": {
       "value": true,
       "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "conversionKits": {
+      "value": "Toddler kit included",
+      "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "bigKidBed": {
+      "value": false,
+      "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit",
+      "note": "Not one of the beds listed"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://support.babyletto.com/hc/en-us/articles/360057830774-What-is-your-warranty-policy"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://babyletto.com/collections/cribs"
+    },
+    "priceUsd": {
+      "value": 399,
+      "source": "https://babyletto.com/collections/cribs",
+      "note": "Up to $599, depending on the finish",
+      "asOf": "2026-12-28"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "babyletto x Avocado 2-stage crib mattress",
+      "price": 359,
+      "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit",
+      "asOf": "2026-12-28",
+      "neededFor": "Every crib needs one; it's not included"
+    }
+  ]
 }

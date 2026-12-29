@@ -80,6 +80,25 @@
     "convertsTo": {
       "value": "Infant booster, toddler booster, toddler chair, and toddler-sized table and chair; can seat two kids at once",
       "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html",
+      "note": "It also comes off"
+    },
+    "footrestRange": {
+      "value": "3 positions",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html"
+    },
+    "cushionIncluded": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html",
+      "note": "Seat pad"
+    },
+    "cushionWashable": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html",
+      "note": "Machine wash cold, delicate cycle, drip dry"
     }
   },
   "conflicts": []

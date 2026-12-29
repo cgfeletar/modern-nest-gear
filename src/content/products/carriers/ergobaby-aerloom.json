@@ -53,6 +53,42 @@
     "warranty": {
       "value": "ErgoPromise lifetime guarantee",
       "source": "https://ergobaby.com/products/aerloom-baby-carrier"
+    },
+    "hipCarry": {
+      "value": false,
+      "source": "https://ergobaby.com/products/aerloom-baby-carrier",
+      "note": "Not one of the positions listed"
+    },
+    "facingOutFrom": {
+      "value": "Taller than 25 in",
+      "source": "https://ergobaby.com/products/aerloom-baby-carrier"
+    },
+    "backCarryFrom": {
+      "value": "Taller than 26 in and sitting unassisted",
+      "source": "https://ergobaby.com/products/aerloom-baby-carrier"
+    },
+    "newbornNoInsert": {
+      "value": true,
+      "source": "https://ergobaby.com/en-us/blogs/tiny-adventures/ergobaby-carriers-whats-the-difference"
+    },
+    "minHeightIn": {
+      "value": 20,
+      "source": "https://ergobaby.com/en-us/products/aerloom-baby-carrier?general_color=122&jumpTo=instructions_manuals",
+      "note": "In newborn mode"
+    },
+    "priceUsd": {
+      "value": 249,
+      "source": "https://ergobaby.com/en-us/products/aerloom-baby-carrier?general_color=122&jumpTo=instructions_manuals",
+      "note": "Regular price",
+      "asOf": "2026-12-28"
+    },
+    "waistIn": {
+      "value": [
+        26,
+        55
+      ],
+      "source": "https://help.ergobaby.com/hc/en-us/articles/47788756996635-What-Is-the-weight-and-size-range-for-the-Omni-Deluxe-Carrier",
+      "note": "Ergobaby gives this range for all its carriers"
     }
   },
   "conflicts": []

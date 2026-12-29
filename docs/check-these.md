@@ -48,7 +48,7 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 
 ### Butterfly 2 (`bugaboo-butterfly-2`)
 - [ ] **Recline.** Bugaboo (European page) says lay-flat to fully upright. Babylist says "not a fully flat recline". We now go with Bugaboo. Confirm on the US page.
-- [ ] **Warranty.** Babylist says 2 years. Bugaboo's Spanish page mentions an extended 4-year warranty. We show 2 years.
+- [x] **Warranty.** Bugaboo says an extended 4-year warranty on all new strollers.
 
 ### Dragonfly (`bugaboo-dragonfly`)
 - [ ] Specs from Bugaboo's Belgian and French pages. Confirm the wheel sizes (7 in and 8.5 in) and the age range on the US page.
@@ -62,7 +62,7 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 - [ ] **Sizes left blank.** Babylist lists folded 22 × 24.2 × 35.4 in and unfolded 34.2 × 23.6 × 43.7 in without saying which number is which. Bugaboo says 23.6 in wide as a single and 29.1 in as a double. Weight (33.7 lb with seat) is from Babylist.
 
 ### Kangaroo (`bugaboo-kangaroo`)
-- [ ] **Weight.** Pottery Barn Kids says 28.76 lb, Target 24.47 lb, Babylist 20 lb. Shown as "sources disagree". Find Bugaboo's number and whether it includes the seat.
+- [x] **Weight.** Bugaboo says 28.77 lb fully assembled. All Kangaroo sizes now come from Bugaboo.
 - [ ] **Handlebar.** Pottery Barn Kids says 39 to 42.5 in. Albee says 38.9 to 42.5 in.
 
 ## Cybex
@@ -155,7 +155,7 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 ## Graco
 
 ### SnugRide SnugFit 35 DLX (`graco-snugride-snugfit-35-dlx`)
-- [ ] **Sources disagree on the weight limit.** Target's listing says 4 to 35 lb; Babylist says 4 to 30 lb. Graco's page didn't show limits in what we could read. Check the label or manual.
+- [x] **Weight limit.** Graco says 4 to 35 lb and up to 32 in, and to stop using it 7 years after manufacture.
 - [ ] Base weight (7.44 lb) and recline positions (5) come from Babylist.
 
 ### 4Ever DLX (`graco-4ever-dlx`)
@@ -206,7 +206,7 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 - [ ] **LÍLLÉbaby Complete All Seasons:** positions, lumbar support, hood, hip-healthy and fabric from Target and Toys"R"Us Canada. "No insert needed" from Babylist.
 - [ ] **Moby Classic Wrap:** weight range, positions, size, weight and the IHDI listing from Target.
 - [ ] **Solly Baby Wrap:** age range, size and positions from Babylist. Babylist calls it "hip-healthy certified" without naming IHDI, so we left that blank.
-- [ ] **Artipoppe Zeitgeist:** facing out (with an insert) from Babylist. Artipoppe's guide lists front, back and hip, and says up to about 2 years while the weight limit is 45 lb.
+- [x] **Artipoppe Zeitgeist:** Artipoppe says facing in, facing out (from 6 months, with the included insert) and back.
 
 - [ ] **Tula Explore:** waist range (27 to 57 in) and the IHDI listing from Babylist. Babylist lists the carrier weight as both 1.7 and 3 lb, so it's blank.
 - [ ] **Tushbaby Hip Seat:** the 8 lb minimum is from Target (Tushbaby says only "up to 45 lb"). Positions from Babylist. Tushbaby says "under 1 lb", so carrier weight is blank.
@@ -226,7 +226,7 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 - [ ] **Maxi-Cosi Starling:** Maxi-Cosi's page gives 20 lb and nothing else for size or weight. Dillard's says "up to 6 months or 20 lbs".
 
 ## Specs from stores, not the brand
-- [ ] **Maxi-Cosi Iora:** size and weight from Babylist (38 × 25.8 × 36 in, 24.5 lb). Target says 40.5 × 17.5 × 27 in and 24 lb, so the page shows "sources disagree".
+- [x] **Maxi-Cosi Iora:** Maxi-Cosi says 38.5 in deep, 26 in wide and 24 lb. It gives no height, so overall size is blank and those two show as the footprint.
 - [ ] **Chicco Close to You:** mattress size (29.5 × 18 in) is Chicco's answer on Target, not on Chicco's page.
 - [ ] **SNOO:** age range, sound and motion levels, mesh and what's in the box from Babylist.
 - [ ] **HALO 2-in-1 Bedside Sleeper:** HALO's page lists 25.35 lb in the specs and 23.35 lb in an image. We show 25.35 with a note.
@@ -328,8 +328,8 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 - [x] **Open NHTSA investigation, not a recall.** PE26005 (opened July 6, 2026), about carry handles separating on 2020 to 2024 Doona+ seats. Decided Dec 28: the product page shows it as a note and the seat stays in lists. Remove the `investigation` entry in `data-src/carseats_5.py` when NHTSA closes it.
 
 ### Nuna REVV (`nuna-revv`)
-- [x] **Open NHTSA investigation, not a recall.** PE24-026 (opened October 24, 2024) covers harness complaints on the Rava, REVV and Exec. Now shown as a note on the page.
-- [ ] **Is PE24-026 still open?** Nuna recalled some Rava seats under it in November 2024, and NHTSA may have closed it since. Check nhtsa.gov (search PE24026). If it's closed, remove the `investigation` entry for `nuna-revv`.
+- [x] **Open NHTSA investigation, not a recall.** PE24-026 (opened October 24, 2024) covers harness complaints on the Rava, REVV and Exec. Was shown as a note on the page until it closed.
+- [x] **PE24-026 is closed.** NHTSA closed it April 22, 2025 (https://static.nhtsa.gov/odi/inv/2024/INCLA-PE24026-61750.pdf). The closing document covers 2020 to 2022 RAVA seats and doesn't name the REVV, so the note came off the REVV page on Dec 28, 2026.
 - [ ] **Limits.** The product page says rear-facing to 30 lb and 34 in, forward-facing 30 to 40 lb and 43 in. The manual's table is harder to read; confirm the label matches.
 - [ ] **Width** isn't on Nuna's page. Add it from the manual if listed.
 

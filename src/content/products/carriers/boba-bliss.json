@@ -52,6 +52,16 @@
     "machineWashable": {
       "value": true,
       "source": "https://boba.com/products/boba-bliss-navy"
+    },
+    "priceUsd": {
+      "value": 69.99,
+      "source": "https://boba.com/collections/boba-baby-carriers",
+      "note": "Organic Stone costs $79.99",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://boba.com/collections/boba-baby-carriers"
     }
   },
   "conflicts": []

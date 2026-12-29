@@ -94,6 +94,28 @@
     "includes": {
       "value": "Cloud T base, infant insert, SensorSafe chest clip",
       "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "installNoBase": {
+      "value": true,
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
+    },
+    "priceUsd": {
+      "value": 649.95,
+      "source": "https://cybex-online.com/en-us/car-seats",
+      "note": "Starting price, with the load leg base",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://cybex-online.com/en-us/car-seats"
     }
   },
   "conflicts": []

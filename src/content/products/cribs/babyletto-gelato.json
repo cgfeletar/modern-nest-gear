@@ -60,7 +60,41 @@
     "greenguardGold": {
       "value": true,
       "source": "https://babyletto.com/products/gelato-4-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "conversionKits": {
+      "value": "Toddler kit included; full-size kit sold separately",
+      "source": "https://babyletto.com/products/gelato-4-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://support.babyletto.com/hc/en-us/articles/360057830774-What-is-your-warranty-policy"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://babyletto.com/collections/cribs"
+    },
+    "priceUsd": {
+      "value": 399,
+      "source": "https://babyletto.com/collections/cribs",
+      "note": "Up to $499, depending on the finish",
+      "asOf": "2026-12-28"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "babyletto x Avocado 2-stage crib mattress",
+      "price": 359,
+      "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit",
+      "asOf": "2026-12-28",
+      "neededFor": "Every crib needs one; it's not included"
+    },
+    {
+      "name": "Twin/full-size bed kit (M5789)",
+      "price": 129,
+      "source": "https://babyletto.com/collections/conversion-kits",
+      "asOf": "2026-12-28",
+      "neededFor": "To turn it into a full-size bed"
+    }
+  ]
 }

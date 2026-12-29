@@ -42,6 +42,15 @@
     "includes": {
       "value": "Cable and power adapter, 6 months of CryAssist",
       "source": "https://maxicosi.com/products/starling-smart-bassinet-bt099"
+    },
+    "priceUsd": {
+      "value": 949.99,
+      "source": "https://maxicosi.com/products/starling-smart-bassinet-bt099",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://maxicosi.com/products/starling-smart-bassinet-bt099"
     }
   },
   "conflicts": []

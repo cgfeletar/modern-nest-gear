@@ -82,6 +82,24 @@
     "convertsTo": {
       "value": "Infant booster, toddler booster and youth chair; can seat two kids at once",
       "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html"
+    },
+    "footrestRange": {
+      "value": "3 positions",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html"
+    },
+    "cushionIncluded": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html",
+      "note": "Leatherette seat pad"
+    },
+    "cushionWashable": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html",
+      "note": "Machine washable"
     }
   },
   "conflicts": []

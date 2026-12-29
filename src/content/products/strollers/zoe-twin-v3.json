@@ -109,7 +109,50 @@
     "includes": {
       "value": "Double belly bar, two child cup holders, snack cup, harness pads, basket, Infant Cocoons",
       "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "priceUsd": {
+      "value": 599,
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "basketSize": {
+      "value": "22 W × 7 D × 18 L in",
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller",
+      "note": "Sold separately"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller",
+      "note": "Two for the kids; the parent one is extra"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller",
+      "note": "Zoe calls it a belly bar"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Car seat adapter (UPPAbaby, Nuna, or Graco and Chicco)",
+      "price": 55,
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller",
+      "asOf": "2026-12-28",
+      "neededFor": "To click in an infant car seat"
+    },
+    {
+      "name": "Parent cup holder",
+      "price": 10,
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller",
+      "asOf": "2026-12-28"
+    }
+  ]
 }

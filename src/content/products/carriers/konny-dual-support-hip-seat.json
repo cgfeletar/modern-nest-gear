@@ -55,6 +55,16 @@
     "includes": {
       "value": "Pouch for the hip seat, user manual",
       "source": "https://konnybaby.com/products/dual-support-hip-seat-carrier-color-matched-buckles-us"
+    },
+    "facingOut": {
+      "value": false,
+      "source": "https://konnybaby.com/products/dual-support-hip-seat-carrier-color-matched-buckles-us",
+      "note": "Not one of the positions listed"
+    },
+    "backCarry": {
+      "value": false,
+      "source": "https://konnybaby.com/products/dual-support-hip-seat-carrier-color-matched-buckles-us",
+      "note": "Not one of the positions listed"
     }
   },
   "conflicts": []

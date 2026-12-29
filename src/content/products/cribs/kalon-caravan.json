@@ -42,6 +42,19 @@
     "material": {
       "value": "Solid ash, white oak or black walnut; plant-based oil/wax finish",
       "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1"
+    },
+    "conversionKits": {
+      "value": "Toddler bed needs no kit; Divan kit sold separately",
+      "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1"
+    },
+    "bigKidBed": {
+      "value": false,
+      "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1",
+      "note": "Not one of the beds listed"
+    },
+    "lowestMattressIn": {
+      "value": 7.5,
+      "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1"
     }
   },
   "conflicts": []

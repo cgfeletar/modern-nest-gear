@@ -63,6 +63,10 @@
     "includes": {
       "value": "1 car seat",
       "source": "https://www.evenflo.com/products/gotime-lx-booster-car-seat"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/gotime-lx-booster-car-seat"
     }
   },
   "conflicts": []

@@ -1,0 +1,153 @@
+{
+  "name": "Nuna RAVA next",
+  "brand": "Nuna",
+  "model": "RAVA next",
+  "category": "car-seats",
+  "subtype": "Convertible",
+  "summary": "The follow-up to the RAVA, out since January 2026. Rear-facing to 50 lb with the seat belt, forward-facing to 65, and 26.5 lb to lift.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://nunababy.com/usa/rava-next-convertible-car-seat",
+  "retailers": [
+    {
+      "name": "Modern Nursery",
+      "url": "https://www.modernnursery.com/products/nuna-rava-next-convertible-car-seat"
+    },
+    {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/products/nuna-rava-next-convertible-car-seat-caviar"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/nuna-rava-next/78885/2811881"
+    }
+  ],
+  "specs": {
+    "priceUsd": {
+      "value": 580,
+      "source": "https://www.modernnursery.com/products/nuna-rava-next-convertible-car-seat",
+      "note": "Modern Nursery's regular price",
+      "asOf": "2026-12-28"
+    },
+    "releasedYear": {
+      "value": 2026,
+      "source": "https://www.prnewswire.com/news-releases/nuna-expands-its-premium-car-seat-portfolio-with-the-launch-of-the-rava-next-convertible-car-seat-302655408.html",
+      "note": "January 7, 2026"
+    },
+    "replaces": {
+      "value": "RAVA",
+      "source": "https://www.modernnursery.com/blogs/all/nuna-rava-vs-rava-next"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://nunababy.com/usa/car-seats"
+    },
+    "whatChanged": {
+      "value": "Certified to FMVSS 213a and 213b, adds a side impact seat insert; lower-anchor install and recline counts also changed",
+      "source": "https://www.modernnursery.com/blogs/all/nuna-rava-vs-rava-next"
+    },
+    "widthIn": {
+      "value": 21,
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat",
+      "note": "At its widest setting; 19 in at the narrowest"
+    },
+    "dimsIn": {
+      "value": [
+        23,
+        21,
+        32
+      ],
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat",
+      "note": "Largest setting. Nuna lists L 21.5 to 23, W 19 to 21, H 26 to 32 in"
+    },
+    "weightLb": {
+      "value": 26.5,
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat"
+    },
+    "rearFacingLb": {
+      "value": [
+        5,
+        50
+      ],
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat",
+      "note": "With the seat belt; 5 to 35 lb with the lower anchors"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat",
+      "note": "From 18 in"
+    },
+    "forwardFacingLb": {
+      "value": [
+        30,
+        65
+      ],
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat",
+      "note": "With the seat belt; 30 to 40 lb with the lower anchors"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat",
+      "note": "From 34 in"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://www.modernnursery.com/blogs/all/nuna-rava-vs-rava-next",
+      "note": "From the date of manufacture"
+    },
+    "installMethods": {
+      "value": "Seat belt, or push-on lower anchors; integrated tether forward-facing",
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat"
+    },
+    "harnessPositions": {
+      "value": 10,
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat",
+      "note": "Headrest positions"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://www.modernnursery.com/products/nuna-rava-next-convertible-car-seat"
+    },
+    "fmvss213a": {
+      "value": true,
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat"
+    },
+    "sideImpact": {
+      "value": "Side impact protection pods",
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat"
+    },
+    "frame": {
+      "value": "Steel-reinforced frame and belt path",
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat"
+    },
+    "materials": {
+      "value": "No added fire-retardant chemicals; fabrics and inserts are machine washable",
+      "source": "https://nunababy.com/usa/rava-next-convertible-car-seat"
+    },
+    "includes": {
+      "value": "Infant head and body inserts, cup holders",
+      "source": "https://www.modernnursery.com/products/nuna-rava-next-convertible-car-seat"
+    }
+  },
+  "conflicts": [],
+  "previousVersion": "nuna-rava"
+}

@@ -26,8 +26,8 @@
   "specs": {
     "weightLb": {
       "value": 27,
-      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982",
-      "note": "Single seat"
+      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-bloom",
+      "note": "35 lb with two seats"
     },
     "foldedIn": {
       "value": [
@@ -108,13 +108,20 @@
     "bassinet": {
       "value": "Sold separately",
       "source": "https://babylist.com/gp/mockingbird-mockingbird-single-to-double-stroller/19982"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://www.target.com/p/-/-/A-90365920"
+    },
+    "weightIncludes": {
+      "value": "Frame, one seat, wheels, canopy and basket",
+      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-bloom"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://help.hellomockingbird.com/en_us/what-updates-have-happened-to-the-mockingbird-stroller-rJVjq9Vla.md",
+      "note": "The 3.0"
     }
   },
-  "conflicts": [
-    {
-      "spec": "weightLb",
-      "otherValue": 26.5,
-      "source": "https://www.target.com/p/mockingbird-single-to-double-stroller-2-0-sea-windowpane/-/A-89526142"
-    }
-  ]
+  "conflicts": []
 }

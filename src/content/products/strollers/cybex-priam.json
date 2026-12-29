@@ -110,6 +110,18 @@
     "includes": {
       "value": "Bumper bar, basket, car seat adapters, rain cover, cup holder",
       "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html"
+    },
+    "rainCover": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html"
     }
   },
   "conflicts": []

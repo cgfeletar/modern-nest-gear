@@ -1,0 +1,135 @@
+{
+  "name": "Nuna REVV maxx",
+  "brand": "Nuna",
+  "model": "REVV maxx",
+  "category": "car-seats",
+  "subtype": "Convertible",
+  "summary": "The REVV with higher limits: rear-facing to 40 lb instead of 30, forward-facing to 65 instead of 40. It still spins 360 degrees in both directions.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://nunababy.com/usa/revv-maxx-convertible-car-seat",
+  "retailers": [
+    {
+      "name": "Nuna",
+      "url": "https://nunababy.com/usa/revv-maxx-convertible-car-seat"
+    }
+  ],
+  "specs": {
+    "priceUsd": {
+      "value": 800,
+      "source": "https://nunababy.com/usa/car-seats",
+      "note": "Same regular price at Albee Baby that day",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://nunababy.com/usa/car-seats"
+    },
+    "whatChanged": {
+      "value": "Higher weight and height limits, 11 headrest positions instead of 10, an anti-rebound panel instead of a bar, two larger cup holders",
+      "source": "https://www.albeebaby.com/blogs/from-the-cradle/nuna-revv-maxx"
+    },
+    "widthIn": {
+      "value": 23.5,
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat",
+      "note": "At its widest setting; 18.5 in at the narrowest"
+    },
+    "dimsIn": {
+      "value": [
+        26,
+        23.5,
+        30
+      ],
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat",
+      "note": "Largest setting. Nuna lists L 25 to 26, W 18.5 to 23.5, H 23.5 to 30 in"
+    },
+    "weightLb": {
+      "value": 30.6,
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat",
+      "note": "Without inserts or pads (about 2 lb more with them)"
+    },
+    "rearFacingLb": {
+      "value": [
+        5,
+        40
+      ],
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat",
+      "note": "With the seat belt; 5 to 30 lb with the lower anchors"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 43,
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat",
+      "note": "From 18 in"
+    },
+    "forwardFacingLb": {
+      "value": [
+        30,
+        65
+      ],
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat",
+      "note": "With the seat belt; 30 to 35 lb with the lower anchors"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat",
+      "note": "From 34 in"
+    },
+    "installMethods": {
+      "value": "Seat belt or lower anchors; installs once for both directions",
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat"
+    },
+    "rotating": {
+      "value": true,
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat",
+      "note": "One-hand 360° in both directions"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat",
+      "note": "Built-in anti-rebound panel"
+    },
+    "faaApproved": {
+      "value": false,
+      "source": "https://www.albeebaby.com/blogs/from-the-cradle/nuna-revv-maxx",
+      "note": "Albee Baby, from the REVV maxx manual"
+    },
+    "harnessPositions": {
+      "value": 11,
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat",
+      "note": "Headrest positions"
+    },
+    "fmvss213a": {
+      "value": true,
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat"
+    },
+    "sideImpact": {
+      "value": "Aeroflex side impact protection pods",
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat"
+    },
+    "frame": {
+      "value": "Steel-reinforced shell",
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat"
+    },
+    "materials": {
+      "value": "No added fire-retardant chemicals; merino wool infant inserts; machine-washable soft goods",
+      "source": "https://nunababy.com/usa/revv-maxx-convertible-car-seat"
+    }
+  },
+  "conflicts": [],
+  "previousVersion": "nuna-revv"
+}

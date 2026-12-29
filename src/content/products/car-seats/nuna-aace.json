@@ -80,6 +80,14 @@
     "includes": {
       "value": "AACE starter kit with a dishwasher-safe cup holder",
       "source": "https://nunababy.com/usa/aace-high-back-booster-seat"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://nunababy.com/usa/aace-high-back-booster-seat"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://nunababy.com/usa/car-seats"
     }
   },
   "conflicts": []

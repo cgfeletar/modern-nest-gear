@@ -73,6 +73,32 @@
     "warranty": {
       "value": "ErgoPromise lifetime guarantee",
       "source": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier"
+    },
+    "priceUsd": {
+      "value": 129,
+      "source": "https://ergobaby.com/en-us/collections/baby-carriers",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://ergobaby.com/en-us/collections/baby-carriers"
+    },
+    "facingOutFrom": {
+      "value": "15 lb, about 5 months",
+      "source": "https://ergobaby.com/cdn/shop/files/IM_ALTA_HIP_250305-V1.pdf?v=2719646922186698185",
+      "note": "With the removable panel on; 17 lb, about 6 months, on the hip seat alone"
+    },
+    "backCarryFrom": {
+      "value": "17 lb, about 6 months",
+      "source": "https://ergobaby.com/cdn/shop/files/IM_ALTA_HIP_250305-V1.pdf?v=2719646922186698185"
+    },
+    "waistIn": {
+      "value": [
+        26,
+        55
+      ],
+      "source": "https://help.ergobaby.com/hc/en-us/articles/47788756996635-What-Is-the-weight-and-size-range-for-the-Omni-Deluxe-Carrier",
+      "note": "Ergobaby gives this range for all its carriers"
     }
   },
   "conflicts": []

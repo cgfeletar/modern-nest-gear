@@ -63,7 +63,50 @@
     "greenguardGold": {
       "value": true,
       "source": "https://davincibaby.com/products/jenny-lind-3-in-1-convertible-crib"
+    },
+    "conversionKits": {
+      "value": "Toddler kit sold separately",
+      "source": "https://davincibaby.com/products/jenny-lind-3-in-1-convertible-crib"
+    },
+    "bigKidBed": {
+      "value": false,
+      "source": "https://davincibaby.com/products/jenny-lind-3-in-1-convertible-crib",
+      "note": "Not one of the beds listed"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://davincibaby.com/pages/warranty-policy"
+    },
+    "useLimit": {
+      "value": "Child can climb out or reaches 35 in (89 cm)",
+      "source": "https://support.davincibaby.com/hc/en-us/articles/360058807233-What-is-the-weight-limit-for-your-products"
+    },
+    "priceUsd": {
+      "value": 249,
+      "source": "https://davincibaby.com/collections/cribs",
+      "note": "Up to $279, depending on the finish",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://davincibaby.com/collections/cribs"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "DaVinci Comfort crib mattress",
+      "price": 99,
+      "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib",
+      "asOf": "2026-12-28",
+      "neededFor": "Every crib needs one; it's not included"
+    },
+    {
+      "name": "Jenny Lind toddler bed kit (M3199)",
+      "price": 89,
+      "source": "https://davincibaby.com/collections/conversion-kits-accessories",
+      "asOf": "2026-12-28",
+      "neededFor": "To turn it into a toddler bed"
+    }
+  ]
 }

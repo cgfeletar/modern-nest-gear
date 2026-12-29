@@ -88,6 +88,18 @@
     "materials": {
       "value": "PureCosi fabrics and foam with no added fire-retardant treatment; machine-washable and dryer-safe",
       "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268"
+    },
+    "fmvss213a": {
+      "value": true,
+      "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268"
     }
   },
   "conflicts": []

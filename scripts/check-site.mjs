@@ -117,6 +117,16 @@ for (const file of pages) {
   if (dashes > 3) warn(page, `${dashes} em dashes (reads as generated; rewrite most of them)`);
 }
 
+// Stored prices go stale (project rule J).
+const MAX_PRICE_AGE_DAYS = 120;
+const productsDir = 'src/content/products';
+const jsonFiles = (dir) => readdirSync(dir).flatMap((f) => (statSync(join(dir, f)).isDirectory() ? jsonFiles(join(dir, f)) : f.endsWith('.json') ? [join(dir, f)] : []));
+for (const file of jsonFiles(productsDir)) {
+  const p = JSON.parse(readFileSync(file, 'utf8'));
+  const dates = [p.specs.priceUsd?.asOf, ...(p.addOns ?? []).map((a) => a.asOf)].filter(Boolean).sort();
+  if (dates.length && Date.now() - Date.parse(dates[0]) > MAX_PRICE_AGE_DAYS * 864e5) warn(file, `price last seen ${dates[0]}, re-check it`);
+}
+
 if (!existsSync(join(dist, '404.html'))) fail('/', 'no 404 page');
 if (!existsSync(join(dist, 'robots.txt'))) fail('/', 'no robots.txt');
 if (!existsSync(join(dist, 'sitemap-index.xml'))) fail('/', 'no sitemap');

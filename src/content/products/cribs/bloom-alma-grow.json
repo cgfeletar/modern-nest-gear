@@ -51,6 +51,15 @@
     "assemblyMin": {
       "value": 15,
       "source": "https://bloombaby.com/products/alma-grow-crib"
+    },
+    "conversionKits": {
+      "value": "Extension kit sold separately",
+      "source": "https://bloombaby.com/products/alma-grow-crib"
+    },
+    "bigKidBed": {
+      "value": false,
+      "source": "https://bloombaby.com/products/alma-grow-crib",
+      "note": "Not one of the beds listed"
     }
   },
   "conflicts": []

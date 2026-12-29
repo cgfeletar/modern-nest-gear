@@ -79,6 +79,31 @@
     "materials": {
       "value": "PureCosi fabrics with no added fire retardant treatment; vegan leather accents",
       "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "fmvss213a": {
+      "value": true,
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "installNoBase": {
+      "value": true,
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "priceUsd": {
+      "value": 499.99,
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://maxicosi.com/products/peri-180-rotating-infant-car-seat-ic364"
     }
   },
   "conflicts": []

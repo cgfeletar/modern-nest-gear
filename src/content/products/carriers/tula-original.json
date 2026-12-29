@@ -86,6 +86,20 @@
       "value": true,
       "source": "https://babytula.com/products/original-carrier-mesh-dolly",
       "note": "Cold"
+    },
+    "hipCarry": {
+      "value": false,
+      "source": "https://babytula.com/products/original-carrier-mesh-dolly",
+      "note": "Not one of the positions listed"
+    },
+    "priceUsd": {
+      "value": 179,
+      "source": "https://babytula.com/collections/all",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://babytula.com/collections/all"
     }
   },
   "conflicts": []

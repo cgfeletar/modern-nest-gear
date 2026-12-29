@@ -63,7 +63,40 @@
     "includes": {
       "value": "3 organic cotton SNOO Sacks, mattress, organic cotton fitted sheet",
       "source": "https://babylist.com/gp/happiest-baby-snoo-smart-sleeper-bassinet/18388/52298"
+    },
+    "priceUsd": {
+      "value": 1995,
+      "source": "https://happiestbaby.com/products/snoo-smart-sleeper",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://happiestbaby.com/products/snoo-smart-sleeper"
+    },
+    "warranty": {
+      "value": "1-year limited warranty",
+      "source": "https://happiestbaby.com/products/snoo-smart-sleeper"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Extra fitted sheet",
+      "price": 24.95,
+      "source": "https://happiestbaby.com/products/snoo-smart-sleeper",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Extra SNOO Sleep Sack",
+      "price": 36.95,
+      "source": "https://happiestbaby.com/products/snoo-smart-sleeper",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "SNOO Low Legs",
+      "price": 69.95,
+      "source": "https://happiestbaby.com/products/snoo-smart-sleeper",
+      "asOf": "2026-12-28"
+    }
+  ]
 }

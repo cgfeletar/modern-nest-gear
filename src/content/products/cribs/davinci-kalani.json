@@ -60,7 +60,51 @@
     "greenguardGold": {
       "value": true,
       "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib"
+    },
+    "conversionKits": {
+      "value": "Toddler and full-size kits sold separately",
+      "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://davincibaby.com/pages/warranty-policy"
+    },
+    "useLimit": {
+      "value": "Child can climb out or reaches 35 in (89 cm)",
+      "source": "https://support.davincibaby.com/hc/en-us/articles/360058807233-What-is-the-weight-limit-for-your-products"
+    },
+    "priceUsd": {
+      "value": 299,
+      "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "DaVinci Comfort crib mattress",
+      "price": 99,
+      "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib",
+      "asOf": "2026-12-28",
+      "neededFor": "Every crib needs one; it's not included"
+    },
+    {
+      "name": "Toddler bed kit (M3099)",
+      "price": 89,
+      "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib",
+      "asOf": "2026-12-28",
+      "neededFor": "To turn it into a toddler bed"
+    },
+    {
+      "name": "Twin/full-size bed kit (M4799)",
+      "price": 129,
+      "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib",
+      "asOf": "2026-12-28",
+      "neededFor": "To turn it into a full-size bed"
+    }
+  ]
 }

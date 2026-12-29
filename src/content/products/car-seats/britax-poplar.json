@@ -98,6 +98,30 @@
     "includes": {
       "value": "Infant insert, cup holders",
       "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat"
+    },
+    "forwardFacingLb": {
+      "value": [
+        30,
+        65
+      ],
+      "source": "https://www.target.com/p/britax-poplar-convertible-car-seat-slim-17-34-design-clicktight-technology-stone-onyx/-/A-94586798"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://www.target.com/p/britax-poplar-convertible-car-seat-slim-17-34-design-clicktight-technology-stone-onyx/-/A-94586798",
+      "note": "From 35 in"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://www.target.com/p/britax-poplar-convertible-car-seat-slim-17-34-design-clicktight-technology-stone-onyx/-/A-94586798"
     }
   },
   "conflicts": []

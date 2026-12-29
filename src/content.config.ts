@@ -8,6 +8,18 @@ const spec = z.object({
   value: z.union([z.number(), z.boolean(), z.string().min(1), z.array(z.number()).min(2).max(3)]),
   source: z.url(),
   note: z.string().optional(),
+  /** The day we saw it. Required for prices, because they move. */
+  asOf: z.coerce.date().optional(),
+});
+
+// Something you can buy with the product, for the add-it-up calculator.
+const addOn = z.object({
+  name: z.string(),
+  price: z.number().positive(),
+  source: z.url(),
+  asOf: z.coerce.date(),
+  /** When you need it ("To seat a second child"). Leave out for a nice-to-have. */
+  neededFor: z.string().optional(),
 });
 
 // Layout fixtures (made-up "Example" products) only load with MNG_FIXTURES=1,
@@ -23,7 +35,6 @@ const products = defineCollection({
       model: z.string(),
       category: z.enum(categorySlugs),
       subtype: z.string(),
-      modelYear: z.number().int().optional(),
       gtin: z.string().optional(),
       summary: z.string().min(20),
       lastChecked: z.coerce.date(),
@@ -39,8 +50,12 @@ const products = defineCollection({
       }),
       manualUrl: z.url().optional(),
       productUrl: z.url(),
-      retailers: z.array(z.object({ name: z.string(), url: z.url() })).min(1),
+      /** Empty only for a discontinued product that no store sells anymore. */
+      retailers: z.array(z.object({ name: z.string(), url: z.url() })),
+      /** Slug of the version this one replaced, in the same category. Turns on the side-by-side. */
+      previousVersion: z.string().optional(),
       specs: z.record(z.string(), spec),
+      addOns: z.array(addOn).default([]),
       conflicts: z
         .array(z.object({ spec: z.string(), otherValue: z.union([z.number(), z.boolean(), z.string(), z.array(z.number())]), source: z.url() }))
         .default([]),
@@ -59,6 +74,11 @@ const products = defineCollection({
         ctx.addIssue({ code: 'custom', path: ['recall'], message: 'a recall needs the CPSC or NHTSA link and a note on which units it covers' });
       }
       const fields = Object.fromEntries(cat.fields.map((f) => [f.key, f]));
+      const status = p.specs.status?.value;
+      if (status !== undefined && !['Current', 'Newer version out', 'Discontinued'].includes(String(status))) ctx.addIssue({ code: 'custom', path: ['specs', 'status'], message: 'status is Current, Newer version out or Discontinued' });
+      if (p.retailers.length === 0 && status !== 'Discontinued') ctx.addIssue({ code: 'custom', path: ['retailers'], message: 'needs a store link unless its status is Discontinued' });
+      if (p.specs.priceUsd && !p.specs.priceUsd.asOf) ctx.addIssue({ code: 'custom', path: ['specs', 'priceUsd'], message: 'a price needs the date we saw it (asOf)' });
+      if (p.addOns.length && !p.specs.priceUsd) ctx.addIssue({ code: 'custom', path: ['addOns'], message: 'add-ons need the product\'s own priceUsd to add up to' });
       for (const [key, s] of Object.entries(p.specs)) {
         const field = fields[key];
         if (!field) {

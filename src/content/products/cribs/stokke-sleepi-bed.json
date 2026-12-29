@@ -47,7 +47,70 @@
     "material": {
       "value": "Beech wood; curved parts beech laminate; plates beech plywood",
       "source": "https://www.stokke.com/USA/en-us/591602.html"
+    },
+    "conversionKits": {
+      "value": "No kit needed; remove one side",
+      "source": "https://www.stokke.com/USA/en-us/591602.html"
+    },
+    "bigKidBed": {
+      "value": false,
+      "source": "https://www.stokke.com/USA/en-us/591602.html",
+      "note": "Not one of the beds listed"
+    },
+    "priceUsd": {
+      "value": 849,
+      "source": "https://www.stokke.com/USA/en-us/nursery/stokke-sleepi/5916.html",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.stokke.com/USA/en-us/nursery/stokke-sleepi/5916.html"
+    },
+    "releasedYear": {
+      "value": 2022,
+      "source": "https://support.stokke.com/hc/en-us/articles/45149520278801-Versions-compatibility-Stokke-Sleepi-Mini-Bed-Junior",
+      "note": "September 2022"
+    },
+    "lineSinceYear": {
+      "value": 1995,
+      "source": "https://support.stokke.com/hc/en-us/articles/45149520278801-Versions-compatibility-Stokke-Sleepi-Mini-Bed-Junior",
+      "note": "Stokke says about 1995"
+    },
+    "replaces": {
+      "value": "Sleepi V2",
+      "source": "https://support.stokke.com/hc/en-us/articles/45149520278801-Versions-compatibility-Stokke-Sleepi-Mini-Bed-Junior"
+    },
+    "whatChanged": {
+      "value": "Bed is 14 cm longer and lasts to 5 years instead of 3; the Junior extension is gone; V2 bed mattresses and extensions don't fit",
+      "source": "https://support.stokke.com/hc/en-us/articles/45149520278801-Versions-compatibility-Stokke-Sleepi-Mini-Bed-Junior"
+    },
+    "wheels": {
+      "value": false,
+      "source": "https://www.stokke.com/USA/en-us/nursery/stokke-sleepi/5916.html",
+      "note": "Sold separately; Stokke dropped them from the box in 2026"
+    },
+    "mattressPositions": {
+      "value": 4,
+      "source": "https://albeebaby.com/stokke-sleepi-bed-white.html"
+    },
+    "warranty": {
+      "value": "7 years",
+      "source": "https://albeebaby.com/stokke-sleepi-bed-white.html",
+      "note": "From Albee Baby's listing"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://www.potterybarnkids.com/products/stokke-sleepi-crib/"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Sleepi Bed mattress",
+      "price": 329,
+      "source": "https://www.stokke.com/USA/en-us/nursery-accessories/baby-bed-accessories/6003.html",
+      "asOf": "2026-12-28",
+      "neededFor": "Every crib needs one; it's not included"
+    }
+  ]
 }

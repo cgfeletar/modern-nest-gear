@@ -1,11 +1,16 @@
 ---
-import { categoryBySlug } from '../lib/categories';
-import { formatWithUnit, metric, type Product } from '../lib/catalog';
+import { categoryBySlug, PRICE_GROUP } from '../lib/categories';
+import { applies, formatWithUnit, fullDate, getProducts, metric, type Product } from '../lib/catalog';
 interface Props { product: Product }
 const { product } = Astro.props;
 const p = product.data;
 const cat = categoryBySlug[p.category];
-const groups = [...new Set(cat.fields.map((f) => f.group))].map((g) => ({ name: g, fields: cat.fields.filter((f) => f.group === g) }));
+// Empty rows only for specs that apply to this product and that we have for at least one other in the category.
+const siblings = await getProducts(p.category);
+const fields = cat.fields.filter((f) => p.specs[f.key] || (f.group !== PRICE_GROUP && applies(f, product) && siblings.some((s) => s.data.specs[f.key])));
+const groups = [...new Set(fields.map((f) => f.group))]
+  .sort((a, b) => Number(b === PRICE_GROUP) - Number(a === PRICE_GROUP))
+  .map((g) => ({ name: g, fields: fields.filter((f) => f.group === g) }));
 const conflicted = new Set(p.conflicts.map((c) => c.spec));
 let host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
 ---
@@ -28,8 +33,9 @@ let host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
                     {conflicted.has(f.key) && <span class="badge badge-disagree">sources disagree</span>}
                     <a class="src" href={s.source} rel="nofollow noopener" target="_blank" title={`Source: ${host(s.source)}`}><span class="visually-hidden">Source for {f.label.toLowerCase()}: {host(s.source)}</span></a>
                     {s.note && <span class="note">{s.note}</span>}
+                    {s.asOf && <span class="note">On {fullDate(s.asOf)}</span>}
                   </Fragment>
-                ) : <span class="muted" title="No sourced value yet">–</span>}
+                ) : <span class="muted" title="We haven't found this yet">–</span>}
               </dd>
             </div>
           );

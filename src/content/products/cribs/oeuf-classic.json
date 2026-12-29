@@ -54,7 +54,47 @@
       "value": 60,
       "source": "https://oeufnyc.com/products/classic-crib",
       "note": "About one hour"
+    },
+    "conversionKits": {
+      "value": "Toddler kit sold separately",
+      "source": "https://oeufnyc.com/products/classic-crib"
+    },
+    "bigKidBed": {
+      "value": false,
+      "source": "https://oeufnyc.com/products/classic-crib",
+      "note": "Not one of the beds listed"
+    },
+    "priceUsd": {
+      "value": 1120,
+      "source": "https://oeufnyc.com/collections/shop-all-crib-section",
+      "asOf": "2026-12-28"
+    },
+    "warranty": {
+      "value": "5 years, limited",
+      "source": "https://oeufnyc.com/pages/warranty",
+      "note": "On wood frames and wood components"
+    },
+    "lineSinceYear": {
+      "value": 2002,
+      "source": "https://oeufnyc.com/products/classic-crib",
+      "note": "Oeuf's first design"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Oeuf Dual Firm crib mattress",
+      "price": 325,
+      "source": "https://oeufnyc.com/collections/shop-all-crib-section",
+      "asOf": "2026-12-28",
+      "neededFor": "Every crib needs one; it's not included"
+    },
+    {
+      "name": "Classic toddler bed kit",
+      "price": 305,
+      "source": "https://oeufnyc.com/collections/shop-all-crib-section",
+      "asOf": "2026-12-28",
+      "neededFor": "To turn it into a toddler bed"
+    }
+  ]
 }

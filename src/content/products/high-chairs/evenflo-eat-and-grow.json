@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Convertible",
   "summary": "A 12 lb high chair that turns into a toddler chair and a big kid table and chair, from 6 months to 50 lb. Hand-wash the tray.",
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-27"
@@ -68,6 +68,30 @@
     },
     "material": {
       "value": "Seat pad: 100% polyester",
+      "source": "https://www.evenflo.com/products/eat-n-grow-high-chair"
+    },
+    "priceUsd": {
+      "value": 79.99,
+      "source": "https://www.evenflo.com/products/eat-n-grow-high-chair",
+      "asOf": "2026-12-28"
+    },
+    "strapsWashable": {
+      "value": false,
+      "source": "https://www.evenflo.com/products/eat-n-grow-high-chair",
+      "note": "Evenflo says to wash the harness by hand in cool water"
+    },
+    "cushionIncluded": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/eat-n-grow-high-chair",
+      "note": "Seat pad"
+    },
+    "cushionWashable": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/eat-n-grow-high-chair",
+      "note": "Machine washable"
+    },
+    "warranty": {
+      "value": "90 days, limited",
       "source": "https://www.evenflo.com/products/eat-n-grow-high-chair"
     }
   },

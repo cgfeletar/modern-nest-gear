@@ -94,6 +94,15 @@
     "includes": {
       "value": "Infant insert, canopy, basket, arm bar",
       "source": "https://potterybarnkids.com/products/nuna-tavo-next-stroller"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://potterybarnkids.com/products/nuna-tavo-next-stroller",
+      "note": "Nuna calls it an arm bar"
+    },
+    "weightIncludes": {
+      "value": "Not the insert, canopy or arm bar",
+      "source": "https://www.nunababy.com/usa/tavo-next-pipa-rx"
     }
   },
   "conflicts": []

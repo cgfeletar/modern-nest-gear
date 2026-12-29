@@ -64,6 +64,15 @@
     "includes": {
       "value": "Sold only in a travel system, with a Nuna stroller",
       "source": "https://nunababy.com/usa/pipa-urbn"
+    },
+    "installNoBase": {
+      "value": true,
+      "source": "https://nunababy.com/usa/pipa-urbn"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://nunababy.com/usa/car-seats",
+      "note": "Sold in travel systems"
     }
   },
   "conflicts": []

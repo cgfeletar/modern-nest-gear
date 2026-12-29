@@ -88,6 +88,29 @@
     "includes": {
       "value": "Infant positioning pillow, linen sun hood, carrying tote",
       "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-ivory"
+    },
+    "facingOutFrom": {
+      "value": "6 months, with excellent head control",
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-warm-sand"
+    },
+    "hipCarryFrom": {
+      "value": "6 months, with strong, consistent head support",
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-warm-sand"
+    },
+    "priceUsd": {
+      "value": 169.99,
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-warm-sand",
+      "note": "Regular price",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-warm-sand"
+    },
+    "seatAdjusts": {
+      "value": true,
+      "source": "https://www.lillebaby.com/products/elevate-6-in-1-baby-carrier-warm-sand",
+      "note": "Side panels zip up or down"
     }
   },
   "conflicts": []

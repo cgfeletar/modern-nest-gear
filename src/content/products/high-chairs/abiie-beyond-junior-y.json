@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Convertible",
   "summary": "A beechwood chair with a tray, from 6 months to grown-up, rated to 250 lb. Take off the tray and footrest and it's a regular chair.",
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-27"
@@ -68,6 +68,46 @@
     },
     "material": {
       "value": "FSC and PEFC certified European beechwood with a plant-based lacquer",
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair"
+    },
+    "priceUsd": {
+      "value": 238,
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair"
+    },
+    "sitsUpright": {
+      "value": true,
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair",
+      "note": "Abiie describes a 90-90-90 sitting position"
+    },
+    "seatAngle": {
+      "value": "90-90-90 position, as Abiie describes it",
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair"
+    },
+    "cushionIncluded": {
+      "value": true,
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair",
+      "note": "Seat and back cushions"
+    },
+    "cushionWashable": {
+      "value": true,
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair",
+      "note": "Rinse in the sink with mild soap and cold water"
+    },
+    "includes": {
+      "value": "Chair frame, seat cushion, back cushion, tray and tray cover",
+      "source": "https://www.abiie.com/products/beyond-junior-high-chair"
+    },
+    "warranty": {
+      "value": "3 years",
       "source": "https://www.abiie.com/products/beyond-junior-high-chair"
     }
   },

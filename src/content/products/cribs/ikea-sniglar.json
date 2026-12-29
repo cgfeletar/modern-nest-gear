@@ -41,7 +41,29 @@
     "material": {
       "value": "Solid beech",
       "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-50248541/"
+    },
+    "priceUsd": {
+      "value": 129.99,
+      "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-50248541/",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-50248541/"
+    },
+    "conversionKits": {
+      "value": "Conversion kit included",
+      "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-50248541/"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "PELLEPLUTT foam crib mattress",
+      "price": 75,
+      "source": "https://www.ikea.com/us/en/p/gulliver-crib-white-50248541/",
+      "asOf": "2026-12-28",
+      "neededFor": "Every crib needs one; it's not included"
+    }
+  ]
 }

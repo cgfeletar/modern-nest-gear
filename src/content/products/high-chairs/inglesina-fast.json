@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Hook-on",
   "summary": "A 4.2 lb hook-on seat for tables 0.8 to 3.5 in thick, from 6 months up to 37 lb. It folds to 4 in tall; the tray is sold separately.",
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "resolved",
     "checkedAt": "2026-12-27",
@@ -70,7 +70,33 @@
     "material": {
       "value": "Aluminum backrest bar, steel arms, polyester fabric",
       "source": "https://inglesina.us/products/fast-table-chair"
+    },
+    "priceUsd": {
+      "value": 89,
+      "source": "https://inglesina.us/products/fast-table-chair",
+      "note": "Most colors; cream is $79",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://inglesina.us/products/fast-table-chair"
+    },
+    "includes": {
+      "value": "Chair and carry bag with strap",
+      "source": "https://inglesina.us/products/fast-table-chair"
+    },
+    "soldSeparately": {
+      "value": "Fast Dining Tray Plus",
+      "source": "https://inglesina.us/products/fast-table-chair"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Fast Dining Tray Plus",
+      "price": 29,
+      "source": "https://inglesina.us/products/fast-table-chair",
+      "asOf": "2026-12-28"
+    }
+  ]
 }

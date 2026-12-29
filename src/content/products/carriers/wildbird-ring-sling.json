@@ -65,6 +65,11 @@
       "value": true,
       "source": "https://www.target.com/p/-/A-80337064",
       "note": "Air dry"
+    },
+    "backCarry": {
+      "value": false,
+      "source": "https://wildbird.co/",
+      "note": "Not one of the positions listed"
     }
   },
   "conflicts": []

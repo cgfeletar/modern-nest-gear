@@ -64,6 +64,34 @@
     "materials": {
       "value": "Fitted sheet 100% cotton; mesh walls 100% polyester; mattress pad polyester with foam core",
       "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0"
+    },
+    "priceUsd": {
+      "value": 399.99,
+      "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0",
+      "asOf": "2026-12-28"
+    },
+    "releasedYear": {
+      "value": 2025,
+      "source": "https://www.prweb.com/releases/halo-launches-the-bassinest-connected-swivel-sleeper-3-0--302397387.html",
+      "note": "Announced March 11, 2025"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0"
+    },
+    "sideFolds": {
+      "value": true,
+      "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0",
+      "note": "The wall lowers"
+    },
+    "bedHeightMaxIn": {
+      "value": 30,
+      "source": "https://www.halosleep.com/products/smart-bassinet-connected-swivel-sleeper-3-0"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://www.halosleep.com/pages/halo-1-year-warranty",
+      "note": "Register it with HALO when you buy it, or the coverage is void"
     }
   },
   "conflicts": []

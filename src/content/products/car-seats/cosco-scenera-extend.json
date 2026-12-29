@@ -66,6 +66,14 @@
     "materials": {
       "value": "Machine-washable, dryer-safe seat pad",
       "source": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341"
+    },
+    "fmvss213a": {
+      "value": true,
+      "source": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341"
     }
   },
   "conflicts": []

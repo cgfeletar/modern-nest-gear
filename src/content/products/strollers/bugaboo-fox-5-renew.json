@@ -1,0 +1,168 @@
+{
+  "name": "Bugaboo Fox 5 Renew",
+  "brand": "Bugaboo",
+  "model": "Fox 5 Renew",
+  "category": "strollers",
+  "subtype": "All-terrain",
+  "summary": "The refreshed Fox 5: same folded and open size, with a reworked bassinet, a new mattress and more recycled fabric. The bassinet comes with it, and the handlebar goes from 36.2 to 42.5 in.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007634.html",
+  "retailers": [
+    {
+      "name": "Bugaboo",
+      "url": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007634.html"
+    }
+  ],
+  "specs": {
+    "priceUsd": {
+      "value": 1499,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007634.html",
+      "note": "With seat and bassinet",
+      "asOf": "2026-10-27"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007634.html"
+    },
+    "replaces": {
+      "value": "Fox 5",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007634.html"
+    },
+    "whatChanged": {
+      "value": "Bassinet with a pocket on the apron and a quilted lining, new PureBreeze mattress, lower CO2 footprint",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007634.html"
+    },
+    "weightLb": {
+      "value": 26.45,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007634.html",
+      "note": "Listed as 12.3 kg (26.45 lb)"
+    },
+    "weightIncludes": {
+      "value": "With the seat",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007634.html"
+    },
+    "foldedIn": {
+      "value": [
+        17.3,
+        23.6,
+        35.4
+      ],
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html",
+      "note": "One piece. As two pieces: 35 × 20.9 × 13.4 in"
+    },
+    "unfoldedIn": {
+      "value": [
+        36.6,
+        23.6,
+        41.3
+      ],
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "handlebarMinIn": {
+      "value": 36.2,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "handlebarMaxIn": {
+      "value": 42.5,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "seatWidthIn": {
+      "value": 15.4,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007634.html"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "basketLimitLb": {
+      "value": 22,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "basketSize": {
+      "value": "45 L",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "frontWheelIn": {
+      "value": 8.5,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007634.html"
+    },
+    "rearWheelIn": {
+      "value": 12,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007634.html"
+    },
+    "wheels": {
+      "value": "Puncture-proof",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007634.html"
+    },
+    "suspension": {
+      "value": "Full suspension",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "harness": {
+      "value": "5-point",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "recline": {
+      "value": "Reclinable",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "reversibleSeat": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "canopy": {
+      "value": "Large, extendable, UPF 50+",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "foldType": {
+      "value": "One piece, self-standing, or two pieces for a flatter fold",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "ageRange": {
+      "value": "Birth to about 4 years (50 lb)",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "flatForNewborn": {
+      "value": "With the bassinet (included)",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "bassinet": {
+      "value": "Included",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "carSeatCompat": {
+      "value": "Yes, with adapters",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/bugaboo-fox-5-renew-complete-stroller-bassinet/71205/2365262"
+    },
+    "includes": {
+      "value": "Seat, bassinet fabric, mattress, sun canopy, basket, car seat adapters",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007634.html"
+    },
+    "materials": {
+      "value": "100% recycled polyester outer fabric, vegan leather grips",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007564.html"
+    },
+    "warranty": {
+      "value": "4 years when bought from Bugaboo",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5-renew/bugaboo-fox-5-renew-2-in-1-stroller-PM007634.html"
+    }
+  },
+  "conflicts": [],
+  "previousVersion": "bugaboo-fox-5"
+}

@@ -100,6 +100,14 @@
     "includes": {
       "value": "Removable head and body insert for newborns 5 to 11 lb",
       "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
     }
   },
   "conflicts": []

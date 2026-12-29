@@ -1,0 +1,144 @@
+{
+  "name": "Bugaboo Butterfly 2 Plus",
+  "brand": "Bugaboo",
+  "model": "Butterfly 2 Plus",
+  "category": "strollers",
+  "subtype": "Travel",
+  "summary": "The Butterfly 2 with a seat that Bugaboo says reclines fully flat, a built-in newborn foot cover and a sturdier frame. Weight and folded size didn't change: 16 lb, 9.6 × 17.6 × 21.8 in.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html",
+  "retailers": [
+    {
+      "name": "Bugaboo",
+      "url": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/bugaboo-butterfly-2-plus-stroller/86187/3571870"
+    }
+  ],
+  "specs": {
+    "priceUsd": {
+      "value": 579,
+      "source": "https://www.bugaboo.com/us-en/new-arrivals/",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.bugaboo.com/us-en/new-arrivals/"
+    },
+    "replaces": {
+      "value": "Butterfly 2",
+      "source": "https://www.macrobaby.com/blogs/newborn-baby-blogs/bugaboo-butterfly-2-plus-vs-butterfly-2-what-actually-changed"
+    },
+    "whatChanged": {
+      "value": "Fully flat recline, built-in newborn foot cover, padded headrest extension, sturdier chassis",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "weightLb": {
+      "value": 16,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "weightIncludes": {
+      "value": "Fully assembled",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "foldedIn": {
+      "value": [
+        9.6,
+        17.6,
+        21.8
+      ],
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html",
+      "note": "Listed as 17.6 × 9.6 × 21.8 in (width first)"
+    },
+    "unfoldedIn": {
+      "value": [
+        37.2,
+        17.6,
+        40.5
+      ],
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html",
+      "note": "Listed as 17.6 × 37.2 × 40.5 in (width first)"
+    },
+    "handlebarMinIn": {
+      "value": 40.3,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "handlebarMaxIn": {
+      "value": 40.3,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "seatWidthIn": {
+      "value": 11.8,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "basketLimitLb": {
+      "value": 17.6,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "frontWheelIn": {
+      "value": 5.5,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "rearWheelIn": {
+      "value": 6,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "suspension": {
+      "value": "Full suspension",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "harness": {
+      "value": "5-point",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "recline": {
+      "value": "Fully flat to upright",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "canopy": {
+      "value": "UPF 50+, peekaboo panel",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "carryOn": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html",
+      "note": "Bugaboo says check with your airline"
+    },
+    "ageRange": {
+      "value": "Birth to about 48 months",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "flatForNewborn": {
+      "value": "Yes, the seat reclines fully flat. Bugaboo recommends a car seat for newborn comfort",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "carSeatCompat": {
+      "value": "Bugaboo Turtle Air Shield by Nuna and others, with adapters (sold separately)",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "includes": {
+      "value": "Seat with footrest, sun canopy, underseat basket",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "materials": {
+      "value": "Polyester and polyamide fabrics",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    },
+    "warranty": {
+      "value": "4 years from Bugaboo; 2 years elsewhere, doubled if registered",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2-plus/bugaboo-butterfly-2-plus-travel-stroller-black-base-forest-green-fabrics-forest-green-sun-canopy-PV001794.html"
+    }
+  },
+  "conflicts": [],
+  "previousVersion": "bugaboo-butterfly-2"
+}

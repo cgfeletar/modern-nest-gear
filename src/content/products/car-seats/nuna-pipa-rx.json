@@ -96,6 +96,18 @@
     "materials": {
       "value": "Organic jersey insert; no added fire retardant chemicals",
       "source": "https://www.potterybarnkids.com/products/nuna-pipa-rx-car-seat"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://www.potterybarnkids.com/products/nuna-pipa-rx-car-seat"
+    },
+    "installNoBase": {
+      "value": true,
+      "source": "https://nunababy.com/usa/car-seats/pipa-rx-infant-car-seat-with-relx-base"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://nunababy.com/usa/car-seats"
     }
   },
   "conflicts": []

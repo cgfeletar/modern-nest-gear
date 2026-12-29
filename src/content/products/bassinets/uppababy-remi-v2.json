@@ -60,7 +60,27 @@
     "includes": {
       "value": "Playard with changing station, bassinet insert, mattress, storage bag",
       "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://strolleria.com/products/uppababy-remi-v2-playard",
+      "note": "Store's price; UPPAbaby's page doesn't show one",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "replaces": {
+      "value": "Remi",
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "whatChanged": {
+      "value": "The changing station is included; on the first Remi it was a separate accessory",
+      "source": "https://uppababy.com/at-home/playard/remi/",
+      "note": "What comes with the V2 is on UPPAbaby's V2 page"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "previousVersion": "uppababy-remi"
 }

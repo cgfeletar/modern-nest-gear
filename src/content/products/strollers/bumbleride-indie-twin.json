@@ -93,7 +93,49 @@
     "includes": {
       "value": "Air pump, wrist strap",
       "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "priceUsd": {
+      "value": 1099,
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "basketSize": {
+      "value": "17 × 23 × 11 in",
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "foldedIn": {
+      "value": [
+        33.5,
+        29.5,
+        14.5
+      ],
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "unfoldedIn": {
+      "value": [
+        36,
+        29.5,
+        40
+      ],
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller",
+      "note": "Sold separately"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Rain cover",
+      "price": 89,
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller",
+      "asOf": "2026-12-28"
+    }
+  ]
 }

@@ -119,7 +119,91 @@
     "includes": {
       "value": "Seasonal seat liner, bug shield, rain shield, seat storage bag",
       "source": "https://uppababy.com/strollers/full-size/vista-v3/"
+    },
+    "priceUsd": {
+      "value": 999.99,
+      "source": "https://uppababy.com/blog/our-same-premium-baby-gear-now-at-lower-prices",
+      "note": "Same price at Strolleria that day",
+      "asOf": "2026-12-28"
+    },
+    "releasedYear": {
+      "value": 2024,
+      "source": "https://www.macrobaby.com/blogs/newborn-baby-blogs/uppababy-vista-v3-stroller-guide",
+      "note": "Late 2024"
+    },
+    "lineSinceYear": {
+      "value": 2006,
+      "source": "https://www.macrobaby.com/blogs/newborn-baby-blogs/uppababy-vista-v3-stroller-guide"
+    },
+    "replaces": {
+      "value": "Vista V2 (2020)",
+      "source": "https://www.macrobaby.com/blogs/newborn-baby-blogs/uppababy-vista-v3-stroller-guide"
+    },
+    "whatChanged": {
+      "value": "All-season seat with a removable liner and mesh back, magnetic harness buckle, new suspension and wheels, second seat now takes 40 lb instead of 35",
+      "source": "https://www.macrobaby.com/blogs/newborn-baby-blogs/uppababy-vista-v3-stroller-guide"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.macrobaby.com/blogs/newborn-baby-blogs/uppababy-vista-v3-stroller-guide"
+    },
+    "cupHolder": {
+      "value": false,
+      "source": "https://www.thehappylark.com/collections/uppababy",
+      "note": "Sold separately"
+    },
+    "rainCover": {
+      "value": true,
+      "source": "https://uppababy.com/strollers/full-size/vista-v3/",
+      "note": "Rain shield"
+    },
+    "weightIncludes": {
+      "value": "Frame and seat",
+      "source": "https://babylist.com/gp/uppababy-vista-v3-stroller/54909"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "previousVersion": "uppababy-vista-v2",
+  "addOns": [
+    {
+      "name": "Bassinet V3",
+      "price": 279.99,
+      "source": "https://www.thehappylark.com/collections/uppababy",
+      "asOf": "2026-12-28",
+      "neededFor": "To use it from birth, unless you have an infant car seat that fits"
+    },
+    {
+      "name": "RumbleSeat V3 (second seat)",
+      "price": 299.99,
+      "source": "https://strolleria.com/collections/uppababy-vista-v3-stroller-and-accessories",
+      "asOf": "2026-12-28",
+      "neededFor": "To seat a second child"
+    },
+    {
+      "name": "Upper adapters",
+      "price": 39.99,
+      "source": "https://strolleria.com/collections/uppababy-vista-v3-stroller-and-accessories",
+      "asOf": "2026-12-28",
+      "neededFor": "For some two-kid setups"
+    },
+    {
+      "name": "Lower adapters",
+      "price": 39.99,
+      "source": "https://www.thehappylark.com/collections/uppababy",
+      "asOf": "2026-12-28",
+      "neededFor": "For some two-kid setups"
+    },
+    {
+      "name": "Snack tray",
+      "price": 59.99,
+      "source": "https://www.thehappylark.com/collections/uppababy",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Cup holder",
+      "price": 39.99,
+      "source": "https://www.albeebaby.com/products/uppababy-vista-v3-twin-stroller-with-rumbleseat-v3-bassinet-bundle-savannah",
+      "asOf": "2026-12-28"
+    }
+  ]
 }

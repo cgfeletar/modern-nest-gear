@@ -107,7 +107,47 @@
     "includes": {
       "value": "Base, infant insert",
       "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "fmvss213a": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/"
+    },
+    "installNoBase": {
+      "value": true,
+      "source": "https://uppababy.com/car-seats/infant/mesa-v3/james/",
+      "note": "With a European belt path"
+    },
+    "priceUsd": {
+      "value": 349.99,
+      "source": "https://www.albeebaby.com/blogs/from-the-cradle/uppababy-mesa-v2-vs-the-mesa-v3-whats-new",
+      "note": "Albee Baby's regular price; same at Babylist that day",
+      "asOf": "2026-12-28"
+    },
+    "releasedYear": {
+      "value": 2025,
+      "source": "https://strolleria.com/pages/all-new-updated-uppababy-mesa-v3"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://uppababy.com/car-seat-comparison/"
+    },
+    "replaces": {
+      "value": "Mesa V2",
+      "source": "https://www.albeebaby.com/blogs/from-the-cradle/uppababy-mesa-v2-vs-the-mesa-v3-whats-new"
+    },
+    "whatChanged": {
+      "value": "UPF 50+ canopy instead of UPF 25+, peek-a-boo window, magnetic buckle holders",
+      "source": "https://www.albeebaby.com/blogs/from-the-cradle/uppababy-mesa-v2-vs-the-mesa-v3-whats-new"
+    },
+    "loadLeg": {
+      "value": false,
+      "source": "https://uppababy.com/car-seat-comparison/"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "previousVersion": "uppababy-mesa-v2"
 }

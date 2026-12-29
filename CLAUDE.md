@@ -23,7 +23,7 @@ Run `/build-site`. It walks the pipeline in `.claude/skills/build-site/SKILL.md`
 
 The house rules were written for local businesses. For this site:
 
-A. **Every spec has a source.** Each product's specs live in `src/content/products/<category>/<slug>.json`. Every spec value carries a source URL (manufacturer spec page or manual first, then a major retailer listing). A spec with no source isn't shipped; `check-site` fails the build. The brand is the source of truth: if the brand states a value, use it, even when retailers say otherwise, and don't record a conflict (the build fails if a brand-sourced spec has one). Only when the brand says nothing and other sources disagree, keep the best-labeled value, record the other in `conflicts`, and the page shows a "sources disagree" note. Anything that needs Caitlyn's own check goes in `docs/check-these.md`. This is house rule 6 made strict: never estimate, convert loosely, or fill a gap from memory. A missing value shows as an en dash.
+A. **Every spec has a source.** Each product's specs live in `src/content/products/<category>/<slug>.json`. Every spec value carries a source URL (manufacturer spec page or manual first, then a major retailer listing). A spec with no source isn't shipped; `check-site` fails the build. The brand is the source of truth: if the brand states a value, use it, even when retailers say otherwise, and don't record a conflict (the build fails if a brand-sourced spec has one). Only when the brand says nothing and other sources disagree, keep the best-labeled value, record the other in `conflicts`, and the page shows a "sources disagree" note. This covers every product and every field (confirmed by Caitlyn, Dec 28, 2026): look for the maker's own number before settling for a store's, and don't log a store's disagreement as an open question once the maker has answered. If two of the maker's own pages disagree, use the US product page and note it. Anything that needs Caitlyn's own check goes in `docs/check-these.md`. This is house rule 6 made strict: never estimate, convert loosely, or fill a gap from memory. A missing value shows as an en dash.
 
 B. **Every product has a `lastChecked` date and a recall check.** Before a product ships, check recalls for that brand and model: CPSC (cpsc.gov/Recalls) for strollers and nursery gear, NHTSA (nhtsa.gov/recalls) for car seats. A product under an open recall is shown with a recall badge and link, and is excluded from every "best for" list.
 
@@ -41,7 +41,9 @@ H. **What doesn't apply here:** house rules 1 (business facts and Google Busines
 
 I. **Copy voice** follows the brief: warm, a bit funny, straight to the point, like a friend who knows everything about baby gear. No cutesy baby talk. Humor never touches safety info, spec labels or disclosures.
 
-J. **Prices aren't stored.** Prices change daily, so buttons say "Check price" and link out. Don't show a price unless it comes from a live retailer API.
+J. **Prices are dated list prices.** (Changed by Caitlyn, Dec 2026.) `priceUsd` is the brand's own regular US price, with its source and the day we saw it (`asOf`); a major retailer's regular price only when the brand doesn't publish one. Never store a sale price, and never copy a price from Amazon: Amazon only allows prices served by its own links or API. The page always shows the date, buttons still say "Check price", and `check-site` warns when a price is over 120 days old. Prices stay out of the JSON-LD. `addOns` feed the add-it-up calculator and follow the same rules.
+
+K. **"No" needs a reason.** A yes/no spec is `false` only when a source says so, or when the maker's own list (carry positions, bed conversions) leaves it out, and then the note says that. Otherwise leave it blank.
 
 ## House rules
 

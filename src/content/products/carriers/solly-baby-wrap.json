@@ -65,6 +65,16 @@
       "value": true,
       "source": "https://sollybaby.com/pages/faq",
       "note": "Cold, gentle; tumble dry low"
+    },
+    "priceUsd": {
+      "value": 74,
+      "source": "https://sollybaby.com/collections/wraps",
+      "note": "Regular price for most solid colors; prints cost $84 to $88",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://sollybaby.com/collections/wraps"
     }
   },
   "conflicts": []

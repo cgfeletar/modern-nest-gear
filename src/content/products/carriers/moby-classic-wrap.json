@@ -69,6 +69,21 @@
     "warranty": {
       "value": "2 years",
       "source": "https://mobywrap.com/products/wrap-classic-black"
+    },
+    "backCarry": {
+      "value": false,
+      "source": "https://www.target.com/p/-/-/A-77526766",
+      "note": "Not one of the positions listed"
+    },
+    "priceUsd": {
+      "value": 45,
+      "source": "https://mobywrap.com/collections/moby-baby-wrap-carriers",
+      "note": "Most solid colors; prints cost $50 to $55",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://mobywrap.com/collections/moby-baby-wrap-carriers"
     }
   },
   "conflicts": []

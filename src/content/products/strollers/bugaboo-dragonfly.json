@@ -122,6 +122,19 @@
     "includes": {
       "value": "Bumper bar, car seat adapters, sun canopy, basket",
       "source": "https://bloomingdales.com/shop/product/bugaboo-dragonfly-seat-complete-stroller?ID=4790587"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://www.bugaboo.com/us-en/new-arrivals/",
+      "note": "The Dragonfly Plus"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://bloomingdales.com/shop/product/bugaboo-dragonfly-seat-complete-stroller?ID=4790587"
+    },
+    "weightIncludes": {
+      "value": "With the seat",
+      "source": "https://www.bugaboo.com/es-es/carritos/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
     }
   },
   "conflicts": []

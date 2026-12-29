@@ -70,6 +70,10 @@
     "includes": {
       "value": "2 seats, bench seat, standing platform",
       "source": "https://www.target.com/p/graco-ready2grow-2-0-double-stroller-rafa/-/A-88374320"
+    },
+    "foldsWithBothSeats": {
+      "value": true,
+      "source": "https://www.target.com/p/graco-ready2grow-2-0-double-stroller/-/A-88940072"
     }
   },
   "conflicts": []

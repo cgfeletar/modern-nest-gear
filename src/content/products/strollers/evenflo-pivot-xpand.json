@@ -105,6 +105,11 @@
     "includes": {
       "value": "Toddler seat, snack tray, parent cup holder",
       "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers",
+      "note": "For the parent"
     }
   },
   "conflicts": [],

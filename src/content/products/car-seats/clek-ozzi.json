@@ -69,6 +69,10 @@
     "includes": {
       "value": "Owner's manual and warranty registration card",
       "source": "https://clekinc.com/products/ozzi"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://clekinc.com/products/ozzi"
     }
   },
   "conflicts": []

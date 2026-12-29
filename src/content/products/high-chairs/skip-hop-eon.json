@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Convertible",
   "summary": "High chair, two kinds of booster and a big-kid chair rated to 80 lb. The tray insert goes in the dishwasher, and the legs are FSC-certified wood.",
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-15"
@@ -73,6 +73,28 @@
     },
     "material": {
       "value": "FSC-certified wood legs; wipe-clean plastic seat",
+      "source": "https://api.carters.com/skiphop-infant-feeding/194135799806.html"
+    },
+    "priceUsd": {
+      "value": 170,
+      "source": "https://www.carters.com/p/eon-4-in-1-high-chair-grey-white/V_9M494410",
+      "note": "The brand's suggested retail price",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.carters.com/p/eon-4-in-1-high-chair-grey-white/V_9M494410"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://www.carters.com/p/eon-4-in-1-high-chair-grey-white/V_9M494410"
+    },
+    "footrestRange": {
+      "value": "2 positions",
+      "source": "https://www.carters.com/p/eon-4-in-1-high-chair-grey-white/V_9M494410"
+    },
+    "strapsRemovable": {
+      "value": true,
       "source": "https://api.carters.com/skiphop-infant-feeding/194135799806.html"
     }
   },

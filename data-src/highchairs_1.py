@@ -1,7 +1,7 @@
 CATEGORY = 'high-chairs'
 PRODUCTS = {
  'stokke-tripp-trapp': dict(
-  name='Stokke Tripp Trapp High Chair', brand='Stokke', model='Tripp Trapp High Chair (chair, Baby Set and harness)', subtype='Convertible',
+  name='Stokke Tripp Trapp High Chair²', brand='Stokke', model='Tripp Trapp High Chair² (chair, Baby Set² and Harness²)', subtype='Convertible',
   summary="The wooden grow-with-me chair, sold with its Baby Set and harness. The tray is extra, and without the Baby Set it carries on as a kid and adult chair.",
   productUrl='https://www.stokke.com/USA/en-us/high-chairs/tripp-trapp/stokke-tripp-trapp-highchair.html',
   retailers=[{'name':'Pottery Barn Kids','url':'https://www.potterybarnkids.com/products/stokke-trip-trapp-baby-high-chair/'}],
@@ -59,16 +59,15 @@ PRODUCTS = {
    convertsToToddler=(True,'tg','With add-on accessories sold separately'), convertsTo=('Booster seat and play chair (kits sold separately)','tg'),
    material=('ABS plastic seat; FSC-certified beechwood legs','pbk'))),
  'bugaboo-giraffe-complete': dict(
-  name='Bugaboo Giraffe Complete High Chair', brand='Bugaboo', model='Giraffe Complete (chair, baby set and tray)', subtype='Convertible',
+  name='Bugaboo Giraffe Complete High Chair', brand='Bugaboo', model='Giraffe Complete 2025 (chair, baby set and tray)', subtype='Convertible',
   summary="An 11 lb beechwood chair that comes with its baby set and tray. Rated to 33 lb as a high chair and 220 lb as a plain chair.",
-  productUrl='https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html',
+  productUrl='https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html',
   retailers=[{'name':'Pottery Barn Kids','url':'https://potterybarnkids.com/products/bugaboo-giraffe-complete-high-chair'},{'name':"Bloomingdale's",'url':'https://www.bloomingdales.com/shop/product/p?ID=5677035'}],
-  sources=dict(bg='https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html',
-   bg2='https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-warm-wood-grey-PP200008003.html',
+  sources=dict(bg='https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html',
    bd='https://www.bloomingdales.com/shop/product/p?ID=5677035'),
-  specs=dict(footprintIn=([21.1,23.2,30.1],'bg','Listed as 23.2 × 21.1 × 30.1 in (L × W × H), in use'), weightLb=(11,'bg'),
+  specs=dict(footprintIn=([21.1,23.2,30.1],'bg','Listed as 23.2 × 21.1 × 30.1 in (L × W × H), in use. 33.5 in high with the baby set'), weightLb=(11,'bg'),
    weightLimitLb=(33,'bg','With the baby set, 6 to 36 months'), chairLimitLb=(220,'bg','With no accessories, from 36 months'),
-   ageRange=('6 to 36 months with the baby set; from birth with the newborn set, sold separately','bg'), harnessPoints=(5,'bg2'),
+   ageRange=('6 to 36 months with the baby set; from birth with the newborn set, sold separately','bg'), harnessPoints=(5,'bg'),
    trayIncluded=(True,'bg'), trayDishwasher=(True,'bd'), convertsToToddler=(True,'bg'),
    convertsTo=('Kid and adult chair, up to 220 lb, with no accessories','bg'), material=('Beechwood, metal and PP plastic','bd'),
    greenguardGold=(True,'bg')),

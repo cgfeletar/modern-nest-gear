@@ -102,6 +102,11 @@
     "frontWheelIn": {
       "value": 12,
       "source": "https://www.target.com/p/joovy-zoom-360-ultralight-jogging-single-stroller-red/-/A-84793382"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://www.target.com/p/joovy-zoom-360-ultralight-jogging-single-stroller-black/-/A-84793385",
+      "note": "In the parent organizer"
     }
   },
   "conflicts": []

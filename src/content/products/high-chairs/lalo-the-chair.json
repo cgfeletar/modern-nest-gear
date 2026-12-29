@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Convertible",
   "summary": "Ten pounds of plastic seat on beechwood legs, rated to 30 lb as a high chair. The tray goes on the dishwasher's top rack; booster and play chair kits cost extra.",
-  "lastChecked": "2026-12-07",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-07"
@@ -73,6 +73,55 @@
     "material": {
       "value": "ABS plastic seat; FSC-certified beechwood legs",
       "source": "https://potterybarnkids.com/products/lalo-the-chair-and-infant-bundle"
+    },
+    "priceUsd": {
+      "value": 225,
+      "source": "https://www.meetlalo.com/pages/the-chair",
+      "note": "High chair only",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://www.meetlalo.com/pages/the-chair",
+      "note": "The Chair II"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://www.meetlalo.com/pages/the-chair"
+    },
+    "footrestRange": {
+      "value": "2 levels",
+      "source": "https://www.meetlalo.com/pages/the-chair"
+    },
+    "strapsRemovable": {
+      "value": true,
+      "source": "https://help.meetlalo.com/category/ptdyfz406n-the-chair"
+    },
+    "strapsWashable": {
+      "value": true,
+      "source": "https://help.meetlalo.com/category/ptdyfz406n-the-chair",
+      "note": "From Lalo's help page. Its product page describes wipeable silicone straps"
+    },
+    "strapMaterial": {
+      "value": "Silicone",
+      "source": "https://www.meetlalo.com/pages/the-chair"
+    },
+    "cushionIncluded": {
+      "value": true,
+      "source": "https://help.meetlalo.com/article/9cp1k5x873-what-s-included-with-the-purchase-of-the-chair"
+    },
+    "cushionWashable": {
+      "value": true,
+      "source": "https://www.meetlalo.com/pages/the-chair",
+      "note": "The cotton one is machine washable; the vegan leather one wipes clean"
+    },
+    "includes": {
+      "value": "Seat, four legs, cushion, belly bar, tray and 5-point harness",
+      "source": "https://help.meetlalo.com/article/9cp1k5x873-what-s-included-with-the-purchase-of-the-chair"
+    },
+    "soldSeparately": {
+      "value": "Booster seat and play chair kits",
+      "source": "https://www.target.com/p/lalo-high-chair-sage/-/A-93939076"
     }
   },
   "conflicts": []
