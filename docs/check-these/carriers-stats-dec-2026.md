@@ -2,7 +2,7 @@
 
 ## Needs a decision
 
-- [ ] **Add the Ergobaby Omni Classic?** It's $179, sits between the Omni Lite and Omni Deluxe, and we don't list it. Ergobaby says it's the Omni 360 with a new name, so it isn't a separate version. An older "360" came before it, which could be its pair.
+- [x] **Ergobaby Omni Classic.** Added December 29, 2026.
 - [ ] **Ergobaby Omni Breeze.** It's gone from Nordstrom and Pottery Barn Kids, and it isn't in Ergobaby's lineup. We found no page saying the Omni Deluxe replaced it, so it isn't added.
 - [ ] **Add the Nuna CUDL deux ($300)?** Nuna sells the clik, deux and luxe side by side, so they're siblings. The deux has two swappable panels.
 - [ ] **Minimum baby height.** We added the field and filled it for the Omni Deluxe and Aerloom (20 in), CYBEX Coya (19.6 in), BabyBjörn Harmony and Mini (21 in) and Tula Kid (32 in). The other 25 are blank. The Alta and Aura manuals and the Embrace manual give no smallest height, the Omni Lite manual is images only, and we couldn't open the Upsie manual. Check those two by eye.

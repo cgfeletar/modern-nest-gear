@@ -1,0 +1,136 @@
+{
+  "name": "Chicco KeyFit Max",
+  "brand": "Chicco",
+  "model": "KeyFit Max",
+  "category": "car-seats",
+  "subtype": "Infant",
+  "summary": "The newest KeyFit: 4 to 30 lb and up to 32 in, with an anti-rebound bar and a headrest and harness that move up together. The carrier is 10 lb before you add a baby.",
+  "lastChecked": "2026-12-29",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-29"
+  },
+  "productUrl": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/chicco-keyfit-max-cleartex-infant-car-seat/71751/2383558"
+    }
+  ],
+  "specs": {
+    "priceUsd": {
+      "value": 249.99,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html",
+      "note": "ClearTex version; the Zip versions cost more",
+      "asOf": "2026-12-29"
+    },
+    "releasedYear": {
+      "value": 2025,
+      "source": "https://carseat.org/wp-content/uploads/2025/07/Chicco-KeyFitMax-24ng.pdf"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html"
+    },
+    "widthIn": {
+      "value": 17,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html"
+    },
+    "dimsIn": {
+      "value": [
+        28.75,
+        17,
+        24
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html"
+    },
+    "carrierWeightLb": {
+      "value": 10,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html"
+    },
+    "baseWeightLb": {
+      "value": 8.5,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html"
+    },
+    "ageRange": {
+      "value": "4 to 30 lb and up to 32 in",
+      "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dw5f004f1c/images/products/Manuals/car-seats/Chicco-KeyFit-Max-Infant-Car-Seat-Manual.pdf"
+    },
+    "rearFacingLb": {
+      "value": [
+        4,
+        30
+      ],
+      "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dw5f004f1c/images/products/Manuals/car-seats/Chicco-KeyFit-Max-Infant-Car-Seat-Manual.pdf"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 32,
+      "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dw5f004f1c/images/products/Manuals/car-seats/Chicco-KeyFit-Max-Infant-Car-Seat-Manual.pdf",
+      "note": "And the head at least 1 in below the top of the headrest"
+    },
+    "expirationYears": {
+      "value": 6,
+      "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dw5f004f1c/images/products/Manuals/car-seats/Chicco-KeyFit-Max-Infant-Car-Seat-Manual.pdf"
+    },
+    "installMethods": {
+      "value": "Base with SuperCinch LATCH or LockSure belt; carrier-only with a lap-shoulder belt",
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html"
+    },
+    "antiRebound": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html"
+    },
+    "baseIncluded": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html"
+    },
+    "installNoBase": {
+      "value": true,
+      "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dw5f004f1c/images/products/Manuals/car-seats/Chicco-KeyFit-Max-Infant-Car-Seat-Manual.pdf"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dw5f004f1c/images/products/Manuals/car-seats/Chicco-KeyFit-Max-Infant-Car-Seat-Manual.pdf",
+      "note": "On forward-facing aircraft seats"
+    },
+    "strollerCompat": {
+      "value": "All Chicco strollers except the Liteway and Urbino",
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html"
+    },
+    "harnessPositions": {
+      "value": 5,
+      "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dw5f004f1c/images/products/Manuals/car-seats/Chicco-KeyFit-Max-Infant-Car-Seat-Manual.pdf"
+    },
+    "noRethread": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html",
+      "note": "The harness moves with the headrest"
+    },
+    "reclinePositions": {
+      "value": 6,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html"
+    },
+    "fmvss213a": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html"
+    },
+    "noAddedFr": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dw5f004f1c/images/products/Manuals/car-seats/Chicco-KeyFit-Max-Infant-Car-Seat-Manual.pdf"
+    },
+    "materials": {
+      "value": "ClearTex fabric; GREENGUARD Gold certified",
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-max-cleartex-infant-car-seat/87111.html"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dw5f004f1c/images/products/Manuals/car-seats/Chicco-KeyFit-Max-Infant-Car-Seat-Manual.pdf"
+}

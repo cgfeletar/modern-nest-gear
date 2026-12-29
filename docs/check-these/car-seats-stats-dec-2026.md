@@ -5,7 +5,8 @@ Five versions added: UPPAbaby Mesa V2 and first Aria (older), Nuna RAVA next, Nu
 ## Needs a decision
 
 - [ ] **Doona+ and Doona X.** Doona calls the X "the next generation" but still sells the Doona+. We mark the Doona+ "Newer version out" and say both are sold. Happy with that?
-- [ ] **Chicco KeyFit Max.** Chicco calls it the newest KeyFit (2025). We list the KeyFit 30 and 35. Add the Max? The KeyFit 35 wasn't on Chicco's infant seat page when we looked, so check whether it's still sold.
+- [x] **Chicco KeyFit Max.** Added December 29, 2026.
+- [ ] **Is the KeyFit 35 still sold?** It wasn't on Chicco's infant seat page when we looked, but a review site had a $229.99 list price for it on December 8, 2026. We found no Chicco page saying the Max replaces it, so the two aren't paired as new and previous.
 - [ ] **Maxi-Cosi Emme 360.** Maxi-Cosi's Emme 360 link now opens the Andi 360, with the same weight limits. It may be a rename or a replacement. Nothing changed on our page yet.
 
 ## Recalls
