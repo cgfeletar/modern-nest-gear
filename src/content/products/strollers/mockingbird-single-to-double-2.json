@@ -116,6 +116,11 @@
     "weightIncludes": {
       "value": "One seat",
       "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://help.hellomockingbird.com/en_us/what-updates-have-happened-to-the-mockingbird-stroller-rJVjq9Vla.md",
+      "note": "The 3.0"
     }
   },
   "conflicts": [

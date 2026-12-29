@@ -1,0 +1,119 @@
+{
+  "name": "UPPAbaby Vista V2",
+  "brand": "UPPAbaby",
+  "model": "Vista V2",
+  "category": "strollers",
+  "subtype": "Single to double",
+  "summary": "The Vista before the V3. It's 27 lb with the seat, comes with a bassinet, and carries up to three kids with UPPAbaby's add-ons.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://support.uppababy.com/hc/en-ca/sections/360007020733-Vista-V2",
+  "retailers": [
+    {
+      "name": "Dillard's",
+      "url": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    }
+  ],
+  "specs": {
+    "releasedYear": {
+      "value": 2020,
+      "source": "https://www.macrobaby.com/blogs/newborn-baby-blogs/uppababy-vista-v3-stroller-guide"
+    },
+    "lineSinceYear": {
+      "value": 2006,
+      "source": "https://www.macrobaby.com/blogs/newborn-baby-blogs/uppababy-vista-v3-stroller-guide"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://www.macrobaby.com/blogs/newborn-baby-blogs/uppababy-vista-v3-stroller-guide",
+      "note": "The Vista V3"
+    },
+    "weightLb": {
+      "value": 27,
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    },
+    "weightIncludes": {
+      "value": "Frame and seat",
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    },
+    "foldedIn": {
+      "value": [
+        17.3,
+        25.7,
+        33.3
+      ],
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805",
+      "note": "With the seat attached"
+    },
+    "unfoldedIn": {
+      "value": [
+        36,
+        25.7,
+        39.5
+      ],
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    },
+    "basketLimitLb": {
+      "value": 30,
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    },
+    "suspension": {
+      "value": "All-wheel",
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    },
+    "harness": {
+      "value": "5-point, no-rethread",
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    },
+    "recline": {
+      "value": "Multi-position, one hand",
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    },
+    "canopy": {
+      "value": "Extendable, UPF 50+, zip-out fabric and mesh panels",
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    },
+    "foldType": {
+      "value": "One step; stands",
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    },
+    "flatForNewborn": {
+      "value": "With the bassinet (included)",
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    },
+    "bassinet": {
+      "value": "Included",
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    },
+    "convertsToDouble": {
+      "value": true,
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805",
+      "note": "With a RumbleSeat (sold separately)"
+    },
+    "carSeatCompat": {
+      "value": "UPPAbaby Mesa attaches without adapters",
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    },
+    "rainCover": {
+      "value": true,
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805",
+      "note": "Rain shield for the seat"
+    },
+    "includes": {
+      "value": "Seat with bumper bar, bassinet, bug shields, seat rain shield, bassinet storage bag",
+      "source": "https://www.dillards.com/p/vista-v2-convertible-standard-stroller/513444805"
+    }
+  },
+  "conflicts": []
+}

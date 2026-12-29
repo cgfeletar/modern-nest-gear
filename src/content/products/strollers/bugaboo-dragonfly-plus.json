@@ -1,0 +1,163 @@
+{
+  "name": "Bugaboo Dragonfly Plus",
+  "brand": "Bugaboo",
+  "model": "Dragonfly Plus",
+  "category": "strollers",
+  "subtype": "Compact",
+  "summary": "The newer Dragonfly: same 21.8 lb and same fold, with a longer seat and canopy. It folds with one hand with the seat on, and car seat adapters come in the box.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html",
+  "retailers": [
+    {
+      "name": "Bugaboo",
+      "url": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/bugaboo-dragonfly-plus-seat-stroller/84627/3404354"
+    },
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/bugaboo-dragonfly-plus-easy-fold-full-size-stroller/-/A-1010762475"
+    }
+  ],
+  "specs": {
+    "priceUsd": {
+      "value": 1099,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html",
+      "note": "Seat only. The set with a bassinet is $1,349",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.bugaboo.com/us-en/new-arrivals/"
+    },
+    "replaces": {
+      "value": "Dragonfly",
+      "source": "https://www.albeebaby.com/blogs/from-the-cradle/meet-the-bugaboo-dragonfly-plus"
+    },
+    "whatChanged": {
+      "value": "Longer seat, longer canopy and visor, one-piece seat inlay, padded harness, seat-back pocket, new wheels and swivel lock",
+      "source": "https://www.albeebaby.com/blogs/from-the-cradle/meet-the-bugaboo-dragonfly-plus"
+    },
+    "weightLb": {
+      "value": 21.8,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "weightIncludes": {
+      "value": "With the seat",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "foldedIn": {
+      "value": [
+        14.2,
+        20.5,
+        35.4
+      ],
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html",
+      "note": "One piece, with the seat"
+    },
+    "unfoldedIn": {
+      "value": [
+        42,
+        20.5,
+        41
+      ],
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "handlebarMinIn": {
+      "value": 39,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "handlebarMaxIn": {
+      "value": 41.3,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "seatWidthIn": {
+      "value": 11.8,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "basketLimitLb": {
+      "value": 22,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "frontWheelIn": {
+      "value": 7,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "rearWheelIn": {
+      "value": 8.5,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "suspension": {
+      "value": "Full suspension",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "harness": {
+      "value": "5-point",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "recline": {
+      "value": "Upright to flat, one hand",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "reversibleSeat": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "canopy": {
+      "value": "Extendable, UPF 50+, pop-out visor",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "foldType": {
+      "value": "One hand, seat stays on",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "ageRange": {
+      "value": "Birth to 48 months with the seat",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "bassinet": {
+      "value": "Comes in the 2-in-1 set; holds up to 20 lb",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "carSeatCompat": {
+      "value": "Bugaboo Turtle Air Shield by Nuna, Clek Liing, Cybex Aton M and Aton 2, some Maxi-Cosi and Nuna; adapters included",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "includes": {
+      "value": "Seat, sun canopy, basket with rear bag, carry strap, bumper bar, car seat adapters",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "materials": {
+      "value": "100% polyester fabrics, vegan leather grips",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    },
+    "warranty": {
+      "value": "2 years, plus 2 on the frame, seat frame and wheels if registered",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html"
+    }
+  },
+  "conflicts": [],
+  "previousVersion": "bugaboo-dragonfly"
+}

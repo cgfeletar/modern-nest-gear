@@ -111,6 +111,19 @@
     "whatChanged": {
       "value": "Built-in leg rest, longer canopy",
       "source": "https://www.thule.com/en-ie/press-room/press-room-thule-urban-glide3"
+    },
+    "unfoldedIn": {
+      "value": [
+        48.4,
+        27.2,
+        45.3
+      ],
+      "source": "https://www.rei.com/product/C04571/thule-urban-glide-3-stroller",
+      "note": "Listed as 48.4 × 45.3 × 27.2 in, sides not labeled; Thule gives 27.2 in as the doorway width"
+    },
+    "frontWheelIn": {
+      "value": 12,
+      "source": "https://www.rei.com/product/C04571/thule-urban-glide-3-stroller"
     }
   },
   "conflicts": []
