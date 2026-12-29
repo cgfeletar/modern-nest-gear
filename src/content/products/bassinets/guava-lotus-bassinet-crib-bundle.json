@@ -73,7 +73,37 @@
     "includes": {
       "value": "Lotus Travel Crib (fabric, mattress, frame), backpack, bassinet conversion kit",
       "source": "https://www.guavafamily.com/products/lotus-bassinet"
+    },
+    "priceUsd": {
+      "value": 449.9,
+      "source": "https://www.guavafamily.com/collections/lotus",
+      "note": "Bassinet kit and crib together",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.guavafamily.com/collections/lotus"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Bassinet fitted sheet",
+      "price": 24.95,
+      "source": "https://www.guavafamily.com/collections/lotus",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Bassinet fitted sheet (organic cotton)",
+      "price": 41.95,
+      "source": "https://www.guavafamily.com/collections/lotus",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Crib fitted sheet (cotton)",
+      "price": 24.95,
+      "source": "https://www.guavafamily.com/collections/lotus",
+      "asOf": "2026-12-28"
+    }
+  ]
 }

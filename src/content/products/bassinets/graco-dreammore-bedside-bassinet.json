@@ -55,6 +55,11 @@
     "includes": {
       "value": "Bassinet sheet, travel carry bag",
       "source": "https://www.gracobaby.com/shop/home-and-gear/bassinets/graco-dreammore-bedside-bassinet/SAP_2210661.html"
+    },
+    "priceUsd": {
+      "value": 139.99,
+      "source": "https://gracobaby.com/home-and-gear/bassinets",
+      "asOf": "2026-12-28"
     }
   },
   "conflicts": []

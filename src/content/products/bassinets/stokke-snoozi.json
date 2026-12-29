@@ -60,6 +60,15 @@
     "includes": {
       "value": "Bassinet, mattress",
       "source": "https://www.stokke.com/USA/en-us/nursery/6437.html"
+    },
+    "priceUsd": {
+      "value": 479,
+      "source": "https://www.stokke.com/USA/en-us/nursery/6437.html",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.stokke.com/USA/en-us/nursery/6437.html"
     }
   },
   "conflicts": []

@@ -64,10 +64,50 @@
       "value": "Breathable pad, fitted sheet",
       "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-4-0-air-with-dreamweave-breathable-pad"
     },
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-4-0-air-with-dreamweave-breathable-pad",
+      "asOf": "2026-12-28"
+    },
+    "releasedYear": {
+      "value": 2026,
+      "source": "https://www.prweb.com/releases/halo-introduces-bassinest-4-0-air-a-breathable-evolution-of-its-iconic-bedside-sleeper-302729597.html",
+      "note": "Announced March 31, 2026"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-4-0-air-with-dreamweave-breathable-pad"
+    },
+    "whatChanged": {
+      "value": "The washable DreamWeave pad, and a redesigned base with a lower profile",
+      "source": "https://www.prweb.com/releases/halo-introduces-bassinest-4-0-air-a-breathable-evolution-of-its-iconic-bedside-sleeper-302729597.html",
+      "note": "HALO doesn't name the model it's comparing with"
+    },
     "sideFolds": {
       "value": true,
-      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-4-0-air-with-dreamweave-breathable-pad"
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-4-0-air-with-dreamweave-breathable-pad",
+      "note": "The wall lowers"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://www.halosleep.com/pages/halo-1-year-warranty",
+      "note": "Register it with HALO when you buy it, or the coverage is void"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "previousVersion": "halo-bassinest-swivel-sleeper-3-0",
+  "addOns": [
+    {
+      "name": "Extra fitted sheet (cotton)",
+      "price": 19.99,
+      "source": "https://www.halosleep.com/products/bassinest-4-0-signature",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Extra DreamWeave pad",
+      "price": 79.99,
+      "source": "https://www.halosleep.com/products/bassinest-4-0-signature",
+      "asOf": "2026-12-28"
+    }
+  ]
 }

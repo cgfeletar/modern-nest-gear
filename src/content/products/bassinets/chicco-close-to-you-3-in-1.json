@@ -76,6 +76,20 @@
     "includes": {
       "value": "Diaper caddy, mattress. Converts to a changing table for children up to 35 lb",
       "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html"
+    },
+    "priceUsd": {
+      "value": 349.99,
+      "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html"
+    },
+    "sideFolds": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html",
+      "note": "The sides lower to turn it into a changing table"
     }
   },
   "conflicts": []

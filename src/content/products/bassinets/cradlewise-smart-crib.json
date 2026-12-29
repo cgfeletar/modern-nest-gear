@@ -74,6 +74,15 @@
     "includes": {
       "value": "Bassinet attachment, mattress and cover, fitted sheet, monitor",
       "source": "https://www.babylist.com/gp/cradlewise-all-in-one-bassinet-smart-crib-baby-monitor/44836"
+    },
+    "priceUsd": {
+      "value": 1999,
+      "source": "https://cradlewise.com/en-US/product/smart-crib",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://cradlewise.com/en-US/product/smart-crib"
     }
   },
   "conflicts": []

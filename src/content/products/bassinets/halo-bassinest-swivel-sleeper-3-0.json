@@ -1,0 +1,122 @@
+{
+  "name": "HALO BassiNest Swivel Sleeper 3.0",
+  "brand": "HALO",
+  "model": "BassiNest Swivel Sleeper 3.0",
+  "category": "bassinets",
+  "subtype": "Standalone",
+  "summary": "The BassiNest before the 4.0: same 360° swivel and lowering wall, on a slightly wider base. HALO still sells it, and it lists for less than the 4.0 Air.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://www.halosleep.com/products/bassinest-swivel-sleeper-3-0-4792",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/halo-innovations-bassinest-swivel-sleeper-3-0-gray/-/A-83703603"
+    }
+  ],
+  "specs": {
+    "priceUsd": {
+      "value": 249.99,
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-3-0-4792",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://www.halosleep.com/shop/bassinests",
+      "note": "HALO sells it next to the 4.0"
+    },
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-3-0-4792"
+    },
+    "useLimit": {
+      "value": "Baby pushes up on hands and knees, or reaches 20 lb",
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-3-0-4792"
+    },
+    "ageRange": {
+      "value": "Up to 5 months or 20 lb, whichever is sooner",
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-3-0-4792"
+    },
+    "footprintIn": {
+      "value": [
+        34,
+        34
+      ],
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-3-0-4792",
+      "note": "Base. Overall height is 36 to 42.5 in"
+    },
+    "mattressIn": {
+      "value": [
+        30,
+        18
+      ],
+      "source": "https://www.target.com/p/halo-innovations-bassinest-swivel-sleeper-3-0-gray/-/A-83703603",
+      "note": "HALO's answer on Target; the listing gives the interior as 30 × 17 in"
+    },
+    "weightLb": {
+      "value": 22.6,
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-3-0-4792",
+      "note": "The bassinet part alone is 9 lb"
+    },
+    "bedHeightMaxIn": {
+      "value": 30,
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-3-0-4792",
+      "note": "HALO lists beds 23.5 to 30 in tall"
+    },
+    "swivels": {
+      "value": true,
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-3-0-4792",
+      "note": "360°, with a lowering wall"
+    },
+    "sideFolds": {
+      "value": true,
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-3-0-4792",
+      "note": "The wall lowers"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-3-0-4792"
+    },
+    "mattressIncluded": {
+      "value": true,
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-3-0-4792"
+    },
+    "materials": {
+      "value": "Mesh walls and sleep area 100% polyester; pad: polyester cover, polyurethane foam core",
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-3-0-4792"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://www.halosleep.com/pages/halo-1-year-warranty",
+      "note": "Register it with HALO when you buy it, or the coverage is void"
+    },
+    "includes": {
+      "value": "Pad, fitted sheet",
+      "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-3-0-4792"
+    }
+  },
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Extra fitted sheet (cotton)",
+      "price": 19.99,
+      "source": "https://www.halosleep.com/products/bassinest-4-0-signature",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Replacement pad",
+      "price": 32.99,
+      "source": "https://www.halosleep.com/products/bassinest-4-0-signature",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "DreamWeave pad",
+      "price": 79.99,
+      "source": "https://www.halosleep.com/products/bassinest-4-0-signature",
+      "asOf": "2026-12-28"
+    }
+  ]
+}

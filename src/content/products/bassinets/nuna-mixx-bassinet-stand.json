@@ -69,6 +69,10 @@
     "includes": {
       "value": "Bassinet, stand",
       "source": "https://nunababy.com/usa/all-products/mixx-series-bassinet-and-stand"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://nunababy.com/usa/all-products"
     }
   },
   "conflicts": []

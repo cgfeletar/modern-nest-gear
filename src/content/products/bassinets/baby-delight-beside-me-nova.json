@@ -63,6 +63,10 @@
     "jpma": {
       "value": true,
       "source": "https://www.babydelight.com/products/beside-me-nova-bassinet-with-stand"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.babydelight.com/products/beside-me%E2%84%A2-nova-bassinet-with-stand?bvstate=pg%3A3%2Fct%3Ar"
     }
   },
   "conflicts": []

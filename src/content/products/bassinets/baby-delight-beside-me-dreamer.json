@@ -50,7 +50,7 @@
     "bedside": {
       "value": true,
       "source": "https://www.babydelight.com/products/beside-me-dreamer-bassinet-bedside-sleeper-charcoal-tweed",
-      "note": "For adult beds 20.5 to 28.6 in tall"
+      "note": "For adult beds 22 to 30 in tall"
     },
     "meshSides": {
       "value": true,
@@ -60,10 +60,19 @@
       "value": true,
       "source": "https://www.babydelight.com/products/beside-me-dreamer-bassinet-bedside-sleeper-charcoal-tweed"
     },
-    "bedHeightMaxIn": {
-      "value": 28.6,
+    "status": {
+      "value": "Current",
+      "source": "https://www.babydelight.com/products/beside-me-dreamer-bassinet-bedside-sleeper-charcoal-tweed"
+    },
+    "sideFolds": {
+      "value": true,
       "source": "https://www.babydelight.com/products/beside-me-dreamer-bassinet-bedside-sleeper-charcoal-tweed",
-      "note": "And at least 20.5 in"
+      "note": "The side next to your bed unzips"
+    },
+    "bedHeightMaxIn": {
+      "value": 30,
+      "source": "https://www.babydelight.com/products/beside-me-dreamer-bassinet-bedside-sleeper-charcoal-tweed",
+      "note": "And at least 22 in"
     }
   },
   "conflicts": []

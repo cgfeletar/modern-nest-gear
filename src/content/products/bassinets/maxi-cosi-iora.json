@@ -82,6 +82,15 @@
     "includes": {
       "value": "Mattress, mattress pad cover, carry bag, travel bag",
       "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079"
+    },
+    "priceUsd": {
+      "value": 279.99,
+      "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079"
     }
   },
   "conflicts": [
