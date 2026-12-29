@@ -22,7 +22,8 @@
   "specs": {
     "weightLb": {
       "value": 25.7,
-      "source": "https://www.albeebaby.com/joovy-zoom-360-ultralight-jogging-stroller-black.html"
+      "source": "https://www.joovy.com/products/zoom-360-ultralight-lightweight-performance-jogging-single-stroller-charcoal-1",
+      "note": "Joovy's page also says 26.25 lb"
     },
     "foldedIn": {
       "value": [
@@ -30,7 +31,7 @@
         25,
         19
       ],
-      "source": "https://www.albeebaby.com/joovy-zoom-360-ultralight-jogging-stroller-black.html"
+      "source": "https://www.joovy.com/products/zoom-360-ultralight-lightweight-performance-jogging-single-stroller-charcoal-1"
     },
     "unfoldedIn": {
       "value": [
@@ -38,7 +39,7 @@
         25,
         46
       ],
-      "source": "https://www.albeebaby.com/joovy-zoom-360-ultralight-jogging-stroller-black.html",
+      "source": "https://www.joovy.com/products/zoom-360-ultralight-lightweight-performance-jogging-single-stroller-charcoal-1",
       "note": "Front wheel locked; 49 in long unlocked"
     },
     "handlebarMinIn": {
@@ -53,16 +54,15 @@
     },
     "seatLimitLb": {
       "value": 75,
-      "source": "https://www.target.com/p/joovy-zoom-360-ultralight-jogging-single-stroller-red/-/A-84793382"
+      "source": "https://www.joovy.com/products/zoom-360-ultralight-lightweight-performance-jogging-single-stroller-charcoal-1"
     },
     "childHeightMaxIn": {
       "value": 44,
-      "source": "https://www.target.com/p/-/A-84930709",
-      "note": "Answered by Joovy customer support"
+      "source": "https://manuals.plus/joovy/zoom360ul-single-jogging-stroller-manual"
     },
     "flatForNewborn": {
       "value": "No. Seat from 3 months; from birth with a car seat adapter",
-      "source": "https://www.target.com/p/-/A-84930709"
+      "source": "https://www.joovy.com/products/zoom-360-ultralight-lightweight-performance-jogging-single-stroller-charcoal-1"
     },
     "wheels": {
       "value": "Air-filled",
@@ -70,7 +70,7 @@
     },
     "ageRange": {
       "value": "3 months to 75 lb; from birth with a car seat adapter",
-      "source": "https://www.target.com/p/-/A-84930709"
+      "source": "https://www.joovy.com/products/zoom-360-ultralight-lightweight-performance-jogging-single-stroller-charcoal-1"
     },
     "seatWidthIn": {
       "value": 13,
@@ -107,7 +107,12 @@
       "value": true,
       "source": "https://www.target.com/p/joovy-zoom-360-ultralight-jogging-single-stroller-black/-/A-84793385",
       "note": "In the parent organizer"
+    },
+    "basketLimitLb": {
+      "value": 15,
+      "source": "https://manuals.plus/joovy/zoom360ul-single-jogging-stroller-manual"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://manuals.plus/joovy/zoom360ul-single-jogging-stroller-manual"
 }

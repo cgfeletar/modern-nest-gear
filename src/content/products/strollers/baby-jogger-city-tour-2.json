@@ -4,7 +4,7 @@
   "model": "City Tour 2",
   "category": "strollers",
   "subtype": "Travel",
-  "summary": "A 14.3 lb travel stroller that folds to carry-on size with one step. The seat limit is 45 lb, lower than most, and it's for babies 6 months and up without a car seat.",
+  "summary": "A 14.3 lb travel stroller that folds to carry-on size with one step. The seat limit is 45 lb, lower than most, and Baby Jogger says you can use it from birth.",
   "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
@@ -20,7 +20,7 @@
   "specs": {
     "weightLb": {
       "value": 14.3,
-      "source": "https://albeebaby.com/baby-jogger-city-tour-2-stroller-jet.html"
+      "source": "https://help.babyjogger.com/s/article/CITY-TOUR-2-SPECIFICATIONS"
     },
     "foldedIn": {
       "value": [
@@ -33,19 +33,20 @@
     },
     "unfoldedIn": {
       "value": [
-        33,
-        23,
-        40
+        37.75,
+        19.6,
+        39.5
       ],
-      "source": "https://www.albeebaby.com/collections/strollers/products/baby-jogger-city-tour-2-ultra-compact-travel-stroller-belly-bar-bundle-jet"
+      "source": "https://help.babyjogger.com/s/article/CITY-TOUR-2-SPECIFICATIONS",
+      "note": "Length and handle height from Baby Jogger's spec sheet, width from its product page. The product page also lists 31.4 × 23.2 × 40.3 in without saying what that measures"
     },
     "seatLimitLb": {
       "value": 45,
-      "source": "https://target.com/p/baby-jogger-city-tour-2-ultra-compact-single-stroller-jet/-/A-76612665"
+      "source": "https://manuals.plus/baby-jogger/city-tour-2-pushchair-manual"
     },
     "flatForNewborn": {
-      "value": "Near-flat recline; usable from birth",
-      "source": "https://www.babylist.com/gp/baby-jogger-city-tour-2-stroller-eco-collection/50398/1900515.md"
+      "value": "Baby Jogger says from birth. The seat reclines to about 145°",
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/compact-and-lightweight/city-tour-2-stroller/SAP_2081849.html"
     },
     "carSeatCompat": {
       "value": "Baby Jogger City GO and Graco click-connect, with adapter",
@@ -53,15 +54,15 @@
     },
     "ageRange": {
       "value": "Birth to 45 lb",
-      "source": "https://www.dickssportinggoods.com/p/baby-jogger-city-tour-2-travel-stroller-24yazuctytr2trvlsjgg/24yazuctytr2trvlsjgg"
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/compact-and-lightweight/city-tour-2-stroller/SAP_2081849.html"
     },
     "basketLimitLb": {
       "value": 15,
-      "source": "https://babylist.com/gp/baby-jogger-city-tour-2-single-stroller/15019/184740"
+      "source": "https://manuals.plus/baby-jogger/city-tour-2-pushchair-manual"
     },
     "recline": {
-      "value": "Multiple positions, near-flat",
-      "source": "https://www.babyjogger.com/strollers/ultra-compact/city-tour-2-stroller/SP_255382.html"
+      "value": "Multiple positions, to about 145°",
+      "source": "https://help.babyjogger.com/s/article/CITY-TOUR-2-SPECIFICATIONS"
     },
     "harness": {
       "value": "5-point",
@@ -86,13 +87,38 @@
     "includes": {
       "value": "Carry bag",
       "source": "https://babylist.com/gp/baby-jogger-city-tour-2-single-stroller/15019/184740"
+    },
+    "handlebarMinIn": {
+      "value": 39.5,
+      "source": "https://help.babyjogger.com/s/article/CITY-TOUR-2-SPECIFICATIONS",
+      "note": "Fixed height"
+    },
+    "handlebarMaxIn": {
+      "value": 39.5,
+      "source": "https://help.babyjogger.com/s/article/CITY-TOUR-2-SPECIFICATIONS",
+      "note": "Fixed height"
+    },
+    "seatWidthIn": {
+      "value": 12,
+      "source": "https://help.babyjogger.com/s/article/CITY-TOUR-2-SPECIFICATIONS"
+    },
+    "seatBackIn": {
+      "value": 16.25,
+      "source": "https://help.babyjogger.com/s/article/CITY-TOUR-2-SPECIFICATIONS"
+    },
+    "frontWheelIn": {
+      "value": 5,
+      "source": "https://help.babyjogger.com/s/article/CITY-TOUR-2-SPECIFICATIONS"
+    },
+    "rearWheelIn": {
+      "value": 6,
+      "source": "https://help.babyjogger.com/s/article/CITY-TOUR-2-SPECIFICATIONS"
+    },
+    "childHeightMaxIn": {
+      "value": 40,
+      "source": "https://manuals.plus/baby-jogger/city-tour-2-pushchair-manual"
     }
   },
-  "conflicts": [
-    {
-      "spec": "flatForNewborn",
-      "otherValue": "Seat from 6 months",
-      "source": "https://www.albeebaby.com/collections/strollers/products/baby-jogger-city-tour-2-ultra-compact-travel-stroller-belly-bar-bundle-jet"
-    }
-  ]
+  "conflicts": [],
+  "manualUrl": "https://manuals.plus/baby-jogger/city-tour-2-pushchair-manual"
 }

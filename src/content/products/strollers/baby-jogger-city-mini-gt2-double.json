@@ -28,12 +28,12 @@
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://www.babylist.com/gp/baby-jogger-city-mini-gt2-double-stroller/17846/352733",
-      "note": "Per seat; 100 lb total"
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/nwl0001532613a-city-mini-gt2-double-usa-can-r07pdf",
+      "note": "Each seat"
     },
     "ageRange": {
-      "value": "Birth to 5 years; 50 lb per seat",
-      "source": "https://www.target.com/p/baby-jogger-city-mini-gt2-double-stroller-jet-black/-/A-79811251"
+      "value": "Birth to 50 lb per seat",
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/nwl0001532613a-city-mini-gt2-double-usa-can-r07pdf"
     },
     "foldedIn": {
       "value": [
@@ -50,8 +50,7 @@
         29.25,
         42.25
       ],
-      "source": "https://babylist.com/gp/baby-jogger-city-mini-gt2-double-stroller/17846/352734",
-      "note": "Listed as 42.25 H × 29.25 W × 40.7 L"
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/double-strollers/city-mini-gt2-double-stroller/SAP_2104205.html"
     },
     "frontWheelIn": {
       "value": 8.5,
@@ -87,7 +86,16 @@
     },
     "warranty": {
       "value": "Limited lifetime on the frame",
-      "source": "https://www.bloomingdales.com/shop/product/p?ID=4607456"
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/double-strollers/city-mini-gt2-double-stroller/SAP_2104205.html"
+    },
+    "childHeightMaxIn": {
+      "value": 44,
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/nwl0001532613a-city-mini-gt2-double-usa-can-r07pdf"
+    },
+    "basketLimitLb": {
+      "value": 10,
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/nwl0001532613a-city-mini-gt2-double-usa-can-r07pdf",
+      "note": "Baby Jogger's product page says 15 lb. We show the lower number, from the manual"
     }
   },
   "conflicts": [
@@ -96,5 +104,6 @@
       "otherValue": 35.9,
       "source": "https://www.target.com/p/baby-jogger-city-mini-gt2-double-stroller-jet-black/-/A-79811251"
     }
-  ]
+  ],
+  "manualUrl": "https://s7d1.scene7.com/is/content/NewellBrands/nwl0001532613a-city-mini-gt2-double-usa-can-r07pdf"
 }

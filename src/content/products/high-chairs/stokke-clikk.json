@@ -26,16 +26,16 @@
         27.2,
         32.5
       ],
-      "source": "https://www.babylist.com/gp/stokke-clikk-high-chair/16192/312121",
+      "source": "https://www.stokke.com/USA/en-us/5521.html?dwvar_5521_color=554&cgid=14799&pr_rd_page=6",
       "note": "Listed as 27.2 in L × 32.5 in H × 22.1 in W"
     },
     "weightLb": {
       "value": 10.1,
-      "source": "https://www.babylist.com/gp/stokke-clikk-high-chair/16192/312121"
+      "source": "https://www.stokke.com/USA/en-us/5521.html?dwvar_5521_color=554&cgid=14799&pr_rd_page=6"
     },
     "weightLimitLb": {
       "value": 33,
-      "source": "https://www.babylist.com/gp/stokke-clikk-high-chair/16192/312121"
+      "source": "https://www.stokke.com/USA/en-us/5521.html?dwvar_5521_color=554&cgid=14799&pr_rd_page=6"
     },
     "ageRange": {
       "value": "6 months to 3 years",
@@ -52,7 +52,7 @@
     },
     "trayDishwasher": {
       "value": true,
-      "source": "https://www.babylist.com/gp/stokke-clikk-high-chair/16192/312121"
+      "source": "https://www.stokke.com/USA/en-us/5521.html?dwvar_5521_color=554&cgid=14799&pr_rd_page=6"
     },
     "material": {
       "value": "PP-TC/PA plastics; FSC-certified wood legs",
@@ -71,7 +71,16 @@
     "includes": {
       "value": "Chair, tray and harness",
       "source": "https://www.stokke.com/USA/en-us/high-chairs/clikk-highchairs/5521.html"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://www.stokke.com/USA/en-us/5521.html?dwvar_5521_color=554&cgid=14799&pr_rd_page=6"
+    },
+    "footrestRange": {
+      "value": "2 positions",
+      "source": "https://www.stokke.com/USA/en-us/5521.html?dwvar_5521_color=554&cgid=14799&pr_rd_page=6"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://www.stokke.com/on/demandware.static/-/Sites-stokke-master-catalog/default/dw76d2215f/documents/inriverdocuments/54_1044358_H%20Stokke%20Clikk%20user%20guide%20A6_2026_v5_ReadytoPrint.pdf"
 }

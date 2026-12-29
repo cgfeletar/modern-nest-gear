@@ -24,7 +24,7 @@
   "specs": {
     "weightLb": {
       "value": 18.4,
-      "source": "https://www.potterybarnkids.com/products/nuna-triv-next-stroller/",
+      "source": "https://usasupport.nunababy.com/hc/en-us/articles/12836176806287-TRIV-next-FAQ",
       "note": "Without insert, arm bar and canopy (about 2.6 lb more with them)"
     },
     "foldedIn": {
@@ -41,15 +41,16 @@
         22.5,
         42.25
       ],
-      "source": "https://nunababy.com/usa/triv-next-stroller?color_ref=16693"
+      "source": "https://nunababy.com/usa/triv-next-stroller",
+      "note": "Nuna's FAQ says 37 in long"
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://www.potterybarnkids.com/products/nuna-triv-next-stroller/"
+      "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_TRIVnext_UserManual_US_46b5.pdf"
     },
     "basketLimitLb": {
       "value": 10,
-      "source": "https://www.potterybarnkids.com/products/nuna-triv-next-stroller/"
+      "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_TRIVnext_UserManual_US_46b5.pdf"
     },
     "selfStanding": {
       "value": true,
@@ -124,10 +125,15 @@
     },
     "weightIncludes": {
       "value": "Not the insert, canopy or arm bar",
-      "source": "https://www.potterybarnkids.com/products/nuna-triv-next-stroller/"
+      "source": "https://usasupport.nunababy.com/hc/en-us/articles/12836176806287-TRIV-next-FAQ"
+    },
+    "childHeightMaxIn": {
+      "value": 45,
+      "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_TRIVnext_UserManual_US_46b5.pdf"
     }
   },
   "conflicts": [],
+  "manualUrl": "https://nunababy.com/media/catalog/product/N/u/Nuna_TRIVnext_UserManual_US_46b5.pdf",
   "addOns": [
     {
       "name": "SWIV & TRIV bassinet with stand",

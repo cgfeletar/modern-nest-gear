@@ -44,13 +44,12 @@
     },
     "boosterMaxHeightIn": {
       "value": 57,
-      "source": "https://www.target.com/p/graco-turbo-booster-2-0-highback-booster-seat/-/A-88882630",
-      "note": "Highback from 43 in, answered by Graco on Target"
+      "source": "https://carseat.org/wp-content/uploads/2024/10/Graco-TurboBooster2.0-23ng.pdf",
+      "note": "From 43 in, with or without the back"
     },
     "ageRange": {
-      "value": "Ages 4 to 10; backless mode 40 to 100 lb and up to 57 in",
-      "source": "https://www.target.com/p/-/A-88882630",
-      "note": "Answered by Graco on Target"
+      "value": "At least 4 years; 43 to 57 in",
+      "source": "https://carseat.org/wp-content/uploads/2024/10/Graco-TurboBooster2.0-23ng.pdf"
     },
     "installMethods": {
       "value": "Vehicle seat belt",
@@ -61,7 +60,13 @@
       "value": false,
       "source": "https://www.target.com/p/product/-/A-88882630",
       "note": "The TurboBooster 2.0 LX version adds LATCH"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://carseat.org/wp-content/uploads/2024/10/Graco-TurboBooster2.0-23ng.pdf",
+      "note": "From the date of manufacture"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://carseat.org/wp-content/uploads/2024/10/Graco-TurboBooster2.0-23ng.pdf"
 }

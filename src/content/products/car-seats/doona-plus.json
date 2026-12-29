@@ -51,7 +51,8 @@
         4,
         30
       ],
-      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green"
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green",
+      "note": "From Doona's US page. Some Doona user guides say 35 lb, so go by the label on your seat"
     },
     "rearFacingMaxHeightIn": {
       "value": 32,
@@ -109,8 +110,8 @@
     },
     "expirationYears": {
       "value": 6,
-      "source": "https://www.dillards.com/p/doona-infant-convertible-car-seat-and-stroller/508697834?googleShop=Y",
-      "note": "From the date of purchase, on Dillard's listing"
+      "source": "https://www.doona.com/en-us/parenting-tips/myths-vs-facts-what-you-need-to-know-about-car-seat-safety",
+      "note": "From the date of manufacture"
     }
   },
   "conflicts": []

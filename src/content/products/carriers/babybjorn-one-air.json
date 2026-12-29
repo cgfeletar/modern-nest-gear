@@ -46,7 +46,8 @@
     },
     "facingOutFrom": {
       "value": "5 months",
-      "source": "https://www.albeebaby.com/products/babybjorn-baby-carrier-one-air-3d-mesh-navy-blue"
+      "source": "https://manuals.plus/babybj-rn/baby-carrier-one-air-manual",
+      "note": "Up to about 15 months and 26 lb (12 kg)"
     },
     "hipCarry": {
       "value": false,
@@ -79,5 +80,6 @@
       "source": "https://www.babybjorn.com/baby-carrier-one-air/"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://manuals.plus/babybj-rn/baby-carrier-one-air-manual"
 }

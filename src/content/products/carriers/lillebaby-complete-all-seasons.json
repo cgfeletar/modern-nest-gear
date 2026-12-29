@@ -39,20 +39,20 @@
       "source": "https://www.lillebaby.com/collections/complete-all-seasons?p=2"
     },
     "positions": {
-      "value": "Front fetal, infant narrow seat, toddler wide seat, facing out, hip, back",
-      "source": "https://www.target.com/p/-/A-82687083"
+      "value": "Front fetal, front infant, front facing in, front facing out, hip, back",
+      "source": "https://www.manualslib.com/manual/1578602/Lille-Baby-Complete.html"
     },
     "facingOut": {
       "value": true,
-      "source": "https://www.target.com/p/-/A-82687083"
+      "source": "https://www.manualslib.com/manual/2803410/Lille-Baby-Complete.html"
     },
     "hipCarry": {
       "value": true,
-      "source": "https://www.target.com/p/-/A-82687083"
+      "source": "https://www.manualslib.com/manual/2803410/Lille-Baby-Complete.html"
     },
     "backCarry": {
       "value": true,
-      "source": "https://www.target.com/p/-/A-82687083"
+      "source": "https://www.manualslib.com/manual/2803410/Lille-Baby-Complete.html"
     },
     "fabric": {
       "value": "100% cotton panel that zips down to 3D mesh",
@@ -115,5 +115,6 @@
       "source": "https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://www.manualslib.com/manual/2803410/Lille-Baby-Complete.html"
 }

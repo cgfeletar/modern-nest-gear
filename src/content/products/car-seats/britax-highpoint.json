@@ -58,8 +58,8 @@
     },
     "faaApproved": {
       "value": false,
-      "source": "https://www.target.com/p/-/A-87460577",
-      "note": "Britax on Target: not FAA certified, because planes have lap belts only"
+      "source": "https://csus.britax.com/media/13022367/new-p10237400a_user-guide-highpoint-midpoint-us_web.pdf",
+      "note": "Not certified for aircraft: planes don't have shoulder belts"
     },
     "sideImpact": {
       "value": "Seat shell, foam-lined headrest and side cushions",

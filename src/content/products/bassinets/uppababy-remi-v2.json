@@ -79,8 +79,13 @@
       "value": "The changing station is included; on the first Remi it was a separate accessory",
       "source": "https://uppababy.com/at-home/playard/remi/",
       "note": "What comes with the V2 is on UPPAbaby's V2 page"
+    },
+    "useLimit": {
+      "value": "Bassinet: baby begins to push up on hands and knees, or reaches 20 lb",
+      "source": "https://back.uppababy.com/media/5b/f3/0e/1788959538/NA_1602-REM_RemiV2manual_090126.pdf?ts=1788959538"
     }
   },
   "conflicts": [],
+  "manualUrl": "https://back.uppababy.com/media/5b/f3/0e/1788959538/NA_1602-REM_RemiV2manual_090126.pdf?ts=1788959538",
   "previousVersion": "uppababy-remi"
 }

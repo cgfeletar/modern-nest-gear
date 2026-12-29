@@ -41,4 +41,4 @@
 - [ ] Prices for Baby Jogger, Chicco, Cybex, Evenflo, gb, Graco, Joolz, Joovy, Nuna TAVO and TRVL, Thule Shine and Spring 2, Ridge V2, YOYO3, Vista V2 and the BOB Flex 3.0 single.
 - [ ] Release years for the Fox 5 Renew, Dragonfly Plus and Butterfly 2 Plus. Store posts from July 2026 cover the two Plus models but don't give a launch date.
 - [ ] Folds with both seats on, for the Vista V2 and V3, Donkey 5 and 6, both Mockingbirds, DEMI next and City Select 2.
-- [ ] **City Tour 2 for newborns.** Baby Jogger's Australian page says from birth, but limits can differ by country and we found no US page that says. The page still shows that stores disagree.
+- [x] **City Tour 2 for newborns.** Baby Jogger's US page says birth to 45 lb.
