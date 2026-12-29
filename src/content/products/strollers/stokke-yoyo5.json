@@ -1,0 +1,121 @@
+{
+  "name": "Stokke YOYO5",
+  "brand": "Stokke",
+  "model": "YOYO5",
+  "category": "strollers",
+  "subtype": "Travel",
+  "summary": "The YOYO with a new one-hand, one-motion fold and a leg rest built in. It's 15.4 lb and folds about an inch and a half thicker than the YOYO3, and it can't become a double.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/stokke-yoyo5-stroller/88264"
+    }
+  ],
+  "specs": {
+    "priceUsd": {
+      "value": 549,
+      "source": "https://www.babylist.com/gp/stokke-yoyo5-stroller/88264",
+      "note": "Babylist's price",
+      "asOf": "2026-12-28"
+    },
+    "releasedYear": {
+      "value": 2026,
+      "source": "https://support.stokke.com/hc/en-us/articles/45371116881041-Versions-compatibility-Stokke-YOYO",
+      "note": "September 2026; Stokke says late 2026 in the US"
+    },
+    "lineSinceYear": {
+      "value": 2012,
+      "source": "https://support.stokke.com/hc/en-us/articles/45371116881041-Versions-compatibility-Stokke-YOYO",
+      "note": "About 2012, as the Babyzen YOYO"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://support.stokke.com/hc/en-us/articles/45371116881041-Versions-compatibility-Stokke-YOYO"
+    },
+    "replaces": {
+      "value": "YOYO3",
+      "source": "https://support.stokke.com/hc/en-us/articles/45371116881041-Versions-compatibility-Stokke-YOYO"
+    },
+    "whatChanged": {
+      "value": "One-hand fold, redesigned and heavier frame, deeper recline, built-in leg rest, optional bumper bar; no longer makes a double",
+      "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences"
+    },
+    "weightLb": {
+      "value": 15.4,
+      "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences",
+      "note": "Listed as 7 kg"
+    },
+    "foldedIn": {
+      "value": [
+        20.5,
+        17.7,
+        8.7
+      ],
+      "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences",
+      "note": "Listed as about 52 × 45 × 22 cm with the Seat Pack"
+    },
+    "unfoldedIn": {
+      "value": [
+        41.7,
+        17.7,
+        31.9
+      ],
+      "source": "https://www.babylist.com/gp/stokke-yoyo5-stroller/88264"
+    },
+    "seatLimitLb": {
+      "value": 48.5,
+      "source": "https://www.babylist.com/gp/stokke-yoyo5-stroller/88264"
+    },
+    "basketLimitLb": {
+      "value": 22,
+      "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences",
+      "note": "Listed as 10 kg"
+    },
+    "suspension": {
+      "value": "Four-wheel",
+      "source": "https://www.babylist.com/gp/stokke-yoyo5-stroller/88264"
+    },
+    "recline": {
+      "value": "Up to 149°",
+      "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences"
+    },
+    "foldType": {
+      "value": "One hand, one motion: slide, press and lift",
+      "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences"
+    },
+    "convertsToDouble": {
+      "value": false,
+      "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences",
+      "note": "Stokke sells it as a single only"
+    },
+    "flatForNewborn": {
+      "value": "With the Newborn Pack or bassinet, which both lie flat",
+      "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences"
+    },
+    "bumperBar": {
+      "value": false,
+      "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences",
+      "note": "Sold separately"
+    },
+    "carSeatCompat": {
+      "value": "Compatible with infant car seats",
+      "source": "https://www.babylist.com/gp/stokke-yoyo5-stroller/88264"
+    },
+    "materials": {
+      "value": "Machine-washable fabrics",
+      "source": "https://www.babylist.com/gp/stokke-yoyo5-stroller/88264"
+    }
+  },
+  "conflicts": [],
+  "previousVersion": "stokke-yoyo3"
+}

@@ -1,0 +1,132 @@
+{
+  "name": "Bugaboo Donkey 5",
+  "brand": "Bugaboo",
+  "model": "Donkey 5",
+  "category": "strollers",
+  "subtype": "Single to double",
+  "summary": "The Donkey before the 6, shown here in its single (Mono) setup: 26.9 lb and 23.6 in wide, with a bassinet and a rain cover in the box.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html",
+  "retailers": [
+    {
+      "name": "Bugaboo",
+      "url": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/bugaboo-donkey5-mono-complete-stroller/24778"
+    }
+  ],
+  "specs": {
+    "priceUsd": {
+      "value": 1729,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html",
+      "note": "Mono, with seat and bassinet",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://www.bugaboo.com/be-en/bundles/donkey-5/",
+      "note": "The Donkey 6"
+    },
+    "weightLb": {
+      "value": 26.9,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html",
+      "note": "Mono setup"
+    },
+    "foldedIn": {
+      "value": [
+        20.5,
+        23.6,
+        35.4
+      ],
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html",
+      "note": "One piece. As two pieces: 35 × 23.6 × 13.8 in"
+    },
+    "unfoldedIn": {
+      "value": [
+        33.5,
+        23.6,
+        43.7
+      ],
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html",
+      "note": "Mono, handlebar at its lowest. 41.7 in long at its highest"
+    },
+    "handlebarMinIn": {
+      "value": 33.8,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html"
+    },
+    "handlebarMaxIn": {
+      "value": 41.7,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html"
+    },
+    "seatLimitLb": {
+      "value": 48.5,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html",
+      "note": "Per seat"
+    },
+    "basketLimitLb": {
+      "value": 22,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html",
+      "note": "Plus 22 lb in the side basket"
+    },
+    "convertsToDouble": {
+      "value": true,
+      "source": "https://www.albeebaby.com/collections/example-colleciton-with-segments/products/bugaboo-donkey-5-mineral-mono-complete-single-to-double-stroller-black-washed-black",
+      "note": "Albee sells the Mono as a single-to-double"
+    },
+    "frontWheelIn": {
+      "value": 10,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html"
+    },
+    "rearWheelIn": {
+      "value": 12,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html"
+    },
+    "canopy": {
+      "value": "Peekaboo window",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html"
+    },
+    "foldType": {
+      "value": "One piece, self-standing, or two pieces for a flatter fold",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html"
+    },
+    "ageRange": {
+      "value": "Birth to 4 years",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html"
+    },
+    "flatForNewborn": {
+      "value": "With the bassinet (included)",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html"
+    },
+    "bassinet": {
+      "value": "Included",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html"
+    },
+    "rainCover": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html"
+    },
+    "includes": {
+      "value": "Bassinet and seat, mattress, sun canopy, rain cover, side basket, underseat basket",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html"
+    },
+    "materials": {
+      "value": "100% polyester fabrics, faux leather grips",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html"
+    },
+    "warranty": {
+      "value": "4 years when bought from Bugaboo",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-5-mono/bugaboo-donkey-5-mono-bassinet-and-seat-stroller-PM007015.html"
+    }
+  },
+  "conflicts": []
+}

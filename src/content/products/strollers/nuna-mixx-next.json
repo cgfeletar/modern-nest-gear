@@ -119,6 +119,16 @@
     "weightIncludes": {
       "value": "Not the arm bar or insert",
       "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/2210168"
+    },
+    "priceUsd": {
+      "value": 900,
+      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/2323349.md",
+      "note": "List price at Babylist",
+      "asOf": "2026-12-14"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.babylist.com/gp/nuna-mixx-next/21607/2323349.md"
     }
   },
   "conflicts": []

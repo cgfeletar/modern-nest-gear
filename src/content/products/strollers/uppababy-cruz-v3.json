@@ -145,7 +145,46 @@
     "weightIncludes": {
       "value": "Frame and seat",
       "source": "https://www.babylist.com/gp/uppababy-cruz-v3-stroller/74891/2597102"
+    },
+    "priceUsd": {
+      "value": 899.99,
+      "source": "https://www.albeebaby.com/collections/uppababy-cruz-strollers",
+      "note": "Store's regular price",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.albeebaby.com/collections/uppababy-cruz-strollers"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "previousVersion": "uppababy-cruz-v2",
+  "addOns": [
+    {
+      "name": "Bassinet V3",
+      "price": 279.99,
+      "source": "https://www.albeebaby.com/collections/uppababy-cruz-strollers",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Snack tray",
+      "price": 59.99,
+      "source": "https://www.albeebaby.com/collections/uppababy-cruz-strollers",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Car seat adapters (Maxi-Cosi, Nuna, Cybex, Clek)",
+      "price": 49.99,
+      "source": "https://www.albeebaby.com/collections/uppababy-cruz-strollers",
+      "asOf": "2026-12-28",
+      "neededFor": "To click in one of those infant car seats"
+    },
+    {
+      "name": "Car seat adapter (Chicco)",
+      "price": 49.99,
+      "source": "https://www.albeebaby.com/collections/uppababy-cruz-strollers",
+      "asOf": "2026-12-28",
+      "neededFor": "To click in a Chicco infant car seat"
+    }
+  ]
 }

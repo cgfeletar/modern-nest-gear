@@ -126,6 +126,12 @@
     "materials": {
       "value": "Aluminum frame, water-resistant seat and basket",
       "source": "https://bobgear.com/alterrain-pro"
+    },
+    "priceUsd": {
+      "value": 700,
+      "source": "https://rei.com/b/bob-gear/c/strollers-and-accessories",
+      "note": "REI's price",
+      "asOf": "2026-12-28"
     }
   },
   "conflicts": []

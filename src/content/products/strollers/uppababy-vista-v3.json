@@ -163,6 +163,7 @@
     }
   },
   "conflicts": [],
+  "previousVersion": "uppababy-vista-v2",
   "addOns": [
     {
       "name": "Bassinet V3",

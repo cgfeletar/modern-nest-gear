@@ -1,0 +1,115 @@
+{
+  "name": "UPPAbaby Cruz V2",
+  "brand": "UPPAbaby",
+  "model": "Cruz V2",
+  "category": "strollers",
+  "subtype": "Full-size",
+  "summary": "The Cruz before the V3. It's 25.5 lb and about 23 in wide, with a 30 lb basket and a fold that works with the seat on or off.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://support.uppababy.com/hc/en-us/sections/360006994394-Cruz-V2",
+  "retailers": [
+    {
+      "name": "REI",
+      "url": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002"
+    }
+  ],
+  "specs": {
+    "priceUsd": {
+      "value": 899.99,
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002",
+      "note": "REI's regular price",
+      "asOf": "2026-11-23"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://www.prnewswire.com/news-releases/uppababys-new-cruz-v3-just-dropped-and-its-kind-of-a-big-deal-302518794.html",
+      "note": "The Cruz V3"
+    },
+    "weightLb": {
+      "value": 25.5,
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002",
+      "note": "Listed as 25 lb 8 oz"
+    },
+    "foldedIn": {
+      "value": [
+        16.5,
+        22.75,
+        33
+      ],
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002",
+      "note": "Listed as 33 × 22.75 × 16.5 in, sides not labeled"
+    },
+    "unfoldedIn": {
+      "value": [
+        37.5,
+        22.75,
+        40
+      ],
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002",
+      "note": "Listed as 40 × 37.5 × 22.75 in, sides not labeled"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002",
+      "note": "Listed as overall weight capacity"
+    },
+    "basketLimitLb": {
+      "value": 30,
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002"
+    },
+    "frontWheelIn": {
+      "value": 7,
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002"
+    },
+    "rearWheelIn": {
+      "value": 10,
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002"
+    },
+    "suspension": {
+      "value": "Dual-action rear",
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002"
+    },
+    "harness": {
+      "value": "No-rethread",
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002"
+    },
+    "recline": {
+      "value": "Multi-position, one hand",
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002"
+    },
+    "canopy": {
+      "value": "Zip-out, UPF 50+",
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002"
+    },
+    "foldType": {
+      "value": "One step, seat on or off; stands",
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002"
+    },
+    "carSeatCompat": {
+      "value": "UPPAbaby Mesa attaches without adapters",
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002"
+    },
+    "rainCover": {
+      "value": true,
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002",
+      "note": "Rain shield"
+    },
+    "includes": {
+      "value": "Seat, bumper bar, rain shield, bug shield",
+      "source": "https://www.rei.com/product/232279/uppababy-cruz-v2-stroller?sku=2322790002"
+    }
+  },
+  "conflicts": []
+}
