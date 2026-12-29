@@ -1,0 +1,35 @@
+{
+  "launchDate": null,
+  "pins": [
+    {
+      "id": "registry-checklist",
+      "board": "Baby Registry Checklist",
+      "title": "Baby registry checklist: just the big gear, minus the fluff",
+      "description": "Baby registry checklist with only the big stuff: stroller, car seat, bassinet, crib, carrier and high chair. See the one number to check on each before you add it. Good for a minimalist baby registry or a first-time mom list.",
+      "path": "/registry",
+      "image": "registry-checklist.jpg",
+      "approved": false,
+      "launchDay": 1
+    },
+    {
+      "id": "carrier-types",
+      "board": "Baby Carriers",
+      "title": "Baby carrier types: wrap, sling, structured or hip seat?",
+      "description": "Four types of baby carriers and when you'd want each one: wrap, sling, structured and hip seat. Then compare carriers side by side, with weight limits, carry positions and a source for every number.",
+      "path": "/carriers",
+      "image": "carrier-types.jpg",
+      "approved": false,
+      "launchDay": 1
+    },
+    {
+      "id": "infant-seats-by-weight",
+      "board": "Baby Car Seats",
+      "title": "Baby car seat weights: infant seats, lightest to heaviest",
+      "description": "Infant car seats ranked by carrier weight, from 6 lb to almost 20. That's the seat without the base, the part you'll be hauling up the stairs. Compare widths, installs and expiration dates too.",
+      "path": "/car-seats",
+      "image": "infant-seats-by-weight.jpg",
+      "approved": false,
+      "launchDay": 2
+    }
+  ]
+}

@@ -128,6 +128,25 @@ for (const file of jsonFiles(productsDir)) {
   if (dates.length && Date.now() - Date.parse(dates[0]) > MAX_PRICE_AGE_DAYS * 864e5) warn(file, `price last seen ${dates[0]}, re-check it`);
 }
 
+// Pinterest pins (docs/pins.md). An approved pin posts by itself, so it has to be right.
+const pinData = JSON.parse(readFileSync('src/data/pins.json', 'utf8'));
+const pinBoards = [...readFileSync('src/lib/pins.ts', 'utf8').match(/boards[^{]*\{([\s\S]*?)\n\}/)[1].matchAll(/: '([^']+)'/g)].map((m) => m[1]);
+const isDay = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d));
+if (pinData.launchDate !== null && !isDay(pinData.launchDate)) fail('pins.json', 'launchDate should be YYYY-MM-DD or null');
+const pinIds = new Set();
+for (const p of pinData.pins) {
+  const at = `pins.json ${p.id}`;
+  const flag = p.approved ? fail : warn; // drafts only warn
+  if (pinIds.has(p.id)) fail(at, 'duplicate pin id');
+  pinIds.add(p.id);
+  if (!pinBoards.includes(p.board)) flag(at, `unknown board "${p.board}"`);
+  if (!p.title || p.title.length > 100) flag(at, 'title is missing or over 100 characters');
+  if (!p.description || p.description.length > 500) flag(at, 'description is missing or over 500 characters');
+  if (!p.path?.startsWith('/') || p.path === '/' || !resolves(p.path)) flag(at, `links to a page that doesn't exist yet: ${p.path}`);
+  if (!p.image || !existsSync(join(dist, 'pins', p.image))) flag(at, `missing image public/pins/${p.image}`);
+  if (p.postDate ? !isDay(p.postDate) : !(Number.isInteger(p.launchDay) && p.launchDay > 0)) flag(at, 'needs a launchDay (1, 2, 3...) or a postDate (YYYY-MM-DD)');
+}
+
 if (!existsSync(join(dist, '404.html'))) fail('/', 'no 404 page');
 if (!existsSync(join(dist, 'robots.txt'))) fail('/', 'no robots.txt');
 if (!existsSync(join(dist, 'sitemap-index.xml'))) fail('/', 'no sitemap');
