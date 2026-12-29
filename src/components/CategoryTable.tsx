@@ -17,7 +17,9 @@ export interface Row {
   recall: boolean;
   cells: Record<string, { text: string; sort?: number | string; raw: Raw }>;
   matches: Record<string, boolean>;
-  buy: { name: string; url: string };
+  buy?: { name: string; url: string };
+  /** Set when there's a newer version or it's discontinued. */
+  old?: string;
 }
 export interface FilterDef { id: string; label: string; spec: string }
 interface Props {
@@ -235,7 +237,7 @@ export default function CategoryTable({ noun, columns, rows, filters, defaultSor
               <tr key={r.href}>
                 <th scope="row" className="ct-name">
                   <a href={r.href}>{r.name}</a>
-                  <span className="ct-sub-type">{r.subtype}{r.recall && <span className="badge badge-alert">Recall</span>}</span>
+                  <span className="ct-sub-type">{r.subtype}{r.old && <span className="badge">{r.old}</span>}{r.recall && <span className="badge badge-alert">Recall</span>}</span>
                 </th>
                 {columns.map((c) => (
                   <td key={c.key} data-label={c.label} className={[c.kind === 'text' ? 'ct-text' : '', tinted.has(c.key) ? 'ct-match' : ''].join(' ').trim() || undefined}>
@@ -252,6 +254,8 @@ export default function CategoryTable({ noun, columns, rows, filters, defaultSor
                 <td className="ct-buy">
                   {r.recall ? (
                     <a className="btn btn-outline" href={r.href}>See recall</a>
+                  ) : !r.buy ? (
+                    <a className="btn btn-outline" href={r.href}>See specs</a>
                   ) : (
                     <a className="btn" href={r.buy.url} rel="sponsored noopener" target="_blank" data-track="check_price" aria-label={`Check price for ${r.name} at ${r.buy.name}`}>Check price</a>
                   )}

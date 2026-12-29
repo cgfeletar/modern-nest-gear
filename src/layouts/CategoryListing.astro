@@ -52,7 +52,8 @@ const rows = products.map((p) => ({
     return [f.key, { text: formatValue(f, v), sort: sortValue(f, v), raw: v }];
   })),
   matches: Object.fromEntries(cat.filters.map((f) => [f.id, meets(p, f)])),
-  buy: p.data.retailers[0],
+  buy: p.data.retailers.at(0),
+  old: ['Newer version out', 'Discontinued'].includes(String(p.data.specs.status?.value)) ? String(p.data.specs.status.value) : undefined,
 }));
 const columns = tableFields.map((f) => ({ key: f.key, label: f.short ?? f.label, unit: f.unit === 'years' ? 'yr' : f.unit === 'usd' ? undefined : f.unit, kind: f.type, dims: f.dims }));
 

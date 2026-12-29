@@ -50,7 +50,10 @@ const products = defineCollection({
       }),
       manualUrl: z.url().optional(),
       productUrl: z.url(),
-      retailers: z.array(z.object({ name: z.string(), url: z.url() })).min(1),
+      /** Empty only for a discontinued product that no store sells anymore. */
+      retailers: z.array(z.object({ name: z.string(), url: z.url() })),
+      /** Slug of the version this one replaced, in the same category. Turns on the side-by-side. */
+      previousVersion: z.string().optional(),
       specs: z.record(z.string(), spec),
       addOns: z.array(addOn).default([]),
       conflicts: z
@@ -71,6 +74,9 @@ const products = defineCollection({
         ctx.addIssue({ code: 'custom', path: ['recall'], message: 'a recall needs the CPSC or NHTSA link and a note on which units it covers' });
       }
       const fields = Object.fromEntries(cat.fields.map((f) => [f.key, f]));
+      const status = p.specs.status?.value;
+      if (status !== undefined && !['Current', 'Newer version out', 'Discontinued'].includes(String(status))) ctx.addIssue({ code: 'custom', path: ['specs', 'status'], message: 'status is Current, Newer version out or Discontinued' });
+      if (p.retailers.length === 0 && status !== 'Discontinued') ctx.addIssue({ code: 'custom', path: ['retailers'], message: 'needs a store link unless its status is Discontinued' });
       if (p.specs.priceUsd && !p.specs.priceUsd.asOf) ctx.addIssue({ code: 'custom', path: ['specs', 'priceUsd'], message: 'a price needs the date we saw it (asOf)' });
       if (p.addOns.length && !p.specs.priceUsd) ctx.addIssue({ code: 'custom', path: ['addOns'], message: 'add-ons need the product\'s own priceUsd to add up to' });
       for (const [key, s] of Object.entries(p.specs)) {

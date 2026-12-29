@@ -26,6 +26,7 @@ def write(slug, cat, d):
         'conflicts': [{'spec': c[0], 'otherValue': c[1], 'source': src[c[2]]} for c in d.get('conflicts', [])],
     }
     if d.get('manualUrl'): out['manualUrl'] = d['manualUrl']
+    if d.get('previousVersion'): out['previousVersion'] = d['previousVersion']
     # (name, price, sourceKey, asOf[, neededFor])
     if d.get('addOns'): out['addOns'] = [{'name': a[0], 'price': a[1], 'source': src[a[2]], 'asOf': a[3], **({'neededFor': a[4]} if len(a) > 4 else {})} for a in d['addOns']]
     os.makedirs(f'{REPO}/{cat}', exist_ok=True)
@@ -45,7 +46,7 @@ if __name__ == '__main__':
             d['sources'] = {**d['sources'], **e.get('sources', {})}
             d['specs'] = {k: v for k, v in {**d['specs'], **e.get('specs', {})}.items() if k not in e.get('drop', [])}
             d['conflicts'] = [c for c in d.get('conflicts', []) if c[0] not in e.get('drop', []) and c[0] not in e.get('dropConflicts', [])] + e.get('conflicts', [])
-            for k in ('productUrl', 'manualUrl', 'summary', 'retailers', 'addOns', 'lastChecked'):
+            for k in ('productUrl', 'manualUrl', 'summary', 'retailers', 'addOns', 'lastChecked', 'previousVersion'):
                 if k in e: d[k] = e[k]
         print(path)
     for slug, (cat, d) in allp.items():

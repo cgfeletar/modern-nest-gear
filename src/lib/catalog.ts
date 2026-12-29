@@ -100,9 +100,20 @@ export function sortProducts(list: Product[], category: string, spec: string, di
   });
 }
 
-/** Products on a "best for" list: every rule met, no open recall, sorted. */
+/** The product with its next version, or else the one before it. Fails the build on a slug that doesn't exist. */
+export async function getVersionPair(p: Product): Promise<{ newer: Product; older: Product } | undefined> {
+  const all = await getProducts(p.data.category);
+  const newer = all.find((x) => x.data.previousVersion === productSlug(p));
+  if (newer) return { newer, older: p };
+  if (!p.data.previousVersion) return undefined;
+  const older = all.find((x) => productSlug(x) === p.data.previousVersion);
+  if (!older) throw new Error(`${p.id}: previousVersion "${p.data.previousVersion}" isn't a product in ${p.data.category}`);
+  return { newer: p, older };
+}
+
+/** Products on a "best for" list: every rule met, no open recall, still sold somewhere, sorted. */
 export async function listProducts(list: BestList) {
-  const pool = (await getProducts(list.data.category)).filter((p) => p.data.recall.status !== 'open');
+  const pool = (await getProducts(list.data.category)).filter((p) => p.data.recall.status !== 'open' && p.data.retailers.length > 0);
   const matching = pool.filter((p) => list.data.rules.every((r) => meets(p, r)));
   return sortProducts(matching, list.data.category, list.data.sort.spec, list.data.sort.dir, list.data.sort.dim);
 }

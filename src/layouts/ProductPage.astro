@@ -5,11 +5,12 @@ import Disclosure from '../components/Disclosure.astro';
 import BuyButtons from '../components/BuyButtons.astro';
 import Stat from '../components/Stat.astro';
 import SpecSheet from '../components/SpecSheet.astro';
+import VersionCompare from '../components/VersionCompare.astro';
 import AddItUp from '../components/AddItUp.astro';
 import CategoryIcon from '../components/CategoryIcon.astro';
 import JsonLd from '../components/JsonLd.astro';
 import { categoryBySlug } from '../lib/categories';
-import { getProducts, getPublishedLists, productHref, productSlug, bestHref, formatValue, formatWithUnit, fullDate, fieldOf, usd, type Product } from '../lib/catalog';
+import { getProducts, getPublishedLists, getVersionPair, productHref, bestHref, formatValue, formatWithUnit, fullDate, fieldOf, usd, type Product } from '../lib/catalog';
 
 interface Props { product: Product }
 const { product } = Astro.props;
@@ -19,7 +20,9 @@ const agency = cat.recallAgency ?? 'CPSC';
 const stats = cat.fields.filter((f) => f.stat && p.specs[f.key]).slice(0, 6);
 const views = (cat.views ?? []).filter((v) => v.includes(p));
 const lists = (await getPublishedLists(p.category)).filter(({ products }) => products.some((x) => x.id === product.id));
-const siblings = (await getProducts(p.category)).filter((x) => x.id !== product.id);
+const pair = await getVersionPair(product);
+const newer = pair && pair.newer.id !== product.id ? pair.newer : undefined;
+const siblings = (await getProducts(p.category)).filter((x) => x.id !== product.id && x.id !== pair?.newer.id && x.id !== pair?.older.id);
 const similar = [...siblings.filter((x) => x.data.subtype === p.subtype), ...siblings.filter((x) => x.data.subtype !== p.subtype)].slice(0, 3);
 const tableFields = cat.fields.filter((f) => f.table && f.type !== 'bool').slice(0, 3);
 const price = p.specs.priceUsd;
@@ -65,6 +68,7 @@ const productLd = {
           <p class="eyebrow">{p.brand} · {p.subtype} {cat.singular}</p>
           <h1>{p.name}</h1>
           <p class="lede">{p.summary}</p>
+          {newer && <p class="newer">There's a newer version: <a href={productHref(newer)}>{newer.data.name}</a></p>}
         </div>
         {stats.length > 0 && (
           <div class="stats">
@@ -76,8 +80,14 @@ const productLd = {
             {price && (
               <p class="price"><span class="price-n num">{usd(price.value as number)}</span> <span class="small muted">list price at <a href={price.source} rel="nofollow noopener" target="_blank">{host(price.source)}</a> on {fullDate(price.asOf!)}{price.note ? `. ${price.note}.` : "."}</span></p>
             )}
-            <Disclosure />
-            <BuyButtons retailers={p.retailers} label={p.name} />
+            {p.retailers.length > 0 ? (
+              <Fragment>
+                <Disclosure />
+                <BuyButtons retailers={p.retailers} label={p.name} />
+              </Fragment>
+            ) : (
+              <p class="gone">Discontinued, and we couldn't find a store that still sells it new.</p>
+            )}
           </Fragment>
         )}
       </div>
@@ -127,6 +137,8 @@ const productLd = {
       </div>
     </section>
 
+    <VersionCompare product={product} />
+
     {p.recall.status !== 'open' && <AddItUp product={product} />}
 
     {(lists.length > 0 || views.length > 0) && (
@@ -164,6 +176,8 @@ const productLd = {
   .head h1 { margin-bottom: 0.75rem; }
   .head .lede { margin: 0; }
   .stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); gap: 0.75rem; }
+  .newer, .gone { margin: 0.75rem 0 0; }
+  .gone { color: var(--color-muted); }
   .price { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.75rem; }
   .price-n { font-family: var(--font-display); font-size: 1.75rem; line-height: 1.2; }
   .section-head { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: baseline; justify-content: space-between; }
