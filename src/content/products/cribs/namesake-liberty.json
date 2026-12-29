@@ -69,6 +69,15 @@
       "value": false,
       "source": "https://namesakehome.com/products/liberty-3-in-1-convertible-spindle-crib-with-toddler-bed-conversion-kit",
       "note": "Not one of the beds listed"
+    },
+    "priceUsd": {
+      "value": 549,
+      "source": "https://namesakehome.com/products/liberty-3-in-1-convertible-spindle-crib-with-toddler-bed-conversion-kit",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://namesakehome.com/products/liberty-3-in-1-convertible-spindle-crib-with-toddler-bed-conversion-kit"
     }
   },
   "conflicts": []

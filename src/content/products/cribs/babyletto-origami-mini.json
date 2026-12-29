@@ -70,6 +70,20 @@
     "greenguardGold": {
       "value": true,
       "source": "https://babyletto.com/products/origami-mini-crib"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://support.babyletto.com/hc/en-us/articles/360057830774-What-is-your-warranty-policy"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://babyletto.com/collections/cribs"
+    },
+    "priceUsd": {
+      "value": 329,
+      "source": "https://babyletto.com/collections/cribs",
+      "note": "Up to $349, depending on the finish",
+      "asOf": "2026-12-28"
     }
   },
   "conflicts": []

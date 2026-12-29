@@ -73,7 +73,33 @@
     "conversionKits": {
       "value": "Twin kit sold separately",
       "source": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://davincibaby.com/pages/warranty-policy"
+    },
+    "useLimit": {
+      "value": "Child can climb out or reaches 35 in (89 cm)",
+      "source": "https://support.davincibaby.com/hc/en-us/articles/360058807233-What-is-the-weight-limit-for-your-products"
+    },
+    "priceUsd": {
+      "value": 229,
+      "source": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib",
+      "asOf": "2026-12-17"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Twin/full-size bed kit (M5789)",
+      "price": 129,
+      "source": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib",
+      "asOf": "2026-12-17",
+      "neededFor": "To turn it into a twin bed"
+    }
+  ]
 }
