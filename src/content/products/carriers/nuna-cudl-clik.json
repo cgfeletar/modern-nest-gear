@@ -97,6 +97,34 @@
     "backCarryFrom": {
       "value": "9 months and 25 lb, up to 35 lb",
       "source": "https://nunababy.com/usa/cudl-clik-baby-carrier"
+    },
+    "priceUsd": {
+      "value": 250,
+      "source": "https://nunababy.com/usa/cudl-baby-carrier-4in1",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://nunababy.com/usa/cudl-baby-carrier-4in1"
+    },
+    "releasedYear": {
+      "value": 2022,
+      "source": "https://strolleria.com/blogs/news/nuna-cudl-vs-nuna-cudl-clik-baby-carrier-comparison"
+    },
+    "lineSinceYear": {
+      "value": 2019,
+      "source": "https://strolleria.com/blogs/news/nuna-cudl-vs-nuna-cudl-clik-baby-carrier-comparison",
+      "note": "The first CUDL"
+    },
+    "seatAdjusts": {
+      "value": true,
+      "source": "https://strolleria.com/blogs/news/nuna-cudl-vs-nuna-cudl-clik-baby-carrier-comparison",
+      "note": "Strap and button"
+    },
+    "lumbarSupport": {
+      "value": true,
+      "source": "https://strolleria.com/blogs/news/nuna-cudl-vs-nuna-cudl-clik-baby-carrier-comparison",
+      "note": "Contoured lumbar padding"
     }
   },
   "conflicts": []

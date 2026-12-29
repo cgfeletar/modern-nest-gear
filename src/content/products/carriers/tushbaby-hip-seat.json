@@ -77,7 +77,47 @@
     "facingOut": {
       "value": true,
       "source": "https://www.babylist.com/gp/tushbaby-hip-seat/20377/475286.md"
+    },
+    "priceUsd": {
+      "value": 75,
+      "source": "https://tushbaby.com/products/tushbaby",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://tushbaby.com/products/tushbaby"
+    },
+    "facingOutFrom": {
+      "value": "6 months",
+      "source": "https://tushbaby.com/products/tushbaby"
+    },
+    "hipCarryFrom": {
+      "value": "4 months",
+      "source": "https://tushbaby.com/products/tushbaby",
+      "note": "Listed as side carry"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Hands-free attachment",
+      "price": 65,
+      "source": "https://tushbaby.com/products/tushbaby",
+      "asOf": "2026-12-28",
+      "neededFor": "To carry without keeping an arm around baby"
+    },
+    {
+      "name": "Waistband extender",
+      "price": 5,
+      "source": "https://tushbaby.com/products/tushbaby",
+      "asOf": "2026-12-28",
+      "neededFor": "For waists over 44 in"
+    },
+    {
+      "name": "Crossbody strap",
+      "price": 12,
+      "source": "https://tushbaby.com/products/tushbaby",
+      "asOf": "2026-12-28"
+    }
+  ]
 }

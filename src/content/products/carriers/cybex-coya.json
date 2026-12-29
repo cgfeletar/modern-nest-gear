@@ -101,6 +101,16 @@
     "backCarryFrom": {
       "value": "6 months",
       "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html"
+    },
+    "minHeightIn": {
+      "value": 19.6,
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html"
+    },
+    "priceUsd": {
+      "value": 299.95,
+      "source": "https://www.cybex-online.com/en/us/p/ca-pl-coya-carrier.html",
+      "note": "Regular price",
+      "asOf": "2026-12-28"
     }
   },
   "conflicts": []

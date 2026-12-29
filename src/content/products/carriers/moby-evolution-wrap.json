@@ -67,6 +67,12 @@
       "value": false,
       "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586",
       "note": "Not one of the positions listed"
+    },
+    "priceUsd": {
+      "value": 55,
+      "source": "https://mobywrap.com/collections/moby-baby-wrap-carriers",
+      "note": "Regular price in the Hopscotch print",
+      "asOf": "2026-12-28"
     }
   },
   "conflicts": []

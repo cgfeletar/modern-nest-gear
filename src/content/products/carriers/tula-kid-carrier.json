@@ -71,6 +71,19 @@
     "backCarryFrom": {
       "value": "32 in tall",
       "source": "https://babytula.com/products/kid-carrier-cotton-play"
+    },
+    "priceUsd": {
+      "value": 179,
+      "source": "https://babytula.com/collections/all",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://babytula.com/collections/all"
+    },
+    "minHeightIn": {
+      "value": 32,
+      "source": "https://babytula.com/products/kid-carrier-cotton-play"
     }
   },
   "conflicts": []

@@ -79,6 +79,40 @@
     "machineWashable": {
       "value": true,
       "source": "https://www.target.com/p/-/A-82687083"
+    },
+    "priceUsd": {
+      "value": 99.99,
+      "source": "https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black",
+      "note": "Regular price",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black"
+    },
+    "seatAdjusts": {
+      "value": true,
+      "source": "https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black"
+    },
+    "waistIn": {
+      "value": [
+        24,
+        48
+      ],
+      "source": "https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black",
+      "note": "LÍLLÉbaby also says the waistband extends to 52 in. An extender, sold separately, adds 9.5 in"
+    },
+    "facingOutFrom": {
+      "value": "6 months, with excellent head control",
+      "source": "https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black"
+    },
+    "hipCarryFrom": {
+      "value": "6 months, with strong, consistent head support",
+      "source": "https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black"
+    },
+    "backCarryFrom": {
+      "value": "Once baby fits the wide seat, about 18-month clothing size",
+      "source": "https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black"
     }
   },
   "conflicts": []
