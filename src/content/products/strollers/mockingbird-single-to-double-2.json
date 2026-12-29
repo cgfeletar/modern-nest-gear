@@ -12,7 +12,7 @@
     "url": "https://www.cpsc.gov/Recalls/2023/Mockingbird-Recalls-Single-to-Double-Strollers-Due-to-Fall-Hazard",
     "note": "In November 2022, Mockingbird recalled Single-to-Double strollers with lot numbers 20091 to 22602, sold March 2020 to September 2022. The lot number is on the white label inside the left side of the frame."
   },
-  "productUrl": "https://hellomockingbird.com/collections/frontpage",
+  "productUrl": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-black",
   "retailers": [
     {
       "name": "Babylist",
@@ -46,15 +46,16 @@
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
+      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-black",
+      "note": "45 lb in each seat as a double"
     },
     "childHeightMaxIn": {
       "value": 42,
-      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
+      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-black"
     },
     "oneHandFold": {
       "value": true,
-      "source": "https://babylist.com/gp/mockingbird-mockingbird-single-to-double-stroller/19982"
+      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-black"
     },
     "flatForNewborn": {
       "value": "With Mockingbird bassinet or infant accessories (sold separately)",
@@ -78,11 +79,11 @@
     },
     "ageRange": {
       "value": "6 months to 50 lb (42 in); from birth with infant accessories",
-      "source": "https://babylist.com/gp/mockingbird-mockingbird-single-to-double-stroller/19982"
+      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-black"
     },
     "reversibleSeat": {
       "value": true,
-      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
+      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-black"
     },
     "harness": {
       "value": "Auto-adjusting, no-rethread",
@@ -94,7 +95,7 @@
     },
     "selfStanding": {
       "value": true,
-      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
+      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-black"
     },
     "warranty": {
       "value": "Lifetime limited",
@@ -124,7 +125,12 @@
     "weightDoubleLb": {
       "value": 35,
       "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-bloom"
+    },
+    "basketLimitLb": {
+      "value": 25,
+      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-black"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://air-original.imgix.net/760da96e-a763-4654-8f66-a14e76e8c159.pdf"
 }

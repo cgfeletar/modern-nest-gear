@@ -27,8 +27,7 @@
         8,
         45
       ],
-      "source": "https://www.target.com/p/tushbaby-vegan-leather-hip-seat-baby-carrier-sand/-/A-84773143",
-      "note": "Tushbaby says up to 45 lb"
+      "source": "https://tushbaby.com/pages/baby"
     },
     "ageRange": {
       "value": "Newborn to 36 months",
@@ -44,19 +43,15 @@
     },
     "carryPositions": {
       "value": 4,
-      "source": "https://tushbaby.com/products/tushbaby"
+      "source": "https://tushbaby.com/pages/baby"
     },
     "positions": {
-      "value": "Face to face, side, facing out",
-      "source": "https://www.babylist.com/gp/tushbaby-hip-seat/20377/475286.md"
+      "value": "Feeding, face to face, side, facing out",
+      "source": "https://manuals.plus/tushbaby/b07pj8h7tq-baby-and-toddler-hip-seat-carrier-manual"
     },
     "hipCarry": {
       "value": true,
       "source": "https://tushbaby.com/products/tushbaby"
-    },
-    "backCarry": {
-      "value": false,
-      "source": "https://www.babylist.com/gp/tushbaby-hip-seat/20377/475286.md"
     },
     "fabric": {
       "value": "Fabric versions 100% polyester; vegan leather versions 100% polyurethane",
@@ -76,7 +71,7 @@
     },
     "facingOut": {
       "value": true,
-      "source": "https://www.babylist.com/gp/tushbaby-hip-seat/20377/475286.md"
+      "source": "https://manuals.plus/tushbaby/b07pj8h7tq-baby-and-toddler-hip-seat-carrier-manual"
     },
     "priceUsd": {
       "value": 75,

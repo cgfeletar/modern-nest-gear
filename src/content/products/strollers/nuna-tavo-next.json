@@ -29,7 +29,7 @@
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://www.nunababy.com/usa/tavo-next-pipa-rx"
+      "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_TAVOnext_US_IM_000034F_65f0.pdf"
     },
     "ageRange": {
       "value": "Birth to 50 lb",
@@ -53,7 +53,7 @@
     },
     "basketLimitLb": {
       "value": 10,
-      "source": "https://www.babylist.com/gp/nuna-tavo-next-stroller-1730395458/21123/663919.md"
+      "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_TAVOnext_US_IM_000034F_65f0.pdf"
     },
     "suspension": {
       "value": "Front and rear, plus Free-flex in the rear",
@@ -103,7 +103,12 @@
     "weightIncludes": {
       "value": "Not the insert, canopy or arm bar",
       "source": "https://www.nunababy.com/usa/tavo-next-pipa-rx"
+    },
+    "childHeightMaxIn": {
+      "value": 45,
+      "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_TAVOnext_US_IM_000034F_65f0.pdf"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://nunababy.com/media/catalog/product/N/u/Nuna_TAVOnext_US_IM_000034F_65f0.pdf"
 }

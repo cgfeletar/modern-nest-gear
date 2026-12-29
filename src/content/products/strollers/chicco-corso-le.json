@@ -45,11 +45,11 @@
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://www.target.com/p/-/A-89291632"
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/full-size/corso-le-modular-stroller/79557.html"
     },
     "oneHandFold": {
       "value": true,
-      "source": "https://www.target.com/p/-/A-89291632"
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/full-size/corso-le-modular-stroller/79557.html"
     },
     "wheels": {
       "value": "Treaded rubber",
@@ -115,7 +115,12 @@
     "weightIncludes": {
       "value": "Toddler setup",
       "source": "https://chiccousa.com/on/demandware.store/Sites-Chicco-Site/default/Product-Variation?pid=79557"
+    },
+    "basketLimitLb": {
+      "value": 10,
+      "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-Chicco-Library/default/dw299fd7db/manuals/strollers/Chicco-Corso-LE-Stroller-Product-Manual.pdf"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://www.chiccousa.com/on/demandware.static/-/Sites-Chicco-Library/default/dw299fd7db/manuals/strollers/Chicco-Corso-LE-Stroller-Product-Manual.pdf"
 }

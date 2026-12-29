@@ -172,7 +172,7 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 
 ### RAVA (`nuna-rava`)
 - [x] Size and weight (16 × 19 × 25 in, 27.9 lb) confirmed on Nuna's US page, Dec 29.
-- [ ] Height limits now come from Nuna's manual. The 2-year warranty is still from Bloomingdale's, recline (10) from Babylist, and the 10-year expiration from Modern Nursery.
+- [ ] Height limits now come from Nuna's manual. Expiration (10 years) comes from Nuna's manual too. The 2-year warranty is still from Bloomingdale's and recline (10) from Babylist.
 
 ### AACE (`nuna-aace`)
 - [ ] No expiration on Nuna's US page. Nuna's global page lists 38 to 60 in, the US page 43 to 60 in. We use the US page.

@@ -50,20 +50,20 @@
     },
     "unfoldedIn": {
       "value": [
-        35,
+        44.4,
         23.8,
         41.1
       ],
-      "source": "https://www.target.com/p/-/A-82689877",
-      "note": "Listed as 41.1 H × 23.8 W × 35 D; Baby Jogger lists the same width and height"
+      "source": "https://help.babyjogger.com/s/article/CITY-SELECT-2-CITY-SELECT-2-ECO-PRODCUT-SPECIFICATIONS",
+      "note": "Length from Baby Jogger's spec sheet; width and height from its product page"
     },
     "frontWheelIn": {
       "value": 7.5,
-      "source": "https://www.target.com/p/-/A-82689877"
+      "source": "https://help.babyjogger.com/s/article/CITY-SELECT-2-CITY-SELECT-2-ECO-PRODCUT-SPECIFICATIONS"
     },
     "rearWheelIn": {
       "value": 11.5,
-      "source": "https://www.target.com/p/-/A-82689877"
+      "source": "https://help.babyjogger.com/s/article/CITY-SELECT-2-CITY-SELECT-2-ECO-PRODCUT-SPECIFICATIONS"
     },
     "wheels": {
       "value": "All-terrain, never-flat",
@@ -97,6 +97,29 @@
     "warranty": {
       "value": "Limited lifetime on the frame",
       "source": "https://www.babyjogger.com/strollers/shop-all-strollers/all-terrain/city-select-2/city-select-2-stroller/SP_1397010.html"
+    },
+    "handlebarMinIn": {
+      "value": 41.1,
+      "source": "https://help.babyjogger.com/s/article/CITY-SELECT-2-CITY-SELECT-2-ECO-PRODCUT-SPECIFICATIONS",
+      "note": "Listed as 41.14 in"
+    },
+    "handlebarMaxIn": {
+      "value": 43.7,
+      "source": "https://help.babyjogger.com/s/article/CITY-SELECT-2-CITY-SELECT-2-ECO-PRODCUT-SPECIFICATIONS"
+    },
+    "seatWidthIn": {
+      "value": 11.4,
+      "source": "https://help.babyjogger.com/s/article/CITY-SELECT-2-CITY-SELECT-2-ECO-PRODCUT-SPECIFICATIONS",
+      "note": "Listed as 11.42 in"
+    },
+    "seatBackIn": {
+      "value": 18.5,
+      "source": "https://help.babyjogger.com/s/article/CITY-SELECT-2-CITY-SELECT-2-ECO-PRODCUT-SPECIFICATIONS"
+    },
+    "childHeightMaxIn": {
+      "value": 40,
+      "source": "https://newellbrands.imgix.net/2d1d6882-ca0d-3d16-8971-5d342f06021f/2d1d6882-ca0d-3d16-8971-5d342f06021f.pdf",
+      "note": "From the second seat kit instructions"
     }
   },
   "conflicts": []

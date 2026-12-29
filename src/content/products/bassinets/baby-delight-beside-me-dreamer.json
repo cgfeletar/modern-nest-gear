@@ -24,7 +24,8 @@
   "specs": {
     "weightLimitLb": {
       "value": 20,
-      "source": "https://www.target.com/p/product/-/A-94817382"
+      "source": "https://www.babydelight.com/products/beside-me%E2%84%A2-dreamer-bassinet-bedside-sleeper-tan-sherpa",
+      "note": "Some Baby Delight manuals say 30 lb. We show the lower number; go by the label on yours"
     },
     "ageRange": {
       "value": "0 to 5 months",
@@ -73,6 +74,10 @@
       "value": 30,
       "source": "https://www.babydelight.com/products/beside-me-dreamer-bassinet-bedside-sleeper-charcoal-tweed",
       "note": "And at least 22 in"
+    },
+    "useLimit": {
+      "value": "Baby pushes up on hands and knees, or reaches 20 lb",
+      "source": "https://www.babydelight.com/products/beside-me%E2%84%A2-dreamer-bassinet-bedside-sleeper-tan-sherpa"
     }
   },
   "conflicts": []

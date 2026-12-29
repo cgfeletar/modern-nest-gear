@@ -87,13 +87,14 @@
     },
     "faaApproved": {
       "value": true,
-      "source": "https://www.target.com/p/-/A-82286566",
-      "note": "Answered by Graco on Target; harness modes"
+      "source": "https://www.manualslib.com/manual/2079667/Graco-Slimfit3-Lx.html",
+      "note": "With the harness, on forward-facing aircraft seats"
     },
     "noRethread": {
       "value": true,
       "source": "https://www.target.com/p/product/-/A-82136123"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://www.manualslib.com/manual/2079667/Graco-Slimfit3-Lx.html"
 }

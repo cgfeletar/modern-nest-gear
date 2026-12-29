@@ -63,16 +63,16 @@
     },
     "convertsToToddler": {
       "value": true,
-      "source": "https://www.target.com/p/lalo-high-chair-sage/-/A-93939076",
-      "note": "With add-on accessories sold separately"
+      "source": "https://help.meetlalo.com/article/9cp1k5x873-what-s-included-with-the-purchase-of-the-chair",
+      "note": "Conversion parts sold separately"
     },
     "convertsTo": {
       "value": "Booster seat and play chair (kits sold separately)",
-      "source": "https://www.target.com/p/lalo-high-chair-sage/-/A-93939076"
+      "source": "https://help.meetlalo.com/article/9cp1k5x873-what-s-included-with-the-purchase-of-the-chair"
     },
     "material": {
-      "value": "ABS plastic seat; FSC-certified beechwood legs",
-      "source": "https://potterybarnkids.com/products/lalo-the-chair-and-infant-bundle"
+      "value": "Plastic seat; FSC-certified beech legs",
+      "source": "https://www.meetlalo.com/products/the-chair"
     },
     "priceUsd": {
       "value": 225,
@@ -121,7 +121,7 @@
     },
     "soldSeparately": {
       "value": "Booster seat and play chair kits",
-      "source": "https://www.target.com/p/lalo-high-chair-sage/-/A-93939076"
+      "source": "https://help.meetlalo.com/article/9cp1k5x873-what-s-included-with-the-purchase-of-the-chair"
     }
   },
   "conflicts": []
