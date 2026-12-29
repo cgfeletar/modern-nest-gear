@@ -12,6 +12,7 @@ Status: approved by Caitlyn 2026-12-05 (user gate 1). Last updated 2026-12-05.
 | `/best/<slug>` | "Best for" list: the rule stated up top, matching products in a table with the matching column tinted, short notes on trade-offs | "Check price" |
 | `/compare/<a>-vs-<b>` | Head-to-head: two columns, differences highlighted | "Check price" |
 | `/strollers/single`, `/strollers/double` | Stroller tables split by seats; single-to-doubles on both (added Dec 6) | Compare |
+| `/registry` | Registry checklist: six big items, what each does, smallest sizes with a floor plan, how long each lasts (added Dec 29) | Compare |
 | `/how-we-get-our-numbers` | Methodology: sources, conflicts, measurement terms, update schedule | Trust |
 | `/disclosure` | Affiliate disclosure | |
 | `/privacy` | Privacy (from the starter, updated for analytics and affiliate cookies) | |
