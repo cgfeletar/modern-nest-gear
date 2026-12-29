@@ -33,7 +33,7 @@ D. **No safety advice beyond the label.** Repeat the manufacturer's limits (weig
 
 E. **Affiliate disclosure on every page with a retailer link**, above the first link, plus a full disclosure page. Amazon's required line ("As an Amazon Associate I earn from qualifying purchases") goes in the footer and on the disclosure page once the account is approved. Retailer links use `rel="sponsored noopener"`.
 
-F. **No scraped product photos.** Use the category line drawings until images come through an approved retailer image API.
+F. **No scraped product photos.** Use Caitlyn's category icons and paintings (DESIGN.md §6) until images come through an approved retailer image API.
 
 G. **"Best for" pages are generated from data, with guardrails.** Each is a saved filter defined in `src/content/best/<slug>.json` with a measurable rule. A page only builds if at least 5 non-recalled products match. Never create a page per possible filter combination.
 
