@@ -12,10 +12,10 @@ Calm, warm and organized, like a well-kept notebook from your most organized fri
 
 ## Logo
 
-Chosen 2026-12-05: **M2, the pram on a ruler.** A pram (sage outline, tan hood) rolling along a ruler in tan, so it reads as "baby gear, measured."
+Updated 2026-12-29 from Caitlyn's drawing: **the stroller on a ruler.** A modern stroller (green outline, tan hood, crossed frame, big wheels) rolling along a rust ruler, so it reads as "baby gear, measured."
 
-- `src/assets/brand/mark.svg`: full mark for light backgrounds (header, footer, print). Ruler ticks every 12 units, long and short.
-- `src/assets/brand/badge.svg` (also `public/favicon.svg`): cream mark on a deep green circle, simplified ruler with 5 ticks so it holds up at 16 to 64px. Used for the favicon, apple touch icon and Pinterest avatar.
+- `src/assets/brand/mark.svg`: full mark for light backgrounds (header, footer, print). Nine ruler ticks, long and short.
+- `src/assets/brand/badge.svg` (also `public/favicon.svg`): cream mark on a deep green circle, drawn simpler (no hood ribs or crossed frame, thicker lines, 5 ruler ticks) so it holds up at 16 to 64px. Used for the favicon, apple touch icon and Pinterest avatar.
 - Wordmark: "Modern Nest Gear" set in Solway 500, live text next to the mark in the header (not outlined in the SVG). Optional tagline in DM Sans: "Baby gear, by the numbers."
 - Clear space: at least half the mark's height on every side. Minimum size: mark 32px, badge 16px.
 - Don't recolor the hood or ruler, add shadows, or put the full mark on deep green (use the badge there).
