@@ -27,15 +27,15 @@
         8,
         33
       ],
-      "source": "https://www.target.com/p/-/-/A-77526766"
+      "source": "https://mobywrap.com/products/wrap-classic-black"
     },
     "wearerSizes": {
-      "value": "One size fits all",
-      "source": "https://www.target.com/p/-/-/A-77526766"
+      "value": "One size, petite to plus",
+      "source": "https://mobywrap.com/products/wrap-classic-black"
     },
     "positions": {
       "value": "Front facing in, hip",
-      "source": "https://www.target.com/p/-/-/A-77526766"
+      "source": "https://mobywrap.com/products/wrap-classic-black"
     },
     "facingOut": {
       "value": false,
@@ -43,7 +43,7 @@
     },
     "hipCarry": {
       "value": true,
-      "source": "https://www.target.com/p/-/-/A-77526766"
+      "source": "https://mobywrap.com/products/wrap-classic-black"
     },
     "weightLb": {
       "value": 1.5,
@@ -64,7 +64,8 @@
     },
     "machineWashable": {
       "value": true,
-      "source": "https://www.target.com/p/-/-/A-77526766"
+      "source": "https://mobywrap.com/products/wrap-classic-black",
+      "note": "Cold, gentle cycle"
     },
     "warranty": {
       "value": "2 years",
@@ -72,7 +73,7 @@
     },
     "backCarry": {
       "value": false,
-      "source": "https://www.target.com/p/-/-/A-77526766",
+      "source": "https://mobywrap.com/products/wrap-classic-black",
       "note": "Not one of the positions listed"
     },
     "priceUsd": {

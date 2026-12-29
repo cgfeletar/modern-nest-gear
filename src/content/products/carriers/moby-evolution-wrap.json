@@ -23,15 +23,16 @@
         8,
         33
       ],
-      "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586"
+      "source": "https://mobywrap.com/products/moby-wrap-evolution-terracotta",
+      "note": "The 33 lb is from Moby's US page. A Moby instruction sheet gives 8 to 30 lb, so go by the one that came with yours"
     },
     "ageRange": {
-      "value": "Newborn and up",
-      "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586"
+      "value": "Newborn to 33 lb",
+      "source": "https://mobywrap.com/products/moby-wrap-evolution-terracotta"
     },
     "wearerSizes": {
-      "value": "Women XXS to XXL (00 to 20); men XS to XXL",
-      "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586"
+      "value": "One size fits all",
+      "source": "https://mobywrap.com/products/moby-wrap-evolution-terracotta"
     },
     "positions": {
       "value": "Front facing in, hip",
@@ -39,11 +40,11 @@
     },
     "hipCarry": {
       "value": true,
-      "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586"
+      "source": "https://stripeystork.org.uk/wp-content/uploads/2025/09/Moby-Wrap-Evolution.pdf"
     },
     "fabric": {
       "value": "70% viscose, 30% cotton knit",
-      "source": "https://www.target.com/p/moby-evolution-wrap-baby-carrier/-/A-51122586"
+      "source": "https://mobywrap.com/products/moby-wrap-evolution-terracotta"
     },
     "hipHealthy": {
       "value": true,

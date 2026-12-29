@@ -24,7 +24,7 @@
   "specs": {
     "weightLb": {
       "value": 32.3,
-      "source": "https://www.albeebaby.com/collections/jogging-strollers/products/bob-alterrain-pro-single-jogging-stroller-black"
+      "source": "https://www.bobgear.com/adventure-guides-and-product-usage-tips/2024/9/25/choosing-the-perfect-bob-gear-jogging-stroller-a-guide-for-expecting-and-new-parents"
     },
     "foldedIn": {
       "value": [
@@ -41,7 +41,7 @@
         25.5,
         45.5
       ],
-      "source": "https://www.locally.com/product/794151/bob-gear-alterrain-pro-jogging-stroller"
+      "source": "https://www.bobgear.com/adventure-guides-and-product-usage-tips/2024/9/25/choosing-the-perfect-bob-gear-jogging-stroller-a-guide-for-expecting-and-new-parents"
     },
     "handlebarMinIn": {
       "value": 31,
@@ -53,7 +53,8 @@
     },
     "seatLimitLb": {
       "value": 75,
-      "source": "https://www.albeebaby.com/collections/sale/products/bob-alterrain-pro-single-jogging-stroller-black"
+      "source": "https://www.bobgear.com/adventure-guides-and-product-usage-tips/2024/9/25/choosing-the-perfect-bob-gear-jogging-stroller-a-guide-for-expecting-and-new-parents",
+      "note": "Child plus luggage. Anything in the basket or pockets counts toward the 75 lb"
     },
     "childHeightMaxIn": {
       "value": 44,
@@ -61,11 +62,11 @@
     },
     "oneHandFold": {
       "value": true,
-      "source": "https://www.potterybarnkids.com/products/bob-gear-alterrain-pro-jogging-stroller/"
+      "source": "https://www.bobgear.com/adventure-guides-and-product-usage-tips/2024/9/25/choosing-the-perfect-bob-gear-jogging-stroller-a-guide-for-expecting-and-new-parents"
     },
     "selfStanding": {
       "value": true,
-      "source": "https://www.potterybarnkids.com/products/bob-gear-alterrain-pro-jogging-stroller/"
+      "source": "https://www.bobgear.com/adventure-guides-and-product-usage-tips/2024/9/25/choosing-the-perfect-bob-gear-jogging-stroller-a-guide-for-expecting-and-new-parents"
     },
     "suspension": {
       "value": "SmoothShox",

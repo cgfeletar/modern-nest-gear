@@ -49,8 +49,7 @@
     },
     "ageRange": {
       "value": "At least 4 years; 44 to 57 in",
-      "source": "https://www.target.com/p/product/-/A-85294254",
-      "note": "Answered by Chicco on Target"
+      "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-Chicco-Library/default/dwe548f772/manuals/car-seats/chicco-kidfit-plus-booster-car-seat-manual-2022.pdf"
     },
     "installMethods": {
       "value": "Quick-release LATCH with SuperCinch tightener, plus the vehicle belt",
@@ -75,7 +74,13 @@
     "noAddedFr": {
       "value": true,
       "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/kidfit-cleartex-plus-2-in-1-belt-positioning-booster-car-seat---drift/00079627120070.html"
+    },
+    "expirationYears": {
+      "value": 8,
+      "source": "https://carseat.org/wp-content/uploads/2025/12/Chicco-KidfitPlus-22ng.pdf",
+      "note": "From the date of manufacture"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://www.chiccousa.com/on/demandware.static/-/Sites-Chicco-Library/default/dwe548f772/manuals/car-seats/chicco-kidfit-plus-booster-car-seat-manual-2022.pdf"
 }

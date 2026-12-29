@@ -4,7 +4,7 @@
   "model": "Linen Ring Sling",
   "category": "carriers",
   "subtype": "Sling",
-  "summary": "A 100% linen ring sling: on in seconds, folds into a diaper bag. Front or hip, 8 to 35 lb, standard or long.",
+  "summary": "A 100% linen ring sling: on in seconds, folds into a diaper bag. Front or hip, 7 to 35 lb, standard or long.",
   "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
@@ -24,10 +24,10 @@
   "specs": {
     "childWeightLb": {
       "value": [
-        8,
+        7,
         35
       ],
-      "source": "https://www.target.com/p/-/A-80337064"
+      "source": "https://wildbird.co/blogs/news/baby-carrier-weight-limits"
     },
     "ageRange": {
       "value": "0 to 36 months",
@@ -35,7 +35,7 @@
     },
     "wearerSizes": {
       "value": "Standard 74 in fits most; long 90 in for plus-size or 6 ft+",
-      "source": "https://www.babylist.com/gp/wildbird-linen-ring-sling/20387/1423027"
+      "source": "https://wildbird.co/products/sparrow-solid"
     },
     "positions": {
       "value": "Front and hip",

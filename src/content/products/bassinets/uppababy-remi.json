@@ -35,8 +35,8 @@
       "note": "Bassinet; playard to 35 in tall"
     },
     "useLimit": {
-      "value": "Bassinet: baby can push up on hands and knees or roll over, or reaches 20 lb",
-      "source": "https://www.babylist.com/gp/uppababy-remi-travel-crib-playard/24435/1052638"
+      "value": "Bassinet: baby begins to push up on hands and knees, or reaches 20 lb. Playard: child can climb out, or reaches 35 in",
+      "source": "https://back.prod.uppababy.com/media/06/b9/4a/1748279563/1601-REM-US_RemiManual_010424.pdf"
     },
     "dimsIn": {
       "value": [
@@ -77,5 +77,6 @@
       "source": "https://uppababy.com/at-home/playard/remi/"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://back.prod.uppababy.com/media/06/b9/4a/1748279563/1601-REM-US_RemiManual_010424.pdf"
 }
