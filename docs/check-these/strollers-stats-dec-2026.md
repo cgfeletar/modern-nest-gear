@@ -22,7 +22,7 @@
 - [ ] **YOYO3 weight.** We show 13.7 lb from Babylist. Stokke's UK comparison page says 7 kg (15.4 lb) for both versions, and Stokke's support page says the frame went up from 6.2 kg to 7 kg.
 - [ ] **Vista V2 seat limit.** Dillard's says "Birth to 20 lbs" for the toddler seat, which looks like the bassinet's limit. Left out. Dillard's may not have it in stock, and Pottery Barn Kids says it's no longer available there.
 - [ ] **Cruz V2 and Urban Glide 3 sizes.** REI doesn't label length, width and height. We matched them by comparing with the folded size and Thule's 27.2 in doorway width.
-- [ ] **Donkey 5** is out of stock in every color we saw at Bugaboo. For recalls, a CPSC search shows nothing that names the Donkey 5, but there is a 2013 recall of Bugaboo strollers. We only saw its title, so please open it and confirm it's the older models: https://www.cpsc.gov/Recalls/2013/Bugaboo-Recalls-Strollers-Due-to-Fall-and-Choking-Hazards
+- [ ] **Donkey 5** is out of stock in every color we saw at Bugaboo.
 - [ ] **Butterfly 2 car seat adapters** are $69.95 at Strolleria. Not added: we have no regular price for the Butterfly 2, and no page says the adapters fit the Plus.
 
 ## Not added
@@ -30,6 +30,9 @@
 - [ ] **UPPAbaby Minu V2.** UPPAbaby's Minu V2 address shows the same weight, size and wording as the V3, so it may just be showing the V3. Needs a V2 manual or an older store page.
 - [ ] **Thule Urban Glide 2.** Sun & Ski has enough specs (25 lb, 34.2 × 27.2 × 13.3 in folded), but we found no Thule US page for it and did not run its recall check.
 - [ ] **Not checked for a newer or older version:** Joolz, Baby Jogger, Cybex, Nuna MIXX, TRIV and TRVL, UPPAbaby Ridge, Thule Spring, Chicco, Graco, Evenflo, gb, Joovy, Zoe. A Walmart listing mentions a Baby Jogger City Mini GT3; look into that first.
+
+- [ ] **YOYO3 as a double.** It could join a second YOYO with the YOYO connect, but Stokke has discontinued that part, so the YOYO3 stays off the doubles page.
+- [x] **Donkey 5 recall.** Opened the 2013 Bugaboo recall: it covers the original Donkey sold January 2011 to December 2012, not the Donkey 5.
 
 ## Still blank
 

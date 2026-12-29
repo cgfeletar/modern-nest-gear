@@ -131,11 +131,6 @@
       "value": "Two steps, one hand on the second",
       "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences"
     },
-    "convertsToDouble": {
-      "value": true,
-      "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences",
-      "note": "With YOYO connect (sold separately)"
-    },
     "bumperBar": {
       "value": false,
       "source": "https://www.stokke.com/GBR/en-gb/landing/yoyo3-vs-yoyo5-differences",
