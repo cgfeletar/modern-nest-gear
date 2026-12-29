@@ -12,11 +12,11 @@ Calm, warm and organized, like a well-kept notebook from your most organized fri
 
 ## Logo
 
-Chosen 2026-12-05: **M2, the pram on a ruler.** A pram (sage outline, tan hood) rolling along a ruler in tan, so it reads as "baby gear, measured."
+Updated 2026-12-29 from Caitlyn's drawing: **the stroller on a ruler.** A modern stroller (green outline, tan hood, crossed frame, big wheels) rolling along a rust ruler, so it reads as "baby gear, measured."
 
-- `src/assets/brand/mark.svg`: full mark for light backgrounds (header, footer, print). Ruler ticks every 12 units, long and short.
-- `src/assets/brand/badge.svg` (also `public/favicon.svg`): cream mark on a deep green circle, simplified ruler with 5 ticks so it holds up at 16 to 64px. Used for the favicon, apple touch icon and Pinterest avatar.
-- Wordmark: "Modern Nest Gear" set in Fraunces 400, live text next to the mark in the header (not outlined in the SVG). Optional tagline in DM Sans: "Baby gear, by the numbers."
+- `src/assets/brand/mark.svg`: full mark for light backgrounds (header, footer, print). Nine ruler ticks, long and short.
+- `src/assets/brand/badge.svg` (also `public/favicon.svg`): cream mark on a deep green circle, drawn simpler (no hood ribs or crossed frame, thicker lines, 5 ruler ticks) so it holds up at 16 to 64px. Used for the favicon, apple touch icon and Pinterest avatar.
+- Wordmark: "Modern Nest Gear" set in Solway 500, live text next to the mark in the header (not outlined in the SVG). Optional tagline in DM Sans: "Baby gear, by the numbers."
 - Clear space: at least half the mark's height on every side. Minimum size: mark 32px, badge 16px.
 - Don't recolor the hood or ruler, add shadows, or put the full mark on deep green (use the badge there).
 
@@ -46,8 +46,8 @@ Rules: rust is for buy buttons, so the money click stands out on a screen of sag
 
 | Role | Family | Weight | Size desktop / phone | Notes |
 | --- | --- | --- | --- | --- |
-| Display (h1) | Fraunces | 400 | 52px / 36px | Optical size high, soft. Sentence case. |
-| Headings (h2, h3) | Fraunces | 400 | 30px, 22px / 26px, 20px | |
+| Display (h1) | Solway | 500 | 52px / 36px | Sentence case. No italic: Solway has none, so accent a phrase with color. |
+| Headings (h2, h3) | Solway | 500 | 30px, 22px / 26px, 20px | |
 | Body | DM Sans | 400 | 17px / 17px | Line height 1.6 |
 | Table cells | DM Sans | 400 | 15px / 14px | `font-variant-numeric: tabular-nums` (confirm the font supports it at build) |
 | Small, labels | DM Sans | 500 | 13px / 13px | Group labels in small caps with light letter spacing |
@@ -79,7 +79,7 @@ Source: Google Fonts, self-hosted through Astro's font API. Two families only.
 - Buttons: 12px radius. Primary (`Check price`) is rust with white text. Secondary is outline in sage with primary-green text. Press scales to 0.98.
 - Links: primary green, underline offset 3px, thicker underline on hover.
 - Filter chips: pill shape. Inactive: sage outline, primary text. Active: primary fill, cream text, small check icon.
-- Stat cards (like the reference's progress cards): the key number large in Fraunces, label small and muted, an optional ring or bar in sage.
+- Stat cards (like the reference's progress cards): the key number large in Solway, label small and muted, an optional ring or bar in sage.
 - Cards: 16px radius, hairline border, 24px padding.
 - Badges: "Last checked Dec 2026" (muted), "Recall issued" (alert colors), "Sources disagree" (tan outline).
 - Header: not sticky. Logo wordmark left, category links, search icon. On phones: wordmark, search, menu.
@@ -94,7 +94,7 @@ Source: Google Fonts, self-hosted through Astro's font API. Two families only.
 - Which to use: line icons for small or repeated spots (chips, list cards, product pages), paintings where the picture is the point.
 - Cribs and bassinets are always shown empty: no blankets, pillows or toys. The crib painting had its blanket removed for this.
 - One line style and one painted style. No other icon sets, no stock photos.
-- Pinterest images: 1000 x 1500, cream background, Fraunces title, the key number large ("Folds to 30 in"), wordmark at the bottom.
+- Pinterest images: 1000 x 1500, cream background, Solway title, the key number large ("Folds to 30 in"), wordmark at the bottom.
 
 ### Home page exceptions (approved by Caitlyn, Dec 2026)
 

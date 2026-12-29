@@ -13,11 +13,10 @@ export default defineConfig({
   // Astro self-hosts them; no runtime requests to Google.
   fonts: [
     {
-      provider: fontProviders.local(), name: 'Fraunces', cssVariable: '--font-display', fallbacks: ['Georgia', 'serif'],
+      // One weight and no italic: Solway doesn't have an italic, so never set display text in one.
+      provider: fontProviders.local(), name: 'Solway', cssVariable: '--font-display', fallbacks: ['Georgia', 'serif'],
       options: { variants: [
-        { src: ['./node_modules/@fontsource/fraunces/files/fraunces-latin-400-normal.woff2'], weight: 400, style: 'normal' },
-        { src: ['./node_modules/@fontsource/fraunces/files/fraunces-latin-500-normal.woff2'], weight: 500, style: 'normal' },
-        { src: ['./node_modules/@fontsource/fraunces/files/fraunces-latin-400-italic.woff2'], weight: 400, style: 'italic' },
+        { src: ['./node_modules/@fontsource/solway/files/solway-latin-500-normal.woff2'], weight: 500, style: 'normal' },
       ] },
     },
     {
