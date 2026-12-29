@@ -80,6 +80,10 @@
     "status": {
       "value": "Current",
       "source": "https://babytula.com/collections/all"
+    },
+    "minHeightIn": {
+      "value": 32,
+      "source": "https://babytula.com/products/kid-carrier-cotton-play"
     }
   },
   "conflicts": []

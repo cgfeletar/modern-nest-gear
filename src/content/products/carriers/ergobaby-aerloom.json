@@ -70,6 +70,17 @@
     "newbornNoInsert": {
       "value": true,
       "source": "https://ergobaby.com/en-us/blogs/tiny-adventures/ergobaby-carriers-whats-the-difference"
+    },
+    "minHeightIn": {
+      "value": 20,
+      "source": "https://ergobaby.com/en-us/products/aerloom-baby-carrier?general_color=122&jumpTo=instructions_manuals",
+      "note": "In newborn mode"
+    },
+    "priceUsd": {
+      "value": 249,
+      "source": "https://ergobaby.com/en-us/products/aerloom-baby-carrier?general_color=122&jumpTo=instructions_manuals",
+      "note": "Regular price",
+      "asOf": "2026-12-28"
     }
   },
   "conflicts": []

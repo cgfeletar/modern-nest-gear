@@ -73,3 +73,19 @@ more('solly-baby-wrap', dict(z_all='https://sollybaby.com/collections/wraps'), p
 MOBY = dict(z_all='https://mobywrap.com/collections/moby-baby-wrap-carriers')
 more('moby-classic-wrap', MOBY, priceUsd=(45, 'z_all', 'Most solid colors; prints cost $50 to $55', D), status=('Current', 'z_all'))
 more('moby-evolution-wrap', MOBY, priceUsd=(55, 'z_all', 'Regular price in the Hopscotch print', D))
+
+# Minimum child height, plus weights and waists seen on the same pages.
+HELP = 'https://help.ergobaby.com/hc/en-us/articles/'
+more('babybjorn-harmony', minHeightIn=(21, '@childHeightIn'))
+more('babybjorn-mini', minHeightIn=(21, '@childHeightIn'))
+more('tula-kid-carrier', minHeightIn=(32, '@positions'))
+more('ergobaby-omni-deluxe', dict(z_help=HELP + '47788756996635-What-Is-the-weight-and-size-range-for-the-Omni-Deluxe-Carrier'),
+ minHeightIn=(20, 'z_help'), waistIn=([26, 55], 'z_help'))
+more('ergobaby-aerloom', dict(z_ea='https://ergobaby.com/en-us/products/aerloom-baby-carrier?general_color=122&jumpTo=instructions_manuals'),
+ minHeightIn=(20, 'z_ea', 'In newborn mode'), priceUsd=(249, 'z_ea', 'Regular price', D))
+more('ergobaby-embrace', dict(z_w=HELP + '47788741955739-What-is-the-weight-of-the-Embrace-carrier', z_man='https://ergobaby.com/cdn/shop/files/Instructions_Manual_-_Embrace.pdf?v=11765452333681230108'),
+ weightLb=(1.1, 'z_w', 'Listed as 17 oz (480 g) for the knit version'), facingOutFrom=('26 in tall and over 5 months, with strong head and neck control', 'z_man'))
+more('ergobaby-alta-hip-seat', dict(z_man='https://ergobaby.com/cdn/shop/files/IM_ALTA_HIP_250305-V1.pdf?v=2719646922186698185'),
+ facingOutFrom=('15 lb, about 5 months', 'z_man', 'With the removable panel on; 17 lb, about 6 months, on the hip seat alone'),
+ backCarryFrom=('17 lb, about 6 months', 'z_man'))
+more('cybex-coya', minHeightIn=(19.6, 'cc'), priceUsd=(299.95, 'cc', 'Regular price', D))

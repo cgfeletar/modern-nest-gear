@@ -82,6 +82,15 @@
     "status": {
       "value": "Current",
       "source": "https://ergobaby.com/en-us/collections/baby-carriers"
+    },
+    "facingOutFrom": {
+      "value": "15 lb, about 5 months",
+      "source": "https://ergobaby.com/cdn/shop/files/IM_ALTA_HIP_250305-V1.pdf?v=2719646922186698185",
+      "note": "With the removable panel on; 17 lb, about 6 months, on the hip seat alone"
+    },
+    "backCarryFrom": {
+      "value": "17 lb, about 6 months",
+      "source": "https://ergobaby.com/cdn/shop/files/IM_ALTA_HIP_250305-V1.pdf?v=2719646922186698185"
     }
   },
   "conflicts": []

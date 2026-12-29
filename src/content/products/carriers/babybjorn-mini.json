@@ -93,6 +93,10 @@
     "facingOutFrom": {
       "value": "5 months",
       "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/?attribute_pa_color=sort&attribute_pa_material=cotton"
+    },
+    "minHeightIn": {
+      "value": 21,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/"
     }
   },
   "conflicts": [],
