@@ -35,11 +35,11 @@
     },
     "waistIn": {
       "value": [
-        25.7,
-        55.1
+        26,
+        55
       ],
-      "source": "https://www.babylist.com/gp/ergobaby-omni-lite-carrier/84324/3369833",
-      "note": "Babylist quoting Ergobaby"
+      "source": "https://help.ergobaby.com/hc/en-us/articles/47788756996635-What-Is-the-weight-and-size-range-for-the-Omni-Deluxe-Carrier",
+      "note": "Ergobaby gives this range for all its carriers"
     },
     "wearerSizes": {
       "value": "Petite to 4XL",

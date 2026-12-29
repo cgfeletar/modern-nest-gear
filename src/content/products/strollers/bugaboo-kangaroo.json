@@ -4,13 +4,13 @@
   "model": "Kangaroo",
   "category": "strollers",
   "subtype": "Single to double",
-  "summary": "An inline single-to-double: the sibling seat goes in front rather than below. Sources disagree on its weight by almost 9 lb, so check what's included in each number.",
+  "summary": "An inline single-to-double: the sibling seat goes in front rather than below. It weighs 28.77 lb fully assembled, and the basket holds 70 L.",
   "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-05"
   },
-  "productUrl": "https://www.bugaboo.com/us-en/bugaboo-kangaroo",
+  "productUrl": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-PM008140.html",
   "retailers": [
     {
       "name": "Target",
@@ -23,37 +23,38 @@
   ],
   "specs": {
     "weightLb": {
-      "value": 28.76,
-      "source": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/"
+      "value": 28.77,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-PM008140.html"
     },
     "foldedIn": {
       "value": [
-        19.75,
-        24.5,
-        38
+        19.6,
+        24.4,
+        38.1
       ],
-      "source": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/",
-      "note": "One-piece fold; two-piece fold is 36.25 × 21 × 14.25 in"
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-PM008140.html",
+      "note": "One piece. As two pieces: 36.22 × 20.87 × 14.17 in"
     },
     "unfoldedIn": {
       "value": [
-        39.25,
-        24.5,
-        44.5
+        39.3,
+        24.4,
+        44.49
       ],
-      "source": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/"
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-PM008140.html"
     },
     "handlebarMinIn": {
-      "value": 39,
-      "source": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/"
+      "value": 38.9,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-PM008140.html"
     },
     "handlebarMaxIn": {
       "value": 42.5,
-      "source": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/"
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-PM008140.html"
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://www.potterybarnkids.com/products/bugaboo-kangaroo-stroller/"
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-PM008140.html",
+      "note": "Main seat; the sibling seat holds up to 40 lb"
     },
     "childHeightMaxIn": {
       "value": 42,
@@ -101,7 +102,7 @@
     },
     "seatWidthIn": {
       "value": 12.2,
-      "source": "https://www.albeebaby.com/collections/bugaboo-kangaroo-strollers",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-PM008140.html",
       "note": "Seat length 19.7 in"
     },
     "suspension": {
@@ -145,18 +146,15 @@
     "basketSize": {
       "value": "70 L",
       "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-PM008140.html"
+    },
+    "weightIncludes": {
+      "value": "Fully assembled",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-PM008140.html"
+    },
+    "warranty": {
+      "value": "4 years, extended",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-kangaroo/bugaboo-kangaroo-stroller-PM008140.html"
     }
   },
-  "conflicts": [
-    {
-      "spec": "weightLb",
-      "otherValue": 20,
-      "source": "https://www.babylist.com/gp/bugaboo-kangaroo-stroller/80467/2927289.md"
-    },
-    {
-      "spec": "weightLb",
-      "otherValue": 24.47,
-      "source": "https://www.target.com/p/-/A-93643359"
-    }
-  ]
+  "conflicts": []
 }

@@ -24,12 +24,12 @@
     },
     "foldedIn": {
       "value": [
-        21.6,
-        16.9,
-        6.8
+        23.4,
+        19.5,
+        7.5
       ],
-      "source": "https://albeebaby.com/baby-jogger-city-tour-2-stroller-jet.html",
-      "note": "Listed as 6.8 H × 16.9 W × 21.6 L"
+      "source": "https://babyjoggerstrollers.com.au/products/city-tour-2",
+      "note": "Baby Jogger Australia lists H 59.5 × W 49.5 × D 19 cm"
     },
     "unfoldedIn": {
       "value": [
@@ -89,15 +89,6 @@
     }
   },
   "conflicts": [
-    {
-      "spec": "foldedIn",
-      "otherValue": [
-        23,
-        19.4,
-        7.4
-      ],
-      "source": "https://www.snugglebugz.ca/learning_centre/baby-jogger-city-tour-2-stroller-review"
-    },
     {
       "spec": "flatForNewborn",
       "otherValue": "Seat from 6 months",

@@ -121,7 +121,7 @@
         29.5,
         40
       ],
-      "source": "https://strolleria.com/products/bumbleride-indie-twin-double-jogging-stroller"
+      "source": "https://bumbleride.com/products/indie-twin-double-stroller"
     },
     "rainCover": {
       "value": false,
@@ -129,17 +129,7 @@
       "note": "Sold separately"
     }
   },
-  "conflicts": [
-    {
-      "spec": "unfoldedIn",
-      "otherValue": [
-        46,
-        30,
-        40
-      ],
-      "source": "https://www.kidslandusa.com/products/bumbleride-indie-twin-jogging-stroller"
-    }
-  ],
+  "conflicts": [],
   "addOns": [
     {
       "name": "Rain cover",

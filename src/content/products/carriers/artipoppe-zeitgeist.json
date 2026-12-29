@@ -4,7 +4,7 @@
   "model": "Zeitgeist",
   "category": "carriers",
   "subtype": "Structured",
-  "summary": "The fancy one: jacquard and natural-fiber fabrics, newborn ready, 7 to 45 lb, front, back and hip carry. One size for wearers.",
+  "summary": "The fancy one: jacquard and natural-fiber fabrics, 7 to 45 lb, newborn ready. Carries facing in, facing out or on your back, and one size fits every wearer.",
   "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
@@ -34,21 +34,17 @@
       "source": "https://artipoppe.com/ko/size-guide/"
     },
     "positions": {
-      "value": "Front, back and hip",
-      "source": "https://artipoppe.com/ko/size-guide/"
+      "value": "Front facing in, front facing out, back",
+      "source": "https://artipoppe.com/three-ergonomic-carry-positions/"
     },
     "facingOut": {
       "value": true,
-      "source": "https://www.babylist.com/gp/artipoppe-zeitgeist-baby-carrier/84653/3416854",
-      "note": "Uses a facing-out insert"
-    },
-    "hipCarry": {
-      "value": true,
-      "source": "https://artipoppe.com/ko/size-guide/"
+      "source": "https://artipoppe.com/three-ergonomic-carry-positions/",
+      "note": "With the insert that comes with it"
     },
     "backCarry": {
       "value": true,
-      "source": "https://artipoppe.com/ko/size-guide/"
+      "source": "https://artipoppe.com/three-ergonomic-carry-positions/"
     },
     "fabric": {
       "value": "Jacquard blends of natural fibers; varies by design",
@@ -57,6 +53,18 @@
     "hipHealthy": {
       "value": true,
       "source": "https://artipoppe.com/size-guide/"
+    },
+    "carryPositions": {
+      "value": 3,
+      "source": "https://artipoppe.com/three-ergonomic-carry-positions/"
+    },
+    "facingOutFrom": {
+      "value": "6 months",
+      "source": "https://artipoppe.com/three-ergonomic-carry-positions/"
+    },
+    "backCarryFrom": {
+      "value": "6 months",
+      "source": "https://shop.artipoppe.com/us/zeitgeist-baby-carrier/1206-zeitgeist-baby-tweed-bw"
     }
   },
   "conflicts": []

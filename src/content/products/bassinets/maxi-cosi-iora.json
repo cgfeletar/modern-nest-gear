@@ -30,14 +30,6 @@
       "value": "Baby can push up on hands and knees, or reaches 20 lb, whichever comes first",
       "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079"
     },
-    "dimsIn": {
-      "value": [
-        38,
-        25.8,
-        36
-      ],
-      "source": "https://www.babylist.com/gp/maxi-cosi-iora-bedside-bassinet/21948/1550992"
-    },
     "mattressIn": {
       "value": [
         32,
@@ -46,8 +38,8 @@
       "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079"
     },
     "weightLb": {
-      "value": 24.5,
-      "source": "https://www.babylist.com/gp/maxi-cosi-iora-bedside-bassinet/21948/1550992"
+      "value": 24,
+      "source": "https://consumercare.maxicosi.com/s/product/bt079fjcm/01t5G000006tKOkQAM?language=en_US"
     },
     "heightPositions": {
       "value": 4,
@@ -91,22 +83,14 @@
     "status": {
       "value": "Current",
       "source": "https://maxicosi.com/products/iora-bedside-bassinet-bt079"
+    },
+    "footprintIn": {
+      "value": [
+        38.5,
+        26
+      ],
+      "source": "https://consumercare.maxicosi.com/s/product/bt079fjcm/01t5G000006tKOkQAM?language=en_US"
     }
   },
-  "conflicts": [
-    {
-      "spec": "dimsIn",
-      "otherValue": [
-        40.5,
-        17.5,
-        27
-      ],
-      "source": "https://www.target.com/p/-/A-91215387"
-    },
-    {
-      "spec": "weightLb",
-      "otherValue": 24,
-      "source": "https://www.target.com/p/-/A-91215387"
-    }
-  ]
+  "conflicts": []
 }

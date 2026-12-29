@@ -22,8 +22,8 @@
   "specs": {
     "weightLb": {
       "value": 13.7,
-      "source": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2073006",
-      "note": "6+ version"
+      "source": "https://support.stokke.com/hc/en-us/articles/45371116881041-Versions-compatibility-Stokke-YOYO",
+      "note": "Stokke lists 6.2 kg for the frame before the YOYO5"
     },
     "foldedIn": {
       "value": [
@@ -94,7 +94,7 @@
     },
     "weightIncludes": {
       "value": "The 6+ setup",
-      "source": "https://babylist.com/gp/stokke-yoyo-3-stroller-6m/55557/2073006"
+      "source": "https://support.stokke.com/hc/en-us/articles/45371116881041-Versions-compatibility-Stokke-YOYO"
     },
     "releasedYear": {
       "value": 2024,

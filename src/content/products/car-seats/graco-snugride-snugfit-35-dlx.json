@@ -48,11 +48,12 @@
         4,
         35
       ],
-      "source": "https://www.target.com/p/-/-/A-85599432"
+      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-35-dlx-infant-car-seat/SAP_2120493.html"
     },
     "rearFacingMaxHeightIn": {
       "value": 32,
-      "source": "https://www.target.com/p/-/-/A-85599432"
+      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-35-dlx-infant-car-seat/SAP_2120493.html",
+      "note": "And head at least 1 in below the top of the seat"
     },
     "installMethods": {
       "value": "Base with LATCH or seat belt",
@@ -81,16 +82,12 @@
     "strollerCompat": {
       "value": "Clicks into Graco strollers",
       "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-35-dlx-infant-car-seat/SAP_2120493.html"
+    },
+    "expirationYears": {
+      "value": 7,
+      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-35-dlx-infant-car-seat/SAP_2120493.html",
+      "note": "From the date of manufacture"
     }
   },
-  "conflicts": [
-    {
-      "spec": "rearFacingLb",
-      "otherValue": [
-        4,
-        30
-      ],
-      "source": "https://www.babylist.com/gp/graco-snugride-snugfit-35-dlx-infant-car-seat/20467/529536"
-    }
-  ]
+  "conflicts": []
 }

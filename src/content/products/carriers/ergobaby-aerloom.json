@@ -81,6 +81,14 @@
       "source": "https://ergobaby.com/en-us/products/aerloom-baby-carrier?general_color=122&jumpTo=instructions_manuals",
       "note": "Regular price",
       "asOf": "2026-12-28"
+    },
+    "waistIn": {
+      "value": [
+        26,
+        55
+      ],
+      "source": "https://help.ergobaby.com/hc/en-us/articles/47788756996635-What-Is-the-weight-and-size-range-for-the-Omni-Deluxe-Carrier",
+      "note": "Ergobaby gives this range for all its carriers"
     }
   },
   "conflicts": []

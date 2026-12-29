@@ -10,7 +10,7 @@
     "status": "none",
     "checkedAt": "2026-12-05"
   },
-  "productUrl": "https://www.bugaboo.com/jp-en/strollers/bugaboo-donkey-6-double/bugaboo-donkey-6-double-stroller-black-base-moon-grey-fabrics-moon-grey-sun-canopy-PV007876.html",
+  "productUrl": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-6-single/bugaboo-donkey-6-2-in-1-stroller-PM007807.html",
   "retailers": [
     {
       "name": "Babylist",
@@ -20,18 +20,17 @@
   "specs": {
     "weightLb": {
       "value": 33.7,
-      "source": "https://www.babylist.com/gp/bugaboo-donkey-6-stroller/80444/2903103",
-      "note": "With seat"
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-6-single/bugaboo-donkey-6-2-in-1-stroller-PM007807.html",
+      "note": "With the seat; 35.9 lb with the bassinet"
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://www.babylist.com/gp/bugaboo-donkey-6-stroller/80444/2903103",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-6-single/bugaboo-donkey-6-2-in-1-stroller-PM007807.html",
       "note": "Per seat"
     },
     "basketLimitLb": {
       "value": 33,
-      "source": "https://www.bugaboo.com/jp-en/strollers/bugaboo-donkey-6-double/bugaboo-donkey-6-double-stroller-black-base-moon-grey-fabrics-moon-grey-sun-canopy-PV007876.html",
-      "note": "Listed as 15 kg"
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-6-single/bugaboo-donkey-6-2-in-1-stroller-PM007807.html"
     },
     "reversibleSeat": {
       "value": true,
@@ -117,7 +116,27 @@
     },
     "weightIncludes": {
       "value": "With the seat",
-      "source": "https://www.babylist.com/gp/bugaboo-donkey-6-stroller/80444/2903103"
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-6-single/bugaboo-donkey-6-2-in-1-stroller-PM007807.html"
+    },
+    "handlebarMinIn": {
+      "value": 37.8,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-6-single/bugaboo-donkey-6-2-in-1-stroller-PM007807.html"
+    },
+    "handlebarMaxIn": {
+      "value": 40.5,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-6-single/bugaboo-donkey-6-2-in-1-stroller-PM007807.html"
+    },
+    "frontWheelIn": {
+      "value": 10,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-6-single/bugaboo-donkey-6-2-in-1-stroller-PM007807.html"
+    },
+    "rearWheelIn": {
+      "value": 12,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-6-single/bugaboo-donkey-6-2-in-1-stroller-PM007807.html"
+    },
+    "warranty": {
+      "value": "2 years, plus 2 on the chassis, seat frames, plastic seat parts and wheels if registered",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-donkey-6-single/bugaboo-donkey-6-2-in-1-stroller-PM007807.html"
     }
   },
   "conflicts": [],

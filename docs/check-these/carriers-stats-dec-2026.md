@@ -14,7 +14,8 @@
 - [ ] **Ergobaby hip seat weights.** The same post says 12 to 45 lb for the Upsie. The product page and the lineup page say 17 to 45, so we kept that.
 - [ ] **Ergobaby Omni Lite release year.** A UK trade site called it the newest Omni on August 6, 2026. It doesn't give a US date. Left out.
 - [ ] **Infantino Flip price.** The only price on the page we could read was $74.99, in hidden page data with no label. That looks high for this carrier, so it's left out.
-- [ ] **Ergobaby waists.** Ergobaby's help page says all its carriers fit 26 to 55 in. We used that for the Omni Deluxe, the carrier that page is about. OK to use it for the Embrace, Aerloom and Alta too?
+- [x] **Ergobaby waists.** Ergobaby says all its carriers fit 26 to 55 in, so every Ergobaby buckle carrier now shows that.
+- [ ] **Artipoppe hip carry.** Artipoppe's positions page lists three ways to carry, without hip. Its size guide mentions hip. We show the three and leave hip blank.
 - [ ] **Tula prices.** Tula labels every price "Sale price" but shows no crossed-out price, so we took them as the regular ones.
 - [ ] **Tushbaby price.** The page shows $75 with no crossed-out price. Check whether other versions cost more.
 - [ ] **Moby Evolution.** Only one print was left on Moby's wrap page, marked final sale. Regular price $55. It may be going away, so status is blank.

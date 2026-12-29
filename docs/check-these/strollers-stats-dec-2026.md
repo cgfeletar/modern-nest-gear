@@ -2,7 +2,7 @@
 
 ## Needs a decision
 
-- [ ] **Bugaboo Butterfly 2: does the seat lie flat?** Bugaboo's own Butterfly 2 page says "lay-flat" and "from birth", so that's what we show. But MacroBaby says that seat is not flat, Strolleria calls it semi-reclined, and Bugaboo lists fully flat recline as new on the Butterfly 2 Plus. Our two pages now sit side by side and look like they disagree. Please check the Butterfly 2 manual before launch.
+- [x] **Bugaboo Butterfly 2 lies flat.** Settled by Caitlyn, Dec 28: Bugaboo says "lay-flat", so that's what we show, whatever stores say.
 - [ ] **Stokke YOYO5.** Stokke's support page says it came out in September 2026, so we list YOYO5 and YOYO3. That makes the YOYO2 third in line, so it was not added.
 
 ## Settled from the last list
@@ -19,7 +19,7 @@
 - [ ] **Fox 5 Renew weight.** One Bugaboo page says 12.3 kg (26.45 lb) and another says 12.3 kg (21.12 lb). 12.3 kg is about 27 lb, so the second is a typo; we used 26.45.
 - [ ] **Fox 5 Renew box.** Bugaboo's US page lists car seat adapters in the box, but another Bugaboo page says adapters are needed. The bumper bar comes from Babylist's list only.
 - [ ] **YOYO5 price** is Babylist's. Check it covers the frame and the seat pack, not just one of them. No Stokke US product page was found, so the maker link goes to Stokke's UK comparison page.
-- [ ] **YOYO3 weight.** We show 13.7 lb from Babylist. Stokke's UK comparison page says 7 kg (15.4 lb) for both versions, and Stokke's support page says the frame went up from 6.2 kg to 7 kg.
+- [ ] **YOYO3 weight.** Two Stokke pages differ. The support page says the frame went up from 6.2 kg to 7 kg with the YOYO5, so we show 6.2 kg (13.7 lb). The UK comparison page says 7 kg for both.
 - [ ] **Vista V2 seat limit.** Dillard's says "Birth to 20 lbs" for the toddler seat, which looks like the bassinet's limit. Left out. Dillard's may not have it in stock, and Pottery Barn Kids says it's no longer available there.
 - [ ] **Cruz V2 and Urban Glide 3 sizes.** REI doesn't label length, width and height. We matched them by comparing with the folded size and Thule's 27.2 in doorway width.
 - [ ] **Donkey 5** is out of stock in every color we saw at Bugaboo.
@@ -41,3 +41,4 @@
 - [ ] Prices for Baby Jogger, Chicco, Cybex, Evenflo, gb, Graco, Joolz, Joovy, Nuna TAVO and TRVL, Thule Shine and Spring 2, Ridge V2, YOYO3, Vista V2 and the BOB Flex 3.0 single.
 - [ ] Release years for the Fox 5 Renew, Dragonfly Plus and Butterfly 2 Plus. Store posts from July 2026 cover the two Plus models but don't give a launch date.
 - [ ] Folds with both seats on, for the Vista V2 and V3, Donkey 5 and 6, both Mockingbirds, DEMI next and City Select 2.
+- [ ] **City Tour 2 for newborns.** Baby Jogger's Australian page says from birth, but limits can differ by country and we found no US page that says. The page still shows that stores disagree.
