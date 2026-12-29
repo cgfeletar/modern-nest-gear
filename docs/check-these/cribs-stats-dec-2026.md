@@ -2,12 +2,12 @@
 
 ## Needs a look
 
-- [ ] **Stokke Sleepi V2 size and weight.** They come from Albee Baby's discontinued "Sleepi Crib" page. It doesn't say V2, but its ages (0 to 36 months, up to 10 with the Junior kit) match Stokke's description of V2. Albee also shows 43.7 lb for the V3, where Stokke says 47.4 lb, so the V2 weight is worth a second source.
+- [ ] **Stokke Sleepi V2 isn't listed as its own crib.** Stokke explains what changed between V2 and V3 but gives no V2 size or weight, and the only store page we found doesn't say which version it is. If you find a V2 manual, we can add it. (A 2007 recall covers about 1,000 foam mattresses sold with older oval Sleepi cribs.)
 - [ ] **Stokke Sleepi V3 lowest mattress height.** Stokke lists 15 cm for the base with the wheels on, but doesn't say it's measured from the floor or name the version. Left out.
 - [ ] **Stokke Sleepi V3 warranty.** The 7 years comes from Albee Baby. Stokke's site only says "up to 7-year extended warranty on select items".
 - [ ] **Stokke Sleepi V3 wheels.** Stokke now sells the wheels separately (changed in 2026). Some stores still describe the bed with wheels, maybe from older stock.
 - [ ] **Babyletto mini cribs weight limit.** Babyletto's support page says 30 lb for mini cribs. The Gelato Mini and Origami Mini product pages said 45 lb, which is what we show.
-- [ ] **Babyletto and DaVinci finish prices.** We show the lowest regular price and note the range. Lolly's page shows $399, while other finishes go up to $499.
+- [ ] **Babyletto and DaVinci finish prices.** We show the lowest regular price and note the range. The Lolly shows $499 as regular, marked down to $319 in some colors, so we list $499.
 - [ ] **Hudson and Scoot junior bed kit.** Babyletto has a page for one, but it isn't in the current conversion kit list. No price, so it's not in the calculator.
 - [ ] **Oeuf Classic is sold out** on Oeuf's site. Status is blank until we know if it's coming back.
 - [ ] **Ubabub Nifty Timber** isn't in Babyletto's current crib list (the Nifty Clear is). It may be discontinued.

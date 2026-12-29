@@ -84,8 +84,9 @@
       "source": "https://babyletto.com/collections/cribs"
     },
     "priceUsd": {
-      "value": 399,
-      "source": "https://babyletto.com/products/lolly-3-in-1-convertible-crib-with-toddler-bed-conversion-kit",
+      "value": 499,
+      "source": "https://babyletto.com/collections/cribs",
+      "note": "Store-exclusive finishes are $399",
       "asOf": "2026-12-28"
     }
   },

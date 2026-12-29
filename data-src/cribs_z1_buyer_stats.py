@@ -37,7 +37,7 @@ for s in BL_ALL:
         z_lol=BL + 'products/lolly-3-in-1-convertible-crib-with-toddler-bed-conversion-kit')
     put(s, warranty=('1 year', 'z_war'), status=('Current', 'z_col'))
 put('babyletto-hudson', priceUsd=(399, 'z_col', 'Up to $599, depending on the finish', D))
-put('babyletto-lolly', priceUsd=(399, 'z_lol', '', D))
+put('babyletto-lolly', priceUsd=(499, 'z_col', 'Store-exclusive finishes are $399', D))
 put('babyletto-gelato', priceUsd=(399, 'z_col', 'Up to $499, depending on the finish', D))
 put('babyletto-scoot', priceUsd=(399, 'z_col', 'Up to $499, depending on the finish', D))
 put('babyletto-palma', priceUsd=(599, 'z_col', 'Up to $699, depending on the finish', D))
