@@ -61,6 +61,24 @@
     "trayIncluded": {
       "value": true,
       "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html"
+    },
+    "priceUsd": {
+      "value": 159.99,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html",
+      "asOf": "2026-10-22"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html"
+    },
+    "footrestRange": {
+      "value": "3 positions",
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html"
+    },
+    "strapsWashable": {
+      "value": false,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html",
+      "note": "Chicco says to spot clean the harness and not machine wash it"
     }
   },
   "conflicts": []

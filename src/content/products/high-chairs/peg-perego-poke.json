@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Full-size",
   "summary": "An 8 lb high chair that goes together without tools, with a 5-point harness. The double tray comes off and goes in the dishwasher.",
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-27"
@@ -47,6 +47,11 @@
     "trayDishwasher": {
       "value": true,
       "source": "https://www.pegperego.com/en_us/baby/poke-pcode-000000000677.html"
+    },
+    "priceUsd": {
+      "value": 99.99,
+      "source": "https://www.pegperego.com/en_us/baby/poke-pcode-000000000677.html",
+      "asOf": "2026-12-28"
     }
   },
   "conflicts": []

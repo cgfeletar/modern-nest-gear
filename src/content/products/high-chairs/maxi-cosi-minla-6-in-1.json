@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Convertible",
   "summary": "Nine heights, five recline positions and a slim fold, rated to 40 lb as a high chair. It later works as a booster and a stool up to 50 lb.",
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-27"
@@ -71,6 +71,29 @@
     "convertsTo": {
       "value": "Feeding booster, dining booster, dining high chair and stool",
       "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258"
+    },
+    "priceUsd": {
+      "value": 259.99,
+      "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258",
+      "asOf": "2026-12-27"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258"
+    },
+    "footrestRange": {
+      "value": "2 heights",
+      "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258"
+    },
+    "cushionIncluded": {
+      "value": true,
+      "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258",
+      "note": "Seat pad, plus a removable inlay for younger babies"
+    },
+    "cushionWashable": {
+      "value": true,
+      "source": "https://maxicosi.com/products/minla-6-in-1-high-chair-hc258",
+      "note": "The seat pad zips off and is machine washable"
     }
   },
   "conflicts": []

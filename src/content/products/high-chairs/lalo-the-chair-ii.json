@@ -1,0 +1,125 @@
+{
+  "name": "Lalo The Chair II 7-in-1 High Chair",
+  "brand": "Lalo",
+  "model": "The Chair II (7-in-1 High Chair)",
+  "category": "high-chairs",
+  "subtype": "Convertible",
+  "summary": "Lalo's newer chair: 14 lb, eight footrest heights, and booster adaptors and play chair legs in the box. Rated to 30 lb as a high chair, 50 lb as a booster and 250 lb as a play chair.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28"
+  },
+  "productUrl": "https://www.meetlalo.com/products/the-chair-ii",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/lalo-7-in-1-high-chair/82209/3191116"
+    }
+  ],
+  "specs": {
+    "priceUsd": {
+      "value": 249.99,
+      "source": "https://www.meetlalo.com/products/the-chair-ii",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.meetlalo.com/products/the-chair-ii"
+    },
+    "footprintIn": {
+      "value": [
+        24,
+        20,
+        33.6
+      ],
+      "source": "https://www.babylist.com/gp/lalo-7-in-1-high-chair/82209/3191116",
+      "note": "Listed as 20 in L × 24 in W × 33.6 in H"
+    },
+    "weightLb": {
+      "value": 14,
+      "source": "https://www.meetlalo.com/products/the-chair-ii"
+    },
+    "weightLimitLb": {
+      "value": 30,
+      "source": "https://www.meetlalo.com/products/the-chair-ii",
+      "note": "High chair mode; 50 lb as a booster"
+    },
+    "chairLimitLb": {
+      "value": 250,
+      "source": "https://www.meetlalo.com/products/the-chair-ii",
+      "note": "As a play chair"
+    },
+    "ageRange": {
+      "value": "From about 4 to 6 months, when the child can sit up unaided",
+      "source": "https://www.meetlalo.com/products/the-chair-ii"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/lalo-7-in-1-high-chair/82209/3191116"
+    },
+    "footrestRange": {
+      "value": "8 heights",
+      "source": "https://www.babylist.com/gp/lalo-7-in-1-high-chair/82209/3191116"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.babylist.com/gp/lalo-7-in-1-high-chair/82209/3191116",
+      "note": "Magnetic buckle"
+    },
+    "strapMaterial": {
+      "value": "Silicone",
+      "source": "https://www.meetlalo.com/products/the-chair-ii",
+      "note": "Wipe clean with a damp cloth and mild soap"
+    },
+    "trayIncluded": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/lalo-7-in-1-high-chair/82209/3191116"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://www.crateandbarrel.com/lalo-the-chair-ii-7-in-1-baby-coconut-white-high-chair/s661156"
+    },
+    "cushionIncluded": {
+      "value": false,
+      "source": "https://www.babylist.com/gp/lalo-7-in-1-high-chair/82209/3191116",
+      "note": "Not in the box list; the seat cushion is sold on its own"
+    },
+    "includes": {
+      "value": "Chair, backrest with 5-point harness, tray, booster adaptors and play chair legs",
+      "source": "https://www.babylist.com/gp/lalo-7-in-1-high-chair/82209/3191116"
+    },
+    "soldSeparately": {
+      "value": "Seat cushion and rocker",
+      "source": "https://www.meetlalo.com/products/the-chair-ii"
+    },
+    "convertsToToddler": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/lalo-7-in-1-high-chair/82209/3191116"
+    },
+    "convertsTo": {
+      "value": "Booster seat, child chair, play chair and play stool",
+      "source": "https://www.babylist.com/gp/lalo-7-in-1-high-chair/82209/3191116"
+    },
+    "material": {
+      "value": "Beechwood, BPA-free plastic and silicone straps",
+      "source": "https://www.meetlalo.com/products/the-chair-ii"
+    }
+  },
+  "conflicts": [],
+  "previousVersion": "lalo-the-chair",
+  "addOns": [
+    {
+      "name": "The Chair II Cushion",
+      "price": 39.99,
+      "source": "https://www.meetlalo.com/products/the-chair-ii",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Rocker",
+      "price": 149.99,
+      "source": "https://www.meetlalo.com/products/the-chair-ii",
+      "asOf": "2026-12-28"
+    }
+  ]
+}

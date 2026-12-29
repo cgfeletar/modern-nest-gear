@@ -1,18 +1,18 @@
 {
   "name": "Bugaboo Giraffe Complete High Chair",
   "brand": "Bugaboo",
-  "model": "Giraffe Complete (chair, baby set and tray)",
+  "model": "Giraffe Complete 2025 (chair, baby set and tray)",
   "category": "high-chairs",
   "subtype": "Convertible",
   "summary": "An 11 lb beechwood chair that comes with its baby set and tray. Rated to 33 lb as a high chair and 220 lb as a plain chair.",
-  "lastChecked": "2026-12-07",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "resolved",
     "checkedAt": "2026-12-07",
     "url": "https://www.cpsc.gov/Recalls/2025/Bugaboo-North-America-Recalls-Giraffe-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
     "note": "A June 2025 recall covers Giraffe chairs sold May 2023 through April 2025 (item codes 200008001 to 200008005 under the seat): the legs can detach if the screws were not fully tightened at assembly. CPSC says to stop using affected chairs and contact Bugaboo for a free repair kit."
   },
-  "productUrl": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html",
+  "productUrl": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html",
   "retailers": [
     {
       "name": "Pottery Barn Kids",
@@ -30,34 +30,34 @@
         23.2,
         30.1
       ],
-      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html",
-      "note": "Listed as 23.2 × 21.1 × 30.1 in (L × W × H), in use"
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html",
+      "note": "Listed as 23.2 × 21.1 × 30.1 in (L × W × H), in use. 33.5 in high with the baby set"
     },
     "weightLb": {
       "value": 11,
-      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html"
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html"
     },
     "weightLimitLb": {
       "value": 33,
-      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html",
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html",
       "note": "With the baby set, 6 to 36 months"
     },
     "chairLimitLb": {
       "value": 220,
-      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html",
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html",
       "note": "With no accessories, from 36 months"
     },
     "ageRange": {
       "value": "6 to 36 months with the baby set; from birth with the newborn set, sold separately",
-      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html"
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html"
     },
     "harnessPoints": {
       "value": 5,
-      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-warm-wood-grey-PP200008003.html"
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html"
     },
     "trayIncluded": {
       "value": true,
-      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html"
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html"
     },
     "trayDishwasher": {
       "value": true,
@@ -65,11 +65,11 @@
     },
     "convertsToToddler": {
       "value": true,
-      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html"
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html"
     },
     "convertsTo": {
       "value": "Kid and adult chair, up to 220 lb, with no accessories",
-      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html"
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html"
     },
     "material": {
       "value": "Beechwood, metal and PP plastic",
@@ -77,12 +77,92 @@
     },
     "greenguardGold": {
       "value": true,
-      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html"
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html"
+    },
+    "priceUsd": {
+      "value": 419,
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html",
+      "note": "Chair, baby set and tray",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html"
+    },
+    "whatChanged": {
+      "value": "Redesigned screws and an improved Allen key",
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html"
+    },
+    "heightPositions": {
+      "value": 5,
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html",
+      "note": "Seat heights"
+    },
+    "footrestAdjusts": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html",
+      "note": "Slides without tools"
+    },
+    "footrestRange": {
+      "value": "9 positions",
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html"
+    },
+    "strapsRemovable": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html"
+    },
+    "cushionIncluded": {
+      "value": false,
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html",
+      "note": "Not in Bugaboo's box list; the baby pillow set is sold on its own"
     },
     "newbornSeat": {
       "value": "Sold separately",
-      "source": "https://www.bugaboo.com/us-en/shop-pretty-perfect/bugaboo-giraffe-complete-na-white-PP200008001.html"
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html"
+    },
+    "includes": {
+      "value": "Chair with footrest, baby set with harness, and tray",
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html"
+    },
+    "soldSeparately": {
+      "value": "Newborn set, rocker frame, baby pillow set and junior pillow",
+      "source": "https://www.bugaboo.com/us-en/high-chair/shop-high-chairs"
+    },
+    "folds": {
+      "value": false,
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html"
+    },
+    "warranty": {
+      "value": "4 years, extended",
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Giraffe newborn set",
+      "price": 124.95,
+      "source": "https://www.bugaboo.com/us-en/high-chair/shop-high-chairs",
+      "asOf": "2026-12-28",
+      "neededFor": "To use it from birth to 6 months"
+    },
+    {
+      "name": "Giraffe rocker frame",
+      "price": 125,
+      "source": "https://www.bugaboo.com/us-en/high-chair/shop-high-chairs",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Giraffe baby pillow set",
+      "price": 45.95,
+      "source": "https://www.bugaboo.com/us-en/high-chair/shop-high-chairs",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Giraffe junior pillow",
+      "price": 45.95,
+      "source": "https://www.bugaboo.com/us-en/high-chair/shop-high-chairs",
+      "asOf": "2026-12-28"
+    }
+  ]
 }

@@ -56,6 +56,20 @@
     "convertsTo": {
       "value": "Feeding chair, toddler chair and youth stool",
       "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/zest-4-in-1-folding-high-chair/87108.html"
+    },
+    "strapsRemovable": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/zest-4-in-1-folding-high-chair/87108.html",
+      "note": "Comes off for toddler chair mode"
+    },
+    "strapsWashable": {
+      "value": false,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/zest-4-in-1-folding-high-chair/87108.html",
+      "note": "Chicco says not to machine wash the harness"
+    },
+    "soldSeparately": {
+      "value": "Footrest accessory",
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/zest-4-in-1-folding-high-chair/87108.html"
     }
   },
   "conflicts": []

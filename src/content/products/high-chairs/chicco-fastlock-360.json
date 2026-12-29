@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Hook-on",
   "summary": "A hook-on seat that clicks to face forward, sideways or back, for tables 0.75 to 1.5 in thick. Rated to 37 lb, and the snap-on tray goes in the dishwasher.",
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-27"
@@ -47,6 +47,11 @@
     "material": {
       "value": "Seat pad: 100% polyurethane",
       "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/hook-ons-and-travel-seats/fastlock-360-hook-on-chair/79676.html"
+    },
+    "priceUsd": {
+      "value": 99.99,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/hook-ons-and-travel-seats/fastlock-360-hook-on-chair/79676.html",
+      "asOf": "2026-12-28"
     }
   },
   "conflicts": []

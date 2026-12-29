@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Convertible",
   "summary": "A high chair on wheels that turns into a chair-top booster and a toddler seat, and can seat two kids at once. From 6 months, up to 50 lb.",
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-15"
@@ -55,6 +55,34 @@
     "convertsTo": {
       "value": "Chair-top booster and toddler seat; can seat two kids at once",
       "source": "https://shop.kids2.com/products/ingenuity-smartclean-trio-elite-3in1-high-chair-slate"
+    },
+    "priceUsd": {
+      "value": 119.99,
+      "source": "https://shop.kids2.com/products/ingenuity-smartclean-trio-elite-3in1-high-chair-slate",
+      "asOf": "2026-12-28"
+    },
+    "recline": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/ingenuity-smartclean-trio-elite-3in1-high-chair-slate"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://shop.kids2.com/products/ingenuity-smartclean-trio-elite-3in1-high-chair-slate"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/ingenuity-smartclean-trio-elite-3in1-high-chair-slate",
+      "note": "Tray and tray insert"
+    },
+    "strapsRemovable": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/ingenuity-smartclean-trio-elite-3in1-high-chair-slate",
+      "note": "Seat pad, harness and straps come off the frame"
+    },
+    "cushionIncluded": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/ingenuity-smartclean-trio-elite-3in1-high-chair-slate",
+      "note": "Seat pad and removable foam insert"
     }
   },
   "conflicts": []

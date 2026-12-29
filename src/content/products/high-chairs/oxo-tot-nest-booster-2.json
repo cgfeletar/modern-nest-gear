@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Booster",
   "summary": "A 5.24 lb chair booster with a 3-point harness, from 9 months up to 50 lb. The cushion comes off for cleaning.",
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-27",
@@ -38,6 +38,11 @@
     "material": {
       "value": "BPA-, phthalate- and PVC-free removable cushion",
       "source": "https://www.oxo.com/nest-booster-seat-2.html"
+    },
+    "priceUsd": {
+      "value": 69.99,
+      "source": "https://www.oxo.com/nest-booster-seat-2.html",
+      "asOf": "2026-12-28"
     },
     "cushionIncluded": {
       "value": true,

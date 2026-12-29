@@ -71,6 +71,15 @@
     "greenguardGold": {
       "value": true,
       "source": "https://nunababy.com/usa/zaaz-easy-clean-high-chair"
+    },
+    "strapsRemovable": {
+      "value": true,
+      "source": "https://nunababy.com/usa/zaaz-easy-clean-high-chair"
+    },
+    "cushionIncluded": {
+      "value": true,
+      "source": "https://nunababy.com/usa/zaaz-easy-clean-high-chair",
+      "note": "Air foam cushion"
     }
   },
   "conflicts": []
