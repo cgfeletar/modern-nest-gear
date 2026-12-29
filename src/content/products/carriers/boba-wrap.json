@@ -42,6 +42,24 @@
       "value": true,
       "source": "https://boba.com/products/boba-wrap-grey",
       "note": "Dryer friendly"
+    },
+    "priceUsd": {
+      "value": 44.99,
+      "source": "https://boba.com/products/boba-wrap-grey",
+      "note": "Boba now calls it the Classic Baby Wrap",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://boba.com/products/boba-wrap-grey"
+    },
+    "childWeightLb": {
+      "value": [
+        7,
+        35
+      ],
+      "source": "https://boba.com/products/boba-wrap-grey",
+      "note": "Boba says it works best up to 20 lb"
     }
   },
   "conflicts": []

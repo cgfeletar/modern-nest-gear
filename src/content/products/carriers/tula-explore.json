@@ -99,6 +99,16 @@
     "facingOutFrom": {
       "value": "14 lb, up to 25 lb",
       "source": "https://babytula.com/products/explore-baby-carrier-mesh-willow-grove-check"
+    },
+    "priceUsd": {
+      "value": 219,
+      "source": "https://babytula.com/collections/all",
+      "note": "One print costs $239.99",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://babytula.com/collections/all"
     }
   },
   "conflicts": []

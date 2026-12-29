@@ -76,7 +76,44 @@
       "value": true,
       "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/",
       "note": "Warm, 104°F"
+    },
+    "priceUsd": {
+      "value": 119.99,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/?attribute_pa_color=sort&attribute_pa_material=cotton",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/?attribute_pa_color=sort&attribute_pa_material=cotton"
+    },
+    "warranty": {
+      "value": "10 years",
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/?attribute_pa_color=sort&attribute_pa_material=cotton"
+    },
+    "facingOutFrom": {
+      "value": "5 months",
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/?attribute_pa_color=sort&attribute_pa_material=cotton"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Bibs for Mini, 2-pack",
+      "price": 19.99,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/?attribute_pa_color=sort&attribute_pa_material=cotton",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Cover",
+      "price": 49.99,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/?attribute_pa_color=sort&attribute_pa_material=cotton",
+      "asOf": "2026-12-28"
+    },
+    {
+      "name": "Winter cover",
+      "price": 99.99,
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/?attribute_pa_color=sort&attribute_pa_material=cotton",
+      "asOf": "2026-12-28"
+    }
+  ]
 }

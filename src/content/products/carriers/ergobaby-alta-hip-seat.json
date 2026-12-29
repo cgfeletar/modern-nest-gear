@@ -73,6 +73,15 @@
     "warranty": {
       "value": "ErgoPromise lifetime guarantee",
       "source": "https://ergobaby.com/en-us/products/alta-hip-seat-baby-carrier"
+    },
+    "priceUsd": {
+      "value": 129,
+      "source": "https://ergobaby.com/en-us/collections/baby-carriers",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://ergobaby.com/en-us/collections/baby-carriers"
     }
   },
   "conflicts": []

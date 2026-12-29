@@ -1,0 +1,83 @@
+{
+  "name": "BabyBjörn One Air",
+  "brand": "BabyBjörn",
+  "model": "Baby Carrier One Air",
+  "category": "carriers",
+  "subtype": "Structured",
+  "summary": "The mesh carrier that came before Harmony: 8 to 33 lb, birth to 3 years, facing in, facing out or on your back. BabyBjörn has discontinued it.",
+  "lastChecked": "2026-12-28",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-28",
+    "note": "BabyBjörn's own carrier recalls covered the Original (1999) and the Active (2004), not the One Air."
+  },
+  "productUrl": "https://www.babybjorn.com/baby-carrier-one-air/",
+  "retailers": [],
+  "specs": {
+    "priceUsd": {
+      "value": 219.99,
+      "source": "https://www.babybjorn.com/baby-carrier-one-air/",
+      "note": "Last list price. BabyBjörn shows every color out of stock",
+      "asOf": "2026-12-28"
+    },
+    "status": {
+      "value": "Discontinued",
+      "source": "https://www.babybjorn.com/baby-carrier-one-air/",
+      "note": "BabyBjörn recommends Harmony instead"
+    },
+    "childWeightLb": {
+      "value": [
+        8,
+        33
+      ],
+      "source": "https://www.albeebaby.com/products/babybjorn-baby-carrier-one-air-3d-mesh-navy-blue"
+    },
+    "ageRange": {
+      "value": "0 to 3 years",
+      "source": "https://www.babybjorn.com/baby-carrier-one-air/"
+    },
+    "positions": {
+      "value": "Facing in, facing out, back",
+      "source": "https://www.babybjorn.com/baby-carrier-one-air/"
+    },
+    "facingOut": {
+      "value": true,
+      "source": "https://www.babybjorn.com/baby-carrier-one-air/"
+    },
+    "facingOutFrom": {
+      "value": "5 months",
+      "source": "https://www.albeebaby.com/products/babybjorn-baby-carrier-one-air-3d-mesh-navy-blue"
+    },
+    "hipCarry": {
+      "value": false,
+      "source": "https://www.babybjorn.com/baby-carrier-one-air/",
+      "note": "Not one of the positions listed"
+    },
+    "backCarry": {
+      "value": true,
+      "source": "https://www.babybjorn.com/baby-carrier-one-air/"
+    },
+    "fabric": {
+      "value": "3D mesh and lining, both 100% polyester",
+      "source": "https://www.babybjorn.com/baby-carrier-one-air/"
+    },
+    "meshPanel": {
+      "value": true,
+      "source": "https://www.babybjorn.com/baby-carrier-one-air/"
+    },
+    "hipHealthy": {
+      "value": true,
+      "source": "https://www.babybjorn.com/baby-carrier-one-air/"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.babybjorn.com/baby-carrier-one-air/",
+      "note": "Warm, 104°F; do not tumble dry"
+    },
+    "warranty": {
+      "value": "10 years",
+      "source": "https://www.babybjorn.com/baby-carrier-one-air/"
+    }
+  },
+  "conflicts": []
+}
