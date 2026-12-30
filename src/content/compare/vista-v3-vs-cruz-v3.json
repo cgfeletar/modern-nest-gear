@@ -1,0 +1,34 @@
+{
+  "category": "strollers",
+  "a": { "product": "uppababy-vista-v3", "short": "Vista V3" },
+  "b": { "product": "uppababy-cruz-v3", "short": "Cruz V3" },
+  "title": "UPPAbaby Vista V3 vs. Cruz V3 compared",
+  "description": "UPPAbaby Vista V3 vs. Cruz V3: which one takes a second seat, which works from birth, plus price, width and weight, with a source for each number.",
+  "intro": "These two share a brand and most of their limits. The real question is a second kid. The Vista takes a second seat. The Cruz doesn't, but it's narrower and its own seat works from birth.",
+  "setups": [
+    { "id": "one", "label": "One seat", "note": "As it comes in the box", "a": [], "b": [] },
+    { "id": "birth", "label": "Ready from birth", "note": "The Vista with its bassinet, the Cruz with the seat and insert it comes with", "a": ["Bassinet V3"], "b": [] }
+  ],
+  "setupNote": "The Vista also works from birth with the Infant SnugSeat, sold separately. We don't have a list price for that yet. A second seat for the Vista is extra too, and some two-kid setups need adapters. Its product page has those prices and a calculator.",
+  "headline": [
+    { "label": "Converts to a double", "spec": "convertsToDouble", "text": "The Vista's second seat, the RumbleSeat V3, is sold separately. The Cruz stays a one-seat stroller." },
+    { "label": "Newborn use", "spec": "flatForNewborn", "text": "The Cruz comes with an infant insert. The Vista needs an add-on for a newborn." },
+    { "label": "Size when open", "spec": "unfoldedIn", "text": "The middle number is width, and the Cruz is the narrower one. It's also a little longer and taller." },
+    { "label": "List price, one seat", "setup": "one", "text": "The Cruz is {gap.setup.one} less before any add-ons." }
+  ],
+  "same": "Weight is {a.weightLb} for the Vista and {b.weightLb} for the Cruz, each with the frame and seat. The main limits match: {a.seatLimitLb} and {a.childHeightMaxIn} for your kid, {a.basketLimitLb} for the basket. Both seats face you or out, both fold standing up, and both come with rain and bug shields. UPPAbaby Mesa and Aria car seats click onto either one with no adapter.",
+  "fit": {
+    "a": [
+      { "text": "You may want two kids in seats at once. The Vista takes a RumbleSeat V3, sold separately. That second seat is for up to 40 lb or 36 in, whichever comes first.", "source": "https://uppababy.com/bundles/vista-configurations/vista-v3-toddler-seat-upper-adapters-and-rumbleseat-v3-bundle/" },
+      { "text": "You could end up with three. UPPAbaby says the Vista can take up to three kids, and the Cruz up to two.", "source": "https://support.uppababy.com/hc/en-us/articles/33157877830551-What-s-the-difference-between-the-Cruz-V3-and-the-Vista-V3" },
+      { "text": "You'd use a seasonal seat liner. The Vista comes with one, plus a storage bag for the seat. The Cruz's list doesn't mention either." }
+    ],
+    "b": [
+      { "text": "You want the main seat to work from birth. The Cruz's does, fully reclined, with the infant insert in the box. With the Vista, you'd add the bassinet or Infant SnugSeat, both sold separately." },
+      { "text": "You don't need a second seat, just a spot for an older kid. UPPAbaby sells a ride-along board for the Cruz V3, for older toddlers and big kids up to 55 lb. It's a board, not a second seat.", "source": "https://uppababy.com/accessories/strollers-accessories/cruzv3-piggyback/" },
+      { "text": "Your doorways or halls are tight. Open, the Cruz is {b.unfoldedIn}, against {a.unfoldedIn}. Width is the middle number." },
+      { "text": "You're sure you only need one seat. The Cruz's list price is {gap.setup.one} less.", "check": { "spec": "priceUsd", "is": "less" } }
+    ]
+  },
+  "differs": ["flatForNewborn", "ageRange", "includes"]
+}

@@ -1,0 +1,29 @@
+{
+  "category": "bassinets",
+  "a": { "product": "snoo-smart-sleeper", "short": "SNOO" },
+  "b": { "product": "cradlewise-smart-crib", "short": "Cradlewise" },
+  "title": "SNOO vs. Cradlewise compared",
+  "description": "SNOO Smart Sleeper vs. Cradlewise Smart Crib: age range, bassinet weight limit, stopping points, size and list price, with a source for each number.",
+  "intro": "Two smart bassinets that move and play sound, at nearly the same list price. The SNOO stays a bassinet. The Cradlewise turns into a crib, and it's a lot heavier.",
+  "setups": [],
+  "headline": [
+    { "label": "Age range", "spec": "ageRange", "text": "The Cradlewise covers two stages, bassinet and then crib. The SNOO covers the first one." },
+    { "label": "Weight limit as a bassinet", "spec": "weightLimitLb", "text": "The Cradlewise number is for bassinet mode only. Crib mode has its own limit, shown in the age range. On either one, another stopping point can come first." },
+    { "label": "Weight of the bassinet itself", "spec": "weightLb", "text": "The Cradlewise is {gap.weightLb} heavier." },
+    { "label": "Overall size (L × W × H)", "spec": "dimsIn", "text": "The SNOO is measured with its legs on." }
+  ],
+  "same": "List price is {a.priceUsd} for the SNOO and {b.priceUsd} for the Cradlewise. Both have mesh sides, come with a mattress and carry a one-year warranty. Both makers also name pushing up on hands and knees as a point to stop using the bassinet. Their other limits differ, and the full wording is in the specs below.",
+  "fit": {
+    "a": [
+      { "text": "You'll need to move it at some point. It weighs {a.weightLb}, against {b.weightLb}.", "check": { "spec": "weightLb", "is": "less" } },
+      { "text": "Floor space is tight. It measures {a.dimsIn} with its legs on. The Cradlewise is {b.dimsIn}." },
+      { "text": "You want sleep sacks in the box. SNOO Sleep Sacks come in S, M and L, and the bed won't start until the sack is clipped in. Cradlewise's list doesn't mention a sack.", "source": "https://cdn.shopify.com/s/files/1/1407/3324/files/SNOO_User_Guide.pdf" }
+    ],
+    "b": [
+      { "text": "You want to keep using it after the bassinet stage. It converts to a crib, and the manual says to stop using that when your child is able to climb out or reaches 35 in. tall.", "source": "https://assets.cradlewise.com/ebooks/user-manual-V11.pdf" },
+      { "text": "You want a camera built in. The Cradlewise has one, with video in the app. Happiest Baby's list of what comes with the SNOO doesn't mention one.", "source": "https://cradlewise.com/en-US/product/smart-crib" },
+      { "text": "You'd like the motion to start at stirring. The Cradlewise bounces and plays sound when it senses baby stirring. The SNOO responds to crying." }
+    ]
+  },
+  "differs": ["ageRange", "useLimit", "rocks", "includes"]
+}

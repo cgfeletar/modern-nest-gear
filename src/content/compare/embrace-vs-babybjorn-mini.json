@@ -1,0 +1,31 @@
+{
+  "category": "carriers",
+  "a": { "product": "ergobaby-embrace", "short": "Embrace" },
+  "b": { "product": "babybjorn-mini", "short": "BabyBjörn Mini" },
+  "title": "Ergobaby Embrace vs. BabyBjörn Mini",
+  "description": "Ergobaby Embrace vs. BabyBjörn Mini: list price, carrier weight, child limits, wearer sizes and when facing out starts, with a source for each number.",
+  "intro": "Two small carriers for the first year, both worn on your front. The Embrace is a soft knit. The Mini comes in a few different fabrics and opens at the front.",
+  "setups": [
+    { "id": "one", "label": "The carrier", "note": "Nothing added", "a": [], "b": [] }
+  ],
+  "setupNote": "BabyBjörn also sells bibs and covers for the Mini. They're on its product page, with a calculator.",
+  "headline": [
+    { "label": "List price", "setup": "one", "text": "The Embrace is {gap.setup.one} less." },
+    { "label": "Carrier weight", "spec": "weightLb", "text": "The Embrace is {gap.weightLb} lighter. That's Ergobaby's number for the knit version, and Babylist's number for the Mini." },
+    { "label": "Fits wearers", "spec": "wearerSizes", "text": "Ergobaby's list runs a few sizes further up." },
+    { "label": "Facing out starts at", "spec": "facingOutFrom", "text": "BabyBjörn's page gives an age. Ergobaby's manual adds a height, plus head and neck control." }
+  ],
+  "same": "The child weight range is {a.childWeightLb} for the Embrace and {b.childWeightLb} for the Mini, and both are listed for {a.ageRange}. Your baby can face in or out in either one, and neither does hip or back carry. BabyBjörn counts {b.carryPositions} positions to Ergobaby's {a.carryPositions} because it lists newborn separately. Both can go in the washing machine.",
+  "fit": {
+    "a": [
+      { "text": "You want less to carry around. It weighs {a.weightLb}, against {b.weightLb}.", "check": { "spec": "weightLb", "is": "less" } },
+      { "text": "You need a size above XL, or you're sharing with someone who does. Ergobaby lists {a.wearerSizes}. BabyBjörn lists {b.wearerSizes}." },
+      { "text": "You're watching the budget. It lists for {a.priceUsd}, against {b.priceUsd}.", "check": { "spec": "priceUsd", "is": "less" } }
+    ],
+    "b": [
+      { "text": "You like the idea of opening the front to lift your baby out. The Mini's whole front section unfastens.", "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-mini/" },
+      { "text": "You want a choice of fabric. The Mini comes in a woven polyester and cotton, a 3D mesh or a 3D jersey. The Embrace we list is a knit." }
+    ]
+  },
+  "differs": ["wearerSizes", "facingOutFrom", "fabric", "warranty"]
+}

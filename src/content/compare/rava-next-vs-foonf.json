@@ -1,0 +1,29 @@
+{
+  "category": "car-seats",
+  "a": { "product": "nuna-rava-next", "short": "RAVA next" },
+  "b": { "product": "clek-foonf", "short": "Foonf" },
+  "title": "Nuna RAVA next vs. Clek Foonf compared",
+  "description": "Nuna RAVA next vs. Clek Foonf: width, weight, list price, and rear-facing and forward-facing limits side by side, with a source for each number.",
+  "intro": "Two convertible car seats that stop at the same weights, rear-facing and forward-facing. The Foonf is the narrow one. The RAVA next is the lighter one, and its rear-facing height limit goes higher.",
+  "setups": [],
+  "headline": [
+    { "label": "Width", "spec": "widthIn", "text": "That's the RAVA next at its widest setting. The Foonf is still narrower when the RAVA next is at its narrowest." },
+    { "label": "Weight", "spec": "weightLb", "text": "The Foonf is {gap.weightLb} more set up rear-facing. It loses a few pounds forward-facing and is still the heavier seat." },
+    { "label": "Rear-facing height limit", "spec": "rearFacingMaxHeightIn", "text": "The RAVA next's limit is {gap.rearFacingMaxHeightIn} higher." },
+    { "label": "List price", "spec": "priceUsd", "text": "The RAVA next is {gap.priceUsd} less. Its price is a store's regular price, and the Foonf's comes from Clek." }
+  ],
+  "same": "The top weights match. Rear-facing is {a.rearFacingLb} for the RAVA next and {b.rearFacingLb} for the Foonf. Forward-facing is {a.forwardFacingLb} and {b.forwardFacingLb}. The RAVA next's weight ranges are for the seat belt, and its lower-anchor limits are lower. The forward-facing height limit is {a.forwardFacingMaxHeightIn} on both. Both are FAA approved, and both brands say no added flame retardants. The RAVA next expires after {a.expirationYears}, the Foonf after {b.expirationYears}.",
+  "fit": {
+    "a": [
+      { "text": "You're starting with a newborn. The RAVA next's rear-facing range is {a.rearFacingLb}, and the infant inserts come in the box. The Foonf's is {b.rearFacingLb}. Clek's infant insert, the infant-thingy, is sold separately and brings the start down to 5 lb and 19 in.", "source": "https://clekinc.com/products/foonf" },
+      { "text": "Your kid is tall and you plan to stay rear-facing a long while. The rear-facing height limit is {a.rearFacingMaxHeightIn}, against {b.rearFacingMaxHeightIn}.", "check": { "spec": "rearFacingMaxHeightIn", "is": "more" } },
+      { "text": "The seat will move between cars. It weighs {a.weightLb}. The Foonf is {b.weightLb} set up rear-facing.", "check": { "spec": "weightLb", "is": "less" } }
+    ],
+    "b": [
+      { "text": "Your back seat is crowded. The Foonf is {b.widthIn} wide. The RAVA next is {a.widthIn} at its widest setting.", "check": { "spec": "widthIn", "is": "less" } },
+      { "text": "You want an anti-rebound bar. The Foonf comes with one. The RAVA next's in-the-box list doesn't mention one." },
+      { "text": "You'd like rigid LATCH once your kid is forward-facing. The Foonf has it. The RAVA next uses push-on lower anchors. Both can go in with the seat belt instead." }
+    ]
+  },
+  "differs": ["installMethods", "includes"]
+}

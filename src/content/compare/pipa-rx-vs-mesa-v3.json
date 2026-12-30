@@ -1,0 +1,79 @@
+{
+  "category": "car-seats",
+  "a": {
+    "product": "nuna-pipa-rx",
+    "short": "PIPA rx"
+  },
+  "b": {
+    "product": "uppababy-mesa-v3",
+    "short": "Mesa V3"
+  },
+  "title": "Nuna PIPA rx vs. UPPAbaby Mesa V3",
+  "description": "Nuna PIPA rx vs. UPPAbaby Mesa V3: carrier weight, size, load leg, harness and stroller fit side by side, with a source for each number.",
+  "intro": "Two infant car seats that take up about the same room. The PIPA rx is lighter on your arm and has a load leg. The Mesa V3 has a harness you don't rethread, and it clicks straight onto a Vista or Cruz.",
+  "setups": [],
+  "headline": [
+    {
+      "label": "Carrier weight, no base",
+      "spec": "carrierWeightLb",
+      "text": "Nuna's number leaves off the canopy and insert, which add about 1 lb. UPPAbaby doesn't say what its number includes."
+    },
+    {
+      "label": "Load leg",
+      "spec": "loadLeg",
+      "text": "On the PIPA rx, it's part of the base."
+    },
+    {
+      "label": "Strollers it clicks into",
+      "spec": "strollerCompat",
+      "text": "If you've already picked a stroller, start here."
+    }
+  ],
+  "same": "Both are for {a.rearFacingLb}, rear-facing. Both come with a base, and both can be installed without it. Both have LATCH, both are FAA approved for aircraft, and both makers skip added flame retardants. Going by the listed seat sizes, length, width and height are each within an inch.",
+  "fit": {
+    "a": [
+      {
+        "text": "You'll be carrying it a lot. The PIPA rx carrier is {a.carrierWeightLb}, plus about 1 lb for the canopy and insert. The Mesa V3 carrier is {b.carrierWeightLb}.",
+        "check": {
+          "spec": "carrierWeightLb",
+          "is": "less"
+        }
+      },
+      {
+        "text": "You want a load leg. The PIPA rx base has one, with indicators that turn green when it's in proper contact with the car floor. The Mesa V3 doesn't have a load leg.",
+        "source": "https://www.nunababy.com/pipa-rx"
+      },
+      {
+        "text": "You're getting a Nuna stroller. The PIPA rx goes on all of them, and if one needs an adapter, it comes with the stroller. UPPAbaby's list for the Mesa V3 only has UPPAbaby strollers.",
+        "source": "https://nunababy.com/usa/car-seats/pipa-rx-infant-car-seat-with-relx-base"
+      }
+    ],
+    "b": [
+      {
+        "text": "You have a Vista or Cruz. The Mesa V3 clicks on with no adapter. The PIPA rx needs one.",
+        "source": "https://uppababy.com/vista-cruz-maxi-cosi-adapter/"
+      },
+      {
+        "text": "You don't want to rethread straps as your baby grows. The Mesa V3 harness moves with the headrest, which has {b.harnessPositions} positions. On the PIPA rx, you move the straps to a different slot.",
+        "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_PIPArx_UserManual_US_a434.pdf"
+      },
+      {
+        "text": "Your baby is on the long side. The height limit is {b.rearFacingMaxHeightIn}, against {a.rearFacingMaxHeightIn}.",
+        "check": {
+          "spec": "rearFacingMaxHeightIn",
+          "is": "more"
+        }
+      },
+      {
+        "text": "Your back seat is tight. The Mesa V3 is {b.widthIn} at its widest, against {a.widthIn}.",
+        "check": {
+          "spec": "widthIn",
+          "is": "less"
+        }
+      }
+    ]
+  },
+  "differs": [
+    "strollerCompat"
+  ]
+}

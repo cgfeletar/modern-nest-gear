@@ -20,9 +20,8 @@
   "specs": {
     "priceUsd": {
       "value": 549,
-      "source": "https://www.babylist.com/gp/stokke-yoyo5-stroller/88264",
-      "note": "Babylist's price",
-      "asOf": "2026-12-28"
+      "source": "https://www.stokke.com/USA/en-us/strollers/yoyo-strollers/yoyo5-stroller-usca.html",
+      "asOf": "2026-12-30"
     },
     "releasedYear": {
       "value": 2026,
@@ -114,6 +113,10 @@
     "materials": {
       "value": "Machine-washable fabrics",
       "source": "https://www.babylist.com/gp/stokke-yoyo5-stroller/88264"
+    },
+    "ageRange": {
+      "value": "From 6 months",
+      "source": "https://www.stokke.com/USA/en-us/strollers/yoyo-strollers/yoyo5-stroller-usca.html"
     }
   },
   "conflicts": [],

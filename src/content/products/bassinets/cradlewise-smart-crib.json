@@ -28,9 +28,9 @@
       "note": "Bassinet mode; crib mode to 33 lb"
     },
     "useLimit": {
-      "value": "Bassinet mode: baby begins to push up on hands and knees, or reaches 18 lb, whichever comes first",
+      "value": "Bassinet mode: baby begins to push up on hands and knees, or reaches 18 lb, whichever comes first. Crib mode: child can climb out, or reaches 35 in",
       "source": "https://assets.cradlewise.com/ebooks/user-manual-V11.pdf",
-      "note": "Cradlewise's FAQ also says after about 5 months"
+      "note": "Cradlewise's FAQ also says to leave bassinet mode after about 5 months"
     },
     "ageRange": {
       "value": "Birth to about 2 years, in crib mode up to 33 lb",

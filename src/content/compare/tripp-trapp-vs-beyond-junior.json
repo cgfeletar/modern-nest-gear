@@ -1,0 +1,104 @@
+{
+  "category": "high-chairs",
+  "a": {
+    "product": "stokke-tripp-trapp",
+    "short": "Tripp Trapp"
+  },
+  "b": {
+    "product": "abiie-beyond-junior-y",
+    "short": "Beyond Junior"
+  },
+  "title": "Tripp Trapp vs. Beyond Junior compared",
+  "description": "Stokke Tripp Trapp vs. Abiie Beyond Junior: price with and without a tray, what's in the box, size and weight limits, with a source for each number.",
+  "intro": "Two wooden high chairs that turn into regular chairs when the baby stuff comes off. They take up about the same floor space. What's in the box is where they split, so check that before you compare prices.",
+  "setups": [
+    {
+      "id": "box",
+      "label": "As sold",
+      "note": "A tray and cushions with the Beyond Junior, neither with the Tripp Trapp",
+      "a": [],
+      "b": []
+    },
+    {
+      "id": "tray",
+      "label": "With a tray",
+      "note": "The Beyond Junior's is in the box",
+      "a": [
+        "Stokke Tray"
+      ],
+      "b": []
+    },
+    {
+      "id": "cushion",
+      "label": "With a tray and cushion",
+      "note": "The Beyond Junior's are in the box",
+      "a": [
+        "Stokke Tray",
+        "Tripp Trapp Cushion"
+      ],
+      "b": []
+    }
+  ],
+  "setupNote": "The Tripp Trapp price already covers the chair, Baby Set and harness. The Newborn Set is extra, and its price is on the product page.",
+  "headline": [
+    {
+      "label": "List price, as sold",
+      "setup": "box",
+      "text": "The Beyond Junior is {gap.setup.box} less, and the boxes don't match. Only Abiie's has a tray in it."
+    },
+    {
+      "label": "List price, with a tray",
+      "setup": "tray",
+      "text": "Add Stokke's tray and the gap grows to {gap.setup.tray}."
+    },
+    {
+      "label": "Weight limit as a regular chair",
+      "spec": "chairLimitLb",
+      "text": "The Tripp Trapp is rated for {gap.chairLimitLb} more, once the Baby Set is off."
+    },
+    {
+      "label": "Warranty",
+      "spec": "warranty",
+      "text": "Stokke's number is its extended warranty. Read the terms before you count on it."
+    }
+  ],
+  "same": "Set up, the Tripp Trapp is {a.footprintIn} with its Baby Set and the Beyond Junior is {b.footprintIn} (width, depth, height). Both start at 6 months as sold. Both have a five-point harness and a footrest that adjusts.",
+  "fit": {
+    "a": [
+      {
+        "text": "You want to use it from birth. Stokke sells a Newborn Set for that, separately. Abiie lists the Beyond Junior as \"{b.ageRange}.\""
+      },
+      {
+        "text": "You expect grown-ups to sit in it later. With the Baby Set off, it's rated to {a.chairLimitLb}, against {b.chairLimitLb}.",
+        "check": {
+          "spec": "chairLimitLb",
+          "is": "more"
+        }
+      },
+      {
+        "text": "You care about a long warranty. Stokke's extended warranty covers the chair for {a.warranty} in total. You have to register for it, unless you buy from stokke.com. Abiie's runs {b.warranty}.",
+        "source": "https://www.stokke.com/USA/en-us/customer-service/faq.html?category=faq-stokke-warranty"
+      }
+    ],
+    "b": [
+      {
+        "text": "Price decides it. It's {gap.setup.box} less as sold, and {gap.setup.tray} less once both have a tray.",
+        "check": {
+          "spec": "priceUsd",
+          "is": "less"
+        }
+      },
+      {
+        "text": "You'd rather not shop for cushions. Seat and back cushions come in the box. Stokke sells its cushion on its own."
+      },
+      {
+        "text": "You want a tray cover that goes in the dishwasher. Abiie's does, and it comes in the box with the tray. The Tripp Trapp doesn't come with a tray."
+      }
+    ]
+  },
+  "differs": [
+    "ageRange",
+    "includes",
+    "warranty"
+  ]
+}
