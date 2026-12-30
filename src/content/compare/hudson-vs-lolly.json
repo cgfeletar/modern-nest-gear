@@ -1,0 +1,51 @@
+{
+  "category": "cribs",
+  "a": {
+    "product": "babyletto-hudson",
+    "short": "Hudson"
+  },
+  "b": {
+    "product": "babyletto-lolly",
+    "short": "Lolly"
+  },
+  "title": "Babyletto Hudson vs. Lolly compared",
+  "description": "Babyletto Hudson vs. Lolly: the same limits, mattress heights and toddler bed kit. See what differs in size, weight and list price, with sources.",
+  "intro": "On paper, these are nearly the same crib. Same brand, same starting price, same limits, same conversions, and almost the same size. What's left is mostly looks.",
+  "setups": [],
+  "headline": [
+    {
+      "label": "Footprint",
+      "spec": "footprintIn",
+      "text": "Only the length differs, and only by a fraction of an inch. Width and height match."
+    },
+    {
+      "label": "Crib weight",
+      "spec": "weightLb",
+      "text": "{gap.weightLb} apart. When that's the second biggest difference, you can go by looks."
+    }
+  ],
+  "same": "Nearly everything. Both start at {a.priceUsd} and cost more in some finishes, so compare the two you'd actually buy. Both have {a.mattressPositions} mattress heights, a {a.weightLimitLb} weight limit and an interior of {a.interiorIn}. Both turn into a toddler bed and a daybed with the kit that's in the box, and Babyletto doesn't list a twin or full-size bed for either. Both are solid New Zealand pine, GREENGUARD Gold certified, with a {a.warranty} warranty. They take the same standard crib mattress, which isn't included.",
+  "fit": {
+    "a": [
+      {
+        "text": "You like a crib with some shape at the floor. The Hudson's feet turn out.",
+        "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+      },
+      {
+        "text": "You have your heart set on Grey or Olive. Babyletto lists both colors for the Hudson and neither for the Lolly.",
+        "source": "https://babyletto.com/products/hudson-3-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+      }
+    ],
+    "b": [
+      {
+        "text": "You like a softer outline. The Lolly has curved corners, and its feet taper.",
+        "source": "https://babyletto.com/products/lolly-3-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+      },
+      {
+        "text": "You want the Canyon and natural wood combination. Babyletto lists it for the Lolly, not the Hudson.",
+        "source": "https://babyletto.com/products/lolly-3-in-1-convertible-crib-with-toddler-bed-conversion-kit"
+      }
+    ]
+  },
+  "differs": []
+}

@@ -42,16 +42,18 @@
     "rearFacingLb": {
       "value": [
         4,
-        32
+        30
       ],
-      "source": "https://www.nunababy.com/pipa-rx"
+      "source": "https://www.nunababy.com/pipa-rx",
+      "note": "One of Nuna's US manuals says 32 lb, so go by the label on your seat"
     },
     "rearFacingMaxHeightIn": {
-      "value": 32,
-      "source": "https://www.nunababy.com/pipa-rx"
+      "value": 30,
+      "source": "https://www.nunababy.com/pipa-rx",
+      "note": "From 16 in. One of Nuna's US manuals says 32 in, so go by the label on your seat"
     },
     "ageRange": {
-      "value": "4 to 32 lb and up to 32 in",
+      "value": "4 to 30 lb and 16 to 30 in",
       "source": "https://www.nunababy.com/pipa-rx"
     },
     "installMethods": {
@@ -108,7 +110,13 @@
     "status": {
       "value": "Current",
       "source": "https://nunababy.com/usa/car-seats"
+    },
+    "noRethread": {
+      "value": false,
+      "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_PIPArx_UserManual_US_a434.pdf",
+      "note": "You move the straps to a different slot"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://nunababy.com/media/catalog/product/N/u/Nuna_PIPArx_UserManual_US_a434.pdf"
 }

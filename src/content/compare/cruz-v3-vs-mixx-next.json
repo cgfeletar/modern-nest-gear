@@ -1,0 +1,93 @@
+{
+  "category": "strollers",
+  "a": {
+    "product": "uppababy-cruz-v3",
+    "short": "Cruz V3"
+  },
+  "b": {
+    "product": "nuna-mixx-next",
+    "short": "MIXX next"
+  },
+  "title": "Cruz V3 vs. Nuna MIXX next compared",
+  "description": "UPPAbaby Cruz V3 vs. Nuna MIXX next: weight, folded size, height limits, car seat adapters and list price, with a source for each number.",
+  "intro": "Two full-size strollers at almost exactly the same list price, both with a seat you can use from birth. What separates them is weight, how they fold, how tall a kid can ride and which car seat you already own.",
+  "setups": [
+    {
+      "id": "one",
+      "label": "The stroller",
+      "note": "From birth, no bassinet needed",
+      "a": [],
+      "b": []
+    },
+    {
+      "id": "pipa",
+      "label": "Ready for a Nuna PIPA car seat",
+      "note": "The car seat itself is extra",
+      "a": [
+        "Car seat adapters (Maxi-Cosi, Nuna, Cybex, Clek)"
+      ],
+      "b": []
+    }
+  ],
+  "setupNote": "The MIXX next comes with its PIPA ring adapter, so there's nothing to add.",
+  "headline": [
+    {
+      "label": "Stroller weight",
+      "spec": "weightLb",
+      "text": "The Cruz is {gap.weightLb} lighter. Its number covers the frame and seat. Nuna's leaves out the arm bar and insert."
+    },
+    {
+      "label": "Child height limit",
+      "spec": "childHeightMaxIn",
+      "text": "The MIXX next allows a kid {gap.childHeightMaxIn} taller. The weight limit is the same on both."
+    },
+    {
+      "label": "Folded size, longest side first",
+      "spec": "foldedIn",
+      "text": "The MIXX next is shorter on its longest side. The Cruz, measured with its seat on, is slimmer."
+    },
+    {
+      "label": "Warranty",
+      "spec": "warranty",
+      "text": "The Cruz is covered for longer. Read the terms before you count on either one."
+    }
+  ],
+  "same": "List price is {a.priceUsd} for the Cruz and {b.priceUsd} for the MIXX next. Both start at birth with the seat reclined flat, and both seats stop at {a.seatLimitLb}. Both seats face you or out, both buckles are magnetic, and both strollers stand up when folded. Open, they're a little over an inch apart in width.",
+  "fit": {
+    "a": [
+      {
+        "text": "You lift it in and out of the car a lot. It's {a.weightLb} for the frame and seat. The MIXX next is {b.weightLb} before you add the arm bar.",
+        "check": {
+          "spec": "weightLb",
+          "is": "less"
+        }
+      },
+      {
+        "text": "You have an UPPAbaby Mesa or Aria car seat. Both click on with no adapter. The ring adapter that comes with the MIXX next is for Nuna's PIPA seats."
+      },
+      {
+        "text": "You want rain and bug shields in the box. The Cruz comes with both. The MIXX next's list doesn't mention either."
+      }
+    ],
+    "b": [
+      {
+        "text": "You have a Nuna PIPA car seat. The ring adapter is in the box. The Cruz needs adapters for it, sold separately."
+      },
+      {
+        "text": "Your kid is tall. The height limit is {b.childHeightMaxIn}, against {a.childHeightMaxIn}.",
+        "check": {
+          "spec": "childHeightMaxIn",
+          "is": "more"
+        }
+      },
+      {
+        "text": "Your trunk is tall but not very long. The MIXX next folds to {b.foldedIn}. The Cruz folds to {a.foldedIn} with its seat on."
+      }
+    ]
+  },
+  "differs": [
+    "warranty",
+    "carSeatCompat",
+    "includes"
+  ]
+}

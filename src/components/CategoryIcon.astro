@@ -2,8 +2,9 @@
 // Caitlyn's line drawings, one per category (DESIGN.md §6): deep green line,
 // one rust accent. Stand in for product photos until an approved image API.
 // The -small files are the same drawings with a heavier line, for 40px and under.
+// Some product types have their own drawing (<slug>-<variant>.svg). A type without one gets the category's.
 import type { ImageMetadata } from 'astro';
-interface Props { category: string; size?: number; label?: string; variant?: 'double' }
+interface Props { category: string; size?: number; label?: string; variant?: string }
 const { category, size = 120, label = '', variant } = Astro.props;
 const icons = import.meta.glob<ImageMetadata>('../assets/icons/*.svg', { eager: true, import: 'default' });
 const find = (name: string) => icons[`../assets/icons/${name}.svg`];
