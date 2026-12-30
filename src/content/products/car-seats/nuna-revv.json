@@ -24,11 +24,12 @@
         40
       ],
       "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_REVV_UserManual_US_ac2b.pdf",
-      "note": "With the seat belt; 5 to 35 lb with the lower anchors"
+      "note": "With the seat belt; 5 to 35 lb with the lower anchors. Nuna's old product page said 30 lb, so go by the label on your seat"
     },
     "rearFacingMaxHeightIn": {
       "value": 43,
-      "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_REVV_UserManual_US_ac2b.pdf"
+      "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_REVV_UserManual_US_ac2b.pdf",
+      "note": "Nuna's old product page said 34 in, so go by the label on your seat"
     },
     "forwardFacingLb": {
       "value": [
