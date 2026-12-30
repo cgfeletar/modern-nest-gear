@@ -49,8 +49,9 @@ const products = defineCollection({
           .optional(),
       }),
       manualUrl: z.url().optional(),
-      productUrl: z.url(),
-      /** Empty only for a discontinued product that no store sells anymore. */
+      /** The brand's own page. Left out when the brand took it down and nothing replaced it. */
+      productUrl: z.url().optional(),
+      /** Empty only for a product with a newer version out, or a discontinued one, that no store we checked still sells. */
       retailers: z.array(z.object({ name: z.string(), url: z.url() })),
       /** Slug of the version this one replaced, in the same category. Turns on the side-by-side. */
       previousVersion: z.string().optional(),
@@ -67,7 +68,7 @@ const products = defineCollection({
       }
       // productUrl is the brand's own page; retailer links go in retailers.
       const retailerHosts = /(^|\.)(target|amazon|babylist|albeebaby|potterybarnkids|bloomingdales|walmart|zola|rei|kohls|nordstrom|costco|buybuybaby|macrobaby|snugglebugz|dillards|abt|well)\.(com|ca)$/;
-      if (retailerHosts.test(new URL(p.productUrl).hostname)) {
+      if (p.productUrl && retailerHosts.test(new URL(p.productUrl).hostname)) {
         ctx.addIssue({ code: 'custom', path: ['productUrl'], message: `productUrl should be ${p.brand}'s own page, not a retailer (${new URL(p.productUrl).hostname})` });
       }
       if (p.recall.status !== 'none' && (!p.recall.url || !p.recall.note)) {
@@ -76,7 +77,7 @@ const products = defineCollection({
       const fields = Object.fromEntries(cat.fields.map((f) => [f.key, f]));
       const status = p.specs.status?.value;
       if (status !== undefined && !['Current', 'Newer version out', 'Discontinued'].includes(String(status))) ctx.addIssue({ code: 'custom', path: ['specs', 'status'], message: 'status is Current, Newer version out or Discontinued' });
-      if (p.retailers.length === 0 && status !== 'Discontinued') ctx.addIssue({ code: 'custom', path: ['retailers'], message: 'needs a store link unless its status is Discontinued' });
+      if (p.retailers.length === 0 && !['Newer version out', 'Discontinued'].includes(String(status))) ctx.addIssue({ code: 'custom', path: ['retailers'], message: 'needs a store link unless its status is Newer version out or Discontinued' });
       if (p.specs.priceUsd && !p.specs.priceUsd.asOf) ctx.addIssue({ code: 'custom', path: ['specs', 'priceUsd'], message: 'a price needs the date we saw it (asOf)' });
       if (p.addOns.length && !p.specs.priceUsd) ctx.addIssue({ code: 'custom', path: ['addOns'], message: 'add-ons need the product\'s own priceUsd to add up to' });
       for (const [key, s] of Object.entries(p.specs)) {
@@ -97,7 +98,7 @@ const products = defineCollection({
       // The brand is the source of truth: a brand-sourced value never gets a "sources disagree" note,
       // and a store value that the brand contradicts should be swapped for the brand's.
       const site = (u: string) => new URL(u).hostname.split('.').slice(-2).join('.');
-      const brandSite = site(p.productUrl);
+      const brandSite = p.productUrl && site(p.productUrl);
       for (const c of p.conflicts) {
         const s = p.specs[c.spec];
         if (!s) { ctx.addIssue({ code: 'custom', path: ['conflicts'], message: `conflict for "${c.spec}", which has no value` }); continue; }

@@ -10,12 +10,7 @@
     "status": "none",
     "checkedAt": "2026-12-06"
   },
-  "productUrl": "https://babyletto.com/products/nifty-timber-3-in-1-crib",
   "retailers": [
-    {
-      "name": "Babylist",
-      "url": "https://www.babylist.com/gp/ubabub-nifty-timber-3-in-1-crib/15452/272990"
-    },
     {
       "name": "Albee Baby",
       "url": "https://www.albeebaby.com/products/ubabub-nifty-timber-3-in-1-crib-warm-white-finish"
@@ -69,6 +64,11 @@
       "value": false,
       "source": "https://babyletto.com/products/nifty-timber-3-in-1-crib",
       "note": "Not one of the beds listed"
+    },
+    "status": {
+      "value": "Discontinued",
+      "source": "https://www.babylist.com/gp/ubabub-nifty-timber-3-in-1-crib/15452/272990",
+      "note": "Babylist says no longer available, and Babyletto took its page down. Some stores still have it"
     }
   },
   "conflicts": []
