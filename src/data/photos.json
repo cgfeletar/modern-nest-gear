@@ -1,0 +1,10 @@
+[
+  { "product": "car-seats/britax-poplar", "credit": "Britax", "image": "https://images.salsify.com/image/upload/oiv7kwro0vf3hcwvysq3.jpg", "permission": "https://us.britax.com/media-center" },
+  { "product": "car-seats/britax-one4life-clicktight", "credit": "Britax", "image": "https://images.salsify.com/image/upload/zd1duby8zpvpfllcxxns.jpg", "permission": "https://us.britax.com/media-center" },
+  { "product": "car-seats/britax-willow-s", "credit": "Britax", "image": "https://images.salsify.com/image/upload/g9ewg7klzmextt88saks.jpg", "permission": "https://us.britax.com/media-center" },
+  { "product": "car-seats/britax-galaxy360-slim", "credit": "Britax", "image": "https://images.salsify.com/image/upload/w959lvxlvcyk5napln2r.jpg", "permission": "https://us.britax.com/media-center" },
+  { "product": "car-seats/britax-highpoint", "credit": "Britax", "image": "https://images.salsify.com/image/upload/qg8upogn8lfmoips3fiv.jpg", "permission": "https://us.britax.com/media-center" },
+  { "product": "strollers/bob-alterrain-pro", "credit": "BOB Gear", "image": "https://images.salsify.com/image/upload/j0bnc4zb64kuaaxkheuj.jpg", "permission": "https://us.britax.com/media-center" },
+  { "product": "strollers/bob-revolution-flex-3", "credit": "BOB Gear", "image": "https://images.salsify.com/image/upload/ohfjx6d4qkhpbzrd7x3z.jpg", "permission": "https://us.britax.com/media-center" },
+  { "product": "strollers/bob-revolution-flex-3-duallie", "credit": "BOB Gear", "image": "https://images.salsify.com/image/upload/cjqnq8cdwjlie9eldrae.jpg", "permission": "https://us.britax.com/media-center" }
+]

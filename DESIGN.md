@@ -88,7 +88,7 @@ Source: Google Fonts, self-hosted through Astro's font API. Two families only.
 
 ## 6. Imagery
 
-- No scraped product photos. Manufacturer images are copyrighted.
+- No scraped product photos. Brand photos only with permission (project rule F), unedited, on product pages, with a small "Photo: Britax" credit. Products without one keep the line icon.
 - Category icons (Caitlyn's own set, Dec 2026): line drawings in primary green (`#476055`) with one rust detail (`#B15F2D`), in `src/assets/icons/<slug>.svg`. `CategoryIcon.astro` picks the file. The `-small` files are the same drawings with a heavier line, for 40px and under. `strollers-double.svg` is the stroller drawn twice.
 - Category paintings (same set): the painted version of each item on cream paper, in `src/assets/home/categories/<slug>.jpg` at 16:10. Used on the home page tiles and on Pinterest pins. Product photos come later through the retailer's approved product image API.
 - Which to use: line icons for small or repeated spots (chips, list cards, product pages), paintings where the picture is the point.

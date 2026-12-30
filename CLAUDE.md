@@ -33,7 +33,7 @@ D. **No safety advice beyond the label.** Repeat the manufacturer's limits (weig
 
 E. **Affiliate disclosure on every page with a retailer link**, above the first link, plus a full disclosure page. Amazon's required line ("As an Amazon Associate I earn from qualifying purchases") goes in the footer and on the disclosure page once the account is approved. Retailer links use `rel="sponsored noopener"`.
 
-F. **No scraped product photos.** Use Caitlyn's category icons and paintings (DESIGN.md §6) until images come through an approved retailer image API.
+F. **Product photos need the brand's permission.** (Changed by Caitlyn, Dec 30, 2026.) Use a brand photo only when the brand's own press terms or a written yes allow it, or through an approved retailer feed or API. Record each one in `src/data/photos.json` with its credit and the page or email that gives permission; the build fails on a photo without one. Photos show unedited on product pages, with a credit. Not on Pinterest pins unless the permission covers that. Never copy photos from a store listing or a brand's shop pages. Everything else uses Caitlyn's category icons and paintings (DESIGN.md §6).
 
 G. **"Best for" pages are generated from data, with guardrails.** Each is a saved filter defined in `src/content/best/<slug>.json` with a measurable rule. A page only builds if at least 5 non-recalled products match. Never create a page per possible filter combination.
 
