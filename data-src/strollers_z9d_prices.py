@@ -28,5 +28,5 @@ EXTRA = {
  'thule-shine': dict(sources=dict(px='https://www.albeebaby.com/thule-shine-stroller-black.html'), specs=dict(priceUsd=(599.95, 'px', 'Regular price', D))),
  'thule-spring-2': dict(sources=dict(px='https://www.thule.com/en-us/thule-spring-2'), specs=dict(priceUsd=(499.95, 'px', None, D))),
  'uppababy-ridge-v2': dict(sources=dict(px='https://uppababy.com/strollers/ridge-v2/evelyn/'), specs=dict(priceUsd=(699.99, 'px', 'Out of stock at UPPAbaby that day', D))),
- 'uppababy-vista-v2': dict(sources=dict(px='https://babylist.com/gp/uppababy-vista-v2-stroller/23220/1052595'), specs=dict(priceUsd=(899.99, 'px', 'Last listed price. Babylist no longer sells it', D))),
+ 'uppababy-vista-v2': dict(sources=dict(px='https://uppababy.com/?p=1737720'), specs=dict(priceUsd=(999.99, 'px', 'Last regular price at UPPAbaby', D))),
 }

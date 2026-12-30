@@ -8,5 +8,5 @@ EXTRA = {
  'graco-benton-drawer': dict(sources=dict(px='https://www.storkcraft.com/products/graco%C2%AE-benton-convertible-crib-with-drawer'), specs=dict(priceUsd=(299.99, 'px', "Storkcraft makes Graco's cribs", D))),
  'kalon-caravan': dict(sources=dict(px='https://kalonstudios.com/shop/caravan-crib/'), specs=dict(priceUsd=(1295, 'px', 'Up to $1,495', D))),
  'nursery-works-vetro': dict(sources=dict(px='https://www.lumens.com/vetro-crib-by-nursery-works-NURY29017.html'), specs=dict(priceUsd=(9000, 'px', 'Plus $900 shipping', D))),
- 'ubabub-nifty-timber': dict(sources=dict(px='https://www.hellobabystores.com/collections/cribs/products/nifty-timber-3-in-1-crib'), specs=dict(priceUsd=(999, 'px', None, D))),
+ 'ubabub-nifty-timber': dict(sources=dict(px='https://babyletto.com/collections/greenguard-gold-certified-products/products/nifty-timber-3-in-1-crib'), specs=dict(priceUsd=(799, 'px', None, D))),
 }
