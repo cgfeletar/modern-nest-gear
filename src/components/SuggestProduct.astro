@@ -1,0 +1,54 @@
+---
+// "Don't see yours?" form under every category table. Netlify Forms collects it
+// (form detection has to be on in the Netlify dashboard) and /thanks confirms it.
+import type { Category } from '../lib/categories';
+interface Props { cat: Category; page: string }
+const { cat, page } = Astro.props;
+---
+<section class="card suggest" id="suggest" aria-labelledby="suggest-h">
+  <div class="say">
+    <h2 id="suggest-h">Don't see your {cat.singular}?</h2>
+    <p>Tell us which one. We can add new products within 48 hours, with a source for every number.</p>
+  </div>
+  <form name="add-product" method="POST" action="/thanks" data-netlify="true" data-netlify-honeypot="website">
+    <input type="hidden" name="form-name" value="add-product" />
+    <input type="hidden" name="category" value={cat.name} />
+    <input type="hidden" name="page" value={page} />
+    <p class="trap" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off" /></label></p>
+    <p class="field">
+      <label for="s-product">Brand and model</label>
+      <input id="s-product" name="product" type="text" required maxlength="120" autocomplete="off" />
+    </p>
+    <p class="field">
+      <label for="s-link">Link to it <span class="muted">(optional)</span></label>
+      <input id="s-link" name="link" type="text" inputmode="url" maxlength="500" autocomplete="off" autocapitalize="none" spellcheck="false" />
+    </p>
+    <p class="field">
+      <label for="s-email">Your email <span class="muted">(optional)</span></label>
+      <input id="s-email" name="email" type="email" maxlength="200" autocomplete="email" aria-describedby="s-email-note" />
+    </p>
+    <div class="send">
+      <button type="submit" class="btn">Submit {cat.singular}</button>
+      <p class="small muted" id="s-email-note">We'll only email you about this product. <a href="/privacy">Privacy</a></p>
+    </div>
+  </form>
+</section>
+<style>
+  .suggest { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 1.5rem 3rem; padding: 2rem; scroll-margin-top: 1.5rem; }
+  .suggest p, .suggest h2 { margin: 0; }
+  .say h2 { margin-bottom: 0.625rem; }
+  form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.25rem; }
+  .field:first-of-type, .send { grid-column: 1 / -1; }
+  .trap { position: absolute; left: -9999px; }
+  .field { display: flex; flex-direction: column; gap: 0.375rem; grid-column: auto; }
+  .trap + .field { grid-column: 1 / -1; }
+  .field label { font-size: 0.9375rem; font-weight: 500; }
+  .field label .muted { font-weight: 400; }
+  .field input { min-height: 3rem; width: 100%; padding: 0.625rem 1rem; border: 1px solid #7C8B82; border-radius: 10px; background: var(--color-surface); color: var(--color-ink); font: inherit; font-size: 1rem; }
+  .field input:hover { border-color: var(--color-primary); }
+  .send { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; }
+  .btn { background: var(--color-primary); min-height: 3rem; padding-inline: 1.5rem; font-size: 0.9375rem; }
+  .btn:hover { background: var(--color-ink); }
+  @media (max-width: 60rem) { .suggest { grid-template-columns: 1fr; } }
+  @media (max-width: 40rem) { .suggest { padding: 1.5rem 1.25rem; } form { grid-template-columns: 1fr; } }
+</style>

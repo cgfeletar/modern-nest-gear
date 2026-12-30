@@ -6,7 +6,6 @@
   "question": "What are you shopping for?",
   "tileHeading": "Start with the big stuff",
   "tileLede": "Each category is one big table you can sort and filter. Strollers by folded size, car seats by width, cribs by how much floor they take.",
-  "bandEyebrow": "How this works",
   "bandHeading": "Every number comes with a receipt.",
   "bandText": "Manufacturer spec pages and manuals come first, then major retailers. Each value links to its source, each product shows when we last checked it, and each one is checked against recall lists. We don't test gear and we don't hand out stars. We line up what the brands publish so you can compare it in one place.",
   "listsHeading": "Shortlists with a rule you can check",
@@ -14,10 +13,10 @@
   "pinterestHeading": "Saving ideas for the nursery?",
   "pinterestText": "We post the key number for each product on Pinterest, sized for your boards.",
   "standouts": [
-    { "category": "strollers", "spec": "weightLb", "pick": "min", "unit": "lb", "label": "Lightest stroller" },
-    { "category": "car-seats", "spec": "widthIn", "pick": "min", "unit": "in", "label": "Narrowest car seat" },
-    { "category": "cribs", "spec": "footprintIn", "dim": 0, "pick": "min", "unit": "in", "label": "Shortest crib" },
-    { "category": "high-chairs", "spec": "weightLb", "pick": "min", "unit": "lb", "label": "Lightest high chair" }
+    { "list": "lightweight-strollers", "label": "Lightweight strollers", "text": "weigh 20 lb or less" },
+    { "category": "car-seats", "subtype": "Infant", "spec": "carrierWeightLb", "pick": "min", "unit": "lb", "label": "Lightest infant car seat" },
+    { "list": "cribs-that-become-a-big-kid-bed", "label": "Convertible cribs", "text": "turn into a twin or full-size bed" },
+    { "list": "high-chairs-that-grow-with-your-child", "label": "High chairs that grow", "text": "convert to a toddler or kid chair" }
   ],
   "tileStats": {
     "strollers": {

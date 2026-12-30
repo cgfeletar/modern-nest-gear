@@ -97,6 +97,7 @@ These win over any installed skill. Third-party skills are written for general u
 - Navigation only links categories that have products, and a "best for" list only builds with 5+ non-recalled matches.
 - Fonts: Solway (500 only, no italic) and DM Sans from `@fontsource` packages, registered with Astro's local font provider in `astro.config.mjs`. No font CDN.
 - URLs have no trailing slash and pages build as `page.html`. Link to `/strollers`, never `/strollers/`.
+- Product suggestions: `src/components/SuggestProduct.astro` under every category table, a Netlify form named `add-product` that lands on `/thanks`. The page promises 48 hours. Form detection and the notification email are set in the Netlify dashboard.
 - Analytics: Plausible, on when `PUBLIC_PLAUSIBLE_DOMAIN` is set in Netlify. "Check price" clicks are tracked as `check_price`.
 - Hosting: GitHub repo deployed by Netlify (`netlify.toml`).
 - Head-to-heads: `/compare/<slug>`, one JSON file each in `src/content/compare/`, built by `src/lib/compare.ts`. Numbers in the copy are tokens (`{a.weightLb}`, `{gap.setup.two}`) filled from the specs. "Look at this one if" lines never name a winner, and a `check` fails the build when the numbers stop backing the line up. A product with an open recall takes its pages down.
