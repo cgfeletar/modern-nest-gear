@@ -5,7 +5,7 @@
   "category": "car-seats",
   "subtype": "All-in-one",
   "summary": "Graco's 16.7 in wide 3-in-1, built to fit three across in many cars. Rear-facing to 40 lb, forward-facing to 65 lb, then a booster to 100 lb.",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-06"
@@ -87,14 +87,19 @@
     },
     "faaApproved": {
       "value": true,
-      "source": "https://www.manualslib.com/manual/2079667/Graco-Slimfit3-Lx.html",
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/slimfit_3_lx_8bz22_nwl0001670099b_us_engpdf",
       "note": "With the harness, on forward-facing aircraft seats"
     },
     "noRethread": {
       "value": true,
       "source": "https://www.target.com/p/product/-/A-82136123"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/slimfit_3_lx_8bz22_nwl0001670099b_us_engpdf",
+      "note": "And head at least 1 in below the headrest adjustment handle"
     }
   },
   "conflicts": [],
-  "manualUrl": "https://www.manualslib.com/manual/2079667/Graco-Slimfit3-Lx.html"
+  "manualUrl": "https://s7d1.scene7.com/is/content/NewellBrands/slimfit_3_lx_8bz22_nwl0001670099b_us_engpdf"
 }

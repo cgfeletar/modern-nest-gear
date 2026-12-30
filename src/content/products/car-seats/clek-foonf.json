@@ -5,7 +5,7 @@
   "category": "car-seats",
   "subtype": "Convertible",
   "summary": "A 16.9 in wide convertible that rear-faces to 50 lb and comes with an anti-rebound bar. It's heavy: 38 lb set up rear-facing.",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "resolved",
     "checkedAt": "2026-12-06",
@@ -79,7 +79,7 @@
     },
     "faaApproved": {
       "value": true,
-      "source": "https://support.clekinc.com/hc/article_attachments/360061905191/foonf_2016_Owners_Manual_US_EN.pdf/"
+      "source": "https://clekinc.com/products/foonf"
     },
     "reclinePositions": {
       "value": 3,

@@ -5,7 +5,7 @@
   "category": "car-seats",
   "subtype": "Infant",
   "summary": "A 6 lb carrier on a base with a load leg and an anti-rebound panel. Clicks straight onto a Vista, Cruz or Kona.",
-  "lastChecked": "2026-12-17",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-17"
@@ -38,7 +38,8 @@
     },
     "baseWeightLb": {
       "value": 12.8,
-      "source": "https://uppababy.com/car-seats/infant/aria-v2/"
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/",
+      "note": "UPPAbaby's travel system page says 12.6 lb"
     },
     "rearFacingLb": {
       "value": [
@@ -139,9 +140,9 @@
       "source": "https://strolleria.com/blogs/news/all-new-uppababy-aria-v2-car-seat-spotlight"
     },
     "expirationYears": {
-      "value": 7,
-      "source": "https://back.prod.uppababy.com/media/2d/7f/0d/1760441697/US-EN_1002-ARI_AriaV2Manual_250904_(1).pdf",
-      "note": "From the date of manufacture"
+      "value": 10,
+      "source": "https://back.prod.uppababy.com/media/66/e6/6e/1796849846/US-EN_1002-ARI_AriaV2Manual_261208.pdf",
+      "note": "From the date of manufacture. UPPAbaby's manual from September 2025 says 7, so go by the label on your seat"
     },
     "reclinePositions": {
       "value": 4,
@@ -155,6 +156,6 @@
     }
   },
   "conflicts": [],
-  "manualUrl": "https://back.prod.uppababy.com/media/2d/7f/0d/1760441697/US-EN_1002-ARI_AriaV2Manual_250904_(1).pdf",
+  "manualUrl": "https://back.prod.uppababy.com/media/66/e6/6e/1796849846/US-EN_1002-ARI_AriaV2Manual_261208.pdf",
   "previousVersion": "uppababy-aria"
 }

@@ -5,12 +5,12 @@
   "category": "car-seats",
   "subtype": "Infant",
   "summary": "A 9.2 lb carrier with an Alpine base that uses ClickTight, so a seat belt install is mostly closing a lid.",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-06"
   },
-  "productUrl": "https://us.britax.com/shop/car-seats/willow-s-infant-car-seat-with-alpine-base",
+  "productUrl": "https://us.britax.com/shop/car-seats/willow-s-clicktight-infant-car-seat",
   "retailers": [
     {
       "name": "Target",
@@ -24,7 +24,7 @@
   "specs": {
     "widthIn": {
       "value": 16.9,
-      "source": "https://Buybuybaby.Com/products/britax-willow-s-infant-car-seat-with-alpine-base"
+      "source": "https://us.britax.com/shop/car-seats/willow-s-clicktight-infant-car-seat"
     },
     "dimsIn": {
       "value": [
@@ -32,26 +32,28 @@
         16.9,
         24.11
       ],
-      "source": "https://Buybuybaby.Com/products/britax-willow-s-infant-car-seat-with-alpine-base"
+      "source": "https://us.britax.com/shop/car-seats/willow-s-clicktight-infant-car-seat"
     },
     "carrierWeightLb": {
       "value": 9.2,
-      "source": "https://us.britax.com/shop/travel-systems/willow-brook-s-travel-system"
+      "source": "https://us.britax.com/shop/travel-systems/willow-s-brook-plus-travel-system",
+      "note": "Britax's comparison chart says under 9 lb"
     },
     "baseWeightLb": {
       "value": 10.2,
-      "source": "https://us.britax.com/shop/travel-systems/willow-brook-s-travel-system"
+      "source": "https://us.britax.com/shop/travel-systems/willow-s-brook-plus-travel-system"
     },
     "rearFacingLb": {
       "value": [
         4,
         30
       ],
-      "source": "https://us.britax.com/support/faq/infant-car-seats"
+      "source": "https://cdne1britaxus.azureedge.net/bri/uploads/user-guides-videos-and-comparison-charts/User-Guides/P15000100_C-3_USER-GUIDE-WILLOW-S-ALPINE-US-compressed.pdf"
     },
     "rearFacingMaxHeightIn": {
       "value": 32,
-      "source": "https://us.britax.com/support/faq/infant-car-seats"
+      "source": "https://cdne1britaxus.azureedge.net/bri/uploads/user-guides-videos-and-comparison-charts/User-Guides/P15000100_C-3_USER-GUIDE-WILLOW-S-ALPINE-US-compressed.pdf",
+      "note": "From 17 in"
     },
     "installMethods": {
       "value": "Alpine base with ClickTight seat belt install",
@@ -59,8 +61,8 @@
     },
     "antiRebound": {
       "value": true,
-      "source": "https://babylist.com/gp/britax-willow-s-infant-car-seat-with-alpine-base/42121/1627968",
-      "note": "Stability bar"
+      "source": "https://cdne1britaxus.azureedge.net/bri/uploads/user-guides-videos-and-comparison-charts/comparison-charts/US-Britax-RF-Car-Seat-Comparison-Chart-12.2025-compressed.pdf",
+      "note": "Bar on the base"
     },
     "baseIncluded": {
       "value": true,
@@ -72,12 +74,22 @@
     },
     "reclinePositions": {
       "value": 4,
-      "source": "https://Buybuybaby.Com/products/britax-willow-s-infant-car-seat-with-alpine-base"
+      "source": "https://cdne1britaxus.azureedge.net/bri/uploads/user-guides-videos-and-comparison-charts/comparison-charts/US-Britax-RF-Car-Seat-Comparison-Chart-12.2025-compressed.pdf"
     },
     "materials": {
       "value": "SafeWash fabrics; naturally flame-retardant",
       "source": "https://babylist.com/gp/britax-willow-s-infant-car-seat-with-alpine-base/42121/1627968"
+    },
+    "expirationYears": {
+      "value": 6,
+      "source": "https://cdne1britaxus.azureedge.net/bri/uploads/user-guides-videos-and-comparison-charts/User-Guides/P15000100_C-3_USER-GUIDE-WILLOW-S-ALPINE-US-compressed.pdf"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://cdne1britaxus.azureedge.net/bri/uploads/user-guides-videos-and-comparison-charts/User-Guides/P15000100_C-3_USER-GUIDE-WILLOW-S-ALPINE-US-compressed.pdf",
+      "note": "Carrier only, without the base"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://cdne1britaxus.azureedge.net/bri/uploads/user-guides-videos-and-comparison-charts/User-Guides/P15000100_C-3_USER-GUIDE-WILLOW-S-ALPINE-US-compressed.pdf"
 }

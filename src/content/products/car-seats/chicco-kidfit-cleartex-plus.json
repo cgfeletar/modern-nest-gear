@@ -5,7 +5,7 @@
   "category": "car-seats",
   "subtype": "Booster",
   "summary": "A 17 in wide, 10 lb highback booster with quick-release LATCH, so it stays put when your kid isn't in it and comes out with one hand.",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-06"
@@ -77,8 +77,8 @@
     },
     "expirationYears": {
       "value": 8,
-      "source": "https://carseat.org/wp-content/uploads/2025/12/Chicco-KidfitPlus-22ng.pdf",
-      "note": "From the date of manufacture"
+      "source": "https://www.chiccousa.com/baby-talk/common-car-seat-questions-answered/",
+      "note": "From the date of manufacture. Chicco's number for all its boosters"
     }
   },
   "conflicts": [],

@@ -5,7 +5,7 @@
   "category": "car-seats",
   "subtype": "Convertible",
   "summary": "The lighter, simpler Foonf: same 16.9 in width and 50 lb rear-facing limit, about 25 lb, with a one-position flip foot instead of an adjustable recline.",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "resolved",
     "checkedAt": "2026-12-06",
@@ -34,11 +34,11 @@
         14,
         50
       ],
-      "source": "https://www.manualslib.com/manual/864409/Clek-Fllo.html"
+      "source": "https://clekinc.com/products/fllo"
     },
     "rearFacingMaxHeightIn": {
       "value": 43,
-      "source": "https://www.manualslib.com/manual/864409/Clek-Fllo.html",
+      "source": "https://clekinc.com/products/fllo",
       "note": "Rear-facing from 25 in"
     },
     "forwardFacingLb": {

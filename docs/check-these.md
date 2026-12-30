@@ -4,7 +4,7 @@ Products where the brand's own page couldn't be reached, didn't list a spec, or 
 
 **The rule:** the brand is the source of truth. If the brand lists a number, use it, even if every store says something else. A "sources disagree" note only appears when the brand says nothing and the stores disagree.
 
-Last updated: Dec 6, 2026
+Last updated: Dec 29, 2026
 
 ---
 
@@ -110,82 +110,50 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 
 # Car seats
 
+Checked against the brands' own pages and manuals on Dec 29, 2026. What's left is below.
+
 ## Britax
 
 ### Willow S (`britax-willow-s`)
-- [ ] Britax's product page has no specs. Limits come from Britax's FAQ, weights from Britax's Willow Brook S travel system page, and size, width and recline from buybuy BABY.
+- [ ] **Carrier weight.** Britax's travel system page says 9.2 lb, its December 2025 comparison chart says under 9 lb. We show 9.2 with a note. Ask Britax.
 
 ### Highpoint (`britax-highpoint`)
-- [ ] Britax's page has no weight or size. The 12 lb comes from Albee Baby and the 21.5 in width from Baby Cubby. Check the manual.
+- [ ] **Width.** The 21.5 in is from Baby Cubby. Britax lists 16 × 21 × 27.5 in without saying which is the width, and its manual doesn't give one. The only 21.5 on Britax's page is the seated shoulder height. Ask Britax.
 
 ### Poplar (`britax-poplar`)
 - [x] **Forward-facing range.** The current user guide says 30 to 65 lb and 35 to 49 in. Older Poplar guides say 22 to 65 lb, so the page tells people to go by their label.
-- [ ] Size (20.5 × 17 × 23.5 in) is from buybuy BABY. Britax lists the width only.
-- [ ] FAA approval isn't on Britax's page. Check the manual.
-
-## Chicco
-
-### KidFit ClearTex Plus (`chicco-kidfit-cleartex-plus`)
-- [ ] No expiration on Chicco's page. Check the manual.
-
-### KeyFit 35 (`chicco-keyfit-35`)
-- [ ] No width on Chicco's page, so it's blank (and the seat can't show on "three across"). Reviewers measure 16.5 to 16.7 in.
-- [ ] Carrier (10 lb) and base (8.5 lb) weights come from the ClearTex version's spec table. Confirm the regular KeyFit 35 matches.
 
 ## Clek
 
 ### Oobr (`clek-oobr`)
-- [ ] Clek gives only the 20 in width with the cup holder on, and no depth or height. Size is blank.
-
-### Foonf and Fllo (`clek-foonf`, `clek-fllo`)
-- [ ] FAA approval comes from Albee Baby, not Clek's page.
-- [ ] Fllo rear-facing limits (14 to 50 lb, 43 in) come from Albee Baby. Clek's Fllo page shows forward-facing limits only in what we could read.
+- [ ] **Overall depth and height.** Clek gives only the 20 in width with the cup holder on, plus sizes for parts of the seat. The July 2025 manual has none either. Size is blank. Ask Clek.
 
 ## Diono
 
-### Radian 3QXT and Radian 3R Max (not listed yet)
-- [ ] The 3QXT looks discontinued (diono.com only shows the Radian 3R Max). We dropped it.
-- [ ] The 3R Max is on diono.com (16.9 in wide, 24.5 lb, rear-facing to 50 lb), but we couldn't find a US store selling it. Add it once there's a retailer link. Diono's page also lacks the forward-facing and booster limits and expiration.
+### Radian 3QXT (not listed)
+- [ ] Diono's US site no longer sells it, but its manual is still under "Current Product Manuals" and Diono doesn't say "discontinued". Left off.
 
-## Evenflo
-
-### Revolve360 Slim (`evenflo-revolve360-slim`)
-- [ ] Evenflo's page doesn't mention LATCH. "LATCH compatible" comes from Target. Check the manual.
+### Radian 3R Max (`diono-radian-3r-max`)
+- [ ] **Store link.** The only US seller we found is Diono. Add a store if one turns up.
 
 ## Graco
 
 ### SnugRide SnugFit 35 DLX (`graco-snugride-snugfit-35-dlx`)
-- [x] **Weight limit.** Graco says 4 to 35 lb and up to 32 in, and to stop using it 7 years after manufacture.
-- [ ] Base weight (7.44 lb) and recline positions (5) come from Babylist.
-
-### 4Ever DLX (`graco-4ever-dlx`)
-- [ ] Graco's pages wouldn't load for us; numbers come from Graco's listings as shown in search results. LATCH comes from Kohl's; recline (6) and headrest positions (10) from Target. Rear-facing height limit isn't given (Graco says head 1 in below the handle).
+- [ ] **Name.** Graco dropped the "35" and now says 4 to 30 lb (it was 35). We show 30 with a note about older seats. Decide whether to rename the page to SnugFit DLX or keep it as the older version. Also check which one Target and Babylist are selling.
 
 ### TurboBooster 2.0 (`graco-turbobooster-2-0`)
-- [ ] Graco's page wouldn't load for us, so width, size and weight come from Graco's listing in search results. The 43 to 57 in height and "no LATCH" come from Graco's answers on Target. No expiration yet.
-
-### SlimFit3 LX (`graco-slimfit3-lx`)
-- [ ] FAA approval comes from a Graco answer on Target, not Graco's page. Check the label section of the manual.
-- [ ] Rear-facing height limit isn't on Graco's page (it says head 1 in below the handle). Left blank.
+- [ ] **Depth.** Graco's page lists "Product Depth" 9.09 in and "Car Seat Depth" 15 in. We show 9.09. Decide which one helps parents more.
 
 ## Nuna
 
 ### RAVA (`nuna-rava`)
 - [x] Size and weight (16 × 19 × 25 in, 27.9 lb) confirmed on Nuna's US page, Dec 29.
-- [ ] Height limits now come from Nuna's manual. Expiration (10 years) comes from Nuna's manual too. The 2-year warranty is still from Bloomingdale's and recline (10) from Babylist.
-
-### AACE (`nuna-aace`)
-- [ ] No expiration on Nuna's US page. Nuna's global page lists 38 to 60 in, the US page 43 to 60 in. We use the US page.
-
-## UPPAbaby
-
-### Mesa V3 (`uppababy-mesa-v3`)
-- [ ] No expiration on UPPAbaby's page. Check the manual.
+- [ ] **Brand page is gone.** Nuna took the RAVA off its US site, so the brand link goes to the manual. Size, weight, headrest, frame, inserts and FAA still cite the old page. Decide whether to mark it Discontinued.
 
 ## Cybex
 
 ### Aton G2 (`cybex-aton-g2`)
-- [ ] Cybex lists "Weight 9 lbs" without saying whether that's the carrier. We show it as carrier weight, the way Babylist does. Base weight isn't listed.
+- [ ] Cybex lists "Weight 9 lbs" without saying whether that's the carrier. We show it as carrier weight, the way Babylist does. Base weight isn't listed, and the manual gives neither. Ask Cybex.
 
 # Carriers
 
@@ -319,10 +287,11 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 ## Car seats added Dec 17, 2026
 
 ### Cybex Cloud T (`cybex-cloud-t`)
-- [ ] **Weight.** Cybex lists "Weight 12 lbs" without saying whether that's the carrier. It's shown as the carrier weight with a note. Check the manual.
+- [ ] **Weight.** Cybex lists "Weight 12 lbs" without saying whether that's the carrier. It's shown as the carrier weight with a note. We didn't find a weight in the manual. Ask Cybex, and get the base weight too.
 
 ### UPPAbaby Aria V2 (`uppababy-aria-v2`)
-- [ ] **Base weight.** The product page says 12.8 lb; UPPAbaby's travel system pages say 12.6 lb. The product page value is used.
+- [ ] **Base weight.** The product page says 12.8 lb; UPPAbaby's travel system page says 12.6 lb. We show 12.8 with a note.
+- [ ] **Expiration.** The current manual (December 2026) says 10 years, the September 2025 one says 7. We show 10 and tell people to go by their label. Ask UPPAbaby which seats get which.
 
 ### Doona+ (`doona-plus`)
 - [x] **Open NHTSA investigation, not a recall.** PE26005 (opened July 6, 2026), about carry handles separating on 2020 to 2024 Doona+ seats. Decided Dec 28: the product page shows it as a note and the seat stays in lists. Remove the `investigation` entry in `data-src/carseats_5.py` when NHTSA closes it.
@@ -330,18 +299,18 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 ### Nuna REVV (`nuna-revv`)
 - [x] **Open NHTSA investigation, not a recall.** PE24-026 (opened October 24, 2024) covers harness complaints on the Rava, REVV and Exec. Was shown as a note on the page until it closed.
 - [x] **PE24-026 is closed.** NHTSA closed it April 22, 2025 (https://static.nhtsa.gov/odi/inv/2024/INCLA-PE24026-61750.pdf). The closing document covers 2020 to 2022 RAVA seats and doesn't name the REVV, so the note came off the REVV page on Dec 28, 2026.
-- [ ] **Limits.** The product page says rear-facing to 30 lb and 34 in, forward-facing 30 to 40 lb and 43 in. The manual's table is harder to read; confirm the label matches.
-- [ ] **Width** isn't on Nuna's page. Add it from the manual if listed.
+- [ ] **Width** isn't in Nuna's manual, and its US page is gone. Needs a real seat or an email to Nuna.
+- [ ] **Not for sale anywhere we looked.** Nuna's page is a 404, and Babylist and Pottery Barn Kids both say "no longer available". The "Check price" button still goes to the dead Nuna page. OK to mark it Discontinued and drop the button?
 
 ### Britax One4Life ClickTight (`britax-one4life-clicktight`)
-- [ ] **Width.** Britax lists 20.5 x 19.5 x 25 in without saying which is the width, so the width column is blank. Check the manual.
+- [ ] **Width.** Britax lists 20.5 x 19.5 x 25 in without saying which is the width, so the width column is blank. We couldn't open the manual linked on the product page. Try that, or ask Britax.
 
 ### Chicco NextFit (`chicco-nextfit`)
-- [ ] **Width.** Chicco lists 21 x 19 x 29.2 in without labels. Check which is the width.
-- [ ] **Headrest positions.** One Chicco page says 6, another says 9. Left out until confirmed.
+- [ ] **Width and headrest positions.** Chicco lists 21 x 19 x 29.2 in without labels, and its pages said both 6 and 9 headrest positions. Those pages are gone and the manual gives neither.
+- [ ] **Pages are gone.** Every Chicco NextFit page we tried is a 404, including the one behind "Check price". The size, weight, LATCH, harness and recline still cite them. OK to mark it Discontinued and drop the button?
 
 ## Car seat fit pages (Dec 29, 2026)
 
-- [ ] **Bumbleride Indie Twin and Nuna PIPA.** Our product page lists Nuna as a fit. Strolleria says Bumbleride doesn't recommend the PIPA or PIPA rx on it. The PIPA page leaves it off and says why. Confirm with Bumbleride, then fix the product page if Strolleria is right.
-- [ ] **Cybex Gazelle S adapters.** Strolleria says the Nuna adapter is included; Babylist sells one separately. Check what's in the box.
+- [ ] **Bumbleride Indie Twin and Nuna PIPA.** Bumbleride's adapter page lists the PIPA Lite models and the Aire RX, so both pages now say that. It leaves out the PIPA and PIPA rx without saying why. Ask Bumbleride if they're ruled out.
+- [ ] **Cybex Gazelle S adapters.** Cybex says car seat adapters are included and describes them as for Cybex seats. It doesn't say the ones in the box fit Nuna. Ask Cybex, or check a box.
 - [ ] **Left off until we have a source:** City Mini GT2 Double with the PIPA; BOB Revolution Flex 3.0 and Bugaboo Donkey 6 with the KeyFit.

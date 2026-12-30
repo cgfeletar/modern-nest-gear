@@ -4,13 +4,13 @@
   "model": "SnugRide SnugFit 35 DLX",
   "category": "car-seats",
   "subtype": "Infant",
-  "summary": "Graco's popular infant seat: a 9.8 lb carrier, an anti-rebound bar on the base, and a click-in fit with Graco strollers.",
-  "lastChecked": "2026-12-06",
+  "summary": "Graco's popular infant seat: a 9.8 lb carrier, an anti-rebound bar on the base, and a click-in fit with Graco strollers. Graco now sells it as the SnugRide SnugFit DLX, without the 35.",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-06"
   },
-  "productUrl": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-35-dlx-infant-car-seat/SP_332433.html",
+  "productUrl": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-dlx-infant-car-seat/SAP_2156211.html",
   "retailers": [
     {
       "name": "Target",
@@ -24,7 +24,7 @@
   "specs": {
     "widthIn": {
       "value": 17.5,
-      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-35-dlx-infant-car-seat/SP_332433.html"
+      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-dlx-infant-car-seat/SAP_2156211.html"
     },
     "dimsIn": {
       "value": [
@@ -32,27 +32,29 @@
         17.5,
         25.5
       ],
-      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-35-dlx-infant-car-seat/SP_332433.html",
+      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-dlx-infant-car-seat/SAP_2156211.html",
       "note": "On the base"
     },
     "carrierWeightLb": {
       "value": 9.8,
-      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-35-dlx-infant-car-seat/SP_332433.html"
+      "source": "https://www.gracobaby.com/infant-car-seat-comparison.html"
     },
     "baseWeightLb": {
-      "value": 7.44,
-      "source": "https://www.babylist.com/gp/graco-snugride-snugfit-35-dlx-infant-car-seat/20467/529536"
+      "value": 7.54,
+      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seat-bases/snugride-snugfit-infant-car-seat-base/SAP_2120612.html",
+      "note": "Graco's weight for the SnugFit base sold on its own"
     },
     "rearFacingLb": {
       "value": [
         4,
-        35
+        30
       ],
-      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-35-dlx-infant-car-seat/SAP_2120493.html"
+      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-dlx-infant-car-seat/SAP_2156211.html",
+      "note": "Graco's 2020 manual, from when it was called the SnugFit 35, says 35 lb, so go by the label on your seat"
     },
     "rearFacingMaxHeightIn": {
       "value": 32,
-      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-35-dlx-infant-car-seat/SAP_2120493.html",
+      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-dlx-infant-car-seat/SAP_2156211.html",
       "note": "And head at least 1 in below the top of the seat"
     },
     "installMethods": {
@@ -61,11 +63,11 @@
     },
     "latch": {
       "value": true,
-      "source": "https://www.target.com/p/-/-/A-85599432"
+      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-dlx-infant-car-seat/SAP_2156211.html"
     },
     "antiRebound": {
       "value": true,
-      "source": "https://www.gracobaby.com/car-seats/infant-car-seats/snugride-snugfit-35-dlx-infant-car-seat/SAP_2120493.html"
+      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-dlx-infant-car-seat/SAP_2156211.html"
     },
     "baseIncluded": {
       "value": true,
@@ -73,22 +75,22 @@
     },
     "noRethread": {
       "value": true,
-      "source": "https://www.target.com/p/-/-/A-85599432"
+      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-dlx-infant-car-seat/SAP_2156211.html"
     },
     "reclinePositions": {
       "value": 5,
-      "source": "https://www.babylist.com/gp/graco-snugride-snugfit-35-dlx-infant-car-seat/20467/529536"
+      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-dlx-infant-car-seat/SAP_2156211.html"
     },
     "strollerCompat": {
       "value": "Clicks into Graco strollers",
-      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-35-dlx-infant-car-seat/SAP_2120493.html"
+      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-dlx-infant-car-seat/SAP_2156211.html"
     },
     "expirationYears": {
       "value": 7,
-      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-35-dlx-infant-car-seat/SAP_2120493.html",
+      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-dlx-infant-car-seat/SAP_2156211.html",
       "note": "From the date of manufacture"
     }
   },
   "conflicts": [],
-  "manualUrl": "https://s7d9.scene7.com/is/content/NewellRubbermaid/DASH/S7_int/2020/NWL0001048258D_SnugFit_35_Elite_DLX_8BX02_8BX01_ENG[1].pdf"
+  "manualUrl": "https://s7d1.scene7.com/is/content/NewellBrands/SnugFit_35_Elite_DLX_8BX02_8BX01_US_ENGpdf"
 }

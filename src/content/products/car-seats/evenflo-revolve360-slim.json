@@ -5,7 +5,7 @@
   "category": "car-seats",
   "subtype": "Convertible",
   "summary": "A rotating convertible that's 16.9 in wide. Install it once, then spin it one-handed to load your kid, rear- or forward-facing.",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "resolved",
     "checkedAt": "2026-12-06",
@@ -76,7 +76,8 @@
     },
     "latch": {
       "value": true,
-      "source": "https://www.target.com/p/-/A-90364136"
+      "source": "https://images.salsify.com/image/upload/s--myHzG9Ty--/klavmxvsgjix7ravghtq.pdf",
+      "note": "For a child up to 35 lb"
     },
     "rotating": {
       "value": true,
@@ -104,5 +105,6 @@
       "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://images.salsify.com/image/upload/s--myHzG9Ty--/klavmxvsgjix7ravghtq.pdf"
 }
