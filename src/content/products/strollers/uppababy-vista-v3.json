@@ -8,7 +8,7 @@
   "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-27"
   },
   "productUrl": "https://uppababy.com/strollers/full-size/vista-v3/",
   "retailers": [
@@ -33,8 +33,8 @@
         25.7,
         33.8
       ],
-      "source": "https://bloomingdales.com/shop/product/uppababy-vista-v3-stroller?ID=5209811",
-      "note": "With seat attached"
+      "source": "https://uppababy.com/strollers/full-size/vista-v3/",
+      "note": "With the seat on. Without it: 11.3 L × 25.7 W × 32.3 H in"
     },
     "unfoldedIn": {
       "value": [
@@ -42,11 +42,12 @@
         25.7,
         39.5
       ],
-      "source": "https://uppababy.com/bundles/vista-configurations/vista-v3-toddler-seat-upper-adapters-and-rumbleseat-v3-bundle/"
+      "source": "https://uppababy.com/strollers/full-size/vista-v3/"
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://uppababy.com/strollers/full-size/vista-v3/"
+      "source": "https://uppababy.com/strollers/full-size/vista-v3/",
+      "note": "40 lb in the second seat (RumbleSeat V3)"
     },
     "childHeightMaxIn": {
       "value": 40,
@@ -58,7 +59,7 @@
     },
     "selfStanding": {
       "value": true,
-      "source": "https://www.target.com/p/uppababy-vista-v3-full-size-stroller/-/A-95053982"
+      "source": "https://uppababy.com/strollers/full-size/vista-v3/"
     },
     "flatForNewborn": {
       "value": "With the bassinet or the Infant SnugSeat (sold separately)",
@@ -74,7 +75,7 @@
     },
     "carSeatCompat": {
       "value": "UPPAbaby Mesa and Aria attach without adapters",
-      "source": "https://bloomingdales.com/shop/product/uppababy-vista-v3-stroller?ID=5209811"
+      "source": "https://uppababy.com/strollers/full-size/vista-v3/"
     },
     "convertsToDouble": {
       "value": true,
@@ -160,6 +161,18 @@
     "weightIncludes": {
       "value": "Frame and seat",
       "source": "https://uppababy.com/strollers/full-size/vista-v3/"
+    },
+    "frontWheelIn": {
+      "value": 8.1,
+      "source": "https://bloomingdales.com/shop/product/uppababy-vista-v3-stroller?ID=5209811"
+    },
+    "rearWheelIn": {
+      "value": 11.3,
+      "source": "https://bloomingdales.com/shop/product/uppababy-vista-v3-stroller?ID=5209811"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://www.rei.com/product/2475800001"
     }
   },
   "conflicts": [],

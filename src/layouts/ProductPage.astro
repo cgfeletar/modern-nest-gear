@@ -11,6 +11,7 @@ import CategoryIcon from '../components/CategoryIcon.astro';
 import JsonLd from '../components/JsonLd.astro';
 import { categoryBySlug } from '../lib/categories';
 import { getProducts, getPublishedLists, getVersionPair, productHref, bestHref, formatValue, formatWithUnit, fullDate, fieldOf, usd, type Product } from '../lib/catalog';
+import { compareHref, getComparisons } from '../lib/compare';
 
 interface Props { product: Product }
 const { product } = Astro.props;
@@ -20,6 +21,7 @@ const agency = cat.recallAgency ?? 'CPSC';
 const stats = cat.fields.filter((f) => f.stat && p.specs[f.key]).slice(0, 6);
 const views = (cat.views ?? []).filter((v) => v.includes(p));
 const lists = (await getPublishedLists(p.category)).filter(({ products }) => products.some((x) => x.id === product.id));
+const comparisons = await getComparisons({ product });
 const pair = await getVersionPair(product);
 const newer = pair && pair.newer.id !== product.id ? pair.newer : undefined;
 const siblings = (await getProducts(p.category)).filter((x) => x.id !== product.id && x.id !== pair?.newer.id && x.id !== pair?.older.id);
@@ -141,10 +143,11 @@ const productLd = {
 
     {p.recall.status !== 'open' && <AddItUp product={product} />}
 
-    {(lists.length > 0 || views.length > 0) && (
+    {(lists.length > 0 || views.length > 0 || comparisons.length > 0) && (
       <section aria-labelledby="lists-h" class="stack-sm">
         <h2 id="lists-h">Compare it with others</h2>
         <div class="chips">
+          {comparisons.map(({ compare: c }) => <a class="chip" href={compareHref(c)}>{c.data.a.short} vs. {c.data.b.short}</a>)}
           {views.map((v) => <a class="chip" href={`/${cat.slug}/${v.slug}`}>All {v.name.toLowerCase()}</a>)}
           {lists.map(({ list }) => <a class="chip" href={bestHref(list)}>{list.data.title}</a>)}
         </div>

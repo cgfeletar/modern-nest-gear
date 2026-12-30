@@ -7,6 +7,7 @@ import JsonLd from '../components/JsonLd.astro';
 import CategoryIcon from '../components/CategoryIcon.astro';
 import { categories, categoryBySlug } from '../lib/categories';
 import { inView, getProducts, getPublishedLists, bestHref, formatValue, sortValue, monthYear } from '../lib/catalog';
+import { compareHref, getComparisons } from '../lib/compare';
 
 export async function getStaticPaths() {
   const out = [];
@@ -22,6 +23,7 @@ const cat = categoryBySlug[category!];
 const views = cat.views ?? [];
 const products = await getProducts(cat.slug);
 const lists = await getPublishedLists(cat.slug);
+const comparisons = await getComparisons({ category: cat.slug });
 const lastChecked = new Date(Math.max(...products.map((p) => p.data.lastChecked.getTime())));
 const weight = cat.fields.find((f) => f.key === 'weightLb');
 
@@ -96,6 +98,15 @@ const itemList = {
         </section>
       )}
 
+      {comparisons.length > 0 && (
+        <section aria-labelledby="vs-h" class="stack-sm">
+          <h2 id="vs-h">Head to head</h2>
+          <div class="chips">
+            {comparisons.map(({ compare: c }) => <a class="chip" href={compareHref(c)}>{c.data.a.short} vs. {c.data.b.short}</a>)}
+          </div>
+        </section>
+      )}
+
       {cat.glossary.length > 0 && (
         <section aria-labelledby="gloss-h" class="stack-sm">
           <h2 id="gloss-h">What the numbers mean</h2>
@@ -110,6 +121,7 @@ const itemList = {
 <style>
   .page { padding-top: 0.5rem; }
   .stack-sm { display: flex; flex-direction: column; gap: 1rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.625rem; }
   .stack-sm h2 { margin: 0; }
   .hero { display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-end; justify-content: space-between; }
   .intro { flex: 1 1 32rem; max-width: 40rem; }

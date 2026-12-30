@@ -1,0 +1,252 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Disclosure from '../../components/Disclosure.astro';
+import BuyButtons from '../../components/BuyButtons.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import { categoryBySlug } from '../../lib/categories';
+import { bestHref, fieldOf, formatWithUnit, fullDate, getPublishedLists, productHref, usd } from '../../lib/catalog';
+import { compareHref, fill, getComparisons, getFit, getRows, getSetups, type Comparison, type Key } from '../../lib/compare';
+
+export async function getStaticPaths() {
+  return (await getComparisons()).map((c) => ({ params: { slug: c.compare.id }, props: { c } }));
+}
+const { c } = Astro.props as { c: Comparison };
+const d = c.compare.data;
+const cat = categoryBySlug[d.category];
+const agency = cat.recallAgency ?? 'CPSC';
+const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
+const sides = (['a', 'b'] as Key[]).map((k) => ({ k, product: c[k], short: d[k].short, fit: getFit(c, k) }));
+const setups = getSetups(c);
+const groups = getRows(c);
+const dates = setups.flatMap((s) => [...s.a.dates, ...s.b.dates]).map((x) => x.getTime());
+
+// The big differences: two values each, with bars when both are numbers.
+const headline = d.headline.map((h) => {
+  const setup = setups.find((s) => s.id === h.setup);
+  const field = h.spec ? fieldOf(d.category, h.spec) : undefined;
+  if (!setup && !field) throw new Error(`compare/${c.compare.id}: headline "${h.label}" needs a spec or a setup`);
+  const values = sides.map(({ k, product, short }) => {
+    const v = setup ? setup[k].total : product.data.specs[h.spec!]?.value;
+    if (v === undefined) throw new Error(`compare/${c.compare.id}: ${product.data.name} has no ${h.spec}`);
+    return { short, text: setup ? usd(v as number) : formatWithUnit(field!, v), n: typeof v === 'number' ? v : undefined };
+  });
+  const top = Math.max(...values.map((v) => v.n ?? 0));
+  return { ...h, text: fill(h.text, c), values: values.map((v) => ({ ...v, width: v.n && top ? `${(v.n / top) * 100}%` : undefined })) };
+});
+
+const more = (await getComparisons({ category: d.category })).filter((x) => x.compare.id !== c.compare.id).slice(0, 4);
+const lists = (await getPublishedLists(d.category)).filter(({ products }) => products.some((p) => p.id === c.a.id || p.id === c.b.id));
+const itemList = {
+  '@context': 'https://schema.org', '@type': 'ItemList', name: d.title, numberOfItems: 2,
+  itemListElement: sides.map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(productHref(s.product), Astro.site).toString(), name: s.product.data.name })),
+};
+---
+<Base title={d.title} description={d.description}>
+  <JsonLd slot="head" data={itemList} />
+  <div class="wrap stack page">
+    <Breadcrumbs items={[{ label: cat.name, href: `/${cat.slug}` }, { label: `${d.a.short} vs. ${d.b.short}` }]} />
+
+    <section class="intro">
+      <h1>{c.a.data.name} vs. {c.b.data.name}</h1>
+      <p class="lede">{d.intro}</p>
+    </section>
+
+    <section class="stack-sm" aria-label="The two products">
+      <Disclosure />
+      <div class="pair">
+        {sides.map(({ product, k }) => {
+          const p = product.data;
+          const price = p.specs.priceUsd;
+          return (
+            <div class={`card who who-${k}`}>
+              <h2><a href={productHref(product)}>{p.name}</a></h2>
+              {price && <p class="price"><span class="price-n num">{usd(price.value as number)}</span> <span class="small muted">list price at <a href={price.source} rel="nofollow noopener" target="_blank">{host(price.source)}</a> on {fullDate(price.asOf!)}</span></p>}
+              <p class="badges">
+                {p.recall.status === 'resolved'
+                  ? <a class="badge badge-disagree" href={p.recall.url}>Past recall on some units: check yours</a>
+                  : <span class="badge badge-ok">No open {agency} recalls as of {fullDate(p.recall.checkedAt)}</span>}
+                {p.recall.investigation && <a class="badge badge-disagree" href={p.recall.investigation.url}>Under {agency} investigation, not recalled</a>}
+              </p>
+              <BuyButtons retailers={p.retailers.slice(0, 2)} label={p.name} />
+            </div>
+          );
+        })}
+      </div>
+    </section>
+
+    <section class="stack-sm" aria-labelledby="diff-h">
+      <h2 id="diff-h">The biggest differences</h2>
+      <div class="diffs">
+        {headline.map((h) => (
+          <div class="card diff">
+            <h3>{h.label}</h3>
+            <dl>
+              {h.values.map((v, i) => (
+                <div>
+                  <dt>{v.short}</dt>
+                  <dd class="num">{v.text}</dd>
+                  {v.width && <span class={`bar bar-${i}`} style={`width:${v.width}`} aria-hidden="true"></span>}
+                </div>
+              ))}
+            </dl>
+            <p>{h.text}</p>
+          </div>
+        ))}
+      </div>
+      <div class="same"><h3>About the same</h3><p>{fill(d.same, c)}</p></div>
+    </section>
+
+    <section class="stack-sm" aria-labelledby="fit-h">
+      <h2 id="fit-h">Which one fits you</h2>
+      <div class="pair">
+        {sides.map((s) => (
+          <div class="card fit">
+            <h3>Look at the {s.short} if</h3>
+            <ul>
+              {s.fit.map((f) => <li>{f.text}{f.source && <a class="src" href={f.source} rel="nofollow noopener" target="_blank" title={`Source: ${host(f.source)}`}><span class="visually-hidden">Source: {host(f.source)}</span></a>}</li>)}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <p class="small muted">We don't test products or pick winners. These come straight from the specs below.</p>
+    </section>
+
+    {setups.length > 0 && (
+      <section class="stack-sm" aria-labelledby="cost-h">
+        <h2 id="cost-h">What each setup costs</h2>
+        <div class="card">
+          <table class="cost" role="table">
+            <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader"><span class="visually-hidden">Setup</span></th>{sides.map((s) => <th scope="col" role="columnheader">{s.short}</th>)}</tr></thead>
+            <tbody role="rowgroup">
+              {setups.map((s) => (
+                <tr role="row">
+                  <th scope="row" role="rowheader">{s.label}{s.note && <span class="note">{s.note}</span>}</th>
+                  {[s.a, s.b].map((x) => (
+                    <td role="cell"><span class="sum num">{usd(x.total)}</span>{x.parts.map((part) => <span class="note">Includes {part.name}, {usd(part.price)}<a class="src" href={part.source} rel="nofollow noopener" target="_blank" title={`Source: ${host(part.source)}`}><span class="visually-hidden">Source for the {part.name} price: {host(part.source)}</span></a></span>)}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="small muted">List prices, the oldest from {fullDate(new Date(Math.min(...dates)))}, before tax and sales. {d.setupNote}</p>
+      </section>
+    )}
+
+    <section class="stack-sm" aria-labelledby="all-h">
+      <h2 id="all-h">Every spec, side by side</h2>
+      <p class="small muted key"><span class="swatch" aria-hidden="true"></span>Tinted rows differ. Written specs usually aren't tinted, because two brands rarely word things the same way. A dash means we haven't found it yet. Each dot links to a source.</p>
+      <div class="card">
+        <table class="specs" role="table">
+          <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader"><span class="visually-hidden">Spec</span></th>{sides.map((s) => <th scope="col" role="columnheader">{s.short}</th>)}</tr></thead>
+          {groups.map((g) => (
+            <tbody role="rowgroup">
+              <tr class="group" role="row"><th colspan="3" scope="rowgroup" role="rowheader">{g.name}</th></tr>
+              {g.rows.map((r) => (
+                <tr class:list={{ differs: r.differs }} role="row">
+                  <th scope="row" role="rowheader">{r.field.label}{r.dims && <span class="note">{r.dims}</span>}{r.differs && <span class="visually-hidden"> (differs)</span>}</th>
+                  {r.cells.map(({ text, spec, product }) => (
+                    <td class="num" role="cell">
+                      {text === undefined || !spec ? <span class="muted" title="We haven't found this yet">–</span> : (
+                        <Fragment>{text}<a class="src" href={spec.source} rel="nofollow noopener" target="_blank" title={`Source: ${host(spec.source)}`}><span class="visually-hidden">Source for {product.data.name} {r.field.label.toLowerCase()}: {host(spec.source)}</span></a>{product.data.conflicts.some((x) => x.spec === r.field.key) && <span class="note"><a href={productHref(product)}>Sources disagree</a></span>}{spec.note && <span class="note">{spec.note}</span>}{spec.asOf && <span class="note">On {fullDate(spec.asOf)}</span>}</Fragment>
+                      )}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          ))}
+        </table>
+      </div>
+      <p class="small muted">Limits come from the manufacturer. Your product's own label and manual always win. <a href="/how-we-get-our-numbers">How we get our numbers</a></p>
+    </section>
+
+    <section class="stack-sm" aria-labelledby="more-h">
+      <h2 id="more-h">Keep comparing</h2>
+      <div class="chips">
+        {sides.map((s) => <a class="chip" href={productHref(s.product)}>{s.short} specs</a>)}
+        {more.map((m) => <a class="chip" href={compareHref(m.compare)}>{m.compare.data.a.short} vs. {m.compare.data.b.short}</a>)}
+        {lists.map(({ list }) => <a class="chip" href={bestHref(list)}>{list.data.title}</a>)}
+        <a class="chip" href={`/${cat.slug}`}>All {cat.plural}</a>
+      </div>
+    </section>
+  </div>
+</Base>
+<style>
+  .page { padding-top: 0.5rem; }
+  .stack-sm { display: flex; flex-direction: column; gap: 1rem; }
+  .stack-sm h2, .stack-sm h3, .stack-sm p { margin: 0; }
+  .intro { max-width: 46rem; }
+  .intro .lede { margin: 0; }
+  .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+
+  .who { padding: 1.5rem 1.75rem; display: flex; flex-direction: column; gap: 0.875rem; }
+  .who h2 { font-size: 1.5rem; }
+  .who h2 a { color: var(--color-ink); text-decoration: none; }
+  .who h2 a:hover { color: var(--color-primary); text-decoration: underline; }
+  .price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.75rem; }
+  .price-n { font-family: var(--font-display); font-size: 2.25rem; line-height: 1.2; }
+  .badges { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .who :global(.buy) { margin-top: auto; padding-top: 0.25rem; }
+
+  .diffs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+  .diff { padding: 1.25rem 1.5rem 1.375rem; display: flex; flex-direction: column; gap: 0.875rem; }
+  .diff h3 { font-family: var(--font-body); font-size: 0.9375rem; font-weight: 500; letter-spacing: 0; color: var(--color-primary); }
+  .diff dl { margin: 0; display: flex; flex-direction: column; gap: 0.75rem; }
+  .diff dl div { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 0.25rem 0.75rem; }
+  .diff dt { font-size: 0.9375rem; color: var(--color-muted); }
+  .diff dd { margin: 0; font-family: var(--font-display); font-size: 1.375rem; line-height: 1.2; }
+  .bar { grid-column: 1 / -1; height: 0.5rem; border-radius: 4px; background: var(--color-primary); }
+  .bar-1 { background: var(--color-sage); }
+  .diff p { margin-top: auto; font-size: 0.9375rem; line-height: 1.5; }
+  .same { background: var(--color-surface-soft); border-radius: var(--radius-card); padding: 1.25rem 1.5rem; }
+  .same h3 { font-size: 1.1875rem; margin-bottom: 0.375rem; }
+  .same p { max-width: 60rem; }
+
+  .fit { padding: 1.5rem 1.75rem; }
+  .fit ul { margin: 0.875rem 0 0; padding: 0; list-style: none; }
+  .fit li { padding: 0.75rem 0; border-top: 1px solid var(--color-line); }
+  .fit li:last-child { padding-bottom: 0; }
+
+  table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.9375rem; }
+  th, td { padding: 0.75rem 1.5rem; text-align: left; vertical-align: top; font-weight: 400; }
+  thead th { position: sticky; top: 0; z-index: 1; background: var(--color-surface); font-family: var(--font-display); font-size: 1.125rem; border-bottom: 1px solid var(--color-line); }
+  thead th:first-child { border-top-left-radius: var(--radius-card); }
+  thead th:last-child { border-top-right-radius: var(--radius-card); }
+  tbody th { width: 28%; color: var(--color-muted); }
+  td { width: 36%; }
+  tbody tr + tr > * { border-top: 1px solid var(--color-line); }
+  .group th { padding-block: 0.625rem; background: var(--color-surface-soft); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-primary); }
+  .differs td { background: var(--color-match); }
+  tbody:last-child tr:last-child > :last-child { border-bottom-right-radius: var(--radius-card); }
+  .cost tbody th { color: var(--color-ink); font-weight: 500; }
+  .cost .note { font-weight: 400; }
+  .sum { font-family: var(--font-display); font-size: 1.375rem; line-height: 1.3; }
+  .note { display: block; font-size: 0.8125rem; color: var(--color-muted); }
+  .differs .note, .differs .muted { color: #4F5F57; }
+  .key { max-width: 52rem; }
+  .swatch { display: inline-block; width: 1.25rem; height: 0.75rem; margin-right: 0.5rem; border-radius: 3px; background: var(--color-match); border: 1px solid #E7D3BD; }
+  .src { display: inline-block; width: 24px; height: 24px; margin: -7px -7px -7px 2px; vertical-align: middle; position: relative; }
+  .src::after { content: ''; position: absolute; inset: 8px; border-radius: 50%; background: var(--color-sage); }
+  .src:hover::after, .src:focus-visible::after { background: var(--color-primary); }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.625rem; }
+
+  @media (max-width: 44rem) {
+    .pair { grid-template-columns: 1fr; }
+    /* The spec name sits on its own line above the two values. */
+    table, thead, tbody { display: block; }
+    tr { display: grid; grid-template-columns: 1fr 1fr; }
+    thead { position: sticky; top: 0; z-index: 1; }
+    thead th { position: static; font-size: 1rem; }
+    thead th:first-child { display: none; }
+    thead th:nth-child(2) { border-top-left-radius: var(--radius-card); }
+    th, td { padding: 0.625rem 1rem; }
+    td .src { margin-left: -4px; }
+    tbody th { grid-column: 1 / -1; width: auto; padding-bottom: 0; }
+    .group th { padding-bottom: 0.625rem; }
+    tbody tr:not(.group) td { width: auto; border-top: 0; padding-top: 0.25rem; }
+    .differs { background: var(--color-match); }
+    tbody:last-child tr:last-child { border-radius: 0 0 var(--radius-card) var(--radius-card); }
+  }
+</style>
