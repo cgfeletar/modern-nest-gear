@@ -4,7 +4,7 @@ Products where the brand's own page couldn't be reached, didn't list a spec, or 
 
 **The rule:** the brand is the source of truth. If the brand lists a number, use it, even if every store says something else. A "sources disagree" note only appears when the brand says nothing and the stores disagree.
 
-Last updated: Dec 6, 2026
+Last updated: Dec 30, 2026
 
 ---
 
@@ -189,28 +189,73 @@ Bugaboo's US pages block our research tool, so most Bugaboo specs come from Buga
 
 # Carriers
 
-Several brand sites wouldn't load product pages for us, so some links go to a collection, size guide or comparison page on the brand's site, and some specs come from stores.
+Checked against the brands' own US pages, manuals and help centers on Dec 30, 2026. A ticked item needs nothing else. An open item says what's left: **To do** is an edit to the product file, **Ask** needs an answer from the brand.
 
 ## Links that aren't product pages
-- [ ] **LÍLLÉbaby Complete All Seasons** (`lillebaby-complete-all-seasons`): link is the Complete All Seasons collection page.
-- [ ] **Baby K'tan Original** (`baby-ktan-original`): link is Baby K'tan's fabric comparison page.
-- [ ] **Solly Baby Wrap** (`solly-baby-wrap`): link is the wraps collection page.
-- [ ] **Artipoppe Zeitgeist** (`artipoppe-zeitgeist`): link is Artipoppe's size guide.
-- [ ] **WildBird Linen Ring Sling** (`wildbird-ring-sling`): link is WildBird's slings collection page.
+
+These brands give each color its own page, so each link below is one color that was in stock. All five loaded on Dec 30.
+
+- [ ] **LÍLLÉbaby Complete All Seasons** (`lillebaby-complete-all-seasons`): link is the Complete All Seasons collection page. **To do:** swap `productUrl` to https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black
+- [ ] **Baby K'tan Original** (`baby-ktan-original`): the current link (babyktan.com/hip) now redirects to Baby K'tan's FAQ. **To do:** swap `productUrl` to https://babyktan.com/products/baby-ktan-original-baby-wrap-carrier-infant-and-child-sling-simple-wrap-holder-for-babywearing-no-rings-or-buckles-carry-newborn-up-to-35-lbs, and swap the same old link where it's the source for weight range, positions and fabric. The new page confirms 8 to 35 lb and 5 positions. For fabric it says cotton with a one-way stretch, but not "100%" or "jersey knit".
+- [ ] **Solly Baby Wrap** (`solly-baby-wrap`): link is the wraps collection page. **To do:** swap `productUrl` to https://sollybaby.com/products/wrap-carrier-black
+- [ ] **Artipoppe Zeitgeist** (`artipoppe-zeitgeist`): link is Artipoppe's size guide. **To do:** swap `productUrl` to https://shop.artipoppe.com/us/947-zeitgeist-denim (Denim Classic). Every design is at https://shop.artipoppe.com/us/baby-carrier/ if you'd rather link to all of them.
+- [ ] **WildBird Linen Ring Sling** (`wildbird-ring-sling`): link is WildBird's slings collection page. **To do:** swap `productUrl` to https://wildbird.co/products/sparrow-ring-sling
 
 ## Specs from stores, not the brand
-- [ ] **Ergobaby Omni Deluxe:** waist range (25.5 to 55.25 in) from Babylist.
-- [ ] **Ergobaby Omni Lite:** waist range (25.7 to 55.1 in) from Babylist, quoting Ergobaby.
-- [ ] **BabyBjörn Harmony and Mini:** carrier weights (1.5 and 1.74 lb) from Babylist. Bloomingdale's lists the Mini at 1 lb.
-- [ ] **Tula Original:** weight (1.7 lb) from Babylist; waist (27 to 57 in) from a New Zealand store.
-- [ ] **LÍLLÉbaby Complete All Seasons:** positions, lumbar support, hood, hip-healthy and fabric from Target and Toys"R"Us Canada. "No insert needed" from Babylist.
-- [ ] **Moby Classic Wrap:** weight range, positions, size, weight and the IHDI listing from Target.
-- [ ] **Solly Baby Wrap:** age range, size and positions from Babylist. Babylist calls it "hip-healthy certified" without naming IHDI, so we left that blank.
-- [x] **Artipoppe Zeitgeist:** Artipoppe says facing in, facing out (from 6 months, with the included insert) and back.
 
-- [ ] **Tula Explore:** waist range (27 to 57 in) and the IHDI listing from Babylist. Babylist lists the carrier weight as both 1.7 and 3 lb, so it's blank.
-- [ ] **Tushbaby Hip Seat:** the 8 lb minimum is from Target (Tushbaby says only "up to 45 lb"). Positions from Babylist. Tushbaby says "under 1 lb", so carrier weight is blank.
-- [ ] **WildBird Linen Ring Sling:** weight range, IHDI and carrier weight from Target. Babylist says front, hip or back; WildBird's own site says front and hip, so we left back carry blank.
+### Ergobaby Omni Deluxe and Omni Lite (`ergobaby-omni-deluxe`, `ergobaby-omni-lite`)
+- [x] **Waist range.** Ergobaby's help center says 26 to 55 in for all its carriers, which is what we show for both (https://help.ergobaby.com/hc/en-us/articles/47788756996635-What-Is-the-weight-and-size-range-for-the-Omni-Deluxe-Carrier).
+- [ ] **Omni Lite fabric.** We say 100% polyester mesh. Ergobaby's page now lists mesh, cotton (100% cotton) and linen (55% linen, 45% cotton). **To do:** add them to `fabric` and check that the summary's "all mesh" still holds.
+
+### BabyBjörn Harmony and Mini (`babybjorn-harmony`, `babybjorn-mini`)
+- [ ] **Carrier weights.** Not on BabyBjörn's product pages, FAQ or US manuals, so 1.5 lb (Harmony) and 1.74 lb (Mini) still come from Babylist. Bloomingdale's lists the Mini at 1 lb. **Ask** BabyBjörn for both.
+- [ ] **Mini weight limit.** The product page says 24 lb. The US manual says 25 lb on page 12 (https://a.storyblok.com/f/187315/x/0301cfadea/2676a-bc-mini_om_us_print.pdf). We show 24, the lower one. **To do:** note the 25. **Ask** BabyBjörn which is right.
+- [ ] **Harmony height limit.** The product page says 39 in. The US manual says 40 in on page 4 (https://a.storyblok.com/f/187315/x/2490ac18d1/bc-harmony-om-us-v7-202411_lr.pdf). We show 39, the lower one. **To do:** note the 40. **Ask** BabyBjörn which is right.
+- [ ] **Harmony facing-out limit.** The same page of the manual caps facing out at 26 lb. We don't show that. **To do:** add it to the `facingOutFrom` note.
+
+### Tula Original and Explore (`tula-original`, `tula-explore`)
+Tula lists measurements for both at https://help.babytula.com/hc/en-us/articles/53063813071515-What-are-the-measurements-of-all-of-your-products
+- [ ] **Original weight.** Tula confirms 1.7 lb. **To do:** swap the source from Babylist to Tula.
+- [ ] **Explore weight.** Tula says 1.7 lb, which settles Babylist's 1.7 or 3 lb. **To do:** fill in the blank with 1.7.
+- [ ] **Waist, both.** Tula gives a 27 in padded belt plus about 30 in of webbing, about 57 in total. That matches our 27 to 57 in, but it's the length of the belt, not the waists it fits. **To do:** swap both sources to Tula and give the Explore the belt note the Original has. **Ask** Tula for the smallest and largest waist.
+- [ ] **Explore IHDI listing.** Tula says IHDI acknowledges the Explore as hip-healthy. **To do:** swap the source from Babylist to https://help.babytula.com/hc/en-us/articles/53063802297243-Is-the-Explore-Carrier-acknowledged-as-hip-healthy-by-the-International-Hip-Dysplasia-Institute-IHDI
+- [ ] **Explore facing-out minimum.** The product page and help center say 14 to 25 lb. The 2026 manual shows 15 to 25 lb on page 22 (https://cdn.shopify.com/s/files/1/0961/7358/8795/files/Re-Explore_IM_2026_update2-260730.pdf). We show 14. Our rule is to show the lower number on a limit, but on a minimum the higher one is stricter. Decide which to show, and **ask** Tula.
+
+### LÍLLÉbaby Complete All Seasons (`lillebaby-complete-all-seasons`)
+Everything here is on https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black unless it says otherwise.
+- [ ] **Positions, lumbar support, hood and hip-healthy.** LÍLLÉbaby confirms all four: 6 positions, structured lumbar support, a removable sun hood, and an IHDI hip-healthy rating. **To do:** swap the sources to LÍLLÉbaby's page.
+- [ ] **No insert needed.** LÍLLÉbaby's FAQ says the Complete works from 7 lb without an infant pillow (https://www.lillebaby.com/pages/faq-contact). The product page says the fetal position does need one, sold separately. **To do:** swap the source and add that to the note.
+- [ ] **Fabric.** We say 100% cotton. The product page says a cotton-poly blend, but the collection page's material filter says 100% solid cotton. **To do:** go with the product page and note the other. Check a real label if you can.
+
+### Moby Classic Wrap (`moby-classic-wrap`)
+- [ ] **Weight limit.** The product page says 8 to 33 lb. The manual says 8 to 35 lb on page 22 (https://cdn.shopify.com/s/files/1/0322/9443/7003/files/MOBY_WrapClassic_Instructions_web.pdf). We show 33, the lower one. **To do:** note the 35. **Ask** Moby which is right.
+- [x] **Positions.** Moby's page says front or hip, which is what we show.
+- [ ] **Size.** Moby confirms 16 ft long (192 in) but gives no width, so 22.25 in still comes from Target. **Ask** Moby for the width.
+- [ ] **Carrier weight.** Not on Moby's page or in the manual, so 1.5 lb still comes from Target. **Ask** Moby.
+- [ ] **IHDI listing.** Moby says its wraps are IHDI hip-healthy certified. **To do:** swap the source from Target to https://mobywrap.com/collections/moby-baby-wrap-carriers
+
+### Solly Baby Wrap (`solly-baby-wrap`)
+- [ ] **Age range.** We show newborn to 9 to 12 months, from Babylist. Solly's product page says 0 to 6 months. A Solly blog post says it often works through the first year and beyond, up to 25 lb (https://sollybaby.com/blogs/news/ask-morgan-tips-for-wearing-an-older-baby). **To do:** go with the product page and note the blog post. The summary's "for the first year" needs a look too.
+- [ ] **Size.** Solly confirms about 5.5 yards long but gives no width, so 24 to 26 in still comes from Babylist. **To do:** swap the source for the length. **Ask** Solly for the width.
+- [ ] **Positions.** Solly's FAQ rules out facing out and back carry, and the manual shows only front holds, facing in. Hip carry isn't mentioned. **To do:** swap the sources from Babylist to https://cdn.shopify.com/s/files/1/0218/6894/files/The_Wrap_Manual.pdf and add a "not one of the positions listed" note to hip carry.
+- [x] **Hip-healthy.** Solly names IHDI on its product page, and we show yes.
+
+### Artipoppe Zeitgeist (`artipoppe-zeitgeist`)
+- [x] Artipoppe says facing in, facing out (from 6 months, with the included insert) and back.
+
+### Tushbaby Hip Seat (`tushbaby-hip-seat`)
+Everything here is on https://tushbaby.com/products/tushbaby
+- [ ] **8 lb minimum.** Tushbaby's Compare Carriers table says 8 to 45 lb, which is what we show. **To do:** swap the source. Our current one (tushbaby.com/pages/baby) showed no specs on Dec 30.
+- [ ] **Positions.** Tushbaby's FAQ lists the same four we show: feeding, face to face, side and facing out. **To do:** swap the source from manuals.plus.
+- [x] **Carrier weight.** Tushbaby only says "under 1 lb", so it stays blank.
+- [ ] **Facing-out age.** One FAQ answer says 6 months, another says around 4 to 6. We show 6. **To do:** note the other.
+
+### WildBird Linen Ring Sling (`wildbird-ring-sling`)
+- [x] **Weight range.** WildBird's weight limit guide says 7 to 35 lb, which is what we show. Its booklet says to talk to a healthcare practitioner if baby is under 8 lb (page 11, https://cdn.shopify.com/s/files/1/3040/7690/files/Ring_Sling_Instruction_Booklet.pdf).
+- [ ] **IHDI listing.** WildBird's product page says IHDI acknowledges it as hip-healthy. **To do:** swap the source from Target to https://wildbird.co/products/sparrow-ring-sling
+- [ ] **Carrier weight.** Not on WildBird's product page, FAQ or booklet, so 1 lb still comes from Target. **Ask** WildBird.
+- [ ] **Back carry.** The product page says front or hip. The slings collection page says front, hip or back. We show no, matching the product page. **To do:** note the other. **Ask** WildBird.
+- [ ] **Wearer sizes.** Our source (wildbird.co/products/sparrow-solid) is now a 404. **To do:** swap it to https://wildbird.co/products/sparrow-ring-sling, which has the same sizing.
 
 ## Not added yet
 - [ ] **BabyBjörn Free:** BabyBjörn's page says it's discontinued in North America.
