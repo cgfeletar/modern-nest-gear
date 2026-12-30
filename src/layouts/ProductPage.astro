@@ -9,7 +9,7 @@ import VersionCompare from '../components/VersionCompare.astro';
 import AddItUp from '../components/AddItUp.astro';
 import CategoryIcon from '../components/CategoryIcon.astro';
 import JsonLd from '../components/JsonLd.astro';
-import { categoryBySlug, PRICE_GROUP } from '../lib/categories';
+import { categoryBySlug, PRICE_GROUP, typeIcons } from '../lib/categories';
 import { getProducts, getPublishedLists, getVersionPair, productHref, bestHref, formatValue, formatWithUnit, fullDate, fieldOf, usd, type Product } from '../lib/catalog';
 import { compareHref, getComparisons } from '../lib/compare';
 import { compatibleHref, getCompatible } from '../lib/compatible';
@@ -18,6 +18,8 @@ interface Props { product: Product }
 const { product } = Astro.props;
 const p = product.data;
 const cat = categoryBySlug[p.category];
+const typeIcon = typeIcons[p.category]?.[p.subtype];
+const drawing = typeIcon && (!typeIcon.only || typeIcon.only.test(p.name)) ? typeIcon : undefined;
 const agency = cat.recallAgency ?? 'CPSC';
 // Four boxes, two by two: the category's headline specs first, then other measurements, then short written specs, if some are missing.
 // Numbers go before words so neighbors are about the same height.
@@ -69,7 +71,7 @@ const productLd = {
 
     <section class="top">
       <div class="card art">
-        <CategoryIcon category={p.category} size={220} variant={p.subtype === 'Double' ? 'double' : undefined} label={`Line drawing of a ${p.subtype === 'Double' ? 'double ' : ''}${cat.singular}`} />
+        <CategoryIcon category={p.category} size={220} variant={drawing?.icon} label={`Line drawing of a ${drawing?.name ?? cat.singular}`} />
         <div class="badges">
           <span class="badge">Specs checked {fullDate(p.lastChecked)}</span>
           {p.recall.status === 'open' ? (

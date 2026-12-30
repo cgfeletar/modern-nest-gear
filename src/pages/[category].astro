@@ -70,7 +70,7 @@ const itemList = {
           {cards.map(({ v, count, lightest, both }) => (
             <a href={`/${cat.slug}/${v.slug}`} class="card view-card">
               <span class="view-icons" aria-hidden="true">
-                <CategoryIcon category={cat.slug} size={96} variant={v.slug === 'double' ? 'double' : undefined} />
+                <CategoryIcon category={cat.slug} size={96} variant={v.slug} />
               </span>
               <span class="view-name">{v.name}</span>
               <span class="view-intro">{v.intro}</span>

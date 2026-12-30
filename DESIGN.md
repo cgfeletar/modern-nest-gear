@@ -89,10 +89,10 @@ Source: Google Fonts, self-hosted through Astro's font API. Two families only.
 ## 6. Imagery
 
 - No scraped product photos. Manufacturer images are copyrighted.
-- Category icons (Caitlyn's own set, Dec 2026): line drawings in primary green (`#476055`) with one rust detail (`#B15F2D`), in `src/assets/icons/<slug>.svg`. `CategoryIcon.astro` picks the file. The `-small` files are the same drawings with a heavier line, for 40px and under. `strollers-double.svg` is the stroller drawn twice.
+- Category icons (Caitlyn's own set, Dec 2026): line drawings in primary green (`#476055`) with one rust detail (`#B15F2D`), in `src/assets/icons/<slug>.svg`. `CategoryIcon.astro` picks the file. The `-small` files are the same drawings with a heavier line, for 40px and under. Some product types have their own drawing (double strollers, convertible and booster car seats, wraps, ring slings, hip seats), listed in `typeIcons` in `src/lib/categories.ts`. All-in-ones use the convertible. Other types use the category's drawing.
 - Category paintings (same set): the painted version of each item on cream paper, in `src/assets/home/categories/<slug>.jpg` at 16:10. Used on the home page tiles and on Pinterest pins. Product photos come later through the retailer's approved product image API.
 - Which to use: line icons for small or repeated spots (chips, list cards, product pages), paintings where the picture is the point.
-- Cribs and bassinets are always shown empty: no blankets, pillows or toys. The crib painting had its blanket removed for this.
+- Cribs and bassinets are always shown empty: no blankets, pillows or toys. The carrier line icons are empty too. The crib painting had its blanket removed for this.
 - One line style and one painted style. No other icon sets, no stock photos.
 - Pinterest images: 1000 x 1500, cream background, Solway title, the key number large ("Folds to 30 in"), wordmark at the bottom.
 
