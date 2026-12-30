@@ -100,7 +100,7 @@ Source: Google Fonts, self-hosted through Astro's font API. Two families only.
 
 The data pages stay calm. The home page is allowed to draw people in:
 
-- Phones use their own crop (`hero-phone.jpg`): the stroller parent and the carrier parent, with the same plain wall above.
+- Phones use their own tall picture (`hero-phone.jpg`, 9:16): the stroller mom and the car seat dad, with plain wall above the awnings for the text.
 - `public/og.jpg` (social share image) is the same illustration, cropped to 1200 × 630.
 - A full-image hero: Caitlyn's illustration (`src/assets/home/hero.jpg`) runs edge to edge, with the headline, ruler, short intro and category buttons centered on its plain wall, above the awnings. Text never sits on leaves or people. Nothing overlaps the art. Right under it, a row of four standout numbers (lightest, narrowest, shortest) is picked from the data at build time; choose which ones in `standouts` in `src/data/home.json`. Alt text is in `src/data/home.json`.
 - Category tiles can take photos at `src/assets/home/categories/<slug>.(jpg|png|webp)`: Caitlyn's own photos or images from an approved retailer image API only, never scraped. They now hold Caitlyn's category paintings. Without a file the tile shows the line icon on a tint.
