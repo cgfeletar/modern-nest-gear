@@ -1,0 +1,129 @@
+{
+  "name": "Diono Radian 3R Max",
+  "brand": "Diono",
+  "model": "Radian 3R Max",
+  "category": "car-seats",
+  "subtype": "All-in-one",
+  "summary": "A 16.9 in wide all-in-one that folds up for travel. Rear-facing to 50 lb, forward-facing to 65, then a booster to 120.",
+  "lastChecked": "2026-12-29",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-29"
+  },
+  "productUrl": "https://diono.com/products/radian-3r-max",
+  "retailers": [
+    {
+      "name": "Diono",
+      "url": "https://diono.com/products/radian-3r-max"
+    }
+  ],
+  "specs": {
+    "priceUsd": {
+      "value": 239.99,
+      "source": "https://diono.com/products/radian-3r-max",
+      "asOf": "2026-12-29"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://diono.com/collections/car-seats"
+    },
+    "widthIn": {
+      "value": 16.9,
+      "source": "https://diono.com/products/radian-3r-max"
+    },
+    "dimsIn": {
+      "value": [
+        16.1,
+        16.9,
+        28.3
+      ],
+      "source": "https://diono.com/products/radian-3r-max",
+      "note": "Listed as seat depth 16.1, width 16.9, height 28.3 in"
+    },
+    "weightLb": {
+      "value": 24.5,
+      "source": "https://diono.com/products/radian-3r-max"
+    },
+    "rearFacingLb": {
+      "value": [
+        5,
+        50
+      ],
+      "source": "https://dionoca.zendesk.com/hc/en-us/article_attachments/56385647922323"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 44,
+      "source": "https://dionoca.zendesk.com/hc/en-us/article_attachments/56385647922323",
+      "note": "From 18 in"
+    },
+    "forwardFacingLb": {
+      "value": [
+        26.5,
+        65
+      ],
+      "source": "https://dionoca.zendesk.com/hc/en-us/article_attachments/56385647922323"
+    },
+    "forwardFacingMaxHeightIn": {
+      "value": 57,
+      "source": "https://dionoca.zendesk.com/hc/en-us/article_attachments/56385647922323",
+      "note": "From 30 in"
+    },
+    "boosterLb": {
+      "value": [
+        40,
+        120
+      ],
+      "source": "https://dionoca.zendesk.com/hc/en-us/article_attachments/56385647922323"
+    },
+    "boosterMaxHeightIn": {
+      "value": 57,
+      "source": "https://dionoca.zendesk.com/hc/en-us/article_attachments/56385647922323",
+      "note": "From 40 in"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://dionoca.zendesk.com/hc/en-us/article_attachments/56385647922323",
+      "note": "From the date of purchase"
+    },
+    "installMethods": {
+      "value": "LATCH or the seat belt",
+      "source": "https://diono.com/products/radian-3r-max"
+    },
+    "latch": {
+      "value": true,
+      "source": "https://diono.com/products/radian-3r-max"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://dionoca.zendesk.com/hc/en-us/article_attachments/56385647922323",
+      "note": "With the harness, not as a booster"
+    },
+    "harnessPositions": {
+      "value": 10,
+      "source": "https://diono.com/products/radian-3r-max",
+      "note": "Headrest positions"
+    },
+    "frame": {
+      "value": "Reinforced steel",
+      "source": "https://diono.com/products/radian-3r-max"
+    },
+    "sideImpact": {
+      "value": "Safe+ Side Impact Management",
+      "source": "https://diono.com/products/radian-3r-max"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://diono.com/products/radian-3r-max"
+    },
+    "includes": {
+      "value": "Two cup holders",
+      "source": "https://diono.com/products/radian-3r-max"
+    },
+    "warranty": {
+      "value": "1 year limited",
+      "source": "https://diono.com/products/radian-3r-max"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://dionoca.zendesk.com/hc/en-us/article_attachments/56385647922323"
+}

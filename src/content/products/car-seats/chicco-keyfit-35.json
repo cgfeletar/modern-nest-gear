@@ -5,7 +5,7 @@
   "category": "car-seats",
   "subtype": "Infant",
   "summary": "Chicco's longer-lasting KeyFit: 4 to 35 lb and up to 32 in, with an anti-rebound bar on the base and a belt path for baseless installs.",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-06"
@@ -35,13 +35,11 @@
     },
     "carrierWeightLb": {
       "value": 10,
-      "source": "https://chiccousa.com/on/demandware.store/Sites-Chicco-Site/default/Product-Variation?pid=79737",
-      "note": "Listed for the ClearTex version"
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-35-infant-car-seat/79625.html"
     },
     "baseWeightLb": {
       "value": 8.5,
-      "source": "https://chiccousa.com/on/demandware.store/Sites-Chicco-Site/default/Product-Variation?pid=79737",
-      "note": "Listed for the ClearTex version"
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-35-infant-car-seat/79625.html"
     },
     "installMethods": {
       "value": "Base with SuperCinch LATCH or LockSure belt; carrier-only with a belt path",
@@ -49,7 +47,7 @@
     },
     "latch": {
       "value": true,
-      "source": "https://chiccousa.com/on/demandware.store/Sites-Chicco-Site/default/Product-Variation?pid=79737"
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-35-infant-car-seat/79625.html"
     },
     "antiRebound": {
       "value": true,
@@ -61,7 +59,7 @@
     },
     "reclinePositions": {
       "value": 6,
-      "source": "https://chiccousa.com/on/demandware.store/Sites-Chicco-Site/default/Product-Variation?pid=79737",
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-35-infant-car-seat/79625.html",
       "note": "On the base"
     },
     "strollerCompat": {
@@ -71,6 +69,18 @@
     "installNoBase": {
       "value": true,
       "source": "https://chiccousa.com/on/demandware.store/Sites-Chicco-Site/default/Product-Variation?pid=79737"
+    },
+    "widthIn": {
+      "value": 16.5,
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-35-infant-car-seat/79625.html"
+    },
+    "dimsIn": {
+      "value": [
+        28,
+        16.5,
+        24
+      ],
+      "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-35-infant-car-seat/79625.html"
     }
   },
   "conflicts": []

@@ -5,7 +5,7 @@
   "category": "car-seats",
   "subtype": "Booster",
   "summary": "A roomy 15.6 lb booster with an 8-position recline, 3 seat depths and side impact pods. Wide, at 22.5 in.",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-06"
@@ -88,7 +88,17 @@
     "status": {
       "value": "Current",
       "source": "https://nunababy.com/usa/car-seats"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/AACE/Nuna_AACE_UserManual_US.pdf"
+    },
+    "faaApproved": {
+      "value": false,
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/AACE/Nuna_AACE_UserManual_US.pdf",
+      "note": "Not certified for aircraft: planes don't have shoulder belts"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://dl.nunababy.eu/Instruction_Manual/US/AACE/Nuna_AACE_UserManual_US.pdf"
 }

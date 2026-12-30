@@ -5,7 +5,7 @@
   "category": "car-seats",
   "subtype": "All-in-one",
   "summary": "The one-seat-for-10-years option: rear-facing from 4 lb, then forward-facing, then a highback and backless booster to 120 lb. It's 21.5 in wide.",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-06"
@@ -44,56 +44,56 @@
         4,
         40
       ],
-      "source": "https://www.gracobaby.com/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2074607.html"
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html"
     },
     "forwardFacingLb": {
       "value": [
         26.5,
         65
       ],
-      "source": "https://www.gracobaby.com/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2074607.html"
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html"
     },
     "forwardFacingMaxHeightIn": {
       "value": 49,
-      "source": "https://www.gracobaby.com/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2074607.html"
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html"
     },
     "boosterLb": {
       "value": [
         40,
         100
       ],
-      "source": "https://www.gracobaby.com/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2074607.html",
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html",
       "note": "Highback; backless 40 to 120 lb"
     },
     "boosterMaxHeightIn": {
       "value": 57,
-      "source": "https://www.gracobaby.com/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2074607.html",
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html",
       "note": "From 43 in"
     },
     "ageRange": {
       "value": "Booster modes at least 4 years old",
-      "source": "https://www.gracobaby.com/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2074607.html"
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html"
     },
     "expirationYears": {
       "value": 10,
-      "source": "https://www.gracobaby.com/car-seats/all-in-one-car-seats/4ever-4-in-1-car-seat/SP_92202.html",
-      "note": "\"10 years of use\""
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html",
+      "note": "From the date of manufacture"
     },
     "installMethods": {
       "value": "InRight LATCH or seat belt",
-      "source": "https://Kohls.Com/product/prd-3704829/graco-4ever-dlx-4-in-1-convertible-car-seat.jsp?prdPV=29"
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html"
     },
     "latch": {
       "value": true,
-      "source": "https://Kohls.Com/product/prd-3704829/graco-4ever-dlx-4-in-1-convertible-car-seat.jsp?prdPV=29"
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html"
     },
     "reclinePositions": {
       "value": 6,
-      "source": "https://www.target.com/p/product/-/A-75662939"
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html"
     },
     "harnessPositions": {
       "value": 10,
-      "source": "https://www.target.com/p/product/-/A-75662939",
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html",
       "note": "Headrest positions"
     },
     "priceUsd": {
@@ -116,7 +116,18 @@
     "coverOffInstalled": {
       "value": true,
       "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/4ever-dlx-4-in-1-car-seat/SAP_2215505.html"
+    },
+    "rearFacingMaxHeightIn": {
+      "value": 49,
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/4ever_dlx_4-in-1_8ah405_nwl0001677298c_us_engpdf",
+      "note": "And head at least 1 in below the headrest adjustment handle"
+    },
+    "faaApproved": {
+      "value": true,
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/4ever_dlx_4-in-1_8ah405_nwl0001677298c_us_engpdf",
+      "note": "With the harness, on forward-facing aircraft seats"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://s7d1.scene7.com/is/content/NewellBrands/4ever_dlx_4-in-1_8ah405_nwl0001677298c_us_engpdf"
 }

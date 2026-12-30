@@ -229,6 +229,16 @@
       "source": "https://www.babylist.com/hello-baby/strollers-compatible-with-nuna-pipa-infant-car-seats"
     },
     {
+      "product": "bumbleride-indie-twin",
+      "fit": "adapter",
+      "by": "Bumbleride",
+      "source": "https://bumbleride.com/collections/indie-twin-accessories/products/indie-twin-car-seat-adapter-single-maxi-cosi-cybex-nuna",
+      "models": [
+        "aire-rx"
+      ],
+      "note": "Bumbleride's list also has the PIPA Lite models. The PIPA and PIPA rx aren't on it, and Strolleria says Bumbleride doesn't recommend them"
+    },
+    {
       "product": "zoe-twin-v3",
       "fit": "adapter",
       "by": "Zoe",
@@ -266,12 +276,6 @@
       "text": "Joolz recalled the Aer2 car seat adapters in June 2026. The stroller itself is not part of the recall.",
       "label": "Read the CPSC notice",
       "source": "https://www.cpsc.gov/recalls/2026/joolz-recalls-aer2-car-seat-adapters-for-strollers-due-to-risk-of-serious-injury-from-fall-hazard"
-    },
-    {
-      "product": "bumbleride-indie-twin",
-      "text": "Strolleria says Bumbleride doesn't recommend the PIPA or PIPA rx on the Indie Twin, even though adapters for it are sold.",
-      "label": "Read their note",
-      "source": "https://strolleria.com/collections/strollers-compatible-with-nuna-pipa"
     }
   ],
   "checked": "2026-12-29"

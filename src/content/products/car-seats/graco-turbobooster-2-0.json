@@ -5,12 +5,12 @@
   "category": "car-seats",
   "subtype": "Booster",
   "summary": "A 9.8 lb highback booster that's 16.7 in wide and turns into a backless one. No LATCH: the seat belt holds it and your kid in.",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-06"
   },
-  "productUrl": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SP_2678611.html",
+  "productUrl": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SAP_2184597.html",
   "retailers": [
     {
       "name": "Target",
@@ -20,7 +20,7 @@
   "specs": {
     "widthIn": {
       "value": 16.73,
-      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SP_2678611.html"
+      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SAP_2184597.html"
     },
     "dimsIn": {
       "value": [
@@ -28,45 +28,50 @@
         16.73,
         29.39
       ],
-      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SP_2678611.html",
+      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SAP_2184597.html",
       "note": "Listed as depth 9.09, width 16.73, height 29.39 in"
     },
     "weightLb": {
       "value": 9.81,
-      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SP_2678611.html"
+      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SAP_2184597.html"
     },
     "boosterLb": {
       "value": [
         40,
         100
       ],
-      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SP_2678611.html"
+      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SAP_2184597.html",
+      "note": "With or without the back"
     },
     "boosterMaxHeightIn": {
       "value": 57,
-      "source": "https://carseat.org/wp-content/uploads/2024/10/Graco-TurboBooster2.0-23ng.pdf",
+      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SAP_2184597.html",
       "note": "From 43 in, with or without the back"
     },
     "ageRange": {
       "value": "At least 4 years; 43 to 57 in",
-      "source": "https://carseat.org/wp-content/uploads/2024/10/Graco-TurboBooster2.0-23ng.pdf"
+      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SAP_2184597.html"
     },
     "installMethods": {
       "value": "Vehicle seat belt",
-      "source": "https://www.target.com/p/product/-/A-88882630",
-      "note": "Answered by Graco on Target"
+      "source": "https://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0001455917C%20TurboBooster%202.0%20ENG"
     },
     "latch": {
       "value": false,
-      "source": "https://www.target.com/p/product/-/A-88882630",
+      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SAP_2184597.html",
       "note": "The TurboBooster 2.0 LX version adds LATCH"
     },
     "expirationYears": {
       "value": 10,
-      "source": "https://carseat.org/wp-content/uploads/2024/10/Graco-TurboBooster2.0-23ng.pdf",
+      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SAP_2184597.html",
       "note": "From the date of manufacture"
+    },
+    "faaApproved": {
+      "value": false,
+      "source": "https://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0001455917C%20TurboBooster%202.0%20ENG",
+      "note": "Not certified for aircraft: planes don't have shoulder belts"
     }
   },
   "conflicts": [],
-  "manualUrl": "https://carseat.org/wp-content/uploads/2024/10/Graco-TurboBooster2.0-23ng.pdf"
+  "manualUrl": "https://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0001455917C%20TurboBooster%202.0%20ENG"
 }

@@ -5,14 +5,14 @@
   "category": "car-seats",
   "subtype": "Convertible",
   "summary": "A steel-frame convertible that rear-faces to 50 lb, with a belt-tensioning plate that makes seat belt installs simple. Heavy at 27.9 lb.",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "resolved",
     "checkedAt": "2026-12-06",
     "url": "https://static.nhtsa.gov/odi/rcl/2024/RCAK-24C002-1856.pdf",
     "note": "NHTSA recall 24C002 (November 2024) covers RAVA seats with a plastic harness adjuster button made July 16, 2016 to October 25, 2023: debris can stop the harness from staying tight. Nuna sends a free remedy kit. Seats made after October 25, 2023 have a fabric cover there and are not affected. The model number and date are on the bottom of the seat."
   },
-  "productUrl": "https://nunababy.com/usa/rava-convertible-car-seat",
+  "productUrl": "https://nunababy.com/media/catalog/product/N/u/Nuna_RAVA_UserManual_US_IM_001397A_a56b.pdf",
   "retailers": [
     {
       "name": "Babylist",
@@ -45,7 +45,7 @@
         5,
         50
       ],
-      "source": "https://nunababy.com/usa/rava-convertible-car-seat?color_ref=16867"
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/RAVA/Nuna_RAVA_2024-and-newer_UserManual_US.pdf"
     },
     "rearFacingMaxHeightIn": {
       "value": 49,
@@ -57,7 +57,7 @@
         30,
         65
       ],
-      "source": "https://nunababy.com/usa/rava-convertible-car-seat?color_ref=16867"
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/RAVA/Nuna_RAVA_2024-and-newer_UserManual_US.pdf"
     },
     "forwardFacingMaxHeightIn": {
       "value": 49,
@@ -78,7 +78,7 @@
     },
     "reclinePositions": {
       "value": 10,
-      "source": "https://www.babylist.com/gp/nuna-rava-convertible-car-seat/14782/1847018"
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/RAVA/Nuna_RAVA_2024-and-newer_UserManual_US.pdf"
     },
     "harnessPositions": {
       "value": 10,
@@ -94,8 +94,8 @@
       "source": "https://nunababy.com/nz/rava-convertible-car-seat"
     },
     "warranty": {
-      "value": "2 years limited, from purchase",
-      "source": "https://bloomingdales.com/shop/product/nuna-rava-convertible-car-seat?ID=4479741"
+      "value": "2 years, from purchase",
+      "source": "https://usasupport.nunababy.com/hc/en-us/articles/12836166036623-Product-Warranty-Period"
     },
     "includes": {
       "value": "Infant head and body inserts, two cup holders",

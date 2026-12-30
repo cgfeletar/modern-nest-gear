@@ -5,7 +5,7 @@
   "category": "car-seats",
   "subtype": "Booster",
   "summary": "The tall-kid booster: high back mode fits kids up to 63 in and 120 lb, about as far as boosters go.",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-06"
@@ -29,7 +29,7 @@
     },
     "weightLb": {
       "value": 12,
-      "source": "https://www.albeebaby.com/collections/big-kid-upgrades-boosters-beds/products/britax-highpoint-2-stage-belt-positioning-booster-car-seat-gray-ombre"
+      "source": "https://us.britax.com/shop/car-seats/highpoint-2-stage-belt-positioning-booster-seat"
     },
     "boosterLb": {
       "value": [
@@ -58,7 +58,7 @@
     },
     "faaApproved": {
       "value": false,
-      "source": "https://csus.britax.com/media/13022367/new-p10237400a_user-guide-highpoint-midpoint-us_web.pdf",
+      "source": "https://cdne1britaxus.azureedge.net/bri/uploads/user-guides-videos-and-comparison-charts/User-Guides/P15054500_B-2_UG_HIGHPOINT_BOOSTER_US-213_MOD.pdf",
       "note": "Not certified for aircraft: planes don't have shoulder belts"
     },
     "sideImpact": {
@@ -82,5 +82,6 @@
       "source": "https://us.britax.com/shop/car-seats/highpoint-2-stage-belt-positioning-booster-seat"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://cdne1britaxus.azureedge.net/bri/uploads/user-guides-videos-and-comparison-charts/User-Guides/P15054500_B-2_UG_HIGHPOINT_BOOSTER_US-213_MOD.pdf"
 }

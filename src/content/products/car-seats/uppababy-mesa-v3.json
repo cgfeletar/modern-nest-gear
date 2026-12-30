@@ -5,7 +5,7 @@
   "category": "car-seats",
   "subtype": "Infant",
   "summary": "A 9.9 lb carrier that clicks straight onto a Vista or Cruz. The base has SmartSecure, a red-to-green tightness window.",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-06"
@@ -146,8 +146,14 @@
     "loadLeg": {
       "value": false,
       "source": "https://uppababy.com/car-seat-comparison/"
+    },
+    "expirationYears": {
+      "value": 10,
+      "source": "https://back.uppababy.com/media/eb/4b/cc/1767623777/US-EN_1003-MSA_MesaV3Manual_251226.pdf",
+      "note": "From the date of manufacture"
     }
   },
   "conflicts": [],
+  "manualUrl": "https://back.uppababy.com/media/eb/4b/cc/1767623777/US-EN_1003-MSA_MesaV3Manual_251226.pdf",
   "previousVersion": "uppababy-mesa-v2"
 }
