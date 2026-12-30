@@ -4,7 +4,7 @@ Products where the brand's own page couldn't be reached, didn't list a spec, or 
 
 **The rule:** the brand is the source of truth. If the brand lists a number, use it, even if every store says something else. A "sources disagree" note only appears when the brand says nothing and the stores disagree.
 
-Last updated: Dec 6, 2026
+Last updated: Dec 29, 2026
 
 ---
 
@@ -219,25 +219,26 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 # Bassinets
 
 ## Limits to check first
-- [ ] **SNOO:** two numbers from Happiest Baby. Their help center says 25 lb max; their FDA labeling page (happiestbaby.com/pages/fda) says 33 lb. We show 25 lb and note the 33. Worth checking the manual in the box.
-- [ ] **Cradlewise:** the 20 lb bassinet-mode limit is from Wayfair. Cradlewise's own FAQ only says "after about 5 months, or once baby pushes up on hands and knees."
-- [ ] **Baby Delight Beside Me Dreamer:** the 20 lb limit is from Target. Baby Delight's page doesn't give one.
-- [ ] **UPPAbaby Remi V2:** UPPAbaby's page gives 20 lb for the bassinet but no "stop using when" rule. The manual should have it.
-- [ ] **Maxi-Cosi Starling:** Maxi-Cosi's page gives 20 lb and nothing else for size or weight. Dillard's says "up to 6 months or 20 lbs".
+- [x] **SNOO:** 25 lb. The user guide (p. 32), help center and FDA page all say 25 lb now, so the 33 lb note is gone (Dec 29).
+- [x] **Cradlewise:** the bassinet-mode limit is 18 lb, or pushing up on hands and knees, from Cradlewise's manual (p. 29) and help center. The 20 lb was Wayfair's (Dec 29).
+- [ ] **Baby Delight Beside Me Dreamer:** 20 or 30 lb? Baby Delight's Tan Sherpa page says 20 lb. The manual linked from both the Tan Sherpa and Charcoal Tweed pages says 30 lb and covers both. We show 20 and tell people to go by their label. Ask Baby Delight. Its page also says both 8 and 6 height positions; we show 6.
+- [x] **UPPAbaby Remi V2:** the manual (p. 13) says to stop the bassinet at 20 lb or when baby pushes up on hands and knees. Confirmed Dec 29.
+- [ ] **Maxi-Cosi Starling:** limits are settled: 20 lb, or pushing up on hands and knees (manual, p. 8). Size and weight aren't on Maxi-Cosi's page or in the manual. Ask Maxi-Cosi.
 
 ## Specs from stores, not the brand
 - [x] **Maxi-Cosi Iora:** Maxi-Cosi says 38.5 in deep, 26 in wide and 24 lb. It gives no height, so overall size is blank and those two show as the footprint.
-- [ ] **Chicco Close to You:** mattress size (29.5 × 18 in) is Chicco's answer on Target, not on Chicco's page.
-- [ ] **SNOO:** age range, sound and motion levels, mesh and what's in the box from Babylist.
-- [ ] **HALO 2-in-1 Bedside Sleeper:** HALO's page lists 25.35 lb in the specs and 23.35 lb in an image. We show 25.35 with a note.
-- [ ] **HALO BassiNest 4.0 Air:** HALO says it fits beds up to 29 in in one place and 30 in in another, so we left bed height out.
+- [ ] **Chicco Close to You:** mattress size (29.5 × 18 in) is Chicco's answer on Target. It isn't on Chicco's product page, its replacement mattress or sheet pages, or in the manual (checked Dec 29). Ask Chicco.
+- [ ] **SNOO:** sound and motion levels. Happiest Baby's product page says both 5 and 4, and its help center says 4. We show 5, from Babylist. Age range, mesh and what's in the box now come from Happiest Baby.
+- [ ] **HALO 2-in-1 Bedside Sleeper:** HALO's page still lists 25.35 lb in the specs and 23.35 lb in an image (checked Dec 29). We show 25.35 with a note. Ask HALO.
+- [ ] **HALO BassiNest 4.0 Air:** HALO's page still says beds up to 29 in in one place and 30 in in another, and the manual gives no number (checked Dec 29). Bed height stays blank. Ask HALO.
 
 ## Batch 2 (added Dec 6, 2026)
-- [ ] **Stokke Snoozi:** Stokke's page gives 33 lb and 0 to 9 months but no "stop using when" rule, so that column is blank. Check the manual. John Lewis (UK) lists 2 base heights; left blank until Stokke says so.
-- [ ] **Graco DreamMore and SmartSense:** Graco labels the long side "width" and the short side "depth". We show them as length × width. Worth a glance at the manual drawings.
-- [ ] **Nuna MIXX bassinet:** Nuna now lists the bassinet at 10.4 lb (17.4 lb with stand). Pottery Barn Kids still says 9 lb. We use Nuna's number.
-- [ ] **Nuna MIXX and SWIV & TRIV:** Nuna mentions mesh ventilation panels, not mesh sides, so "Mesh sides" is blank for both.
-- [ ] **Baby Delight Nova:** the 20 lb limit and "stop using when" come from Baby Delight's 2021 manual (the product page has neither). Babylist quotes Baby Delight saying the mattress is 30 × 17 in; left blank until it's on Baby Delight's page or manual.
+- [x] **Stokke Snoozi:** the US manual (pp. 28 and 29) gives the stop rules: upper position to 19.8 lb or pushing up on hands and knees, and the whole product until child can climb out or reaches 35 in. Stokke's page says two mattress heights and 33 lb overall. Added Dec 29.
+- [ ] **Stokke Snoozi, overnight sleep:** a Stokke support article (https://support.stokke.com/hc/en-us/articles/44500270396561-General-info-Stokke-Snoozi) calls it a daybed and doesn't recommend it as the main nighttime sleep spot. Ask Stokke, then decide whether it stays listed as a regular bassinet.
+- [x] **Graco DreamMore and SmartSense:** sizes match Graco's pages. Graco labels the long side "width" and the short side "depth"; we show them as length × width with a note. The manuals have no measurements (checked Dec 29).
+- [x] **Nuna MIXX bassinet:** Nuna lists the bassinet at 10.4 lb and 17.4 lb with stand. Confirmed Dec 29.
+- [ ] **Nuna MIXX and SWIV & TRIV:** Nuna mentions ventilation panels, not mesh sides, and the manuals don't say what the sides are made of (checked Dec 29). "Mesh sides" stays blank for both. Ask Nuna.
+- [ ] **Baby Delight Nova:** limits confirmed in the manual Baby Delight still links (p. 1). Mattress size isn't on Baby Delight's page or in the manual, so it stays blank. Ask Baby Delight.
 
 ## Recalls
 - [ ] No open CPSC recalls found for any of the 17 (checked Dec 6, 2026, by brand on CPSC's recall database). Consumer Reports has asked for a recall of the HALO BassiNest Flex, which we didn't add. Worth a look if it ever comes up.

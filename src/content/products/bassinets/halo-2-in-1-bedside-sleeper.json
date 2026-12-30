@@ -93,7 +93,13 @@
       "value": "1 year",
       "source": "https://www.halosleep.com/pages/halo-1-year-warranty",
       "note": "Register it with HALO when you buy it, or the coverage is void"
+    },
+    "bedHeightMaxIn": {
+      "value": 24.5,
+      "source": "https://cdn.shopify.com/s/files/1/0708/2259/2731/files/23442_Bassinest_2_in_1_Bedside_Owners_Manual_ENG_6_WEB_2.pdf",
+      "note": "Bedside mode; and at least 19.7 in"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://cdn.shopify.com/s/files/1/0708/2259/2731/files/23442_Bassinest_2_in_1_Bedside_Owners_Manual_ENG_6_WEB_2.pdf"
 }
