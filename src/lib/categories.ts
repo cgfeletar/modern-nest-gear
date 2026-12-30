@@ -48,6 +48,21 @@ export interface View {
   swap?: { spec: string; from: string; short: string; except?: string[] }[];
 }
 
+/** Product types with their own line drawing, `src/assets/icons/<category>-<icon>.svg`.
+ *  Types not listed use the category's drawing. `name` is for alt text. */
+export const typeIcons: Record<string, Record<string, { icon: string; name: string }>> = {
+  strollers: { Double: { icon: 'double', name: 'double stroller' } },
+  'car-seats': {
+    Convertible: { icon: 'convertible', name: 'convertible car seat' },
+    'All-in-one': { icon: 'convertible', name: 'convertible car seat' },
+    Booster: { icon: 'booster', name: 'booster seat' },
+  },
+  carriers: {
+    Wrap: { icon: 'wrap', name: 'wrap carrier' },
+    'Hip seat': { icon: 'hip-seat', name: 'hip seat carrier' },
+  },
+};
+
 export interface Category {
   slug: string;
   name: string;
