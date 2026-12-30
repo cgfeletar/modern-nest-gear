@@ -10,13 +10,7 @@
     "status": "none",
     "checkedAt": "2026-12-05"
   },
-  "productUrl": "https://www.thule.com/en-us/strollers/compact-strollers/thule-shine-_-11400204",
-  "retailers": [
-    {
-      "name": "Thule",
-      "url": "https://www.thule.com/en-us/strollers/compact-strollers/thule-shine-_-11400204"
-    }
-  ],
+  "retailers": [],
   "specs": {
     "weightLb": {
       "value": 21.6,
@@ -47,7 +41,7 @@
     },
     "basketLimitLb": {
       "value": 22,
-      "source": "https://www.thule.com/en-au/strollers/compact-strollers/thule-shine-_-11400202",
+      "source": "https://www.thule.com/en-us/news/thule-shine-the-comfortable-and-compact-city-stroller",
       "note": "Listed as 10 kg"
     },
     "oneHandFold": {
@@ -105,6 +99,10 @@
     "rainCover": {
       "value": true,
       "source": "https://babylist.com/gp/thule-shine-stroller/25844/1216618"
+    },
+    "status": {
+      "value": "Discontinued",
+      "source": "https://www.outdoorplay.com/products/thule-shine-stroller"
     }
   },
   "conflicts": [],

@@ -104,7 +104,10 @@ const productLd = {
                 <BuyButtons retailers={p.retailers} label={p.name} />
               </Fragment>
             ) : (
-              <p class="gone">Discontinued, and we couldn't find a store that still sells it new.</p>
+              <div class="gone">
+                <p>{newer ? "It's been replaced, and" : 'Discontinued, and'} none of the stores we checked still sell it new.</p>
+                {newer && <a class="btn" href={productHref(newer)}>See the {newer.data.name}</a>}
+              </div>
             )}
           </Fragment>
         )}
@@ -150,7 +153,7 @@ const productLd = {
         })}
         <div class="card notice">
           <p class="notice-title">Limits come from the manufacturer</p>
-          <p>Your product's own label and manual always win. {p.manualUrl && <Fragment><a href={p.manualUrl} rel="nofollow noopener" target="_blank">Read the {p.name} manual</a> or </Fragment>}<a href={p.productUrl} rel="nofollow noopener" target="_blank">{p.manualUrl ? 'see' : 'See'} {p.brand}'s page for it</a>.</p>
+          <p>Your product's own label and manual always win. {p.manualUrl && <a href={p.manualUrl} rel="nofollow noopener" target="_blank">Read the {p.name} manual</a>}{p.manualUrl && p.productUrl && ' or '}{p.productUrl && <a href={p.productUrl} rel="nofollow noopener" target="_blank">{p.manualUrl ? 'see' : 'See'} {p.brand}'s page for it</a>}{(p.manualUrl || p.productUrl) && '.'}</p>
         </div>
       </div>
     </section>
@@ -198,7 +201,8 @@ const productLd = {
   .stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
   .stats > :global(:last-child:nth-child(odd)) { grid-column: 1 / -1; }
   .newer, .gone { margin: 0.75rem 0 0; }
-  .gone { color: var(--color-muted); }
+  .gone { color: var(--color-muted); display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .gone p { margin: 0; }
   .price { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.75rem; }
   .price-n { font-family: var(--font-display); font-size: 1.75rem; line-height: 1.2; }
   .section-head { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: baseline; justify-content: space-between; }

@@ -78,7 +78,7 @@ const answer = (fits?: boolean) => (fits === undefined ? "Doesn't say" : fits ? 
                 </dl>
               )}
               <p class="by small muted">Per <a href={r.source} rel="nofollow noopener" target="_blank">{r.by}</a></p>
-              <BuyButtons retailers={r.product.data.retailers} compact label={r.product.data.name} />
+              {r.product.data.retailers.length > 0 ? <BuyButtons retailers={r.product.data.retailers} compact label={r.product.data.name} /> : <p class="small muted">No longer sold new</p>}
             </li>
           ))}
         </ul>

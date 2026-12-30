@@ -20,7 +20,8 @@ def write(slug, cat, d):
         'name': d['name'], 'brand': d['brand'], 'model': d['model'], 'category': cat, 'subtype': d['subtype'],
         'summary': d['summary'], 'lastChecked': d.get('lastChecked', TODAY),
         'recall': {'status': d.get('recall', 'none'), 'checkedAt': d.get('recallChecked', RECALL_CHECKED), **({'url': d['recallUrl']} if d.get('recallUrl') else {}), **({'note': d['recallNote']} if d.get('recallNote') else {}), **({'investigation': d['investigation']} if d.get('investigation') else {})},
-        'productUrl': d['productUrl'],
+        # Left out when the brand has no page for it anymore.
+        **({'productUrl': d['productUrl']} if d.get('productUrl') else {}),
         'retailers': d['retailers'],
         'specs': specs,
         'conflicts': [{'spec': c[0], 'otherValue': c[1], 'source': src[c[2]]} for c in d.get('conflicts', [])],
@@ -46,7 +47,7 @@ if __name__ == '__main__':
             d['sources'] = {**d['sources'], **e.get('sources', {})}
             d['specs'] = {k: v for k, v in {**d['specs'], **e.get('specs', {})}.items() if k not in e.get('drop', [])}
             d['conflicts'] = [c for c in d.get('conflicts', []) if c[0] not in e.get('drop', []) and c[0] not in e.get('dropConflicts', [])] + e.get('conflicts', [])
-            for k in ('productUrl', 'manualUrl', 'summary', 'retailers', 'addOns', 'lastChecked', 'recallChecked', 'previousVersion'):
+            for k in ('name', 'model', 'productUrl', 'manualUrl', 'summary', 'retailers', 'addOns', 'lastChecked', 'recallChecked', 'previousVersion'):
                 if k in e: d[k] = e[k]
         print(path)
     for slug, (cat, d) in allp.items():

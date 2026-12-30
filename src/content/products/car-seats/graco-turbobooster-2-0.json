@@ -24,12 +24,12 @@
     },
     "dimsIn": {
       "value": [
-        9.09,
+        15,
         16.73,
         29.39
       ],
       "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SAP_2184597.html",
-      "note": "Listed as depth 9.09, width 16.73, height 29.39 in"
+      "note": "Depth is what Graco calls car seat depth. It also lists a product depth of 9.09 in"
     },
     "weightLb": {
       "value": 9.81,

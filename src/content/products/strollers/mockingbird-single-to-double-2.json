@@ -12,7 +12,6 @@
     "url": "https://www.cpsc.gov/Recalls/2023/Mockingbird-Recalls-Single-to-Double-Strollers-Due-to-Fall-Hazard",
     "note": "In November 2022, Mockingbird recalled Single-to-Double strollers with lot numbers 20091 to 22602, sold March 2020 to September 2022. The lot number is on the white label inside the left side of the frame."
   },
-  "productUrl": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-black",
   "retailers": [
     {
       "name": "Babylist",
@@ -26,7 +25,8 @@
   "specs": {
     "weightLb": {
       "value": 27,
-      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-bloom"
+      "source": "https://hellomockingbird.com/pages/faq",
+      "note": "Mockingbird's FAQ doesn't say which version"
     },
     "foldedIn": {
       "value": [
@@ -34,7 +34,8 @@
         25.5,
         18
       ],
-      "source": "https://www.babylist.com/gp/mockingbird-single-to-double-stroller-2-0/19982"
+      "source": "https://hellomockingbird.com/pages/faq",
+      "note": "Mockingbird's FAQ doesn't say which version"
     },
     "unfoldedIn": {
       "value": [
@@ -46,16 +47,16 @@
     },
     "seatLimitLb": {
       "value": 50,
-      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-black",
+      "source": "https://air-original.imgix.net/760da96e-a763-4654-8f66-a14e76e8c159.pdf",
       "note": "45 lb in each seat as a double"
     },
     "childHeightMaxIn": {
       "value": 42,
-      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-black"
+      "source": "https://air-original.imgix.net/760da96e-a763-4654-8f66-a14e76e8c159.pdf"
     },
     "oneHandFold": {
       "value": true,
-      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-black"
+      "source": "https://air-original.imgix.net/760da96e-a763-4654-8f66-a14e76e8c159.pdf"
     },
     "flatForNewborn": {
       "value": "With Mockingbird bassinet or infant accessories (sold separately)",
@@ -83,7 +84,7 @@
     },
     "reversibleSeat": {
       "value": true,
-      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-black"
+      "source": "https://air-original.imgix.net/760da96e-a763-4654-8f66-a14e76e8c159.pdf"
     },
     "harness": {
       "value": "Auto-adjusting, no-rethread",
@@ -95,7 +96,7 @@
     },
     "selfStanding": {
       "value": true,
-      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-black"
+      "source": "https://air-original.imgix.net/760da96e-a763-4654-8f66-a14e76e8c159.pdf"
     },
     "warranty": {
       "value": "Lifetime limited",
@@ -124,11 +125,12 @@
     },
     "weightDoubleLb": {
       "value": 35,
-      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-bloom"
+      "source": "https://hellomockingbird.com/pages/faq",
+      "note": "Mockingbird's FAQ doesn't say which version"
     },
     "basketLimitLb": {
       "value": 25,
-      "source": "https://hellomockingbird.com/products/double-stroller-bassinet-bundle-black"
+      "source": "https://air-original.imgix.net/760da96e-a763-4654-8f66-a14e76e8c159.pdf"
     }
   },
   "conflicts": [],

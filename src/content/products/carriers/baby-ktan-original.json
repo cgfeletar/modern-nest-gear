@@ -10,7 +10,7 @@
     "status": "none",
     "checkedAt": "2026-12-06"
   },
-  "productUrl": "https://babyktan.com/hip",
+  "productUrl": "https://babyktan.com/products/baby-ktan-original-baby-wrap-carrier-infant-and-child-sling-simple-wrap-holder-for-babywearing-no-rings-or-buckles-carry-newborn-up-to-35-lbs",
   "retailers": [
     {
       "name": "Babylist",
@@ -23,19 +23,19 @@
         8,
         35
       ],
-      "source": "https://babyktan.com/hip"
+      "source": "https://babyktan.com/products/baby-ktan-original-baby-wrap-carrier-infant-and-child-sling-simple-wrap-holder-for-babywearing-no-rings-or-buckles-carry-newborn-up-to-35-lbs"
     },
     "carryPositions": {
       "value": 5,
-      "source": "https://babyktan.com/hip"
+      "source": "https://babyktan.com/products/baby-ktan-original-baby-wrap-carrier-infant-and-child-sling-simple-wrap-holder-for-babywearing-no-rings-or-buckles-carry-newborn-up-to-35-lbs"
     },
     "wearerSizes": {
       "value": "Sized like clothing, XS to XL",
       "source": "https://www.albeebaby.com/collections/on-the-go/products/baby-ktan-baby-carrier-in-heather-gray-extra-large"
     },
     "fabric": {
-      "value": "100% cotton jersey knit with one-way stretch",
-      "source": "https://babyktan.com/hip"
+      "value": "Cotton with one-way stretch",
+      "source": "https://babyktan.com/products/baby-ktan-original-baby-wrap-carrier-infant-and-child-sling-simple-wrap-holder-for-babywearing-no-rings-or-buckles-carry-newborn-up-to-35-lbs"
     },
     "machineWashable": {
       "value": true,

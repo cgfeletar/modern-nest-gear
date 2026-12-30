@@ -25,7 +25,7 @@ Each spec is `(value, sourceKey[, note[, asOf]])`. `priceUsd` must have `asOf` (
 
 ## Versions
 
-For popular models we list the latest version and the one before it as separate products (Caitlyn, Dec 2026). On the newer one, set `previousVersion='<older slug>'`: both pages then show the specs that differ, side by side. `status` is `Current`, `Newer version out` or `Discontinued`. An older version keeps its real name ("Vista V2"), its own sources and its own recall check. `retailers` can be empty only when the status is `Discontinued`; those products stay out of "best for" lists.
+For popular models we list the latest version and the one before it as separate products (Caitlyn, Dec 2026). On the newer one, set `previousVersion='<older slug>'`: both pages then show the specs that differ, side by side. `status` is `Current`, `Newer version out` or `Discontinued`. An older version keeps its real name ("Vista V2"), its own sources and its own recall check. `retailers` can be empty only when the status is `Newer version out` or `Discontinued`; those products stay out of "best for" lists. When a newer version is on the site, the older page links to it, with a button when no store still sells the old one (Caitlyn, Dec 30, 2026). Only call something a replacement when the brand or a store says so. Set `productUrl=None` when the brand's page is gone.
 
 ## Investigations that aren't recalls
 

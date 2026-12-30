@@ -47,8 +47,9 @@
       "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
     },
     "weightLimitLb": {
-      "value": 45,
-      "source": "https://babyletto.com/products/gelato-4-in-1-convertible-mini-crib"
+      "value": 30,
+      "source": "https://support.babyletto.com/hc/en-us/articles/360056941494-What-is-the-weight-limit-for-your-products",
+      "note": "Babyletto's help center says 30 lb for mini cribs. Its product page says 45 lb"
     },
     "useLimit": {
       "value": "Child reaches 35 in tall or starts to climb",

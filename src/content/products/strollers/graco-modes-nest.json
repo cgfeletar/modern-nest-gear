@@ -4,7 +4,7 @@
   "model": "Modes Nest",
   "category": "strollers",
   "subtype": "Full-size",
-  "summary": "A 23 lb full-size stroller whose seat flattens into a pramette, so no separate bassinet. The seat sits at three heights. We haven't found folded dimensions with a clear orientation yet.",
+  "summary": "A 22 lb full-size stroller whose seat flattens into a pramette, so no separate bassinet. The seat sits at three heights. Graco doesn't list a folded size.",
   "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
@@ -19,8 +19,8 @@
   ],
   "specs": {
     "weightLb": {
-      "value": 23,
-      "source": "https://www.babylist.com/gp/graco-modes-nest-stroller/17815/1317036"
+      "value": 21.96,
+      "source": "https://www.gracobaby.com/shop/strollers/full-size-strollers/modes-nest-stroller/SP_1961558.html"
     },
     "seatLimitLb": {
       "value": 50,
@@ -69,6 +69,14 @@
     "warranty": {
       "value": "1 year",
       "source": "https://www.babylist.com/gp/graco-modes-nest-travel-system/16765/1317038"
+    },
+    "unfoldedIn": {
+      "value": [
+        38.07,
+        26.77,
+        41.85
+      ],
+      "source": "https://www.gracobaby.com/shop/strollers/full-size-strollers/modes-nest-stroller/SP_1961558.html"
     }
   },
   "conflicts": [],

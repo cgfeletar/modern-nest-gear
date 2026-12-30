@@ -39,7 +39,7 @@
       "value": [
         39.5,
         24,
-        43.5
+        49
       ],
       "source": "https://nunababy.com/usa/demi-next-stroller"
     },
@@ -50,7 +50,8 @@
     },
     "basketLimitLb": {
       "value": 20,
-      "source": "https://www.elfe.com/common/sitemedia/Demi%20Next%20EN_FR%20IM-00064E%20(North%20American)-19508814-1.pdf"
+      "source": "https://www.elfe.com/common/sitemedia/Demi%20Next%20EN_FR%20IM-00064E%20(North%20American)-19508814-1.pdf",
+      "note": "From an older manual. Nuna's product page says 22 lb and its current US manual says 30 lb"
     },
     "carSeatCompat": {
       "value": "Nuna PIPA series, ring and post adapters included",

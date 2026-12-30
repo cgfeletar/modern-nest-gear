@@ -86,9 +86,15 @@
     "status": {
       "value": "Current",
       "source": "https://davincibaby.com/collections/cribs"
+    },
+    "wheels": {
+      "value": false,
+      "source": "https://images.salsify.com/image/upload/s--mlJ4d_bn--/fl_attachment/oqpkeywutxvres7anqpf.pdf",
+      "note": "The manual's parts list has legs and feet, no casters"
     }
   },
   "conflicts": [],
+  "manualUrl": "https://images.salsify.com/image/upload/s--mlJ4d_bn--/fl_attachment/oqpkeywutxvres7anqpf.pdf",
   "addOns": [
     {
       "name": "Otto Mini toddler bed kit (M22599)",

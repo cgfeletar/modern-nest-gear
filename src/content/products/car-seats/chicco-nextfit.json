@@ -11,12 +11,7 @@
     "checkedAt": "2026-12-17"
   },
   "productUrl": "https://www.chiccousa.com/product-manuals/",
-  "retailers": [
-    {
-      "name": "Chicco",
-      "url": "https://www.chiccousa.com/shop-our-products/car-seats/convertible/nextfit-convertible-car-seat---pulse/06079319700070.html?cgid=gear_car_seats_convertible_car_seats"
-    }
-  ],
+  "retailers": [],
   "specs": {
     "dimsIn": {
       "value": [
@@ -73,6 +68,10 @@
     "expirationYears": {
       "value": 8,
       "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-Chicco-Library/default/dw9ce96dc4/manuals/IS0122.2E-NextFit-feb2017.pdf"
+    },
+    "status": {
+      "value": "Discontinued",
+      "source": "https://kidsittingsafe.com/chicco-nextfit-reviews/"
     }
   },
   "conflicts": [],

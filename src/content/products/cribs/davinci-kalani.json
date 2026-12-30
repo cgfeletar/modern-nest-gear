@@ -81,9 +81,15 @@
     "status": {
       "value": "Current",
       "source": "https://davincibaby.com/products/kalani-4-in-1-convertible-crib"
+    },
+    "mattressSize": {
+      "value": "Standard crib mattress, at least 27 1/4 × 51 5/8 in",
+      "source": "https://images.salsify.com/image/upload/s--MwOmNJeA--/fl_attachment/xcg6vnykfoogwqh2e9dr.pdf",
+      "note": "No more than 6 in thick"
     }
   },
   "conflicts": [],
+  "manualUrl": "https://images.salsify.com/image/upload/s--MwOmNJeA--/fl_attachment/xcg6vnykfoogwqh2e9dr.pdf",
   "addOns": [
     {
       "name": "DaVinci Comfort crib mattress",

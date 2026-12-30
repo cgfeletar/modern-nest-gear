@@ -89,10 +89,11 @@ EXTRA = {
  # Nuna took the first RAVA and REVV off its US site, so these point at its manuals.
  'nuna-rava': dict(productUrl=RAVA_MAN, sources=dict(war='https://usasupport.nunababy.com/hc/en-us/articles/12836166036623-Product-Warranty-Period'),
   specs=dict(rearFacingLb=([5, 50], 'ex'), forwardFacingLb=([30, 65], 'ex'), reclinePositions=(10, 'ex'), warranty=('2 years, from purchase', 'war'))),
+ # Nuna's US FAQ says 30 lb and 34 in. Caitlyn checked on Dec 30, 2026: it's 40 lb, so the manual's numbers stay.
  'nuna-revv': dict(productUrl=REVV_MAN, sources=dict(man=REVV_MAN),
   summary="A convertible that spins 360 degrees on its base, so you can buckle in facing the door. Rear-facing and forward-facing both stop at 40 lb and 43 in, with a 10-position recline.",
-  specs=dict(rearFacingLb=([5, 40], 'man', "With the seat belt; 5 to 35 lb with the lower anchors. Nuna's old product page said 30 lb, so go by the label on your seat"),
-   rearFacingMaxHeightIn=(43, 'man', "Nuna's old product page said 34 in, so go by the label on your seat"),
+  specs=dict(rearFacingLb=([5, 40], 'man', "With the seat belt; 5 to 35 lb with the lower anchors. Nuna's US FAQ says 30 lb, so go by the label on your seat"),
+   rearFacingMaxHeightIn=(43, 'man', "Nuna's US FAQ says 34 in, so go by the label on your seat"),
    forwardFacingLb=([30, 40], 'man'), forwardFacingMaxHeightIn=(43, 'man'), ageRange=('Birth up; forward-facing from at least 2 years old', 'man'),
    expirationYears=(10, 'man'), installMethods=('Vehicle belt or lower anchors, with the tether', 'man'), latch=(True, 'man'))),
  'nuna-revv-maxx': dict(summary="The REVV with more room to grow forward-facing: to 65 lb instead of 40, and 49 in instead of 43. Both rear-face to 40 lb, and it still spins 360 degrees in both directions."),

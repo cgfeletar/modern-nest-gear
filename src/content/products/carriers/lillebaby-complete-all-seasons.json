@@ -10,7 +10,7 @@
     "status": "none",
     "checkedAt": "2026-12-06"
   },
-  "productUrl": "https://www.lillebaby.com/collections/complete-all-seasons",
+  "productUrl": "https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black",
   "retailers": [
     {
       "name": "Target",
@@ -31,16 +31,16 @@
     },
     "newbornNoInsert": {
       "value": true,
-      "source": "https://www.babylist.com/gp/lillebaby-complete-all-seasons-6-1-baby-carrier/11200/1681558",
-      "note": "Babylist; LÍLLÉbaby says the seat folds narrow and is newborn ready"
+      "source": "https://www.lillebaby.com/pages/faq-contact",
+      "note": "From 7 lb. The fetal position needs an infant pillow, sold separately"
     },
     "carryPositions": {
       "value": 6,
-      "source": "https://www.lillebaby.com/collections/complete-all-seasons?p=2"
+      "source": "https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black"
     },
     "positions": {
       "value": "Front fetal, front infant, front facing in, front facing out, hip, back",
-      "source": "https://www.manualslib.com/manual/1578602/Lille-Baby-Complete.html"
+      "source": "https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black"
     },
     "facingOut": {
       "value": true,
@@ -55,8 +55,9 @@
       "source": "https://www.manualslib.com/manual/2803410/Lille-Baby-Complete.html"
     },
     "fabric": {
-      "value": "100% cotton panel that zips down to 3D mesh",
-      "source": "https://www.toysrus.ca/en/LILLEbaby-All-Seasons-Carrier-Moonbeam/94D7EA84.html"
+      "value": "Cotton-poly blend",
+      "source": "https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black",
+      "note": "LÍLLÉbaby's collection page says 100% cotton"
     },
     "meshPanel": {
       "value": true,
@@ -65,16 +66,16 @@
     },
     "hipHealthy": {
       "value": true,
-      "source": "https://www.target.com/p/lillebaby-complete-all-seasons-baby-carrier-moonbeam/-/A-90077474"
+      "source": "https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black"
     },
     "lumbarSupport": {
       "value": true,
-      "source": "https://www.target.com/p/-/A-82687083"
+      "source": "https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black"
     },
     "hood": {
       "value": true,
-      "source": "https://www.target.com/p/-/-/A-84641128",
-      "note": "Detachable"
+      "source": "https://www.lillebaby.com/products/lillebaby-complete-all-seasons-in-black",
+      "note": "Removable"
     },
     "machineWashable": {
       "value": true,

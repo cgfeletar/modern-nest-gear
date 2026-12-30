@@ -15,8 +15,8 @@
   "productUrl": "https://nunababy.com/usa/zaaz-easy-clean-high-chair",
   "retailers": [
     {
-      "name": "Pottery Barn Kids",
-      "url": "https://potterybarnkids.com/products/nuna-zaaz-high-chair/?pkey=cnuna"
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/products/nuna-zaaz-high-chair-frost"
     }
   ],
   "specs": {
@@ -76,6 +76,11 @@
       "value": true,
       "source": "https://nunababy.com/usa/zaaz-easy-clean-high-chair",
       "note": "Air foam cushion"
+    },
+    "status": {
+      "value": "Discontinued",
+      "source": "https://www.bambibaby.com/products/nuna-zaaz-highchair",
+      "note": "Some stores still have it. Nuna's page says out of stock"
     }
   },
   "conflicts": [],

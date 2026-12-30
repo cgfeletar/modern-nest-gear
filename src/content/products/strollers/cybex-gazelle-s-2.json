@@ -1,0 +1,137 @@
+{
+  "name": "Cybex Gazelle S 2",
+  "brand": "Cybex",
+  "model": "Gazelle S 2",
+  "category": "strollers",
+  "subtype": "Single to double",
+  "summary": "The newer Gazelle S, with lie-flat seats Cybex rates from birth and a fold that works with one or two seats on. It's 28.4 lb and 25.4 in wide, and the baskets hold up to 55 lb together.",
+  "lastChecked": "2026-12-30",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-30"
+  },
+  "productUrl": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html",
+  "retailers": [
+    {
+      "name": "Cybex",
+      "url": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    }
+  ],
+  "specs": {
+    "priceUsd": {
+      "value": 999.95,
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html",
+      "asOf": "2026-12-30"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "replaces": {
+      "value": "Gazelle S",
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "whatChanged": {
+      "value": "Simpler fold, lie-flat seats from birth, improved suspension, a shopping basket that mounts high or low, 40+ setups",
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "weightLb": {
+      "value": 28.4,
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "foldedIn": {
+      "value": [
+        12.6,
+        25.4,
+        29.3
+      ],
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "unfoldedIn": {
+      "value": [
+        41.7,
+        25.4,
+        43.3
+      ],
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html",
+      "note": "The largest setting. Cybex lists 36.6 to 41.7 in long and 39.4 to 43.3 in high"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html",
+      "note": "Each seat"
+    },
+    "basketLimitLb": {
+      "value": 55,
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html",
+      "note": "The shopping basket and the lower basket together"
+    },
+    "ageRange": {
+      "value": "Birth to about 4 years",
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "flatForNewborn": {
+      "value": "Lie-flat seat, from birth",
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "recline": {
+      "value": "Lie-flat",
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "suspension": {
+      "value": "Cushioned suspension",
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "harness": {
+      "value": "One-pull, adjusts with one hand",
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "reversibleSeat": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "canopy": {
+      "value": "XXL, UPF 50+, mesh windows, three heights",
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "bassinet": {
+      "value": "Gazelle Fold Cot sold separately",
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "carSeatCompat": {
+      "value": "Car seat adapters included",
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html",
+      "note": "Cybex's page doesn't name the seats they fit"
+    },
+    "convertsToDouble": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "foldType": {
+      "value": "Folds with one or two seats attached",
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "foldsWithBothSeats": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "includes": {
+      "value": "Frame with wheels, seat, shopping basket, stroller basket, bumper bar, canopy, rain cover, cup holder, car seat adapters",
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "rainCover": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    },
+    "bumperBar": {
+      "value": true,
+      "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html"
+    }
+  },
+  "conflicts": [],
+  "previousVersion": "cybex-gazelle-s"
+}

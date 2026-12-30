@@ -79,9 +79,14 @@
     "status": {
       "value": "Current",
       "source": "https://oeufnyc.com/collections/shop-all-crib-section"
+    },
+    "useLimit": {
+      "value": "Child can climb out, or reaches 35 in",
+      "source": "https://cdn.shopify.com/s/files/1/1918/2975/files/AI_Sparrow_Crib_v4.pdf"
     }
   },
   "conflicts": [],
+  "manualUrl": "https://cdn.shopify.com/s/files/1/1918/2975/files/AI_Sparrow_Crib_v4.pdf",
   "addOns": [
     {
       "name": "Oeuf Dual Firm crib mattress",
