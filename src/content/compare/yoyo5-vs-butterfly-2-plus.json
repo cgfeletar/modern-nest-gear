@@ -1,0 +1,31 @@
+{
+  "category": "strollers",
+  "a": { "product": "stokke-yoyo5", "short": "YOYO5" },
+  "b": { "product": "bugaboo-butterfly-2-plus", "short": "Butterfly 2 Plus" },
+  "title": "YOYO5 vs. Butterfly 2 Plus compared",
+  "description": "Stokke YOYO5 vs. Bugaboo Butterfly 2 Plus: list price, weight, folded size, recline, basket and seat limits, with a source for each number.",
+  "intro": "Two travel strollers that weigh nearly the same and fold to nearly the same size. The seat is where they split, and it matters most if you're shopping for a newborn.",
+  "setups": [
+    { "id": "one", "label": "The stroller", "note": "No add-ons", "a": [], "b": [] }
+  ],
+  "setupNote": "To lie flat, the YOYO5 uses a Newborn Pack or bassinet. We don't have a price for either one yet, so they aren't counted here.",
+  "headline": [
+    { "label": "Recline", "spec": "recline", "text": "The Butterfly's own seat goes flat. The YOYO5 uses a Newborn Pack or bassinet for that." },
+    { "label": "Basket limit", "spec": "basketLimitLb", "text": "The YOYO5's basket is rated for {gap.basketLimitLb} more." },
+    { "label": "List price", "setup": "one", "text": "The YOYO5 is {gap.setup.one} less, before any newborn add-ons." }
+  ],
+  "same": "Weight is {a.weightLb} for the YOYO5 and {b.weightLb} for the Butterfly. Folded, they're within an inch and a half of each other on every side. Open, they're about the same width. Both have suspension, and both work with infant car seats. The Butterfly needs adapters for that, sold separately, so check what your car seat needs with either one.",
+  "fit": {
+    "a": [
+      { "text": "Your kid is 6 months or older. Stokke lists the YOYO5 from 6 months, and it's {gap.priceUsd} less than the Butterfly.", "check": { "spec": "priceUsd", "is": "less" }, "source": "https://www.stokke.com/USA/en-us/strollers/yoyo-strollers/yoyo5-stroller-usca.html" },
+      { "text": "The basket ends up holding everything. This one takes {a.basketLimitLb}, against {b.basketLimitLb}.", "check": { "spec": "basketLimitLb", "is": "more" } },
+      { "text": "You're squeezing it into a small trunk or closet. Folded, the YOYO5 is about an inch shorter and an inch thinner. Width is a wash." }
+    ],
+    "b": [
+      { "text": "You want to use it from birth without adding a newborn pack. The seat reclines fully flat and has a newborn foot cover built in. Bugaboo still recommends a car seat for newborn comfort." },
+      { "text": "Your kid likes to lie all the way back. The Butterfly's seat goes from upright to fully flat. The YOYO5's seat stops short of flat." },
+      { "text": "You want a little more room on the seat limit. It's {b.seatLimitLb}, against {a.seatLimitLb}.", "check": { "spec": "seatLimitLb", "is": "more" } }
+    ]
+  },
+  "differs": ["recline", "flatForNewborn"]
+}

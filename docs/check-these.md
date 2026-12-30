@@ -270,3 +270,13 @@ Checked again Dec 30. "Baby Jogger's chart" is its April 2026 car seat list: htt
 - [x] **Bugaboo Donkey 6 and Chicco KeyFit.** Bugaboo's adapter page lists only Bugaboo, Maxi-Cosi and Nuna seats, so it stays off (https://www.bugaboo.com/us-en/accessories/adapters/bugaboo-donkey-6-car-seat-adapters---single-double-200074MI.html).
 - [ ] **Bumbleride Indie Twin and Nuna PIPA.** Bumbleride's adapter page leaves out the PIPA and PIPA rx without saying why (https://bumbleride.com/products/indie-twin-car-seat-adapter-single-clek-maxi-cosi-cybex-nuna). **Ask** if those two are ruled out.
 - [ ] **Cybex Gazelle S adapters.** Cybex says car seat adapters are in the box, but not which kind. The adapter it sells on its own fits Cybex, Maxi-Cosi Mico 30 and Nuna PIPA seats (https://www.cybex-online.com/en/us/p/ac-go-adapter-cs-gazelle-s.html). The S 2 isn't on the car seat fit pages yet, because no source names it. **Ask** Cybex, or check a box.
+
+# Found while writing the comparison pages (Dec 30, 2026)
+
+- [ ] **Nuna PIPA rx limits.** Nuna's page and one US manual (https://nunababy.com/media/catalog/product/N/u/Nuna_PIPArx_UserManual_US_a434.pdf) say 4 to 30 lb and 30 in. Another US manual (https://nunababy.com/media/catalog/product/N/u/Nuna_PIPArx_UserManual_US_a1dd.pdf) says 32 lb and 32 in. We show the lower ones and note the others. **Ask** Nuna which seats get which.
+- [ ] **UPPAbaby Mesa V3, anti-rebound.** We say yes, with a note that it's a handle position. UPPAbaby's comparison chart doesn't list its Anti-Rebound+ Panel for the Mesa V3. Check if "yes" is fair under a column called "Anti-rebound bar".
+- [ ] **UPPAbaby Cruz V3 folded size.** Bloomingdale's says 32.4 in, which we show. UPPAbaby's page says 17 × 22.5 × 32.5 in with the seat on. **To do:** switch to UPPAbaby's.
+- [ ] **Bugaboo Butterfly 2 Plus warranty.** We say 4 years from Bugaboo. Its product page says 2 years, plus 2 more on some parts if you register. **To do:** read Bugaboo's warranty page and match it.
+- [ ] **Nuna MIXX next height limit.** The 45 in comes from a public copy of the manual. Check it against Nuna's own PDF.
+- [ ] **Abiie Beyond Junior tray.** "Dishwasher safe" covers the plastic tray cover only, not the wood tray. **To do:** add a note, and check it still belongs on the dishwasher-safe tray list.
+- [ ] **Missing add-on prices.** YOYO5 Newborn Pack and bassinet, Vista V3 Infant SnugSeat, Clek infant-thingy. Each would add a from-birth price to a comparison page.
