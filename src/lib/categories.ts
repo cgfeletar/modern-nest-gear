@@ -49,8 +49,9 @@ export interface View {
 }
 
 /** Product types with their own line drawing, `src/assets/icons/<category>-<icon>.svg`.
- *  Types not listed use the category's drawing. `name` is for alt text. */
-export const typeIcons: Record<string, Record<string, { icon: string; name: string }>> = {
+ *  Types not listed use the category's drawing. `name` is for alt text.
+ *  `only` limits a drawing to products whose name matches, since not every sling has rings. */
+export const typeIcons: Record<string, Record<string, { icon: string; name: string; only?: RegExp }>> = {
   strollers: { Double: { icon: 'double', name: 'double stroller' } },
   'car-seats': {
     Convertible: { icon: 'convertible', name: 'convertible car seat' },
@@ -59,6 +60,7 @@ export const typeIcons: Record<string, Record<string, { icon: string; name: stri
   },
   carriers: {
     Wrap: { icon: 'wrap', name: 'wrap carrier' },
+    Sling: { icon: 'sling', name: 'ring sling', only: /ring sling/i },
     'Hip seat': { icon: 'hip-seat', name: 'hip seat carrier' },
   },
 };

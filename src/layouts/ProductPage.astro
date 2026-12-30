@@ -18,7 +18,8 @@ interface Props { product: Product }
 const { product } = Astro.props;
 const p = product.data;
 const cat = categoryBySlug[p.category];
-const drawing = typeIcons[p.category]?.[p.subtype];
+const typeIcon = typeIcons[p.category]?.[p.subtype];
+const drawing = typeIcon && (!typeIcon.only || typeIcon.only.test(p.name)) ? typeIcon : undefined;
 const agency = cat.recallAgency ?? 'CPSC';
 // Four boxes, two by two: the category's headline specs first, then other measurements, then short written specs, if some are missing.
 // Numbers go before words so neighbors are about the same height.
