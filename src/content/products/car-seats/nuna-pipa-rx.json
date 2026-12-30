@@ -115,6 +115,12 @@
       "value": false,
       "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_PIPArx_UserManual_US_a434.pdf",
       "note": "You move the straps to a different slot"
+    },
+    "priceUsd": {
+      "value": 399.99,
+      "source": "https://nunababy.com/usa/car-seats/pipa-rx-infant-car-seat-with-relx-base",
+      "note": "With the base",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

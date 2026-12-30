@@ -139,6 +139,12 @@
     "childHeightMaxIn": {
       "value": 40,
       "source": "https://www.stokke.com/on/demandware.static/-/Sites-stokke-master-catalog/default/dw47dc6afd/documents/inriverdocuments/1063380%20YOYO3%206%20PLUS%20user%20guide%20US%20-%20WEB.pdf"
+    },
+    "priceUsd": {
+      "value": 399,
+      "source": "https://www.abt.com/Stokke-YOYO3-Stroller-6-Months-in-Black-653300/p/211436.html",
+      "note": "Regular price",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

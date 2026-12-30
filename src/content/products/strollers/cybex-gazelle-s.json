@@ -103,6 +103,12 @@
       "value": "Newer version out",
       "source": "https://www.cybex-online.com/en/us/p/st-go-gazelle-s.html",
       "note": "The Gazelle S 2"
+    },
+    "priceUsd": {
+      "value": 899.95,
+      "source": "https://www.crateandbarrel.com/cybex-gazelle-s-moon-black-modular-baby-stroller-with-black-frame/s539149",
+      "note": "Regular price",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

@@ -79,6 +79,11 @@
       "value": 45,
       "source": "https://manuals.plus/graco/ready2grow-series-stroller-manual",
       "note": "Front seat, bench and platform; 43 in for the rear seat"
+    },
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://www.gracobaby.com/strollers/double-strollers/ready2grow-2.0-double-stroller/SAP_2140042.html",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

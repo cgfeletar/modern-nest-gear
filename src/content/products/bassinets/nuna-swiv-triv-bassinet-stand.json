@@ -73,6 +73,12 @@
     "includes": {
       "value": "Bassinet, stand",
       "source": "https://nunababy.com/usa/all-products/swiv-triv-series-bassinet-stand"
+    },
+    "priceUsd": {
+      "value": 500,
+      "source": "https://nunababy.com/usa/all-products/swiv-triv-series-bassinet-stand",
+      "note": "Starting price",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

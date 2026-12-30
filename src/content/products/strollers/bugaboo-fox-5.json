@@ -142,6 +142,11 @@
     "weightIncludes": {
       "value": "With the seat",
       "source": "https://www.bugaboo.com/jp-en/strollers/bugaboo-fox-5/refurbished-bugaboo-fox-5-RB100051MI.html"
+    },
+    "priceUsd": {
+      "value": 1299.99,
+      "source": "https://buybuybaby.com/products/bugaboo-fox-5-complete",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

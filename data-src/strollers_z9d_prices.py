@@ -1,0 +1,32 @@
+"""Dec 30, 2026: list prices Caitlyn looked up. Regular prices, never sale prices (project rule J)."""
+CATEGORY = 'strollers'
+D = '2026-12-30'
+EXTRA = {
+ 'baby-jogger-city-mini-gt2-double': dict(sources=dict(px='https://www.babyjogger.com/strollers/shop-all-strollers/double-strollers/city-mini-gt2-double-stroller/SP_291459.html'), specs=dict(priceUsd=(749.99, 'px', None, D))),
+ 'baby-jogger-city-select-2': dict(sources=dict(px='https://www.babyjogger.com/strollers/shop-all-strollers/all-terrain/city-select-2/city-select-2-stroller/SP_1397010.html'), specs=dict(priceUsd=(659.99, 'px', 'The Eco Collection costs $749.99', D))),
+ 'baby-jogger-city-tour-2': dict(sources=dict(px='https://www.babyjogger.com/strollers/shop-all-strollers/compact-and-lightweight/city-tour-2/city-tour-2-eco-stroller/SP_3357127.html'), specs=dict(priceUsd=(349.99, 'px', 'Eco version', D))),
+ 'bob-revolution-flex-3': dict(sources=dict(px='https://www.bobgear.com/revolution-flex-30'), specs=dict(priceUsd=(649.99, 'px', None, D))),
+ 'bugaboo-butterfly-2': dict(sources=dict(px='https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007648.html'), specs=dict(priceUsd=(599, 'px', None, D))),
+ 'bugaboo-dragonfly': dict(sources=dict(px='https://bloomingdales.com/shop/product/bugaboo-dragonfly-seat-complete-stroller?ID=4790587'), specs=dict(priceUsd=(1099, 'px', 'With the seat only, no bassinet', D))),
+ 'bugaboo-fox-5': dict(sources=dict(px='https://buybuybaby.com/products/bugaboo-fox-5-complete'), specs=dict(priceUsd=(1299.99, 'px', None, D))),
+ 'chicco-bravofor2': dict(sources=dict(px='https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html'), specs=dict(priceUsd=(379.99, 'px', None, D))),
+ 'chicco-corso-le': dict(sources=dict(px='https://buybuybaby.com/products/corso-le-modular-quick-fold-stroller-studio'), specs=dict(priceUsd=(399.99, 'px', None, D))),
+ 'cybex-gazelle-s': dict(sources=dict(px='https://www.crateandbarrel.com/cybex-gazelle-s-moon-black-modular-baby-stroller-with-black-frame/s539149'), specs=dict(priceUsd=(899.95, 'px', 'Regular price', D))),
+ 'cybex-mios': dict(sources=dict(px='https://cybex-online.com/en/us/p/10108412.html'), specs=dict(priceUsd=(899.95, 'px', None, D))),
+ 'cybex-priam': dict(sources=dict(px='https://www.cybex-online.com/en/us/p/st-pl-priam-5.html'), specs=dict(priceUsd=(999.95, 'px', None, D))),
+ 'evenflo-pivot-xpand': dict(sources=dict(px='https://www.target.com/p/evenflo-pivot-xpand-modular-stroller-sabino-gray/-/A-89036224'), specs=dict(priceUsd=(439.99, 'px', None, D))),
+ 'gb-pockit-plus-all-city': dict(sources=dict(px='https://www.albeebaby.com/collections/single-stroller-sale/products/gb-open-box-pockit-all-city-ultra-compact-lightweight-stroller-night-blue'), specs=dict(priceUsd=(329.95, 'px', 'Regular price, from a sold-out open-box listing', D))),
+ 'graco-modes-nest': dict(sources=dict(px='https://www.gracobaby.com/shop/strollers/full-size-strollers/modes-nest-stroller/SP_1961558.html'), specs=dict(priceUsd=(379.99, 'px', None, D))),
+ 'graco-ready2grow-2': dict(sources=dict(px='https://www.gracobaby.com/strollers/double-strollers/ready2grow-2.0-double-stroller/SAP_2140042.html'), specs=dict(priceUsd=(299.99, 'px', None, D))),
+ 'joolz-aer2': dict(sources=dict(px='https://www.joolz.com/us/en/strollers/440200-M.html'), specs=dict(priceUsd=(549, 'px', None, D))),
+ 'joovy-caboose-ul': dict(sources=dict(px='https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller'), specs=dict(priceUsd=(369.99, 'px', None, D))),
+ 'joovy-zoom-360-ultralight': dict(sources=dict(px='https://joovy.com/zoom-360-ultralight'), specs=dict(priceUsd=(339.99, 'px', 'Sold out at Joovy that day', D))),
+ 'mockingbird-single-to-double-2': dict(sources=dict(px='https://hellomockingbird.com/collections/black-friday-2025'), specs=dict(priceUsd=(549, 'px', "Regular price, from Mockingbird's Black Friday 2025 page", D))),
+ 'nuna-tavo-next': dict(sources=dict(px='https://nunababy.com/usa/tavotm-next'), specs=dict(priceUsd=(450, 'px', 'Starting price', D))),
+ 'nuna-trvl': dict(sources=dict(px='https://nunababy.com/usa/trvl-easy-fold-compact-stroller?color_ref=16708'), specs=dict(priceUsd=(350, 'px', 'Starting price', D))),
+ 'stokke-yoyo3': dict(sources=dict(px='https://www.abt.com/Stokke-YOYO3-Stroller-6-Months-in-Black-653300/p/211436.html'), specs=dict(priceUsd=(399, 'px', 'Regular price', D))),
+ 'thule-shine': dict(sources=dict(px='https://www.albeebaby.com/thule-shine-stroller-black.html'), specs=dict(priceUsd=(599.95, 'px', 'Regular price', D))),
+ 'thule-spring-2': dict(sources=dict(px='https://www.thule.com/en-us/thule-spring-2'), specs=dict(priceUsd=(499.95, 'px', None, D))),
+ 'uppababy-ridge-v2': dict(sources=dict(px='https://uppababy.com/strollers/ridge-v2/evelyn/'), specs=dict(priceUsd=(699.99, 'px', 'Out of stock at UPPAbaby that day', D))),
+ 'uppababy-vista-v2': dict(sources=dict(px='https://uppababy.com/?p=1737720'), specs=dict(priceUsd=(999.99, 'px', 'Last regular price at UPPAbaby', D))),
+}

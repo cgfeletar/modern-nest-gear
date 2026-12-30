@@ -107,6 +107,12 @@
     "childHeightMaxIn": {
       "value": 45,
       "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_TAVOnext_US_IM_000034F_65f0.pdf"
+    },
+    "priceUsd": {
+      "value": 450,
+      "source": "https://nunababy.com/usa/tavotm-next",
+      "note": "Starting price",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

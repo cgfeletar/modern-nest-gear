@@ -79,6 +79,11 @@
       "value": 8,
       "source": "https://www.chiccousa.com/baby-talk/common-car-seat-questions-answered/",
       "note": "From the date of manufacture. Chicco's number for all its boosters"
+    },
+    "priceUsd": {
+      "value": 109.99,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/kidfit-cleartex-plus-2-in-1-belt-positioning-booster-car-seat/79627.html",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

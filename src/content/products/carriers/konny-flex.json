@@ -68,6 +68,11 @@
       "value": false,
       "source": "https://konnybaby.com/products/konny-baby-carrier-flex-softbreeze",
       "note": "Not one of the positions listed"
+    },
+    "priceUsd": {
+      "value": 59.99,
+      "source": "https://www.babylist.com/gp/konny-baby-wrap-carrier-flex-softbreeze/65526",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

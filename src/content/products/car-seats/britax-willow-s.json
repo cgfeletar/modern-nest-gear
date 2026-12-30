@@ -88,6 +88,11 @@
       "value": true,
       "source": "https://cdne1britaxus.azureedge.net/bri/uploads/user-guides-videos-and-comparison-charts/User-Guides/P15000100_C-3_USER-GUIDE-WILLOW-S-ALPINE-US-compressed.pdf",
       "note": "Carrier only, without the base"
+    },
+    "priceUsd": {
+      "value": 279.99,
+      "source": "https://us.britax.com/shop/car-seats/willow-s-clicktight-infant-car-seat",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

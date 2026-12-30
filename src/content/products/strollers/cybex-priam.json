@@ -122,6 +122,11 @@
     "bumperBar": {
       "value": true,
       "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html"
+    },
+    "priceUsd": {
+      "value": 999.95,
+      "source": "https://www.cybex-online.com/en/us/p/st-pl-priam-5.html",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

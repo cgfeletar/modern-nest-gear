@@ -70,6 +70,11 @@
       "value": true,
       "source": "https://www.joovy.com/products/nook-highchair-compact-fold-swing-open-tray-black-1",
       "note": "The removable tray insert"
+    },
+    "priceUsd": {
+      "value": 99.99,
+      "source": "https://www.joovy.com/products/nook-highchair-compact-fold-swing-open-tray-black-1",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

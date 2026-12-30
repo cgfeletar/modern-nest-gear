@@ -92,6 +92,12 @@
     "includes": {
       "value": "Canopy, basket, harness pads",
       "source": "https://www.albeebaby.com/collections/single-stroller-sale/products/gb-open-box-pockit-all-city-ultra-compact-lightweight-stroller-night-blue"
+    },
+    "priceUsd": {
+      "value": 329.95,
+      "source": "https://www.albeebaby.com/collections/single-stroller-sale/products/gb-open-box-pockit-all-city-ultra-compact-lightweight-stroller-night-blue",
+      "note": "Regular price, from a sold-out open-box listing",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

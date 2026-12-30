@@ -67,6 +67,11 @@
     "coverWashable": {
       "value": true,
       "source": "https://www.evenflo.com/products/gotime-lx-booster-car-seat"
+    },
+    "priceUsd": {
+      "value": 55.99,
+      "source": "https://www.evenflo.com/products/gotime-lx-booster-car-seat",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

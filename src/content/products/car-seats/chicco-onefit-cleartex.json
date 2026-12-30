@@ -108,6 +108,11 @@
     "coverWashable": {
       "value": true,
       "source": "https://www.chiccousa.com/shop-our-products/car-seats/all-in-one/onefit-cleartex-all-in-one-car-seat/79741.html"
+    },
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://babylist.com/gp/chicco/24728/1101928",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

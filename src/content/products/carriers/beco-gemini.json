@@ -73,6 +73,11 @@
     "machineWashable": {
       "value": true,
       "source": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey"
+    },
+    "priceUsd": {
+      "value": 79.99,
+      "source": "https://becobabycarrier.com/products/beco-gemini-baby-carrier-grey",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

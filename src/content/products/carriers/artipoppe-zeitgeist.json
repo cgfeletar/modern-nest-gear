@@ -65,6 +65,12 @@
     "backCarryFrom": {
       "value": "6 months",
       "source": "https://shop.artipoppe.com/us/zeitgeist-baby-carrier/1206-zeitgeist-baby-tweed-bw"
+    },
+    "priceUsd": {
+      "value": 400,
+      "source": "https://shop.artipoppe.com/us/947-zeitgeist-denim",
+      "note": "Starting price. Most styles run up to $860",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

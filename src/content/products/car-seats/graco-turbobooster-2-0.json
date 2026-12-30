@@ -70,6 +70,12 @@
       "value": false,
       "source": "https://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0001455917C%20TurboBooster%202.0%20ENG",
       "note": "Not certified for aircraft: planes don't have shoulder belts"
+    },
+    "priceUsd": {
+      "value": 69.99,
+      "source": "https://www.gracobaby.com/shop/car-seats/belt-positioning-booster-car-seats/turbobooster-2.0-highback-booster/SAP_2184597.html",
+      "note": "Highback version",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

@@ -88,6 +88,11 @@
     "carSeatCompat": {
       "value": "With Thule Spring car seat adapters (sold separately)",
       "source": "https://www.target.com/p/product/-/A-95175416"
+    },
+    "priceUsd": {
+      "value": 499.95,
+      "source": "https://www.thule.com/en-us/thule-spring-2",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

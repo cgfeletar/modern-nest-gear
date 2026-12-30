@@ -114,6 +114,11 @@
     "materials": {
       "value": "Aluminum frame, water-resistant canvas fabric",
       "source": "https://www.bobgear.com/revolution-flex-30"
+    },
+    "priceUsd": {
+      "value": 649.99,
+      "source": "https://www.bobgear.com/revolution-flex-30",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

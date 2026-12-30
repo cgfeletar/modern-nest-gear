@@ -105,6 +105,11 @@
     "includes": {
       "value": "1 car seat",
       "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat"
+    },
+    "priceUsd": {
+      "value": 229.99,
+      "source": "https://www.evenflo.com/products/all4stages-slim-4-in-1-convertible-car-seat",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

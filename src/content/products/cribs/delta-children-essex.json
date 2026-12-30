@@ -72,6 +72,12 @@
     "useLimit": {
       "value": "Crib: child begins to climb out, or reaches 35 in",
       "source": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/44007-W103150_F_-Essex4in1Crib_5cd55020-b9e0-44f2-8cc5-012d4ebc0f57.pdf"
+    },
+    "priceUsd": {
+      "value": 219.99,
+      "source": "https://www.deltachildren.com/products/essex-4-in-1-convertible-crib",
+      "note": "Regular price",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

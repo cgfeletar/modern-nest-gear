@@ -50,6 +50,12 @@
       "value": false,
       "source": "https://infantino.com/products/flip-4-in-1-convertible-carrier",
       "note": "Not one of the positions listed"
+    },
+    "priceUsd": {
+      "value": 74.99,
+      "source": "https://infantino.com/products/flip-4-in-1-convertible-carrier",
+      "note": "In Black",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

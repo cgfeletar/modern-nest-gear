@@ -120,6 +120,12 @@
       "value": 40,
       "source": "https://newellbrands.imgix.net/2d1d6882-ca0d-3d16-8971-5d342f06021f/2d1d6882-ca0d-3d16-8971-5d342f06021f.pdf",
       "note": "From the second seat kit instructions"
+    },
+    "priceUsd": {
+      "value": 659.99,
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/all-terrain/city-select-2/city-select-2-stroller/SP_1397010.html",
+      "note": "The Eco Collection costs $749.99",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

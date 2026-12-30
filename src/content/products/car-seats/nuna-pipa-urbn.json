@@ -73,6 +73,12 @@
       "value": "Current",
       "source": "https://nunababy.com/usa/car-seats",
       "note": "Sold in travel systems"
+    },
+    "priceUsd": {
+      "value": 350,
+      "source": "https://goodbuygear.com/products/nuna-pipa-urbn-infant-car-seat-2026-caviar",
+      "note": "The new price, as listed by resale shop Good Buy Gear",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

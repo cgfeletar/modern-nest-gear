@@ -90,6 +90,11 @@
     "noAddedFr": {
       "value": true,
       "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat"
+    },
+    "priceUsd": {
+      "value": 439.99,
+      "source": "https://us.britax.com/shop/car-seats/one4life-clicktight-all-in-one-car-seat",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

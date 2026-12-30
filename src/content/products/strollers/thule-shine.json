@@ -103,6 +103,12 @@
     "status": {
       "value": "Discontinued",
       "source": "https://www.outdoorplay.com/products/thule-shine-stroller"
+    },
+    "priceUsd": {
+      "value": 599.95,
+      "source": "https://www.albeebaby.com/thule-shine-stroller-black.html",
+      "note": "Regular price",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

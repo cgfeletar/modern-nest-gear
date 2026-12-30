@@ -74,6 +74,12 @@
     "useLimit": {
       "value": "Child can easily climb out or reaches 35 in (89 cm)",
       "source": "https://www.storkcraft.com/products/graco%C2%AE-benton-convertible-crib-with-drawer"
+    },
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://www.storkcraft.com/products/graco%C2%AE-benton-convertible-crib-with-drawer",
+      "note": "Storkcraft makes Graco's cribs",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

@@ -72,6 +72,12 @@
     "status": {
       "value": "Discontinued",
       "source": "https://kidsittingsafe.com/chicco-nextfit-reviews/"
+    },
+    "priceUsd": {
+      "value": 319.99,
+      "source": "https://chiccousa.com/on/demandware.store/Sites-Chicco-Site/default/Product-Variation?pid=79852",
+      "note": "NextFit Zip version",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

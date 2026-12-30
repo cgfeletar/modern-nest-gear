@@ -101,6 +101,11 @@
       "value": true,
       "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html",
       "note": "Machine washable"
+    },
+    "priceUsd": {
+      "value": 239.99,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

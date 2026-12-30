@@ -81,6 +81,12 @@
         24
       ],
       "source": "https://chiccousa.com/shop-our-products/car-seats/infant/keyfit-35-infant-car-seat/79625.html"
+    },
+    "priceUsd": {
+      "value": 239.99,
+      "source": "https://babylist.com/gp/chicco-keyfit-35-infant-car-seat/20018/437585",
+      "note": "ClearTex version",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

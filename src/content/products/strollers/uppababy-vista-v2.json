@@ -130,6 +130,12 @@
     "warranty": {
       "value": "2 years, plus 1 if you register within 3 months",
       "source": "https://back.prod.uppababy.com/media/01/5e/3c/1746301567/VistaV2_Manual_230831.pdf"
+    },
+    "priceUsd": {
+      "value": 999.99,
+      "source": "https://uppababy.com/?p=1737720",
+      "note": "Last regular price at UPPAbaby",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

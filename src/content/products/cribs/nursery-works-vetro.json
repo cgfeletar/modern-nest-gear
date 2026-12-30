@@ -52,6 +52,12 @@
     "material": {
       "value": "100% recyclable, non-toxic acrylic",
       "source": "https://nurseryworks.net/products/vetro-crib"
+    },
+    "priceUsd": {
+      "value": 9000,
+      "source": "https://www.lumens.com/vetro-crib-by-nursery-works-NURY29017.html",
+      "note": "Plus $900 shipping",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

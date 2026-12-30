@@ -69,6 +69,11 @@
       "value": "Discontinued",
       "source": "https://www.babylist.com/gp/ubabub-nifty-timber-3-in-1-crib/15452/272990",
       "note": "Babylist says no longer available, and Babyletto took its page down. Some stores still have it"
+    },
+    "priceUsd": {
+      "value": 799,
+      "source": "https://babyletto.com/collections/greenguard-gold-certified-products/products/nifty-timber-3-in-1-crib",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

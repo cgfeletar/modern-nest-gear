@@ -80,6 +80,11 @@
     "coverWashable": {
       "value": true,
       "source": "https://us.britax.com/shop/car-seats/highpoint-2-stage-belt-positioning-booster-seat"
+    },
+    "priceUsd": {
+      "value": 219.99,
+      "source": "https://us.britax.com/shop/car-seats/highpoint-2-stage-belt-positioning-booster-seat",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

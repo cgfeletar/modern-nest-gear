@@ -107,6 +107,11 @@
     "includes": {
       "value": "Canopy, child tray that doubles as the infant car seat adapter",
       "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html"
+    },
+    "priceUsd": {
+      "value": 379.99,
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

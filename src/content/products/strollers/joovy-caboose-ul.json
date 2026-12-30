@@ -98,6 +98,11 @@
     "includes": {
       "value": "Universal car seat adapter, parent organizer",
       "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller"
+    },
+    "priceUsd": {
+      "value": 369.99,
+      "source": "https://www.joovy.com/products/caboose-ul-sit-and-stand-double-stroller",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

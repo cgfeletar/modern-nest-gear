@@ -110,6 +110,11 @@
       "value": true,
       "source": "https://www.evenflo.com/products/pivot-xpand-modular-single-double-strollers",
       "note": "For the parent"
+    },
+    "priceUsd": {
+      "value": 439.99,
+      "source": "https://www.target.com/p/evenflo-pivot-xpand-modular-stroller-sabino-gray/-/A-89036224",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

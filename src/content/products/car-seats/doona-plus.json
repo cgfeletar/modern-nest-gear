@@ -112,6 +112,11 @@
       "value": 6,
       "source": "https://www.doona.com/en-us/parenting-tips/myths-vs-facts-what-you-need-to-know-about-car-seat-safety",
       "note": "From the date of manufacture"
+    },
+    "priceUsd": {
+      "value": 550,
+      "source": "https://www.doona.com/en-us/car-seat-stroller/collections/doona-slate-green",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

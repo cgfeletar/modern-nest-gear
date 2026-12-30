@@ -122,6 +122,11 @@
       "value": "Newer version out",
       "source": "https://strolleria.com/pages/all-new-updated-uppababy-mesa-v3",
       "note": "The Mesa V3, 2025"
+    },
+    "priceUsd": {
+      "value": 329.99,
+      "source": "https://babylist.com/gp/uppababy-mesa-v2/24450/1052656",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

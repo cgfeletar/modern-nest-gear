@@ -124,6 +124,12 @@
     "includes": {
       "value": "Water bottle holder, basket cover",
       "source": "https://uppababy.com/strollers/ridge-v2/evelyn/"
+    },
+    "priceUsd": {
+      "value": 699.99,
+      "source": "https://uppababy.com/strollers/ridge-v2/evelyn/",
+      "note": "Out of stock at UPPAbaby that day",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

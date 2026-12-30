@@ -72,6 +72,12 @@
     "includes": {
       "value": "Drink-thingy (cup holder)",
       "source": "https://clekinc.com/products/oobr"
+    },
+    "priceUsd": {
+      "value": 399.99,
+      "source": "https://clekinc.com/products/oobr",
+      "note": "Regular price",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

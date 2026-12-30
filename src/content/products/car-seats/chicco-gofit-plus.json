@@ -68,6 +68,11 @@
     "coverWashable": {
       "value": true,
       "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/gofit-plus-backless-booster-car-seat/79835.html"
+    },
+    "priceUsd": {
+      "value": 64.99,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/booster/gofit-plus-backless-booster-car-seat/79835.html",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []
