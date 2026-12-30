@@ -27,7 +27,7 @@ Joolz's US page is https://www.joolz.com/us/en/strollers/440200-M.html (loaded D
 ### Single-to-Double 2.0 (`mockingbird-single-to-double-2`)
 - [ ] **Brand link is dead.** The bassinet bundle page is a 404, and Mockingbird only has the 3.0 now (https://hellomockingbird.com/products/mockingbird-double-stroller). **Decide:** drop the link, or mark the 2.0 as an older version.
 - [ ] **Weight and folded size.** Mockingbird's FAQ says about 27 lb as a single, 35 lb as a double, and 34 in tall × 25.5 in wide × 18 in deep folded. All match ours. The FAQ doesn't name a version. **To do:** swap the sources to https://hellomockingbird.com/pages/faq
-- [ ] **Basket limit.** Mockingbird's FAQ and manual both say 25 lb, which we show. Our source is the dead bundle page, which also backs the seat limit, age range and one-hand fold. **To do:** swap the basket source to the manual (https://air-original.imgix.net/760da96e-a763-4654-8f66-a14e76e8c159.pdf, page 3) and find new sources for the other three.
+- [ ] **Basket limit.** Mockingbird's FAQ and manual both say 25 lb, which we show. Our source is the dead bundle page, which other specs on the page cite too. **To do:** swap the basket source to the manual (https://air-original.imgix.net/760da96e-a763-4654-8f66-a14e76e8c159.pdf, page 3) and find new sources for the rest.
 - [ ] **Wheel sizes.** Mockingbird says about 7 in front and 9.5 in rear, without naming a version (https://help.hellomockingbird.com/what-are-the-mockingbird-stroller-wheel-sizes-Bk22swfkWe). **Ask** Mockingbird if that covers the 2.0, then add them.
 - [ ] **Handlebar.** Six positions, still no low and high. The FAQ gives one height, 40 in from wheels to handlebar. **Ask** Mockingbird for the range.
 
