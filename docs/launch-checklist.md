@@ -1,4 +1,4 @@
-# Launch checklist: [client name]
+# Launch checklist: Modern Nest Gear
 
 Mark each item ✅ done, ➖ not applicable, or ⏳ waiting on [who].
 
@@ -11,8 +11,12 @@ Mark each item ✅ done, ➖ not applicable, or ⏳ waiting on [who].
 - [ ] Spelling of names, streets and products checked by the client
 
 ## Works
-- [ ] Netlify form detection on, notification email set to the client's address
-- [ ] Test form submission reached the client's inbox (not spam) and landed on `/thanks`
+- [ ] Product suggestion form (under every category table, form name `add-product`). ⏳ waiting on Caitlyn, in the Netlify dashboard:
+  - [ ] Turn on form detection for the site
+  - [ ] Add an email notification for new `add-product` submissions, and confirm the address if Netlify emails you to verify it
+  - [ ] Redeploy, since Netlify only finds the form on a new deploy
+  - [ ] Send a test from a table page on the live domain, on a phone. It should land on `/thanks`, show up in Netlify, and reach the inbox (not spam)
+  - [ ] Decide who watches the inbox. The page promises 48 hours, and new products aren't added automatically
 - [ ] Every `tel:`, `mailto:` and directions link tested on a phone
 - [ ] Booking or ordering links go to the right place
 - [ ] 404 page shows for a made-up URL

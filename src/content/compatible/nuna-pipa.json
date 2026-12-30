@@ -1,0 +1,278 @@
+{
+  "order": 1,
+  "title": "Strollers compatible with Nuna PIPA",
+  "seat": "Nuna PIPA",
+  "short": "Nuna PIPA",
+  "seats": [
+    "nuna-pipa-rx",
+    "nuna-pipa-urbn"
+  ],
+  "description": "Which strollers fit a Nuna PIPA rx, urbn or aire rx, whether you need an adapter, and who says so. Each match links to its source.",
+  "intro": "The PIPA fits a lot of strollers. The catch is which PIPA. Some stroller makers name the original and the Lite but not the rx or the urbn, so we show each one separately.",
+  "tracked": [
+    {
+      "id": "rx",
+      "name": "PIPA rx"
+    },
+    {
+      "id": "urbn",
+      "name": "PIPA urbn"
+    },
+    {
+      "id": "aire-rx",
+      "name": "PIPA aire rx"
+    }
+  ],
+  "rows": [
+    {
+      "product": "nuna-tavo-next",
+      "fit": "direct",
+      "by": "Nuna",
+      "source": "https://nunababy.com/usa/car-seats/pipa-rx-infant-car-seat-with-relx-base",
+      "models": "all"
+    },
+    {
+      "product": "nuna-trvl",
+      "fit": "direct",
+      "by": "Nuna",
+      "source": "https://nunababy.com/usa/car-seats/pipa-rx-infant-car-seat-with-relx-base",
+      "models": "all"
+    },
+    {
+      "product": "nuna-mixx-next",
+      "fit": "included",
+      "by": "Nuna",
+      "source": "https://nunababy.com/usa/car-seats/pipa-rx-infant-car-seat-with-relx-base",
+      "models": "all",
+      "note": "Ring adapter in the box"
+    },
+    {
+      "product": "nuna-triv-next",
+      "fit": "included",
+      "by": "Nuna",
+      "source": "https://nunababy.com/usa/car-seats/pipa-rx-infant-car-seat-with-relx-base",
+      "models": "all",
+      "note": "Ring adapter in the box"
+    },
+    {
+      "product": "nuna-demi-next",
+      "fit": "included",
+      "by": "Nuna",
+      "source": "https://nunababy.com/usa/car-seats/pipa-rx-infant-car-seat-with-relx-base",
+      "models": "all",
+      "note": "Ring and post adapters in the box"
+    },
+    {
+      "product": "bugaboo-dragonfly-plus",
+      "fit": "included",
+      "by": "Bugaboo",
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-dragonfly-plus-seat/bugaboo-dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-PV008104.html",
+      "note": "Bugaboo says \"some\" Nuna seats"
+    },
+    {
+      "product": "bugaboo-dragonfly",
+      "fit": "included",
+      "by": "Strolleria",
+      "source": "https://strolleria.com/collections/strollers-compatible-with-nuna-pipa"
+    },
+    {
+      "product": "bugaboo-kangaroo",
+      "fit": "included",
+      "by": "Strolleria",
+      "source": "https://strolleria.com/collections/strollers-compatible-with-nuna-pipa"
+    },
+    {
+      "product": "cybex-priam",
+      "fit": "included",
+      "by": "Strolleria",
+      "source": "https://strolleria.com/collections/strollers-compatible-with-nuna-pipa"
+    },
+    {
+      "product": "cybex-mios",
+      "fit": "included",
+      "by": "Strolleria",
+      "source": "https://strolleria.com/collections/strollers-compatible-with-nuna-pipa"
+    },
+    {
+      "product": "cybex-gazelle-s",
+      "fit": "included",
+      "by": "Strolleria",
+      "source": "https://strolleria.com/collections/strollers-compatible-with-nuna-pipa",
+      "note": "Babylist lists a separate adapter for it, so check what your box has"
+    },
+    {
+      "product": "uppababy-vista-v3",
+      "fit": "adapter",
+      "by": "UPPAbaby",
+      "source": "https://uppababy.com/vista-cruz-maxi-cosi-adapter/",
+      "models": [
+        "rx",
+        "urbn",
+        "aire-rx"
+      ]
+    },
+    {
+      "product": "uppababy-cruz-v3",
+      "fit": "adapter",
+      "by": "UPPAbaby",
+      "source": "https://uppababy.com/vista-cruz-maxi-cosi-adapter/",
+      "models": [
+        "rx",
+        "urbn",
+        "aire-rx"
+      ]
+    },
+    {
+      "product": "uppababy-vista-v2",
+      "fit": "adapter",
+      "by": "UPPAbaby",
+      "source": "https://uppababy.com/vista-cruz-maxi-cosi-adapter/",
+      "models": [
+        "rx",
+        "urbn",
+        "aire-rx"
+      ]
+    },
+    {
+      "product": "uppababy-cruz-v2",
+      "fit": "adapter",
+      "by": "UPPAbaby",
+      "source": "https://uppababy.com/vista-cruz-maxi-cosi-adapter/",
+      "models": [
+        "rx",
+        "urbn",
+        "aire-rx"
+      ]
+    },
+    {
+      "product": "uppababy-ridge-v2",
+      "fit": "adapter",
+      "by": "UPPAbaby",
+      "source": "https://uppababy.com/accessories/strollers-accessories/ridge-maxi-cosi-adapter/",
+      "models": [
+        "rx",
+        "urbn"
+      ]
+    },
+    {
+      "product": "uppababy-minu-v3",
+      "fit": "adapter",
+      "by": "UPPAbaby",
+      "source": "https://uppababy.com/accessories/adapters/",
+      "note": "Buy the Minu V3 version. Older Minu adapters are different"
+    },
+    {
+      "product": "bugaboo-butterfly-2",
+      "fit": "adapter",
+      "by": "Bugaboo",
+      "source": "https://www.bugaboo.com/us-en/accessories/adapters/bugaboo-butterfly-2-car-seat-adapters-400018MI.html",
+      "models": [
+        "rx",
+        "urbn",
+        "aire-rx"
+      ]
+    },
+    {
+      "product": "bugaboo-fox-5-renew",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://www.babylist.com/hello-baby/strollers-compatible-with-nuna-pipa-infant-car-seats"
+    },
+    {
+      "product": "bugaboo-donkey-6",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://www.babylist.com/hello-baby/strollers-compatible-with-nuna-pipa-infant-car-seats",
+      "note": "One car seat and two car seats take different adapters"
+    },
+    {
+      "product": "mockingbird-single-to-double-3",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/gp/mockingbird-car-seat-adapter-for-mockingbird-stroller/15467/1552360",
+      "models": [
+        "rx",
+        "aire-rx"
+      ],
+      "note": "Get the Nuna style of the adapter"
+    },
+    {
+      "product": "mockingbird-single-to-double-2",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/gp/mockingbird-car-seat-adapter-for-mockingbird-stroller/15467/1552360",
+      "models": [
+        "rx",
+        "aire-rx"
+      ],
+      "note": "Get the Nuna style of the adapter"
+    },
+    {
+      "product": "baby-jogger-city-select-2",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://www.babylist.com/gp/baby-jogger-city-select-2-stroller/22658/882947",
+      "models": [
+        "rx"
+      ]
+    },
+    {
+      "product": "stokke-yoyo3",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://www.babylist.com/hello-baby/strollers-compatible-with-nuna-pipa-infant-car-seats"
+    },
+    {
+      "product": "joovy-zoom-360-ultralight",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://www.babylist.com/hello-baby/strollers-compatible-with-nuna-pipa-infant-car-seats"
+    },
+    {
+      "product": "zoe-twin-v3",
+      "fit": "adapter",
+      "by": "Zoe",
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller",
+      "note": "Holds one car seat at a time"
+    },
+    {
+      "product": "thule-urban-glide-3",
+      "fit": "adapter",
+      "by": "Thule",
+      "source": "https://www.thule.com/-/s/approved/std.lang.all/61/11/1476111.pdf?rev=2.1",
+      "models": [],
+      "note": "Thule's list has the PIPA, Lite, Lite R, Lite RX and Next. It allows this adapter for babies up to 9 kg (about 20 lb)"
+    },
+    {
+      "product": "bob-revolution-flex-3",
+      "fit": "adapter",
+      "by": "BOB Gear",
+      "source": "https://bobgear.com/accessories/cybex-maxi-cosi-nuna-single-infant-car-seat-adapter-2021",
+      "models": [],
+      "note": "BOB's list has the PIPA and PIPA Lite"
+    },
+    {
+      "product": "bob-alterrain-pro",
+      "fit": "adapter",
+      "by": "BOB Gear",
+      "source": "https://bobgear.com/accessories/cybex-maxi-cosi-nuna-single-infant-car-seat-adapter-2021",
+      "models": [],
+      "note": "BOB's list has the PIPA and PIPA Lite"
+    }
+  ],
+  "caution": [
+    {
+      "product": "joolz-aer2",
+      "text": "Joolz recalled the Aer2 car seat adapters in June 2026. The stroller itself is not part of the recall.",
+      "label": "Read the CPSC notice",
+      "source": "https://www.cpsc.gov/recalls/2026/joolz-recalls-aer2-car-seat-adapters-for-strollers-due-to-risk-of-serious-injury-from-fall-hazard"
+    },
+    {
+      "product": "bumbleride-indie-twin",
+      "text": "Strolleria says Bumbleride doesn't recommend the PIPA or PIPA rx on the Indie Twin, even though adapters for it are sold.",
+      "label": "Read their note",
+      "source": "https://strolleria.com/collections/strollers-compatible-with-nuna-pipa"
+    }
+  ],
+  "checked": "2026-12-29"
+}

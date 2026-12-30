@@ -339,3 +339,9 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 ### Chicco NextFit (`chicco-nextfit`)
 - [ ] **Width.** Chicco lists 21 x 19 x 29.2 in without labels. Check which is the width.
 - [ ] **Headrest positions.** One Chicco page says 6, another says 9. Left out until confirmed.
+
+## Car seat fit pages (Dec 29, 2026)
+
+- [ ] **Bumbleride Indie Twin and Nuna PIPA.** Our product page lists Nuna as a fit. Strolleria says Bumbleride doesn't recommend the PIPA or PIPA rx on it. The PIPA page leaves it off and says why. Confirm with Bumbleride, then fix the product page if Strolleria is right.
+- [ ] **Cybex Gazelle S adapters.** Strolleria says the Nuna adapter is included; Babylist sells one separately. Check what's in the box.
+- [ ] **Left off until we have a source:** City Mini GT2 Double with the PIPA; BOB Revolution Flex 3.0 and Bugaboo Donkey 6 with the KeyFit.

@@ -1,0 +1,134 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Disclosure from '../../components/Disclosure.astro';
+import BuyButtons from '../../components/BuyButtons.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import { fullDate, getProducts, productHref, productSlug } from '../../lib/catalog';
+import { compatibleHref, getCompatible, getMatches, type Compatible } from '../../lib/compatible';
+
+export async function getStaticPaths() {
+  return (await getCompatible()).map((c) => ({ params: { slug: c.id }, props: { c } }));
+}
+const { c } = Astro.props as { c: Compatible };
+const d = c.data;
+const { count, groups, caution } = await getMatches(c);
+const others = (await getCompatible()).filter((x) => x.id !== c.id);
+const seats = (await getProducts('car-seats')).filter((p) => d.seats.includes(productSlug(p)));
+const itemList = {
+  '@context': 'https://schema.org', '@type': 'ItemList', name: d.title, numberOfItems: count,
+  itemListElement: groups.flatMap((g) => g.rows).map((r, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(productHref(r.product), Astro.site).toString(), name: r.product.data.name })),
+};
+const answer = (fits?: boolean) => (fits === undefined ? "Doesn't say" : fits ? 'Yes' : 'Not listed');
+---
+<Base title={d.title} description={d.description}>
+  <JsonLd slot="head" data={itemList} />
+  <div class="wrap stack page">
+    <Breadcrumbs items={[{ label: 'Strollers', href: '/strollers' }, { label: `Fits ${d.short}` }]} />
+
+    <section class="intro">
+      <h1>{d.title}</h1>
+      <p class="lede">{d.intro}</p>
+    </section>
+
+    <section class="cards" aria-label="Before you buy">
+      <div class="card info lead">
+        <p class="info-title">Check your exact model first</p>
+        <p>Match the model name on your car seat's label to the stroller maker's list before you buy anything. Lists change, and adapters for one brand often look like another's.</p>
+      </div>
+      <div class="card info">
+        <p class="info-title">{d.tracked.length > 0 ? 'How to read this' : 'Where this comes from'}</p>
+        <p>{d.tracked.length > 0 && <Fragment><strong>Yes</strong> means the source names that model or covers every version. <strong>Not listed</strong> means it names others but not that one. <strong>Doesn't say</strong> means it only names the brand or the series. </Fragment>}Each row links to the page that says it fits. We haven't tried these together ourselves. Lists checked {fullDate(d.checked)}.</p>
+      </div>
+    </section>
+
+    {caution.length > 0 && (
+      <section class="stack-sm" aria-labelledby="caution-h">
+        <h2 id="caution-h">Left off the list, and why</h2>
+        <ul class="list" role="list">
+          {caution.map((x) => (
+            <li class="card warn">
+              <a class="warn-name" href={productHref(x.product)}>{x.product.data.name}</a>
+              <p>{x.text} <a href={x.source} rel="nofollow noopener" target="_blank">{x.label}</a></p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <Disclosure />
+
+    {groups.map((g) => (
+      <section class="stack-sm" aria-labelledby={`g-${g.fit}`}>
+        <div>
+          <h2 id={`g-${g.fit}`}>{g.heading}</h2>
+          <p class="muted">{g.text}</p>
+        </div>
+        <ul class="list" role="list">
+          {g.rows.map((r) => (
+            <li class:list={['card item', { plain: d.tracked.length === 0 }]}>
+              <div class="name">
+                <a href={productHref(r.product)}>{r.product.data.name}</a>
+                <span class="small muted">{r.product.data.subtype}{r.old && ', older version'}</span>
+                {r.note && <span class="small note">{r.note}.</span>}
+              </div>
+              {d.tracked.length > 0 && (
+                <dl class="models">
+                  {r.named.map((m) => <div class:list={{ yes: m.fits, no: m.fits === false }}><dt>{m.name}</dt><dd>{answer(m.fits)}</dd></div>)}
+                </dl>
+              )}
+              <p class="by small muted">Per <a href={r.source} rel="nofollow noopener" target="_blank">{r.by}</a></p>
+              <BuyButtons retailers={r.product.data.retailers} compact label={r.product.data.name} />
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+
+    <section class="stack-sm" aria-labelledby="more-h">
+      <h2 id="more-h">Have a different car seat?</h2>
+      <div class="chips">
+        {others.map((o) => <a class="chip" href={compatibleHref(o)}>Fits {o.data.short}</a>)}
+        {seats.map((s) => <a class="chip" href={productHref(s)}>{s.data.name} specs</a>)}
+        <a class="chip" href="/car-seats/infant">All infant car seats</a>
+      </div>
+      <p class="small muted">Not on the list? It may still fit. It means we haven't found a source that says so. For installation questions, see <a href="https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats" rel="noopener">NHTSA's car seat resources</a>.</p>
+    </section>
+  </div>
+</Base>
+<style>
+  .page { padding-top: 0.5rem; }
+  .stack-sm { display: flex; flex-direction: column; gap: 1rem; }
+  .stack-sm h2, .stack-sm p { margin: 0; }
+  .intro { max-width: 46rem; }
+  .intro .lede { margin: 0; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; }
+  .info { padding: 1.5rem 1.75rem; }
+  .info p { margin: 0; font-size: 0.9375rem; }
+  .info .info-title { font-weight: 500; margin-bottom: 0.375rem; font-size: 1rem; }
+  .info strong { font-weight: 500; }
+  .lead { background: #FBF3EA; border-color: #E7C9A9; }
+  .list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.75rem; }
+  .item { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.6fr) 9rem auto; align-items: center; gap: 0.75rem 1.5rem; padding: 1rem 1.5rem; }
+  .plain { grid-template-columns: minmax(0, 1fr) 12rem auto; }
+  .name { display: flex; flex-direction: column; }
+  .name a { color: var(--color-ink); font-weight: 500; text-decoration: none; }
+  .name a:hover { color: var(--color-primary); text-decoration: underline; }
+  .note { margin-top: 0.25rem; line-height: 1.45; }
+  .models { margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; }
+  .models div { padding: 0.375rem 0.75rem; border-radius: 10px; background: var(--color-surface-soft); }
+  .models dt { font-size: 0.75rem; color: #4F5F57; }
+  .models dd { margin: 0; font-size: 0.9375rem; }
+  .models .yes { background: var(--color-primary); color: var(--color-bg); }
+  .models .yes dt { color: #E8EDE6; }
+  .models .no { background: transparent; box-shadow: inset 0 0 0 1px var(--color-line); }
+  .warn { padding: 1.25rem 1.5rem; background: #FBF3EA; border-color: #E7C9A9; }
+  .warn-name { font-weight: 500; color: var(--color-ink); }
+  .warn p { margin-top: 0.25rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.625rem; }
+  @media (max-width: 60rem) {
+    .item, .plain { grid-template-columns: minmax(0, 1fr) auto; }
+    .name, .models { grid-column: 1 / -1; }
+  }
+  @media (max-width: 40rem) { .item { padding: 1rem 1.125rem; } .models div { padding: 0.375rem 0.625rem; } }
+</style>

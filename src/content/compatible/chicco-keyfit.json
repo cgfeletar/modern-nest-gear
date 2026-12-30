@@ -1,0 +1,146 @@
+{
+  "order": 3,
+  "title": "Strollers compatible with Chicco KeyFit",
+  "seat": "Chicco KeyFit",
+  "short": "Chicco KeyFit",
+  "seats": [
+    "chicco-keyfit-30",
+    "chicco-keyfit-35",
+    "chicco-keyfit-max"
+  ],
+  "description": "Which strollers fit a Chicco KeyFit 30, 35 or Max car seat, from Chicco and other brands, and whether you need an adapter. Each match has a source.",
+  "intro": "Chicco's own strollers are the easy answer. Other brands sell a Chicco adapter, usually a different one from their Nuna or Cybex version, so check the box twice.",
+  "tracked": [
+    {
+      "id": "kf30",
+      "name": "KeyFit 30"
+    },
+    {
+      "id": "kf35",
+      "name": "KeyFit 35"
+    },
+    {
+      "id": "max",
+      "name": "KeyFit Max"
+    }
+  ],
+  "rows": [
+    {
+      "product": "chicco-bravofor2",
+      "fit": "direct",
+      "by": "Chicco",
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/double/bravofor2-standingsitting-double-stroller/79135.html",
+      "models": "all",
+      "note": "Goes on the front seat"
+    },
+    {
+      "product": "chicco-corso-le",
+      "fit": "included",
+      "by": "Chicco",
+      "source": "https://www.chiccousa.com/shop-our-products/strollers/full-size/corso-le-modular-stroller/79557.html",
+      "models": "all"
+    },
+    {
+      "product": "mockingbird-single-to-double-3",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/gp/mockingbird-car-seat-adapter-for-mockingbird-stroller/15467/1552360",
+      "models": [
+        "kf30",
+        "kf35",
+        "max"
+      ],
+      "note": "Get the Graco/Chicco style of the adapter"
+    },
+    {
+      "product": "mockingbird-single-to-double-2",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/gp/mockingbird-car-seat-adapter-for-mockingbird-stroller/15467/1552360",
+      "models": [
+        "kf30",
+        "kf35",
+        "max"
+      ],
+      "note": "Get the Graco/Chicco style of the adapter"
+    },
+    {
+      "product": "thule-urban-glide-3",
+      "fit": "adapter",
+      "by": "Thule",
+      "source": "https://www.thule.com/-/s/approved/std.lang.all/61/12/1476112.pdf?rev=1.2",
+      "models": [
+        "kf30",
+        "kf35"
+      ],
+      "note": "Universal adapter. Thule says to take the stroller canopy off, and allows it up to 20 lb"
+    },
+    {
+      "product": "uppababy-cruz-v3",
+      "fit": "adapter",
+      "by": "UPPAbaby",
+      "source": "https://support.uppababy.com/hc/en-ca/articles/115009548647-Which-adapters-are-compatible-with-the-Cruz-for-infant-car-seats",
+      "models": [
+        "kf30"
+      ]
+    },
+    {
+      "product": "uppababy-cruz-v2",
+      "fit": "adapter",
+      "by": "UPPAbaby",
+      "source": "https://support.uppababy.com/hc/en-ca/articles/115009548647-Which-adapters-are-compatible-with-the-Cruz-for-infant-car-seats",
+      "models": [
+        "kf30"
+      ]
+    },
+    {
+      "product": "uppababy-vista-v3",
+      "fit": "adapter",
+      "by": "UPPAbaby",
+      "source": "https://uppababy.com/accessories/adapters/"
+    },
+    {
+      "product": "uppababy-vista-v2",
+      "fit": "adapter",
+      "by": "UPPAbaby",
+      "source": "https://uppababy.com/accessories/adapters/"
+    },
+    {
+      "product": "baby-jogger-city-select-2",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://www.babylist.com/gp/baby-jogger-city-select-2-stroller/22658/882947",
+      "models": [
+        "kf30"
+      ]
+    },
+    {
+      "product": "cybex-gazelle-s",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/hello-baby/strollers-compatible-with-graco-snugride-car-seat-series",
+      "note": "Sold as the Graco/Chicco/Peg Perego adapter"
+    },
+    {
+      "product": "bob-revolution-flex-3-duallie",
+      "fit": "adapter",
+      "by": "BOB Gear",
+      "source": "https://www.bobgear.com/revolution-flex-30-duallie"
+    },
+    {
+      "product": "bob-alterrain-pro",
+      "fit": "adapter",
+      "by": "The Pump Station",
+      "source": "https://www.pumpstation.com/collections/strollers-1/products/bobgear-alterrainpro"
+    },
+    {
+      "product": "zoe-twin-v3",
+      "fit": "adapter",
+      "by": "Zoe",
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller",
+      "note": "Holds one car seat at a time"
+    }
+  ],
+  "caution": [],
+  "checked": "2026-12-29"
+}
