@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Compact",
   "summary": "Seven heights, three recline positions and wheels, then a fold that stands on its own about 11 in wide. Rated for 6 to 36 months, up to 40 lb.",
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "resolved",
     "checkedAt": "2026-12-15",
@@ -79,7 +79,22 @@
       "value": false,
       "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html",
       "note": "Chicco says to spot clean the harness and not machine wash it"
+    },
+    "footprintIn": {
+      "value": [
+        21.5,
+        33,
+        41
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/standard-high-chairs/polly-high-chair/79756.html",
+      "note": "From Chicco's size diagram: 21.5 in across the front, 33 in along the side, 41 in tall"
+    },
+    "trayDishwasher": {
+      "value": true,
+      "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dw77666f81/images/products/Manuals/highchairs/Chicco-Polly-Highchair-Manual.pdf",
+      "note": "The tray insert. The main tray wipes clean"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dw77666f81/images/products/Manuals/highchairs/Chicco-Polly-Highchair-Manual.pdf"
 }

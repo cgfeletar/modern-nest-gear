@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Convertible",
   "summary": "A high chair on wheels that turns into a chair-top booster and a toddler seat, and can seat two kids at once. From 6 months, up to 50 lb.",
-  "lastChecked": "2026-12-28",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-15"
@@ -37,7 +37,7 @@
       "note": "Listed as the maximum weight for use"
     },
     "ageRange": {
-      "value": "From 6 months",
+      "value": "6 to 60 months",
       "source": "https://shop.kids2.com/products/ingenuity-smartclean-trio-elite-3in1-high-chair-slate"
     },
     "wheels": {
