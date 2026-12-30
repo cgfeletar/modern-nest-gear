@@ -147,6 +147,10 @@ for (const p of pinData.pins) {
   if (p.postDate ? !isDay(p.postDate) : !(Number.isInteger(p.launchDay) && p.launchDay > 0)) flag(at, 'needs a launchDay (1, 2, 3...) or a postDate (YYYY-MM-DD)');
 }
 
+// Site search: every result opens a real page.
+if (!existsSync(join(dist, 'search.json'))) fail('/search.json', 'no search index');
+else for (const { href } of JSON.parse(readFileSync(join(dist, 'search.json'), 'utf8')).items) if (!resolves(href)) fail('/search.json', `result opens a missing page: ${href}`);
+
 if (!existsSync(join(dist, '404.html'))) fail('/', 'no 404 page');
 if (!existsSync(join(dist, 'robots.txt'))) fail('/', 'no robots.txt');
 if (!existsSync(join(dist, 'sitemap-index.xml'))) fail('/', 'no sitemap');

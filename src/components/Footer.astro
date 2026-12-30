@@ -10,7 +10,7 @@ const year = new Date().getFullYear();
       <p class="name">{site.name}</p>
       <p class="muted">{site.tagline}. We compile manufacturer specs and link every number to its source. We don't test products.</p>
     </div>
-    <nav aria-label="Categories in footer">
+    <nav aria-label="Categories">
       <p class="label">Categories</p>
       <ul>{categories.map((c) => <li><a href={`/${c.slug}`}>{c.name}</a></li>)}</ul>
     </nav>

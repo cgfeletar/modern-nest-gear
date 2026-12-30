@@ -1,9 +1,7 @@
 ---
 import Mark from '../assets/brand/mark.svg';
-import { getLiveCategories } from '../lib/catalog';
-const categories = await getLiveCategories();
+import SiteSearch from './SiteSearch.astro';
 import site from '../data/site.json';
-const path = Astro.url.pathname.replace(/(\.html)?\/?$/, '');
 ---
 <header class="site-header">
   <div class="bar">
@@ -11,30 +9,15 @@ const path = Astro.url.pathname.replace(/(\.html)?\/?$/, '');
       <Mark width={40} height={40} aria-hidden="true" />
       <span>{site.name}</span>
     </a>
-    <nav aria-label="Categories">
-      <ul>
-        {categories.map((c) => {
-          const here = path === `/${c.slug}` || path.startsWith(`/${c.slug}/`);
-          return <li><a href={`/${c.slug}`} aria-current={here ? 'page' : undefined}>{c.name}</a></li>;
-        })}
-      </ul>
-    </nav>
+    <SiteSearch />
   </div>
 </header>
 <style>
-  .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 2rem; padding: 1rem var(--space-3); }
-  .brand { display: flex; align-items: center; gap: 0.625rem; color: var(--color-ink); text-decoration: none; font-family: var(--font-display); font-size: 1.5rem; min-height: 44px; }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem 2rem; padding: 1rem var(--space-3); }
+  .brand { flex: none; display: flex; align-items: center; gap: 0.625rem; color: var(--color-ink); text-decoration: none; font-family: var(--font-display); font-size: 1.5rem; min-height: 44px; }
   .brand:hover { color: var(--color-primary); }
-  nav { min-width: 0; }
-  ul { display: flex; gap: 0 1.375rem; list-style: none; margin: 0; padding: 0; font-size: 0.9375rem; }
-  a:not(.brand) { display: inline-block; padding: 0.625rem 0; color: var(--color-ink); text-decoration: none; white-space: nowrap; }
-  a:not(.brand):hover { color: var(--color-primary); text-decoration: underline; }
-  [aria-current='page'] { color: var(--color-primary) !important; text-decoration: underline; text-decoration-thickness: 2px; }
-  /* Full width on desktop: the logo and the last link sit near the edges of the screen. */
-  @media (min-width: 60rem) { .bar { padding-inline: 2rem; } ul { column-gap: 1.75rem; } }
-  @media (max-width: 60rem) {
-    nav { width: 100%; overflow-x: auto; scrollbar-width: none; mask-image: linear-gradient(to right, #000 85%, transparent); }
-    nav::-webkit-scrollbar { display: none; }
-    ul { padding-right: 2rem; }
-  }
+  /* Full width on desktop: the logo and the search sit near the edges of the screen. */
+  @media (min-width: 60rem) { .bar { padding-inline: 2rem; } }
+  /* On phones the search gets its own row under the logo. */
+  @media (max-width: 40rem) { .bar { flex-wrap: wrap; } .bar :global(.site-search) { width: 100%; } }
 </style>

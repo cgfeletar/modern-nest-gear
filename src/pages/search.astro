@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import { getLiveCategories } from '../lib/catalog';
+const categories = await getLiveCategories();
+---
+<Base title="Search" description="Search strollers, car seats, carriers, bassinets, cribs and high chairs by brand, model or type." noindex>
+  <div class="wrap stack page">
+    <section>
+      <h1 id="results-h">Search</h1>
+      <p class="lede" id="results-note" role="status">Type a brand, a model or a type of gear in the box at the top.</p>
+      <div class="chips" id="results-browse">{categories.map((c) => <a class="chip" href={`/${c.slug}`}>{c.name}</a>)}</div>
+    </section>
+    <div id="results" class="stack"></div>
+  </div>
+</Base>
+
+<script>
+  import { loadSearch, resultLink } from '../lib/search';
+
+  const q = new URLSearchParams(location.search).get('q')?.trim() ?? '';
+  const by = (id: string) => document.getElementById(id)!;
+  if (q) {
+    document.querySelector<HTMLInputElement>('#site-search')!.value = q;
+    by('results-h').textContent = `Results for “${q}”`;
+    by('results-note').textContent = 'Looking…';
+    loadSearch().then(({ index, search }) => {
+      const { groups, total } = search(q);
+      by('results-note').textContent = total ? (total === 1 ? '1 result' : `${total} results`) : 'Nothing by that name. Try a brand, a model or a type of gear, or start with a category.';
+      by('results-browse').hidden = total > 0;
+      by('results').append(...groups.map((g) => {
+        const section = document.createElement('section');
+        const h = document.createElement('h2');
+        h.textContent = g.name;
+        const ul = document.createElement('ul');
+        ul.className = 'results';
+        ul.setAttribute('role', 'list');
+        for (const r of g.results) {
+          const li = document.createElement('li');
+          li.append(resultLink(r, index.icons));
+          ul.append(li);
+        }
+        section.append(h, ul);
+        return section;
+      }));
+    }).catch(() => { by('results-note').textContent = 'Search didn’t load. Try again, or start with a category.'; });
+  }
+</script>
+
+<style>
+  .page { padding-top: 2rem; }
+  h1 { overflow-wrap: anywhere; }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.625rem; }
+  .chips[hidden] { display: none; }
+  #results:empty { display: none; }
+  #results :global(.results) { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 0.25rem 1rem; list-style: none; margin: 0 -0.625rem; padding: 0; }
+</style>

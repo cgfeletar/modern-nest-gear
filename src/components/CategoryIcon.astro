@@ -8,6 +8,7 @@ interface Props { category: string; size?: number; label?: string; variant?: str
 const { category, size = 120, label = '', variant } = Astro.props;
 const icons = import.meta.glob<ImageMetadata>('../assets/icons/*.svg', { eager: true, import: 'default' });
 const find = (name: string) => icons[`../assets/icons/${name}.svg`];
-const icon = (variant && find(`${category}-${variant}`)) || (size <= 40 && find(`${category}-small`)) || find(category);
+const pick = (name: string) => (size <= 40 && find(`${name}-small`)) || find(name);
+const icon = (variant && pick(`${category}-${variant}`)) || pick(category);
 ---
 {icon && <img src={icon.src} width={size} height={size} alt={label} class="category-icon" decoding="async" />}

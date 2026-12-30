@@ -2,6 +2,7 @@
   "category": "strollers",
   "title": "Strollers under 20 lb",
   "short": "Walk-ups and stairs",
+  "search": "lightweight lightest light stairs walk-up",
   "intro": "For third-floor walk-ups, trunk lifts and anyone who has carried a stroller up subway stairs once and vowed never again.",
   "rules": [{ "spec": "weightLb", "op": "lte", "value": 20 }],
   "ruleText": "Weighs 20 lb or less",

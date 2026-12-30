@@ -2,6 +2,7 @@
   "category": "cribs",
   "title": "Cribs for small spaces",
   "short": "Small spaces",
+  "search": "mini small room apartment nursery",
   "intro": "Nursery doubling as the office, or the closet with ambitions? Every crib here is 41 in long or shorter. Minis take a smaller mattress than full-size cribs, so buy sheets to match.",
   "rules": [{ "spec": "footprintIn", "op": "lte", "value": 41, "dim": 0 }],
   "ruleText": "41 in long or shorter",

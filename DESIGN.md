@@ -82,14 +82,15 @@ Source: Google Fonts, self-hosted through Astro's font API. Two families only.
 - Stat cards (like the reference's progress cards): the key number large in Solway, label small and muted, an optional ring or bar in sage.
 - Cards: 16px radius, hairline border, 24px padding.
 - Badges: "Last checked Dec 2026" (muted), "Recall issued" (alert colors), "Sources disagree" (tan outline).
-- Header: not sticky. Logo wordmark left, category links, search icon. On phones: wordmark, search, menu.
+- Header: not sticky. Logo wordmark left, search box right, no category links (Caitlyn, Dec 30, 2026). On phones the search box gets its own row under the logo. The empty box lists the categories, so they're one tap away on every page.
+- Search results: white panel under the box, each row a small line icon, a title and one muted line. Grouped into Products and Pages.
 - Footer: categories, How we get our numbers, affiliate disclosure, corrections email, Pinterest.
 - Icons: Tabler outline at 1.5px stroke, sage or primary.
 
 ## 6. Imagery
 
 - No scraped product photos. Manufacturer images are copyrighted.
-- Category icons (Caitlyn's own set, Dec 2026): line drawings in primary green (`#476055`) with one rust detail (`#B15F2D`), in `src/assets/icons/<slug>.svg`. `CategoryIcon.astro` picks the file. The `-small` files are the same drawings with a heavier line, for 40px and under. Some product types have their own drawing (double strollers, convertible and booster car seats, wraps, ring slings, hip seats), listed in `typeIcons` in `src/lib/categories.ts`. All-in-ones use the convertible. Other types use the category's drawing.
+- Category icons (Caitlyn's own set, Dec 2026): line drawings in primary green (`#476055`) with one rust detail (`#B15F2D`), in `src/assets/icons/<slug>.svg`. `CategoryIcon.astro` picks the file. The `-small` files are the same drawings with a heavier line, for 40px and under. Some product types have their own drawing (double strollers, convertible and booster car seats, wraps, ring slings, hip seats), listed in `typeIcons` in `src/lib/categories.ts`. All-in-ones use the convertible. Other types use the category's drawing. They have `-small` files too, for search results.
 - Category paintings (same set): the painted version of each item on cream paper, in `src/assets/home/categories/<slug>.jpg` at 16:10. Used on the home page tiles and on Pinterest pins. Product photos come later through the retailer's approved product image API.
 - Product pages: the line icon sits small next to the name (56px on phones, 80px wider up). No big image spot until a product has an approved photo (Caitlyn, Dec 30, 2026).
 - Which to use: line icons for small or repeated spots (chips, list cards, product pages), paintings where the picture is the point.
