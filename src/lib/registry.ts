@@ -15,7 +15,7 @@ const numbers = (list: Product[], key: string, dim?: number) => list.flatMap((p)
 const current = (p: Product) => p.data.recall.status !== 'open' && p.data.retailers.length > 0
   && !['Newer version out', 'Discontinued'].includes(String(spec(p, 'status')));
 
-/** The checklist rows: each item's lowest and highest number, with the products they belong to. */
+/** The checklist rows: every product to pick from, plus the item's lowest and highest number and whose they are. */
 export async function getChecklist() {
   return Promise.all(data.items.map(async (item) => {
     const all = await getProducts(item.id);
@@ -23,7 +23,11 @@ export async function getChecklist() {
     const found = numbers(products, item.spec, item.dim).sort((a, b) => a.value - b.value);
     if (found.length < 2) throw new Error(`registry: not enough "${item.spec}" values in ${item.id}`);
     const extreme = ({ p, value }: (typeof found)[number]): Extreme => ({ value, name: p.data.name, href: productHref(p) });
-    return { ...item, count: products.length, min: extreme(found[0]), max: extreme(found[found.length - 1]) };
+    const older: Record<string, string> = { 'Newer version out': ' (older version)', Discontinued: ' (discontinued)' };
+    const options = products
+      .map((p) => ({ href: productHref(p), name: p.data.name + (older[String(spec(p, 'status'))] ?? '') }))
+      .sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true }));
+    return { ...item, options, count: products.length, min: extreme(found[0]), max: extreme(found[found.length - 1]) };
   }));
 }
 
