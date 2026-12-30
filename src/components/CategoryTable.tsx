@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useState, type CSSProperties } from 'react';
 import './CategoryTable.css';
 
 // The sortable, filterable spec table on each category page. Rendered on the
@@ -25,6 +25,8 @@ export interface FilterDef { id: string; label: string; spec: string }
 interface Props {
   noun: string;
   columns: Column[];
+  /** Columns kept on the phone cards, in order. The rest only show there while filtered on. */
+  cardSpecs: string[];
   rows: Row[];
   filters: FilterDef[];
   defaultSort: { key: string; dir: 'asc' | 'desc' };
@@ -65,7 +67,8 @@ function passes(col: Column, raw: Raw | undefined, f: FieldState): boolean {
   }
 }
 
-export default function CategoryTable({ noun, columns, rows, filters, defaultSort }: Props) {
+export default function CategoryTable({ noun, columns, cardSpecs, rows, filters, defaultSort }: Props) {
+  const cardOrder = (key: string) => { const i = cardSpecs.indexOf(key); return i < 0 ? cardSpecs.length : i; };
   const [active, setActive] = useState<string[]>([]);
   const [fields, setFields] = useState<Record<string, FieldState>>({});
   const [nameQ, setNameQ] = useState('');
@@ -240,7 +243,7 @@ export default function CategoryTable({ noun, columns, rows, filters, defaultSor
                   <span className="ct-sub-type">{r.subtype}{r.old && <span className="badge">{r.old}</span>}{r.recall && <span className="badge badge-alert">Recall</span>}</span>
                 </th>
                 {columns.map((c) => (
-                  <td key={c.key} data-label={c.label} className={[c.kind === 'text' ? 'ct-text' : '', tinted.has(c.key) ? 'ct-match' : ''].join(' ').trim() || undefined}>
+                  <td key={c.key} data-label={c.label} style={{ '--card-order': cardOrder(c.key) } as CSSProperties} className={[cardSpecs.includes(c.key) || tinted.has(c.key) ? '' : 'ct-extra', c.kind === 'text' ? 'ct-text' : '', tinted.has(c.key) ? 'ct-match' : ''].filter(Boolean).join(' ') || undefined}>
                     {r.cells[c.key] ? (
                       <span>
                         {r.cells[c.key].text}
@@ -257,7 +260,7 @@ export default function CategoryTable({ noun, columns, rows, filters, defaultSor
                   ) : !r.buy ? (
                     <a className="btn btn-outline" href={r.href}>See specs</a>
                   ) : (
-                    <a className="btn" href={r.buy.url} rel="sponsored noopener" target="_blank" data-track="check_price" aria-label={`Check price for ${r.name} at ${r.buy.name}`}>Check price</a>
+                    <><span className="ct-all" aria-hidden="true">All specs →</span><a className="btn" href={r.buy.url} rel="sponsored noopener" target="_blank" data-track="check_price" aria-label={`Check price for ${r.name} at ${r.buy.name}`}>Check price</a></>
                   )}
                 </td>
               </tr>

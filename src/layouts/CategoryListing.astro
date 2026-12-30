@@ -62,6 +62,11 @@ const rows = products.map((p) => ({
 }));
 const columns = tableFields.map((f) => ({ key: f.key, label: view?.swap?.find((s) => s.spec === f.key)?.short ?? f.short ?? f.label, unit: f.unit === 'years' ? 'yr' : f.unit === 'usd' ? undefined : f.unit, kind: f.type, dims: f.dims }));
 
+// Phone cards show six specs. If a pick has no data on this page, the next short column fills in so the grid stays even.
+const cardSpecs = [...new Set([...(view?.card ?? cat.card), ...columns.filter((c) => c.kind !== 'text').map((c) => c.key)])]
+  .filter((k) => columns.some((c) => c.key === k))
+  .slice(0, 6);
+
 const heading = view ? view.name : cat.name;
 const long = `${heading} compared by the numbers`;
 const title = long.length <= 42 ? long : `${heading} compared`;
@@ -96,7 +101,7 @@ const itemList = {
         <h2 id="table-h">Every {cat.singular}, side by side</h2>
         <Disclosure />
       </div>
-      <CategoryTable client:visible noun={noun} columns={columns} rows={rows} filters={quick.map(({ id, label, spec }) => ({ id, label, spec }))} defaultSort={{ key: cat.defaultSort.spec, dir: cat.defaultSort.dir }} />
+      <CategoryTable client:visible noun={noun} columns={columns} cardSpecs={cardSpecs} rows={rows} filters={quick.map(({ id, label, spec }) => ({ id, label, spec }))} defaultSort={{ key: cat.defaultSort.spec, dir: cat.defaultSort.dir }} />
       <p class="small muted">Open any {cat.singular} for every spec and a link to where each number came from. A dash means we haven't found it yet, not that the answer is no.</p>
     </section>
 

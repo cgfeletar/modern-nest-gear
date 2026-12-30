@@ -72,7 +72,7 @@ Source: Google Fonts, self-hosted through Astro's font API. Two families only.
 - Sorting: click a column header; the active sort shows a small sage arrow.
 - Matches for the current filter get `Match tint`. Missing values show an en dash in muted, never a blank.
 - Each value has a tiny source link (superscript dot or "source" on hover and focus) that opens the cited page.
-- On phones: the category table becomes stacked product cards with the 4 to 6 key specs and a "full specs" link. Compare tables scroll sideways with the sticky first column.
+- On phones: the category table becomes stacked product cards with six key specs, two to a row (`card` in `src/lib/categories.ts`), plus any spec being filtered on. Tapping the card opens the product page with everything; "Check price" stays its own link. Compare tables scroll sideways with the sticky first column.
 
 ## 5. Components
 
