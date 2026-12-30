@@ -38,7 +38,8 @@
         27,
         57
       ],
-      "source": "https://www.babylist.com/gp/tula-linen-explore-carrier/37737/2561228"
+      "source": "https://help.babytula.com/hc/en-us/articles/53063813071515-What-are-the-measurements-of-all-of-your-products",
+      "note": "Belt with its extra webbing"
     },
     "wearerSizes": {
       "value": "Petite to 4XL",
@@ -72,7 +73,7 @@
     },
     "hipHealthy": {
       "value": true,
-      "source": "https://www.babylist.com/gp/baby-tula-explore-carrier/37737/2190060"
+      "source": "https://help.babytula.com/hc/en-us/articles/53063802297243-Is-the-Explore-Carrier-acknowledged-as-hip-healthy-by-the-International-Hip-Dysplasia-Institute-IHDI"
     },
     "lumbarSupport": {
       "value": true,
@@ -109,6 +110,10 @@
     "status": {
       "value": "Current",
       "source": "https://babytula.com/collections/all"
+    },
+    "weightLb": {
+      "value": 1.7,
+      "source": "https://help.babytula.com/hc/en-us/articles/53063813071515-What-are-the-measurements-of-all-of-your-products"
     }
   },
   "conflicts": []

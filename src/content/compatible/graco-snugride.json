@@ -26,21 +26,23 @@
     {
       "product": "baby-jogger-city-select-2",
       "fit": "adapter",
-      "by": "Babylist",
-      "source": "https://babylist.com/hello-baby/strollers-compatible-with-graco-snugride-car-seat-series"
+      "by": "Baby Jogger",
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/bbj_stroller_ics_compatibility_chart_apr_2026pdf",
+      "note": "With Baby Jogger adapter 1967362"
     },
     {
       "product": "baby-jogger-city-tour-2",
       "fit": "adapter",
-      "by": "Babylist",
-      "source": "https://babylist.com/hello-baby/strollers-compatible-with-graco-snugride-car-seat-series"
+      "by": "Baby Jogger",
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/bbj_stroller_ics_compatibility_chart_apr_2026pdf",
+      "note": "With Baby Jogger adapter 2082703"
     },
     {
       "product": "baby-jogger-city-mini-gt2-double",
       "fit": "adapter",
-      "by": "Babylist",
-      "source": "https://babylist.com/hello-baby/strollers-compatible-with-graco-snugride-car-seat-series",
-      "note": "The double only. Babylist says the City Mini GT2 single doesn't fit Graco seats"
+      "by": "Baby Jogger",
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/bbj_stroller_ics_compatibility_chart_apr_2026pdf",
+      "note": "With Baby Jogger adapter 2104668, and only with the canopy off"
     },
     {
       "product": "bob-revolution-flex-3",

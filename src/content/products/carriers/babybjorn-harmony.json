@@ -34,7 +34,8 @@
         21,
         39
       ],
-      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/"
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/",
+      "note": "BabyBjörn's US manual says 40 in"
     },
     "ageRange": {
       "value": "0 to 3 years",
@@ -107,7 +108,8 @@
     },
     "facingOutFrom": {
       "value": "Around 5 months, once neck muscles are strong enough",
-      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/"
+      "source": "https://www.babybjorn.com/products/baby-carriers/baby-carrier-harmony/",
+      "note": "Up to 26 lb facing out, per BabyBjörn's US manual"
     },
     "backCarryFrom": {
       "value": "1 year",

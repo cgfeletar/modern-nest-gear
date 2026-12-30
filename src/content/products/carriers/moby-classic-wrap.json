@@ -27,7 +27,8 @@
         8,
         33
       ],
-      "source": "https://mobywrap.com/products/wrap-classic-black"
+      "source": "https://mobywrap.com/products/wrap-classic-black",
+      "note": "Moby's manual says 35 lb"
     },
     "wearerSizes": {
       "value": "One size, petite to plus",
@@ -51,7 +52,7 @@
     },
     "fabric": {
       "value": "100% cotton",
-      "source": "https://mobywrap.com/products/wrap-classic-black"
+      "source": "https://mobywrap.com/collections/moby-baby-wrap-carriers"
     },
     "size": {
       "value": "192 × 22.25 in",
@@ -59,8 +60,7 @@
     },
     "hipHealthy": {
       "value": true,
-      "source": "https://www.target.com/p/-/A-90603504",
-      "note": "Listed as meeting IHDI standards"
+      "source": "https://mobywrap.com/collections/moby-baby-wrap-carriers"
     },
     "machineWashable": {
       "value": true,
@@ -69,7 +69,7 @@
     },
     "warranty": {
       "value": "2 years",
-      "source": "https://mobywrap.com/products/wrap-classic-black"
+      "source": "https://mobywrap.com/collections/moby-baby-wrap-carriers"
     },
     "backCarry": {
       "value": false,

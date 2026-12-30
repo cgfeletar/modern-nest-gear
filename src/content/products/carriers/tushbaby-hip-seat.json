@@ -27,7 +27,7 @@
         8,
         45
       ],
-      "source": "https://tushbaby.com/pages/baby"
+      "source": "https://tushbaby.com/products/tushbaby"
     },
     "ageRange": {
       "value": "Newborn to 36 months",
@@ -43,11 +43,11 @@
     },
     "carryPositions": {
       "value": 4,
-      "source": "https://tushbaby.com/pages/baby"
+      "source": "https://tushbaby.com/products/tushbaby"
     },
     "positions": {
       "value": "Feeding, face to face, side, facing out",
-      "source": "https://manuals.plus/tushbaby/b07pj8h7tq-baby-and-toddler-hip-seat-carrier-manual"
+      "source": "https://tushbaby.com/products/tushbaby"
     },
     "hipCarry": {
       "value": true,
@@ -71,7 +71,7 @@
     },
     "facingOut": {
       "value": true,
-      "source": "https://manuals.plus/tushbaby/b07pj8h7tq-baby-and-toddler-hip-seat-carrier-manual"
+      "source": "https://tushbaby.com/products/tushbaby"
     },
     "priceUsd": {
       "value": 75,
@@ -84,7 +84,8 @@
     },
     "facingOutFrom": {
       "value": "6 months",
-      "source": "https://tushbaby.com/products/tushbaby"
+      "source": "https://tushbaby.com/products/tushbaby",
+      "note": "Another answer on the same page says around 4 to 6 months"
     },
     "hipCarryFrom": {
       "value": "4 months",

@@ -84,9 +84,14 @@
       "source": "https://babyletto.com/collections/cribs",
       "note": "Up to $599, depending on the finish",
       "asOf": "2026-12-28"
+    },
+    "useLimit": {
+      "value": "Child begins to climb out, or reaches 35 in",
+      "source": "https://images.salsify.com/image/upload/s--Kve8DK4x--/fl_attachment/pgvjbwtgh7bp7otmpljw.pdf"
     }
   },
   "conflicts": [],
+  "manualUrl": "https://images.salsify.com/image/upload/s--Kve8DK4x--/fl_attachment/pgvjbwtgh7bp7otmpljw.pdf",
   "addOns": [
     {
       "name": "babyletto x Avocado 2-stage crib mattress",

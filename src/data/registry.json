@@ -98,16 +98,16 @@
         ]
       },
       {
-        "id": "carriers", "all": [0, 9], "some": [0, 48],
+        "id": "carriers", "all": [0, 6], "some": [0, 48],
         "text": "This covers carriers that start with newborns. Top weight limits across every carrier we list run {min} to {max} lb. Kid-size carriers start later and go longer.",
         "refs": [
-          { "product": "carriers/solly-baby-wrap", "spec": "ageRange", "says": "9 to 12 months", "label": "Shortest" },
+          { "product": "carriers/solly-baby-wrap", "spec": "ageRange", "says": "0 to 6 months", "label": "Shortest" },
           { "product": "carriers/ergobaby-omni-deluxe", "spec": "ageRange", "says": "48 months", "label": "Longest" }
         ]
       },
       {
         "id": "cribs", "open": true,
-        "text": "Makers usually go by height, not age. Every crib we have a stopping point for says 35 in tall, or when your child can climb out. After that, many convert to a toddler bed or bigger.",
+        "text": "Makers usually go by height, not age. Nearly every crib we have a stopping point for says 35 in tall, or when your child can climb out. After that, many convert to a toddler bed or bigger.",
         "refs": []
       },
       {

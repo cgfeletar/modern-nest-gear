@@ -78,9 +78,14 @@
       "value": 2002,
       "source": "https://oeufnyc.com/products/classic-crib",
       "note": "Oeuf's first design"
+    },
+    "useLimit": {
+      "value": "Child can climb out, or reaches 35 in",
+      "source": "https://cdn.shopify.com/s/files/1/1918/2975/files/AI__70603_RevA1_Classic_Crib_Sides_3CR001_-_wood_legs.pdf"
     }
   },
   "conflicts": [],
+  "manualUrl": "https://cdn.shopify.com/s/files/1/1918/2975/files/AI__70603_RevA1_Classic_Crib_Sides_3CR001_-_wood_legs.pdf",
   "addOns": [
     {
       "name": "Oeuf Dual Firm crib mattress",

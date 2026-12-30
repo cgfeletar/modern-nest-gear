@@ -44,8 +44,9 @@
       "source": "https://happiestbaby.com/pages/snoo"
     },
     "rocks": {
-      "value": "Responds to crying with motion and white noise; 5 levels",
-      "source": "https://babylist.com/gp/happiest-baby-snoo-smart-sleeper-bassinet/18388/52298"
+      "value": "Responds to crying with motion and white noise; 4 levels above a gentle baseline",
+      "source": "https://www.happiestbaby.com/pages/fda",
+      "note": "Happiest Baby's help center also says 4 levels. Its product page says both 4 and 5"
     },
     "meshSides": {
       "value": true,

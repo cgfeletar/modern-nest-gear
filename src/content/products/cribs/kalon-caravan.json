@@ -10,7 +10,7 @@
     "status": "none",
     "checkedAt": "2026-12-06"
   },
-  "productUrl": "https://kalonstudios.com/shop/caravan-crib/",
+  "productUrl": "https://kalonstudios.com/shop/caravan/caravan-crib/",
   "retailers": [
     {
       "name": "Modern Nursery",
@@ -24,38 +24,44 @@
         30,
         34
       ],
-      "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1"
+      "source": "https://kalonstudios.com/shop/caravan/caravan-crib/"
     },
     "mattressSize": {
       "value": "Standard crib mattress, at least 27 1/4 × 51 5/8 in, 4 to 6 in thick",
-      "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1"
+      "source": "https://kalonstudios.com/shop/caravan/caravan-crib/"
     },
     "mattressPositions": {
       "value": 2,
-      "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1",
+      "source": "https://kalonstudios.com/shop/caravan/caravan-crib/",
       "note": "Mattress support 18.7 in or 7.5 in from the floor"
     },
     "convertsTo": {
       "value": "Three-walled toddler bed as-is; Caravan Divan with conversion kit (sold separately)",
-      "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1"
+      "source": "https://kalonstudios.com/shop/caravan/caravan-crib/"
     },
     "material": {
       "value": "Solid ash, white oak or black walnut; plant-based oil/wax finish",
-      "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1"
+      "source": "https://kalonstudios.com/shop/caravan/caravan-crib/"
     },
     "conversionKits": {
       "value": "Toddler bed needs no kit; Divan kit sold separately",
-      "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1"
+      "source": "https://kalonstudios.com/shop/caravan/caravan-crib/"
     },
     "bigKidBed": {
       "value": false,
-      "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1",
+      "source": "https://kalonstudios.com/shop/caravan/caravan-crib/",
       "note": "Not one of the beds listed"
     },
     "lowestMattressIn": {
       "value": 7.5,
-      "source": "https://kalonstudios.com/shop/caravan-crib/?pp=1"
+      "source": "https://kalonstudios.com/shop/caravan/caravan-crib/"
+    },
+    "useLimit": {
+      "value": "Child can climb out",
+      "source": "https://kalonstudios.com/wp-content/uploads/2023/04/Assembly-Booklet-Caravan.pdf",
+      "note": "Kalon doesn't give a height"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://kalonstudios.com/wp-content/uploads/2023/04/Assembly-Booklet-Caravan.pdf"
 }

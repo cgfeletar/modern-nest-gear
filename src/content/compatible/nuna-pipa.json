@@ -210,11 +210,22 @@
     {
       "product": "baby-jogger-city-select-2",
       "fit": "adapter",
-      "by": "Babylist",
-      "source": "https://www.babylist.com/gp/baby-jogger-city-select-2-stroller/22658/882947",
+      "by": "Baby Jogger",
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/bbj_stroller_ics_compatibility_chart_apr_2026pdf",
       "models": [
         "rx"
-      ]
+      ],
+      "note": "With Baby Jogger adapter 2013551"
+    },
+    {
+      "product": "baby-jogger-city-mini-gt2-double",
+      "fit": "adapter",
+      "by": "Baby Jogger",
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/bbj_stroller_ics_compatibility_chart_apr_2026pdf",
+      "models": [
+        "rx"
+      ],
+      "note": "With Baby Jogger adapter 2104669, and only with the canopy off. The chart also has the PIPA Lite models. It says no to the original PIPA and the PIPA aire"
     },
     {
       "product": "stokke-yoyo3",
@@ -232,11 +243,11 @@
       "product": "bumbleride-indie-twin",
       "fit": "adapter",
       "by": "Bumbleride",
-      "source": "https://bumbleride.com/collections/indie-twin-accessories/products/indie-twin-car-seat-adapter-single-maxi-cosi-cybex-nuna",
+      "source": "https://bumbleride.com/products/indie-twin-car-seat-adapter-single-clek-maxi-cosi-cybex-nuna",
       "models": [
         "aire-rx"
       ],
-      "note": "Bumbleride's list also has the PIPA Lite models. The PIPA and PIPA rx aren't on it, and Strolleria says Bumbleride doesn't recommend them"
+      "note": "Bumbleride's list also has the PIPA aire and the PIPA Lite models. The PIPA and PIPA rx aren't on it, and Strolleria says Bumbleride doesn't recommend them"
     },
     {
       "product": "zoe-twin-v3",

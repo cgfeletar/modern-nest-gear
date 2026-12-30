@@ -41,8 +41,8 @@
     },
     "weightLimitLb": {
       "value": 50,
-      "source": "https://manualzz.com/doc/54767202/delta-children-essex-4-in-1-convertible-crib-assembly-ins...",
-      "note": "Crib and toddler bed"
+      "source": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/44007-W103150_F_-Essex4in1Crib_5cd55020-b9e0-44f2-8cc5-012d4ebc0f57.pdf",
+      "note": "Toddler bed. Delta gives no limit for the crib"
     },
     "convertsTo": {
       "value": "Toddler bed, daybed and sofa (daybed rail included; toddler guardrail 0094 sold separately)",
@@ -71,8 +71,9 @@
     },
     "useLimit": {
       "value": "Crib: child begins to climb out, or reaches 35 in",
-      "source": "https://manualzz.com/doc/54767202/delta-children-essex-4-in-1-convertible-crib-assembly-ins..."
+      "source": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/44007-W103150_F_-Essex4in1Crib_5cd55020-b9e0-44f2-8cc5-012d4ebc0f57.pdf"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/44007-W103150_F_-Essex4in1Crib_5cd55020-b9e0-44f2-8cc5-012d4ebc0f57.pdf"
 }

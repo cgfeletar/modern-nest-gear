@@ -108,11 +108,13 @@
     {
       "product": "baby-jogger-city-select-2",
       "fit": "adapter",
-      "by": "Babylist",
-      "source": "https://www.babylist.com/gp/baby-jogger-city-select-2-stroller/22658/882947",
+      "by": "Baby Jogger",
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/bbj_stroller_ics_compatibility_chart_apr_2026pdf",
       "models": [
-        "kf30"
-      ]
+        "kf30",
+        "kf35"
+      ],
+      "note": "With Baby Jogger adapter 1967361"
     },
     {
       "product": "cybex-gazelle-s",
@@ -120,6 +122,17 @@
       "by": "Babylist",
       "source": "https://babylist.com/hello-baby/strollers-compatible-with-graco-snugride-car-seat-series",
       "note": "Sold as the Graco/Chicco/Peg Perego adapter"
+    },
+    {
+      "product": "bob-revolution-flex-3",
+      "fit": "adapter",
+      "by": "BOB Gear",
+      "source": "https://www.bobgear.com/carseatadapters",
+      "models": [
+        "kf30",
+        "kf35"
+      ],
+      "note": "With BOB adapter S12045900"
     },
     {
       "product": "bob-revolution-flex-3-duallie",

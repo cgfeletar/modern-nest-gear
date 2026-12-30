@@ -10,7 +10,7 @@
     "status": "none",
     "checkedAt": "2026-12-05"
   },
-  "productUrl": "https://www.joolz.com/",
+  "productUrl": "https://www.joolz.com/us/en/strollers/440200-M.html",
   "retailers": [
     {
       "name": "Target",
@@ -24,21 +24,21 @@
     },
     "foldedIn": {
       "value": [
-        20.9,
-        17.3,
-        9.2
+        20.87,
+        17.32,
+        9.06
       ],
-      "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383",
-      "note": "Listed as 9.2 H × 17.3 W × 20.9 D"
+      "source": "https://www.joolz.com/us/en/strollers/440200-M.html",
+      "note": "Joolz's manual says 20.9 × 17.5 × 9.3"
     },
     "unfoldedIn": {
       "value": [
-        33.5,
-        17.7,
-        41.9
+        33.46,
+        17.72,
+        42.13
       ],
-      "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383",
-      "note": "Listed as 41.9 H × 17.7 W × 33.5 D"
+      "source": "https://www.joolz.com/us/en/strollers/440200-M.html",
+      "note": "Joolz's manual says 33.5 × 17.5 × 41.9"
     },
     "seatLimitLb": {
       "value": 50,
@@ -100,7 +100,7 @@
     },
     "warranty": {
       "value": "2 years, or 10 years if registered within 6 months",
-      "source": "https://www.babylist.com/gp/joolz-aer2-stroller/75214/2674032.md"
+      "source": "https://www.joolz.com/us/en/strollers/440200-M.html"
     },
     "includes": {
       "value": "Travel pouch",
@@ -108,11 +108,11 @@
     },
     "frontWheelIn": {
       "value": 5.7,
-      "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383"
+      "source": "https://www.joolz.com/us/en/strollers/440200-M.html"
     },
     "rearWheelIn": {
       "value": 6.1,
-      "source": "https://www.target.com/p/joolz-aer2-buggy-lightweight-stroller/-/A-1011948383"
+      "source": "https://www.joolz.com/us/en/strollers/440200-M.html"
     },
     "carSeatCompat": {
       "value": "Select Nuna, Cybex and Maxi-Cosi with Joolz Aer2 adapters (sold separately). Joolz recalled those adapters in June 2026; the stroller itself is not part of the recall",

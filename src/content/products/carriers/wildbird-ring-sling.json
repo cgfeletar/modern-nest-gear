@@ -10,7 +10,7 @@
     "status": "none",
     "checkedAt": "2026-12-06"
   },
-  "productUrl": "https://wildbird.co/collections/slings",
+  "productUrl": "https://wildbird.co/products/sparrow-ring-sling",
   "retailers": [
     {
       "name": "Target",
@@ -35,7 +35,7 @@
     },
     "wearerSizes": {
       "value": "Standard 74 in fits most; long 90 in for plus-size or 6 ft+",
-      "source": "https://wildbird.co/products/sparrow-solid"
+      "source": "https://wildbird.co/products/sparrow-ring-sling"
     },
     "positions": {
       "value": "Front and hip",
@@ -59,7 +59,7 @@
     },
     "hipHealthy": {
       "value": true,
-      "source": "https://www.target.com/p/-/A-80337064"
+      "source": "https://wildbird.co/products/sparrow-ring-sling"
     },
     "machineWashable": {
       "value": true,
@@ -68,8 +68,8 @@
     },
     "backCarry": {
       "value": false,
-      "source": "https://wildbird.co/",
-      "note": "Not one of the positions listed"
+      "source": "https://wildbird.co/products/sparrow-ring-sling",
+      "note": "The product page says front or hip. WildBird's slings collection page also says back"
     }
   },
   "conflicts": []

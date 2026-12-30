@@ -64,7 +64,7 @@
     "wheels": {
       "value": true,
       "source": "https://davincibaby.com/products/charlie-folding-portable-3-in-1-mini-crib",
-      "note": "Wheels lock to keep the crib in place"
+      "note": "Wheels lock to keep the crib in place. The manual says to remove them when baby can stand up"
     },
     "greenguardGold": {
       "value": true,
@@ -93,6 +93,7 @@
     }
   },
   "conflicts": [],
+  "manualUrl": "https://images.salsify.com/image/upload/s--QU5JVK6_--/fl_attachment/qn0memo0uslxjuezcxzd.pdf",
   "addOns": [
     {
       "name": "Twin/full-size bed kit (M5789)",
