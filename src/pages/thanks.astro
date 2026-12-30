@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { getLiveCategories } from '../lib/catalog';
+const categories = await getLiveCategories();
+---
+<Base title="Got it, thanks" description="Your product suggestion was sent to Modern Nest Gear." noindex>
+  <div class="wrap stack page">
+    <section class="prose">
+      <h1>Got it, thanks</h1>
+      <p class="lede">We'll look up the specs and add it within 48 hours. If you left your email, we'll tell you when it's up, or if we couldn't find numbers we can source.</p>
+      <div class="chips">{categories.map((c) => <a class="chip" href={`/${c.slug}`}>{c.name}</a>)}</div>
+    </section>
+  </div>
+</Base>
+<style>.page { padding-top: 2rem; } .chips { display: flex; flex-wrap: wrap; gap: 0.625rem; }</style>

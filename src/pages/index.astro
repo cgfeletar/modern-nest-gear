@@ -41,19 +41,25 @@ for (const c of categories) {
   cats.push({ c, n: products.length, range, views, catLists, img: photo(`categories/${c.slug}`) });
 }
 
-// The row of standout numbers under the hero: the extreme value in each category
-// (see standouts in home.json), each linked to its sourced product page.
-type Standout = { category: string; spec: string; dim?: number; pick: 'min' | 'max'; unit: string; label: string };
-const standouts = (home.standouts as Standout[]).flatMap((s) => {
+// The row under the hero: the types people shop for most (see standouts in home.json).
+// Either how many products are on a shortlist, or the extreme value in a category with the product it belongs to.
+type Standout = { label: string; list?: string; text?: string; category?: string; subtype?: string; spec?: string; dim?: number; pick?: 'min' | 'max'; unit?: string };
+interface Shown { label: string; value: number; unit?: string; text?: string; href: string }
+const standouts = (home.standouts as Standout[]).flatMap((s): Shown[] => {
+  if (s.list) {
+    const found = lists.find(({ list }) => list.id === s.list);
+    return found ? [{ label: s.label, value: found.products.length, text: s.text, href: bestHref(found.list) }] : [];
+  }
   const best = live
-    .filter((p) => p.data.category === s.category)
+    .filter((p) => p.data.category === s.category && (!s.subtype || p.data.subtype === s.subtype)
+      && !['Newer version out', 'Discontinued'].includes(String(p.data.specs.status?.value)))
     .flatMap((product) => {
-      const v = product.data.specs[s.spec]?.value;
+      const v = product.data.specs[s.spec!]?.value;
       const value = s.dim !== undefined && Array.isArray(v) ? v[s.dim] : v;
       return typeof value === 'number' ? [{ product, value }] : [];
     })
     .sort((a, b) => (s.pick === 'min' ? a.value - b.value : b.value - a.value))[0];
-  return best ? [{ ...s, ...best }] : [];
+  return best ? [{ label: s.label, value: best.value, unit: s.unit, text: best.product.data.name, href: productHref(best.product) }] : [];
 });
 
 const specCount = all.reduce((t, p) => t + Object.keys(p.data.specs).length, 0);
@@ -87,13 +93,13 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
   </section>
 
   {standouts.length > 0 && (
-    <section class="standouts" aria-label="Standout numbers from our tables">
+    <section class="standouts" aria-label="Popular searches">
       <ul class="wrap standout-row" role="list">
         {standouts.map((s) => (
-          <li><a class="standout" href={productHref(s.product)}>
+          <li><a class="standout" href={s.href}>
             <span class="standout-label">{s.label}</span>
-            <span class="standout-num num">{num(s.value)}<span class="unit">{s.unit}</span></span>
-            <span class="standout-name">{s.product.data.name}</span>
+            <span class="standout-num num">{num(s.value)}{s.unit && <span class="unit">{s.unit}</span>}</span>
+            <span class="standout-name">{s.text}</span>
           </a></li>
         ))}
       </ul>
@@ -125,7 +131,6 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
   <section class="band" aria-labelledby="band-h">
     <div class="wrap band-grid">
       <div>
-        <p class="eyebrow band-eyebrow">{home.bandEyebrow}</p>
         <h2 id="band-h">{home.bandHeading}</h2>
         <p>{home.bandText}</p>
         <a class="btn btn-cream" href="/how-we-get-our-numbers">How we get our numbers</a>
@@ -218,7 +223,6 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
   .band-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 3rem 5rem; align-items: center; }
   .band h2 { color: var(--color-bg); font-size: clamp(2rem, 1.4rem + 2.4vw, 3.25rem); line-height: 1.08; margin: 0 0 1rem; }
   .band p { max-width: 36rem; margin: 0 0 1.75rem; color: #E8EDE6; }
-  .band-eyebrow { color: var(--color-tan); }
   .btn-cream { background: var(--color-bg); color: var(--color-ink); }
   .btn-cream:hover { background: #fff; color: var(--color-ink); }
   .band-stats { margin: 0; display: grid; gap: 0; }

@@ -1,9 +1,9 @@
 ---
-interface Props { label: string; value: string; unit?: string }
-const { label, value, unit } = Astro.props;
-const long = value.length > 7;
+interface Props { label: string; value: string; unit?: string; /** A sentence rather than a number: set smaller, in body type. */ words?: boolean }
+const { label, value, unit, words = false } = Astro.props;
+const long = !words && value.length > 7;
 ---
 <div class="card stat">
   <p class="stat-label">{label}</p>
-  <p class:list={["stat-value", { long }]}>{value}{unit && <span class="unit"> {unit}</span>}</p>
+  <p class:list={["stat-value", { long, words }]}>{value}{unit && <span class="unit"> {unit}</span>}</p>
 </div>

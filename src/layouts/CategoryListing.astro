@@ -5,6 +5,7 @@ import Disclosure from '../components/Disclosure.astro';
 import Stat from '../components/Stat.astro';
 import JsonLd from '../components/JsonLd.astro';
 import CategoryTable from '../components/CategoryTable';
+import SuggestProduct from '../components/SuggestProduct.astro';
 import type { Category, View } from '../lib/categories';
 import { getProducts, inView, getPublishedLists, productHref, bestHref, formatValue, sortValue, meets, monthYear } from '../lib/catalog';
 import { compareHref, getComparisons } from '../lib/compare';
@@ -96,6 +97,8 @@ const itemList = {
       <CategoryTable client:visible noun={noun} columns={columns} rows={rows} filters={quick.map(({ id, label, spec }) => ({ id, label, spec }))} defaultSort={{ key: cat.defaultSort.spec, dir: cat.defaultSort.dir }} />
       <p class="small muted">Open any {cat.singular} for every spec and a link to where each number came from. A dash means we haven't found it yet, not that the answer is no.</p>
     </section>
+
+    <SuggestProduct cat={cat} page={heading} />
 
     {lists.length > 0 && (
       <section aria-labelledby="lists-h" class="stack-sm">

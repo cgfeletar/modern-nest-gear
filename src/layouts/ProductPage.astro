@@ -9,7 +9,7 @@ import VersionCompare from '../components/VersionCompare.astro';
 import AddItUp from '../components/AddItUp.astro';
 import CategoryIcon from '../components/CategoryIcon.astro';
 import JsonLd from '../components/JsonLd.astro';
-import { categoryBySlug } from '../lib/categories';
+import { categoryBySlug, PRICE_GROUP } from '../lib/categories';
 import { getProducts, getPublishedLists, getVersionPair, productHref, bestHref, formatValue, formatWithUnit, fullDate, fieldOf, usd, type Product } from '../lib/catalog';
 import { compareHref, getComparisons } from '../lib/compare';
 
@@ -18,7 +18,21 @@ const { product } = Astro.props;
 const p = product.data;
 const cat = categoryBySlug[p.category];
 const agency = cat.recallAgency ?? 'CPSC';
-const stats = cat.fields.filter((f) => f.stat && p.specs[f.key]).slice(0, 6);
+// Four boxes, two by two: the category's headline specs first, then other measurements, then short written specs, if some are missing.
+// Numbers go before words so neighbors are about the same height.
+const has = cat.fields.filter((f) => p.specs[f.key]);
+const spare = has.filter((f) => !f.stat && f.group !== PRICE_GROUP);
+const extra = [
+  ...spare.filter((f) => f.table && ['number', 'dims', 'range'].includes(f.type)),
+  ...spare.filter((f) => f.type === 'text' && String(p.specs[f.key].value).length <= 60),
+];
+const stats = [...has.filter((f) => f.stat), ...extra].slice(0, 4).sort((a, b) => Number(a.type === 'text') - Number(b.type === 'text'));
+// The kit details in brackets are in the full specs below. Limits are never shortened.
+const BRIEF = new Set(['convertsTo', 'material']);
+const statText = (f: (typeof stats)[number]) => {
+  const text = formatValue(f, p.specs[f.key].value);
+  return BRIEF.has(f.key) ? text.replace(/\s*\([^)]*\)/g, '').trim() : text;
+};
 const views = (cat.views ?? []).filter((v) => v.includes(p));
 const lists = (await getPublishedLists(p.category)).filter(({ products }) => products.some((x) => x.id === product.id));
 const comparisons = await getComparisons({ product });
@@ -74,7 +88,7 @@ const productLd = {
         </div>
         {stats.length > 0 && (
           <div class="stats">
-            {stats.map((f) => <Stat label={f.short ?? f.label} value={formatValue(f, p.specs[f.key].value)} unit={f.unit === 'years' ? 'years' : f.unit} />)}
+            {stats.map((f) => <Stat label={f.short ?? f.label} value={statText(f)} unit={f.unit === 'years' ? 'years' : f.unit} words={f.type === 'text'} />)}
           </div>
         )}
         {p.recall.status !== 'open' && (
@@ -178,7 +192,8 @@ const productLd = {
   .head { flex: 1 1 30rem; display: flex; flex-direction: column; gap: 1.25rem; }
   .head h1 { margin-bottom: 0.75rem; }
   .head .lede { margin: 0; }
-  .stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); gap: 0.75rem; }
+  .stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+  .stats > :global(:last-child:nth-child(odd)) { grid-column: 1 / -1; }
   .newer, .gone { margin: 0.75rem 0 0; }
   .gone { color: var(--color-muted); }
   .price { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.75rem; }
