@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Convertible",
   "summary": "A grow-with-me chair that holds up to 220 lb once the tray and harness come off. The removable plastic parts go in the dishwasher.",
-  "lastChecked": "2026-12-07",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "resolved",
     "checkedAt": "2026-12-07",
@@ -17,10 +17,6 @@
     {
       "name": "Pottery Barn Kids",
       "url": "https://potterybarnkids.com/products/nuna-zaaz-high-chair/?pkey=cnuna"
-    },
-    {
-      "name": "Strolleria",
-      "url": "https://strolleria.com/products/nuna-zaaz-high-chair"
     }
   ],
   "specs": {
@@ -82,5 +78,6 @@
       "note": "Air foam cushion"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://dl.nunababy.eu/Instruction_Manual/US/ZAAZ/Nuna_ZAAZ_UserManual_US.pdf"
 }

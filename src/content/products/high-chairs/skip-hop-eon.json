@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Convertible",
   "summary": "High chair, two kinds of booster and a big-kid chair rated to 80 lb. The tray insert goes in the dishwasher, and the legs are FSC-certified wood.",
-  "lastChecked": "2026-12-28",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-15"
@@ -98,5 +98,6 @@
       "source": "https://api.carters.com/skiphop-infant-feeding/194135799806.html"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://cdn.bfldr.com/7AQFZOE0/at/63rffc5fsmfmnv886mt7mh2b/9M494410-04_EON_4-in-1_High_Chair_INS_US-CAN_Web_011624.pdf"
 }

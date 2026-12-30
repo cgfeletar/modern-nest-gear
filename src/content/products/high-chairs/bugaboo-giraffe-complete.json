@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Convertible",
   "summary": "An 11 lb beechwood chair that comes with its baby set and tray. Rated to 33 lb as a high chair and 220 lb as a plain chair.",
-  "lastChecked": "2026-12-28",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "resolved",
     "checkedAt": "2026-12-07",
@@ -31,11 +31,12 @@
         30.1
       ],
       "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html",
-      "note": "Listed as 23.2 × 21.1 × 30.1 in (L × W × H), in use. 33.5 in high with the baby set"
+      "note": "The chair on its own, listed as 23.2 × 21.1 × 30.1 in (L × W × H). 33.5 in high with the baby set, and 25.2 in long with the tray"
     },
     "weightLb": {
       "value": 11,
-      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html"
+      "source": "https://www.bugaboo.com/us-en/high-chair/bugaboo-giraffe/bugaboo-giraffe-complete-2025-na-neutral-wood-white-PV008229.html",
+      "note": "Bugaboo also gives 11 lb for the chair sold on its own. It lists the baby set (1.59 lb) and tray (1.19 lb) separately"
     },
     "weightLimitLb": {
       "value": 33,
@@ -61,7 +62,8 @@
     },
     "trayDishwasher": {
       "value": true,
-      "source": "https://www.bloomingdales.com/shop/product/p?ID=5677035"
+      "source": "https://www.bugaboo.com/us-en/high-chair/accessories/bugaboo-giraffe-tray-black-200003002.html",
+      "note": "Up to 149°F"
     },
     "convertsToToddler": {
       "value": true,

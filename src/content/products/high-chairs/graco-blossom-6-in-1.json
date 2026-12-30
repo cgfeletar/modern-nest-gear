@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Convertible",
   "summary": "Six heights, three recline positions and wheels, rated to 40 lb as a high chair and 60 lb as a toddler booster. It can also seat two kids at once.",
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-15"
@@ -41,11 +41,12 @@
     "chairLimitLb": {
       "value": 60,
       "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html",
-      "note": "As a toddler booster"
+      "note": "As a toddler booster. The manual gives the same limit for the youth chair"
     },
     "ageRange": {
       "value": "Up to 6 years",
-      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html"
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/blossom-6-in-1-convertible-high-chair/SAP_1925913.html",
+      "note": "Graco's manual says up to 3 years as a high chair"
     },
     "heightPositions": {
       "value": 6,
@@ -102,5 +103,6 @@
       "note": "Machine washable"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://s7d2.scene7.com/is/content/Newellsync/116846"
 }

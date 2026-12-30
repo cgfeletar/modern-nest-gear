@@ -5,12 +5,12 @@
   "category": "high-chairs",
   "subtype": "Compact",
   "summary": "Folds flat to 9 in and weighs 15 lb, with a 50 lb limit. The tray swings open to one side, and its insert goes in the dishwasher.",
-  "lastChecked": "2026-12-07",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-07"
   },
-  "productUrl": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray",
+  "productUrl": "https://www.joovy.com/products/nook-highchair-compact-fold-swing-open-tray-black-1",
   "retailers": [
     {
       "name": "Target",
@@ -28,7 +28,7 @@
         32,
         41
       ],
-      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray",
+      "source": "https://www.joovy.com/products/nook-highchair-compact-fold-swing-open-tray-black-1",
       "note": "Listed as 41 in H × 23.5 in W × 32 in L"
     },
     "foldedIn": {
@@ -37,39 +37,41 @@
         28.5,
         9
       ],
-      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray",
+      "source": "https://www.joovy.com/products/nook-highchair-compact-fold-swing-open-tray-black-1",
       "note": "Listed as 9 in H × 23.5 in W × 28.5 in L"
     },
     "weightLb": {
       "value": 15,
-      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray"
+      "source": "https://www.joovy.com/products/nook-highchair-compact-fold-swing-open-tray-black-1"
     },
     "weightLimitLb": {
       "value": 50,
-      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray"
+      "source": "https://www.joovy.com/products/nook-highchair-compact-fold-swing-open-tray-black-1"
     },
     "ageRange": {
       "value": "From 6 months, up to 50 lb",
-      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray"
+      "source": "https://www.joovy.com/products/nook-highchair-compact-fold-swing-open-tray-black-1",
+      "note": "Joovy's manual says up to 4 years"
     },
     "harnessPoints": {
       "value": 5,
-      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray"
+      "source": "https://www.joovy.com/products/nook-highchair-compact-fold-swing-open-tray-black-1"
     },
     "folds": {
       "value": true,
-      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray"
+      "source": "https://www.joovy.com/products/nook-highchair-compact-fold-swing-open-tray-black-1"
     },
     "trayIncluded": {
       "value": true,
-      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray",
+      "source": "https://www.joovy.com/products/nook-highchair-compact-fold-swing-open-tray-black-1",
       "note": "Four depth positions"
     },
     "trayDishwasher": {
       "value": true,
-      "source": "https://joovy.com/products/nook-high-chair-compact-fold-swing-open-tray",
+      "source": "https://www.joovy.com/products/nook-highchair-compact-fold-swing-open-tray-black-1",
       "note": "The removable tray insert"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://cdn.shopify.com/s/files/1/0738/3387/3636/files/16_5_2-Nook-New-Trilingual-Manual.pdf"
 }

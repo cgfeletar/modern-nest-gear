@@ -5,7 +5,7 @@
   "category": "high-chairs",
   "subtype": "Convertible",
   "summary": "Ten pounds of plastic seat on beechwood legs, rated to 30 lb as a high chair. The tray goes on the dishwasher's top rack; booster and play chair kits cost extra.",
-  "lastChecked": "2026-12-28",
+  "lastChecked": "2026-12-29",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-07"
@@ -37,7 +37,8 @@
     },
     "weightLimitLb": {
       "value": 30,
-      "source": "https://help.meetlalo.com/category/ptdyfz406n-the-chair"
+      "source": "https://help.meetlalo.com/article/v3ssawux23-weight-limit",
+      "note": "Lalo's manual says 33 lb; its help center says 30"
     },
     "chairLimitLb": {
       "value": 200,
@@ -45,8 +46,9 @@
       "note": "As the Play Chair, with conversion legs sold separately"
     },
     "ageRange": {
-      "value": "4 months (when they can sit up on their own) up to 3 years",
-      "source": "https://babylist.com/gp/lalo-3-in-1-high-chair-kit/52748/1982358"
+      "value": "From about 4 to 6 months",
+      "source": "https://help.meetlalo.com/article/xb770knpap-what-age-is-the-chair-designed-for",
+      "note": "Lalo's manual says to wait until the child can sit up unaided. We found no upper age from Lalo; Babylist says up to 3 years"
     },
     "harnessPoints": {
       "value": 5,
@@ -71,8 +73,8 @@
       "source": "https://help.meetlalo.com/article/9cp1k5x873-what-s-included-with-the-purchase-of-the-chair"
     },
     "material": {
-      "value": "Plastic seat; FSC-certified beech legs",
-      "source": "https://www.meetlalo.com/products/the-chair"
+      "value": "ABS plastic seat; FSC-certified beechwood legs",
+      "source": "https://potterybarnkids.com/products/lalo-the-chair"
     },
     "priceUsd": {
       "value": 225,
@@ -124,5 +126,6 @@
       "source": "https://help.meetlalo.com/article/9cp1k5x873-what-s-included-with-the-purchase-of-the-chair"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/The_Chair_Manual.pdf"
 }
