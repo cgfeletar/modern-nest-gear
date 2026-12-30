@@ -4,10 +4,12 @@
   "h1": "Baby registry checklist: just the big gear",
   "lede": "Six big buys, and the one number to check on each before you add it. No bottles, no wipes, no 90-item list. Those are easy to buy later. A 30 lb box is annoying to return.",
   "checklistHeading": "The checklist",
-  "checklistNote": "Each range runs from the lowest to the highest number we list. Tap a number to see the product it belongs to and the source.",
+  "checklistNote": "Your picks save in this browser, on this device. We never see them.",
+  "checklistNoSave": "This browser won't save your picks, so print the list before you leave.",
+  "numbersNote": "Each number range runs from the lowest to the highest we list. Tap a number to see the product it belongs to and the source.",
   "items": [
     {
-      "id": "strollers", "name": "Stroller", "question": "Can you lift it?",
+      "id": "strollers", "name": "Stroller", "allText": "All strollers", "question": "Can you lift it?",
       "spec": "weightLb", "unit": "lb", "lowest": "lightest", "highest": "heaviest",
       "href": "/strollers", "linkText": "Compare {n} strollers",
       "does": "Carries the kid, the bag and whatever you picked up on the way. Weight tells you about stairs. Folded size tells you about your trunk, so check that next.",
@@ -16,7 +18,7 @@
       "lists": ["lightweight-strollers", "strollers-for-tall-parents"]
     },
     {
-      "id": "car-seats", "name": "Infant car seat", "question": "What does it weigh without the base?",
+      "id": "car-seats", "name": "Infant car seat", "allText": "All infant car seats", "question": "What does it weigh without the base?",
       "subtypes": ["Infant"], "spec": "carrierWeightLb", "unit": "lb", "lowest": "lightest", "highest": "heaviest",
       "href": "/car-seats/infant", "linkText": "Compare {n} infant car seats",
       "does": "Rides rear-facing in the car. The seat lifts out with a handle, so you're carrying that weight plus the baby.",
@@ -25,7 +27,7 @@
       "lists": ["car-seats-three-across"]
     },
     {
-      "id": "bassinets", "name": "Bassinet", "question": "What's the weight limit?",
+      "id": "bassinets", "name": "Bassinet", "allText": "All bassinets", "question": "What's the weight limit?",
       "spec": "weightLimitLb", "unit": "lb", "lowest": "lowest limit", "highest": "highest limit",
       "href": "/bassinets", "linkText": "Compare {n} bassinets",
       "does": "A small bed that fits next to yours for the first few months. It has the shortest run of anything here, so check the limit before the price.",
@@ -34,7 +36,7 @@
       "lists": []
     },
     {
-      "id": "cribs", "name": "Crib", "question": "How long is it along the wall?",
+      "id": "cribs", "name": "Crib", "allText": "All cribs", "question": "How long is it along the wall?",
       "spec": "footprintIn", "dim": 0, "unit": "in", "lowest": "shortest", "highest": "longest",
       "href": "/cribs", "linkText": "Compare {n} cribs",
       "does": "The bed after the bassinet, or instead of it. Mini cribs are over a foot shorter and take a smaller mattress.",
@@ -43,7 +45,7 @@
       "lists": ["cribs-for-small-spaces", "cribs-that-become-a-big-kid-bed"]
     },
     {
-      "id": "carriers", "name": "Carrier", "question": "What's the minimum weight for baby?",
+      "id": "carriers", "name": "Carrier", "allText": "All carriers", "question": "What's the minimum weight for baby?",
       "spec": "childWeightLb", "dim": 0, "unit": "lb", "lowest": "lowest minimum", "highest": "highest minimum",
       "href": "/carriers", "linkText": "Compare {n} carriers",
       "does": "Holds the baby on you so you get both hands back. Check the waist and wearer sizes too, since you're wearing half of it.",
@@ -52,7 +54,7 @@
       "lists": ["carriers-for-toddlers"]
     },
     {
-      "id": "high-chairs", "name": "High chair", "question": "Can you carry it?",
+      "id": "high-chairs", "name": "High chair", "allText": "All high chairs", "question": "Can you carry it?",
       "spec": "weightLb", "unit": "lb", "lowest": "lightest", "highest": "heaviest",
       "href": "/high-chairs", "linkText": "Compare {n} high chairs",
       "does": "Gets the kid up to the table once solids start. The lightest ones clamp to the table or strap to a chair you already own.",
