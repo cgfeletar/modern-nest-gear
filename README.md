@@ -1,6 +1,6 @@
 # Modern Nest Gear
 
-Baby gear compared by the numbers: side-by-side specs for strollers, car seats, carriers, bassinets, cribs, high chairs and nursery chairs, with a source for every spec. modernnestgear.com
+Baby gear compared by the numbers: side-by-side specs for strollers, car seats, carriers, bassinets, cribs and high chairs, with a source for every spec. modernnestgear.com
 
 Built from Caitlyn's [site-starter](https://github.com/cgfeletar/website-builder) (Astro, Netlify).
 

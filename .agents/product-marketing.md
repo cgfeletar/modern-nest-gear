@@ -56,7 +56,7 @@ This is not a local business. It's a spec-comparison site for baby gear that ear
 
 ## Site scope
 
-- Launch categories (7): strollers, bassinets, car seats, carriers, cribs, nursery chairs, high chairs.
+- Launch categories (6): strollers, bassinets, car seats, carriers, cribs, high chairs. Nursery chairs are skipped for now (Caitlyn, Dec 2026).
 - Launch size: 200+ products, roughly 25 to 40 per category.
 - Pages: home, a hub per category, a page per product, "best for" lists, a small set of head-to-head comparisons, How we get our numbers, affiliate disclosure, privacy, corrections.
 - Must-have features: sortable and filterable spec tables, "best for" lists generated from measurable rules, source link on every spec, "last checked" dates, recall flags, Pinterest-friendly share images.
