@@ -41,6 +41,8 @@ export interface View {
   short: string;
   intro: string;
   includes: (p: { subtype: string; specs: Record<string, { value: unknown }> }) => boolean;
+  /** The six specs on this view's phone cards, when the category's own six don't suit it. */
+  card?: string[];
   /** Table columns this view moves up front, after the first three. */
   lead?: string[];
   /** Show one spec in place of another here, like the two-seat weight on the double page.
@@ -74,6 +76,8 @@ export interface Category {
   subtypes: string[];
   fields: SpecField[];
   filters: Filter[];
+  /** The six specs on each phone card, in order, two to a row. Pick table columns most products fill. */
+  card: string[];
   defaultSort: { spec: string; dir: 'asc' | 'desc' };
   glossary: { term: string; text: string }[];
   views?: View[];
@@ -150,6 +154,7 @@ const base: Category[] = [
       { id: 'onehand', label: 'One-hand fold', spec: 'oneHandFold', op: 'eq', value: true },
       { id: 'double', label: 'Converts to a double', spec: 'convertsToDouble', op: 'eq', value: true },
     ],
+    card: ['weightLb', 'priceUsd', 'foldedIn', 'unfoldedIn', 'seatLimitLb', 'basketLimitLb'],
     defaultSort: { spec: 'weightLb', dir: 'asc' },
     viewsHeading: 'One kid or two?',
     views: [
@@ -227,13 +232,14 @@ const base: Category[] = [
       { id: 'nofr', label: 'No added flame retardants', spec: 'noAddedFr', op: 'eq', value: true },
       { id: 'light', label: 'Carrier 10 lb or less', spec: 'carrierWeightLb', op: 'lte', value: 10 },
     ],
+    card: ['widthIn', 'weightLb', 'rearFacingLb', 'forwardFacingLb', 'expirationYears', 'priceUsd'],
     defaultSort: { spec: 'widthIn', dir: 'asc' },
     recallAgency: 'NHTSA',
     viewsHeading: 'Pick a stage',
     views: [
-      { slug: 'infant', name: 'Infant car seats', short: 'Infant', intro: 'Rear-facing seats with a carry handle, most with a base that stays in the car and a stroller click.', includes: (p) => p.subtype === 'Infant', lead: ['carrierWeightLb', 'rearFacingLb', 'rearFacingMaxHeightIn'] },
+      { slug: 'infant', name: 'Infant car seats', short: 'Infant', intro: 'Rear-facing seats with a carry handle, most with a base that stays in the car and a stroller click.', includes: (p) => p.subtype === 'Infant', card: ['widthIn', 'carrierWeightLb', 'rearFacingLb', 'rearFacingMaxHeightIn', 'faaApproved', 'priceUsd'], lead: ['carrierWeightLb', 'rearFacingLb', 'rearFacingMaxHeightIn'] },
       { slug: 'convertible', name: 'Convertible car seats', short: 'Convertible', intro: 'Seats that go rear-facing, then forward-facing. All-in-ones are here too, and on the booster page.', includes: (p) => p.subtype === 'Convertible' || p.subtype === 'All-in-one' },
-      { slug: 'booster', name: 'Booster seats', short: 'Booster', intro: 'Boosters for big kids, plus the all-in-ones that turn into one.', includes: (p) => p.subtype === 'Booster' || p.subtype === 'All-in-one', lead: ['boosterLb', 'boosterMaxHeightIn', 'latch'] },
+      { slug: 'booster', name: 'Booster seats', short: 'Booster', intro: 'Boosters for big kids, plus the all-in-ones that turn into one.', includes: (p) => p.subtype === 'Booster' || p.subtype === 'All-in-one', card: ['widthIn', 'weightLb', 'boosterLb', 'expirationYears', 'latch', 'priceUsd'], lead: ['boosterLb', 'boosterMaxHeightIn', 'latch'] },
     ],
     glossary: [
       { term: 'Width', text: 'The widest point of the seat, as the manufacturer lists it. Cup holders and side-impact pods can add to it.' },
@@ -287,6 +293,7 @@ const base: Category[] = [
       { id: 'back', label: 'Back carry', spec: 'backCarry', op: 'eq', value: true },
       { id: 'mesh', label: 'Mesh panel', spec: 'meshPanel', op: 'eq', value: true },
     ],
+    card: ['childWeightLb', 'priceUsd', 'facingOut', 'hipCarry', 'backCarry', 'machineWashable'],
     defaultSort: { spec: 'childWeightLb', dir: 'desc' },
     glossary: [
       { term: 'Child weight range', text: 'The smallest and largest child the manufacturer says the carrier is for. Some positions, like facing out or back carry, start later. The product page lists those.' },
@@ -335,6 +342,7 @@ const base: Category[] = [
       { id: 'wheels', label: 'Wheels', spec: 'wheels', op: 'eq', value: true },
       { id: 'side', label: 'Side folds down', spec: 'sideFolds', op: 'eq', value: true },
     ],
+    card: ['weightLimitLb', 'priceUsd', 'dimsIn', 'weightLb', 'meshSides', 'foldsForTravel'],
     defaultSort: { spec: 'weightLimitLb', dir: 'desc' },
     glossary: [
       { term: 'Stop using when', text: 'The manufacturer\'s developmental limit, such as when a baby can roll over or push up. It often comes before the weight limit.' },
@@ -373,6 +381,7 @@ const base: Category[] = [
       { id: 'wheels', label: 'Wheels', spec: 'wheels', op: 'eq', value: true },
       { id: 'big-kid-bed', label: 'Becomes a twin or full bed', spec: 'bigKidBed', op: 'eq', value: true },
     ],
+    card: ['footprintIn', 'priceUsd', 'weightLimitLb', 'mattressPositions', 'bigKidBed', 'greenguardGold'],
     defaultSort: { spec: 'footprintIn', dir: 'asc' },
     glossary: [
       { term: 'GREENGUARD Gold', text: 'A third-party certification for low chemical emissions. We only mark it when the manufacturer lists it.' },
@@ -424,6 +433,7 @@ const base: Category[] = [
       { id: 'dishwasher', label: 'Dishwasher-safe tray', spec: 'trayDishwasher', op: 'eq', value: true },
       { id: 'folds', label: 'Folds', spec: 'folds', op: 'eq', value: true },
     ],
+    card: ['footprintIn', 'priceUsd', 'weightLb', 'weightLimitLb', 'trayDishwasher', 'footrestAdjusts'],
     defaultSort: { spec: 'weightLb', dir: 'asc' },
     glossary: [
       { term: 'Two weight limits', text: 'Grow-with-me chairs list one limit with the baby seat or harness in place and a much higher one as a plain chair. We show both, straight from the manufacturer.' },
@@ -453,6 +463,7 @@ const base: Category[] = [
       { id: 'swivel', label: 'Swivels', spec: 'swivel', op: 'eq', value: true },
       { id: 'performance', label: 'Performance fabric', spec: 'performanceFabric', op: 'eq', value: true },
     ],
+    card: ['dimsIn', 'priceUsd', 'swivel', 'glide', 'performanceFabric', 'recline'],
     defaultSort: { spec: 'dimsIn', dir: 'asc' },
     glossary: [],
   },
