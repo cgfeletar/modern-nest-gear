@@ -250,25 +250,48 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 
 21 cribs as of Dec 6, 2026. The crib table gained five columns: interior size, crib weight, weight limit, "stop using when" and wheels.
 
+Checked against the brands' own US pages, manuals and help centers on Dec 30, 2026. **Ready to add** means the brand answered it but the product file still needs the change. **Ask** means the brand doesn't say, or says two things. Page numbers come from the PDFs' text, so open the page before quoting one. Recalls and "Not added yet" weren't rechecked.
+
 ## Specs to check
-- [ ] **IKEA SNIGLAR:** IKEA's US page gives size, mattress size, the 50 lb max load and "solid beech", but not the number of base heights or whether a side comes off, so those are blank. IKEA's printed guide and its Puerto Rico store page say the base sits at two heights. The link is IKEA's US page for article 502.485.41 (its address oddly says "gulliver"). Swap in a cleaner URL if you find one.
-- [ ] **DaVinci Kalani:** DaVinci's page doesn't say "standard crib mattress" outright (Target's listing does), so mattress size is blank. Interior is 52 × 28 in.
-- [ ] **Babyletto Gelato Mini:** Babyletto says 4 mattress heights. A Babylist answer says 2. We use Babyletto's 4.
-- [ ] **Babyletto Hudson and Lolly:** no "stop using when" rule on Babyletto's pages for the full-size cribs (the minis say 35 in or climbing). Check the manuals.
+- [ ] **IKEA SNIGLAR, ready to add:** 2 base heights, and one side comes off once the child can safely climb in and out. Both are under Product details on https://www.ikea.com/us/en/p/sniglar-crib-beech-50248541/. Use that as the product link and source too; the old "gulliver" address redirects there (same article, 502.485.41).
+- [ ] **DaVinci Kalani, ready to add:** standard full-size crib mattress, at least 27 1/4 × 51 5/8 in. DaVinci's page says it "fits a standard full size mattress", and the manual (p. 9) gives the size: https://images.salsify.com/image/upload/s--MwOmNJeA--/fl_attachment/xcg6vnykfoogwqh2e9dr.pdf
+- [x] **Babyletto Gelato Mini, mattress heights:** Babyletto's page still says 4. No change.
+- [ ] **Babyletto Gelato Mini and Origami Mini, weight limit:** Babyletto disagrees with itself. The Gelato Mini page says 45 lb, which we show. Its help center says 30 lb for mini cribs, as a general guideline from 2020: https://support.babyletto.com/hc/en-us/articles/360056941494-What-is-the-weight-limit-for-your-products. Our rule for limits is to show the lower number and note the other, so this should be 30 lb with a note. Ask Babyletto which is right. (The Origami Mini page wasn't re-read on Dec 30.)
+- [ ] **Babyletto Hudson and Lolly, ready to add:** stop using when the child begins to climb out or reaches 35 in.
+  - Hudson manual, p. 21: https://images.salsify.com/image/upload/s--Kve8DK4x--/fl_attachment/pgvjbwtgh7bp7otmpljw.pdf
+  - Lolly manual, p. 22: https://images.salsify.com/image/upload/s--kv1HR0pG--/fl_attachment/zkzzfuagzzdkxrijiodt.pdf
 
 ## Batch 2
-- [ ] **Delta Children Essex:** Delta's page gives size, weight, 3 heights and GREENGUARD Gold, but no weight limit. The 50 lb comes from Kohl's (Babylist says the same).
-- [ ] **Bloom Alma Grow:** Bloom's own size page lists two cribs without names. We used the "newborn to 2 years (4yr + kit)" entry, 39.5 × 25.5 × 36.6 in, which matches the Grow's description. Worth a glance. Bloom sells it direct, so the "Check price" button goes to Bloom.
-- [ ] **Oeuf Sparrow and Classic:** no crib weight limit on Oeuf's pages. Oeuf gives the toddler bed limit (age 5 to 6 or 45 in) but not one for the crib.
-- [ ] **Nursery Works Vetro:** the only retailer link we have is Perigold.
+- [ ] **Delta Children Essex, weight limit:** our page says 50 lb for "Crib and toddler bed". The two Delta booklets we read (A and F) give 50 lb for the toddler bed only (p. 36) and no crib limit. Delta's product page has no limit either. Booklets B, C and D weren't read. Change the note to toddler bed only, and ask Delta for the crib limit.
+- [ ] **Delta Children Essex, ready to add:** link Delta's own booklet F in place of the manualzz.com copy. It also has the 35 in or climbing rule we already show (p. 26): https://cdn.shopify.com/s/files/1/0522/6912/1736/files/44007-W103150_F_-Essex4in1Crib_5cd55020-b9e0-44f2-8cc5-012d4ebc0f57.pdf
+- [x] **Bloom Alma Grow, size:** Bloom's size page now names each crib and gives 39.5 × 25.5 × 36.6 in for the Alma Grow (https://www.bloombaby.com/pages/alma-cribs). The drawing on the product page shows those as length, width and height. No change.
+- [ ] **Bloom Alma Grow, "stop using when":** blank on our page. A Bloom manual for model 10385 says climbing out or 35 in (p. 13), but it doesn't say whether it's for the US version, and Bloom's product page doesn't link to it. Ask Bloom: https://cdn.shopify.com/s/files/1/0741/5665/t/14/assets/839399932af4--10385-m002-04-alma-grow-IS-new-style-R1-web.pdf
+- [ ] **Oeuf Sparrow and Classic, ready to add:** stop using when the child can climb out or reaches 35 in (p. 1 of both manuals).
+  - Sparrow: https://cdn.shopify.com/s/files/1/1918/2975/files/AI_Sparrow_Crib_v4.pdf
+  - Classic: https://cdn.shopify.com/s/files/1/1918/2975/files/AI__70603_RevA1_Classic_Crib_Sides_3CR001_-_wood_legs.pdf
+- [ ] **Oeuf Sparrow and Classic, weight limit:** not on Oeuf's product pages, FAQ or manuals. Ask Oeuf.
+- [ ] **Oeuf Classic, crib weight:** Oeuf lists the crib at 119 lb but the packed box at 113 lb, so one looks wrong. We show 119. Ask Oeuf.
+- [ ] **Nursery Works Vetro, ready to add:** Nursery Works sells it direct ($9,000, "Ready to Ship" on Dec 30), so it can be a second store link next to Perigold: https://nurseryworks.net/products/vetro-crib
 
 ## Batch 3 (premium)
-- [ ] **Stokke Sleepi Bed:** Stokke's spec panel says "suitable for weight 120 kg / 264 lbs", so that's what the weight limit column shows. It reads like a bed limit, not a crib limit; check the manual and tell me if you'd rather show a dash. Stokke's "What's included" panel ticks the wheels, but the description says wheels are sold separately, so wheels are blank. A "Greenguard" badge shows, but not "Gold", so GREENGUARD Gold is blank. Stokke's 2007 recall was for Sleepi foam mattresses, not the crib.
-- [ ] **Kalon Caravan:** Kalon gives no crib weight or weight limit. The 50 lb on Modern Nursery's page is a retailer number; left blank for now.
-- [ ] **Ubabub Nifty Timber:** specs come from babyletto.com, which sells it under the same parent company. Kalon, Ubabub and the Otto had no CPSC recalls.
+- [ ] **Stokke Sleepi Bed, ready to add:** stop using as a crib when the child can climb out or reaches 35 in (user guide, US section, p. 70; also linked under "How to use / Documents" on the product page): https://www.stokke.com/on/demandware.static/-/Sites-stokke-master-catalog/en_US/v1798612299298/documents/inriverdocuments/1054090%20Stokke%20Sleepi%20V3%20user%20guide%20-%20WEB.pdf
+- [ ] **Stokke Sleepi Bed, weight limit:** Stokke's page and user guide (p. 37) both give 264 lb for the Bed, and neither says whether that's with all sides on. It still reads like a bed limit. Ask Stokke, and decide whether to show a dash until then.
+- [ ] **Stokke Sleepi Bed, wheels:** Stokke's page disagrees with itself. The description says wheels are sold separately, and "What's included" ticks them. We show no wheels. Ask Stokke what's in the US box.
+- [ ] **Stokke Sleepi Bed, GREENGUARD Gold:** we show yes, from Pottery Barn Kids. The badge on Stokke's US page says GREENGUARD, not Gold. Ask Stokke.
+- [ ] **Stokke Sleepi Bed, ready to add:** Stokke's help center confirms the 4 base heights, so it can replace Albee Baby as the source: https://support.stokke.com/hc/en-us/articles/47107436452625-Commonly-requested-measurements
+- Recall note from Dec 6: Stokke's 2007 recall was for Sleepi foam mattresses, not the crib.
+- [ ] **Kalon Caravan, crib weight and weight limit:** neither is on Kalon's product page, tear sheet or manual, so both stay blank. The 50 lb on Modern Nursery's page is a store number. Ask Kalon.
+- [ ] **Kalon Caravan, ready to add:** stop using once the child can climb out; the manual gives no height (pages aren't numbered): https://kalonstudios.com/wp-content/uploads/2023/04/Assembly-Booklet-Caravan.pdf
+- [ ] **Kalon Caravan, ready to add:** the product link moved to https://kalonstudios.com/shop/caravan/caravan-crib/ (the old one redirects).
+- [ ] **Ubabub Nifty Timber, dead brand link:** Babyletto's product page is a 404, and its search and manuals page only have the Nifty Clear (US0300), a different crib. None of our Nifty Timber specs can be checked against the brand now. Ask Babyletto if it's discontinued, then remove it or mark it.
+- [ ] **Don't link to ubabub.com.** On Dec 30 it redirected to a sports streaming and betting site.
+- Recall note from Dec 6: Kalon, Ubabub and the Otto had no CPSC recalls.
 
 ## Batch 4
-- [ ] **DaVinci Otto Mini and Charlie Folding Mini:** DaVinci gives 45 lb but no height or climbing rule for its minis (Babyletto's minis say 35 in or climbing). Check the manuals. DaVinci's page doesn't give the Otto Mini's wheels or the Charlie's folded size.
+- [x] **DaVinci Otto Mini and Charlie Folding Mini, "stop using when":** both manuals say climbing out or 35 in (Otto p. 24, Charlie p. 20), same as we show.
+- [ ] **DaVinci Otto Mini, ready to add:** no wheels. The manual's parts list (p. 5) has legs and feet and no casters: https://images.salsify.com/image/upload/s--mlJ4d_bn--/fl_attachment/oqpkeywutxvres7anqpf.pdf
+- [ ] **DaVinci Charlie Folding Mini, ready to add to the wheels note:** the manual (p. 16) says to remove the casters when baby can stand up: https://images.salsify.com/image/upload/s--QU5JVK6_--/fl_attachment/qn0memo0uslxjuezcxzd.pdf
+- [ ] **DaVinci Charlie Folding Mini, folded size:** not on DaVinci's page, in the manual or in the help center. Ask DaVinci or measure one.
 - [ ] **DaVinci Kalani Mini:** its old page now redirects to DaVinci's mini list, so it's likely discontinued. Not added.
 
 ## Recalls

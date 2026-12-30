@@ -3,7 +3,7 @@
 ## IKEA GULLIVER Crib (`ikea-gulliver`)
 - [ ] IKEA lists only the package weight (46 lb 5 oz), not the crib's own weight, so crib weight is left out.
 - [ ] IKEA lists no GREENGUARD certification, no stop-use height, and no wheels; left out.
-- [ ] Related, existing product: `ikea-sniglar` uses a GULLIVER page (gulliver-crib-white-50248541) as its product URL and spec source. Worth checking that the SNIGLAR specs really come from a SNIGLAR page.
+- [x] Related, existing product: `ikea-sniglar` uses a GULLIVER page (gulliver-crib-white-50248541) as its product URL and spec source. Worth checking that the SNIGLAR specs really come from a SNIGLAR page. Done Dec 30: that address redirects to IKEA's SNIGLAR page, same article number.
 
 ## Graco Benton Convertible Crib with Drawer (`graco-benton-drawer`)
 - [ ] Graco labels the dimensions as width 54.72 in, depth 29.02 in, height 41.69 in. I stored them as L × W × H (54.72 × 29.02 × 41.69) with a note. Confirm that mapping is OK.
