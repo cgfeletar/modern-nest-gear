@@ -130,6 +130,11 @@
       "value": "Newer version out",
       "source": "https://strolleria.com/blogs/news/all-new-uppababy-aria-v2-car-seat-spotlight",
       "note": "The Aria V2, 2025"
+    },
+    "priceUsd": {
+      "value": 349.99,
+      "source": "https://buybuybaby.com/products/uppababy-aria-infant-car-seat",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

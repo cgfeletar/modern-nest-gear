@@ -137,6 +137,11 @@
     "bumperBar": {
       "value": true,
       "source": "https://www.bugaboo.com/es-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007649.html"
+    },
+    "priceUsd": {
+      "value": 599,
+      "source": "https://www.bugaboo.com/us-en/strollers/bugaboo-butterfly-2/bugaboo-butterfly-2-travel-stroller-PM007648.html",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

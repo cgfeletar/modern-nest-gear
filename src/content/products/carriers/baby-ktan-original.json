@@ -40,6 +40,12 @@
     "machineWashable": {
       "value": true,
       "source": "https://www.albeebaby.com/collections/on-the-go/products/baby-ktan-baby-carrier-in-heather-gray-extra-large"
+    },
+    "priceUsd": {
+      "value": 64.95,
+      "source": "https://babyktan.com/products/baby-ktan-original-baby-wrap-carrier-infant-and-child-sling-simple-wrap-holder-for-babywearing-no-rings-or-buckles-carry-newborn-up-to-35-lbs",
+      "note": "Regular price",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

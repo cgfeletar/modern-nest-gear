@@ -44,6 +44,11 @@
       "value": true,
       "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/pocket-snack-booster-seat/79363.html",
       "note": "Removable tray with 3 positions"
+    },
+    "priceUsd": {
+      "value": 54.99,
+      "source": "https://www.megababiesusa.com/products/chicco-pocket-snack-booster-seat",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

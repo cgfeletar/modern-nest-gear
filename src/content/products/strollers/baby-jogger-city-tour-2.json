@@ -115,6 +115,12 @@
     "childHeightMaxIn": {
       "value": 40,
       "source": "https://manuals.plus/baby-jogger/city-tour-2-pushchair-manual"
+    },
+    "priceUsd": {
+      "value": 349.99,
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/compact-and-lightweight/city-tour-2/city-tour-2-eco-stroller/SP_3357127.html",
+      "note": "Eco version",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

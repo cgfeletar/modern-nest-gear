@@ -60,6 +60,12 @@
       "value": false,
       "source": "https://bloombaby.com/products/alma-grow-crib",
       "note": "Not one of the beds listed"
+    },
+    "priceUsd": {
+      "value": 649,
+      "source": "https://bloombaby.com/products/alma-grow-crib",
+      "note": "Includes the mattress",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

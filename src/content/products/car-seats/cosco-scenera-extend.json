@@ -74,6 +74,12 @@
     "fmvss213a": {
       "value": true,
       "source": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341"
+    },
+    "priceUsd": {
+      "value": 69.99,
+      "source": "https://coscokids.com/products/scenera-extend-convertible-car-seat-cc341",
+      "note": "Regular price",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

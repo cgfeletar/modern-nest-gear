@@ -60,6 +60,12 @@
     "material": {
       "value": "90% plastic, 10% EVA foam",
       "source": "https://shop.kids2.com/products/ingenuity-baby-base-2-in-1-seat-slate"
+    },
+    "priceUsd": {
+      "value": 39.99,
+      "source": "https://shop.kids2.com/products/ingenuity-baby-base-2-in-1-seat-slate",
+      "note": "Up to $49.99, depending on the color",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

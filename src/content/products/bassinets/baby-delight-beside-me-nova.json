@@ -67,6 +67,11 @@
     "status": {
       "value": "Current",
       "source": "https://www.babydelight.com/products/beside-me%E2%84%A2-nova-bassinet-with-stand?bvstate=pg%3A3%2Fct%3Ar"
+    },
+    "priceUsd": {
+      "value": 119.99,
+      "source": "https://www.babydelight.com/products/beside-me-nova-bassinet-with-stand",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

@@ -98,6 +98,11 @@
       "value": 49,
       "source": "https://s7d1.scene7.com/is/content/NewellBrands/slimfit_3_lx_8bz22_nwl0001670099b_us_engpdf",
       "note": "And head at least 1 in below the headrest adjustment handle"
+    },
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/all-in-one-car-seats/slimfit3-lx-3-in-1-car-seat/SAP_2215325.html",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

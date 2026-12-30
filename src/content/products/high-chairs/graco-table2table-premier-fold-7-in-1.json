@@ -99,6 +99,11 @@
       "value": true,
       "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html",
       "note": "Machine wash cold, delicate cycle, drip dry"
+    },
+    "priceUsd": {
+      "value": 199.99,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/high-chairs/table2table-premier-fold-7-in-1-high-chair/SP_123960.html",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

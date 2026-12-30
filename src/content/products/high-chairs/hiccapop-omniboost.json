@@ -51,6 +51,12 @@
     "material": {
       "value": "Machine-washable fabric cover; BPA-free tray",
       "source": "https://www.hiccapop.com/products/hiccapop-omniboost-travel-booster-seat"
+    },
+    "priceUsd": {
+      "value": 49.99,
+      "source": "https://www.hiccapop.com/products/hiccapop-omniboost-travel-booster-seat",
+      "note": "Regular price",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

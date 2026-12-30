@@ -57,6 +57,11 @@
     "material": {
       "value": "Aluminum frame; fabric seat",
       "source": "https://us.philandteds.com/shop/lobster-portable-high-chair-12010"
+    },
+    "priceUsd": {
+      "value": 98.99,
+      "source": "https://us.philandteds.com/shop/lobster-portable-high-chair-12010",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

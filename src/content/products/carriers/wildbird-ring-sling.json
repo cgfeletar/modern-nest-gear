@@ -70,6 +70,12 @@
       "value": false,
       "source": "https://wildbird.co/products/sparrow-ring-sling",
       "note": "The product page says front or hip. WildBird's slings collection page also says back"
+    },
+    "priceUsd": {
+      "value": 68,
+      "source": "https://wildbird.co/products/sparrow-ring-sling",
+      "note": "Up to $84, depending on the color",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

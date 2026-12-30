@@ -91,6 +91,12 @@
       "value": true,
       "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-cleartex-infant-car-seat/87002.html",
       "note": "Chicco has a video on it for the KeyFit and KeyFit 30"
+    },
+    "priceUsd": {
+      "value": 229.99,
+      "source": "https://www.chiccousa.com/shop-our-products/car-seats/infant/keyfit-30-cleartex-infant-car-seat/87002.html",
+      "note": "ClearTex version",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

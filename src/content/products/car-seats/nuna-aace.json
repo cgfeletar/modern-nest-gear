@@ -97,6 +97,11 @@
       "value": false,
       "source": "https://dl.nunababy.eu/Instruction_Manual/US/AACE/Nuna_AACE_UserManual_US.pdf",
       "note": "Not certified for aircraft: planes don't have shoulder belts"
+    },
+    "priceUsd": {
+      "value": 224.99,
+      "source": "https://nunababy.com/usa/aace-high-back-booster-seat",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

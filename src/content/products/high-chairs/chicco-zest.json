@@ -70,6 +70,11 @@
     "soldSeparately": {
       "value": "Footrest accessory",
       "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/zest-4-in-1-folding-high-chair/87108.html"
+    },
+    "priceUsd": {
+      "value": 69.99,
+      "source": "https://www.chiccousa.com/shop-our-products/high-chairs-and-boosters/zest-4-in-1-folding-high-chair/87108.html",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

@@ -60,6 +60,12 @@
       "value": "Child can climb out",
       "source": "https://kalonstudios.com/wp-content/uploads/2023/04/Assembly-Booklet-Caravan.pdf",
       "note": "Kalon doesn't give a height"
+    },
+    "priceUsd": {
+      "value": 1295,
+      "source": "https://kalonstudios.com/shop/caravan-crib/",
+      "note": "Up to $1,495",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

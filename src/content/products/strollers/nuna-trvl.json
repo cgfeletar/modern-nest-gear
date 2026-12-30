@@ -123,6 +123,12 @@
     "childHeightMaxIn": {
       "value": 45,
       "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_TRVL_UserManual_NA_IM_000291H_9334.pdf"
+    },
+    "priceUsd": {
+      "value": 350,
+      "source": "https://nunababy.com/usa/trvl-easy-fold-compact-stroller?color_ref=16708",
+      "note": "Starting price",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

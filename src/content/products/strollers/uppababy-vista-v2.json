@@ -130,6 +130,12 @@
     "warranty": {
       "value": "2 years, plus 1 if you register within 3 months",
       "source": "https://back.prod.uppababy.com/media/01/5e/3c/1746301567/VistaV2_Manual_230831.pdf"
+    },
+    "priceUsd": {
+      "value": 899.99,
+      "source": "https://babylist.com/gp/uppababy-vista-v2-stroller/23220/1052595",
+      "note": "Last listed price. Babylist no longer sells it",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

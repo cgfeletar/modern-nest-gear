@@ -65,6 +65,12 @@
       "value": false,
       "source": "https://konnybaby.com/products/dual-support-hip-seat-carrier-color-matched-buckles-us",
       "note": "Not one of the positions listed"
+    },
+    "priceUsd": {
+      "value": 69.99,
+      "source": "https://konnybaby.com/products/dual-support-hip-seat-carrier-color-matched-buckles-us",
+      "note": "Regular price in Corduroy, which was sold out",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

@@ -49,6 +49,11 @@
       "value": false,
       "source": "https://sakurabloom.com/products/basics-ring-sling",
       "note": "Hand wash cold, hang to dry"
+    },
+    "priceUsd": {
+      "value": 160,
+      "source": "https://sakurabloom.com/products/basics-ring-sling",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

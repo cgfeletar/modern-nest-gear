@@ -78,6 +78,12 @@
     "useLimit": {
       "value": "Baby pushes up on hands and knees, or reaches 20 lb",
       "source": "https://www.babydelight.com/products/beside-me%E2%84%A2-dreamer-bassinet-bedside-sleeper-tan-sherpa"
+    },
+    "priceUsd": {
+      "value": 179.99,
+      "source": "https://www.babydelight.com/products/beside-me-dreamer-bassinet-bedside-sleeper-charcoal-tweed",
+      "note": "The organic version costs $189.99",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

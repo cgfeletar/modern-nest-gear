@@ -70,6 +70,11 @@
     "carSeatCompat": {
       "value": "Any CYBEX infant car seat, adapters included",
       "source": "https://www.cybex-online.com/en/us/p/10108424.html"
+    },
+    "priceUsd": {
+      "value": 899.95,
+      "source": "https://cybex-online.com/en/us/p/10108412.html",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

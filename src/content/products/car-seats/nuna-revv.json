@@ -73,6 +73,11 @@
     "expirationYears": {
       "value": 10,
       "source": "https://nunababy.com/media/catalog/product/N/u/Nuna_REVV_UserManual_US_ac2b.pdf"
+    },
+    "priceUsd": {
+      "value": 600,
+      "source": "https://www.babylist.com/gp/nuna-revv-rotating-convertible-car-seat/24316/1452718",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

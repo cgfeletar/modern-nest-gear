@@ -131,6 +131,12 @@
     "basketLimitLb": {
       "value": 25,
       "source": "https://air-original.imgix.net/760da96e-a763-4654-8f66-a14e76e8c159.pdf"
+    },
+    "priceUsd": {
+      "value": 549,
+      "source": "https://hellomockingbird.com/collections/black-friday-2025",
+      "note": "Regular price, from Mockingbird's Black Friday 2025 page",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

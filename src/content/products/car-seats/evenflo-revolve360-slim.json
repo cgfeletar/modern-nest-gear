@@ -103,6 +103,11 @@
     "baseIncluded": {
       "value": true,
       "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat"
+    },
+    "priceUsd": {
+      "value": 399.99,
+      "source": "https://www.evenflo.com/products/revolve360-slim-swivel-convertible-car-seat",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

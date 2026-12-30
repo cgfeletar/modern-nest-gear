@@ -118,6 +118,12 @@
       "value": true,
       "source": "https://clekinc.com/products/liing",
       "note": "With a European belt path"
+    },
+    "priceUsd": {
+      "value": 599.99,
+      "source": "https://clekinc.com/products/liing",
+      "note": "Regular price",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

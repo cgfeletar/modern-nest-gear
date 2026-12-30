@@ -153,6 +153,11 @@
       "value": 25,
       "source": "https://uppababy.com/car-seat-comparison/",
       "note": "Headrest positions"
+    },
+    "priceUsd": {
+      "value": 399.99,
+      "source": "https://uppababy.com/car-seats/infant/aria-v2/",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

@@ -68,6 +68,12 @@
     "includes": {
       "value": "Mattress, sheet, AC adapter",
       "source": "https://www.4moms.com/products/mamaroo-sleep-bassinet"
+    },
+    "priceUsd": {
+      "value": 499.99,
+      "source": "https://www.babylist.com/gp/4moms-mamaroo-sleep-bassinet/20192/449258",
+      "note": "Last list price. Babylist no longer sells it",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

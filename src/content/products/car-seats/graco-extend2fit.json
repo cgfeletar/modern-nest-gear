@@ -91,6 +91,11 @@
     "includes": {
       "value": "Two cup holders, head and body inserts",
       "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html"
+    },
+    "priceUsd": {
+      "value": 239.99,
+      "source": "https://www.gracobaby.com/shop/car-seats/toddler-car-seats/convertible-car-seats/extend2fit-convertible-car-seat/SAP_2216092.html",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

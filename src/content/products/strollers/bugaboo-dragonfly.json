@@ -134,6 +134,12 @@
     "weightIncludes": {
       "value": "With the seat",
       "source": "https://www.bugaboo.com/es-es/carritos/bugaboo-dragonfly/bugaboo-dragonfly-seat-pram-PM006776.html"
+    },
+    "priceUsd": {
+      "value": 1099,
+      "source": "https://bloomingdales.com/shop/product/bugaboo-dragonfly-seat-complete-stroller?ID=4790587",
+      "note": "With the seat only, no bassinet",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

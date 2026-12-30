@@ -81,6 +81,12 @@
       "value": "Discontinued",
       "source": "https://www.bambibaby.com/products/nuna-zaaz-highchair",
       "note": "Some stores still have it. Nuna's page says out of stock"
+    },
+    "priceUsd": {
+      "value": 199.99,
+      "source": "https://nunababy.com/usa/zaaz-easy-clean-high-chair",
+      "note": "Starting price",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

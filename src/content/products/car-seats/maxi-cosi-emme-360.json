@@ -100,6 +100,11 @@
     "fmvss213a": {
       "value": true,
       "source": "https://maxicosi.com/products/emme-360-rotating-all-in-one-convertible-car-seat-cc268"
+    },
+    "priceUsd": {
+      "value": 449.99,
+      "source": "https://babylist.com/gp/maxi-cosi-emme-360-rotating-all-in-one-car-seat/26693/1280669",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

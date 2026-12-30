@@ -97,6 +97,11 @@
       "value": 10,
       "source": "https://s7d1.scene7.com/is/content/NewellBrands/nwl0001532613a-city-mini-gt2-double-usa-can-r07pdf",
       "note": "Baby Jogger's product page says 15 lb. We show the lower number, from the manual"
+    },
+    "priceUsd": {
+      "value": 749.99,
+      "source": "https://www.babyjogger.com/strollers/shop-all-strollers/double-strollers/city-mini-gt2-double-stroller/SP_291459.html",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [

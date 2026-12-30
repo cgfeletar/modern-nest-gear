@@ -111,6 +111,12 @@
     "basketLimitLb": {
       "value": 15,
       "source": "https://manuals.plus/joovy/zoom360ul-single-jogging-stroller-manual"
+    },
+    "priceUsd": {
+      "value": 339.99,
+      "source": "https://joovy.com/zoom-360-ultralight",
+      "note": "Sold out at Joovy that day",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

@@ -118,6 +118,12 @@
     "noAddedFr": {
       "value": true,
       "source": "https://www.modernnursery.com/blogs/all/nuna-rava-vs-rava-next"
+    },
+    "priceUsd": {
+      "value": 580,
+      "source": "https://www.babylist.com/gp/nuna-rava-convertible-car-seat/14782/1847018",
+      "note": "Regular price",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

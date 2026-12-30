@@ -73,6 +73,12 @@
     "noAddedFr": {
       "value": true,
       "source": "https://clekinc.com/products/ozzi"
+    },
+    "priceUsd": {
+      "value": 129.99,
+      "source": "https://clekinc.com/products/ozzi",
+      "note": "Sold out at Clek that day",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

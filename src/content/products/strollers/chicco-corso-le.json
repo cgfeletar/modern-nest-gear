@@ -119,6 +119,11 @@
     "basketLimitLb": {
       "value": 10,
       "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-Chicco-Library/default/dw299fd7db/manuals/strollers/Chicco-Corso-LE-Stroller-Product-Manual.pdf"
+    },
+    "priceUsd": {
+      "value": 399.99,
+      "source": "https://buybuybaby.com/products/corso-le-modular-quick-fold-stroller-studio",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

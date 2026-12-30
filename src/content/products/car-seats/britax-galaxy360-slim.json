@@ -82,6 +82,11 @@
     "coverWashable": {
       "value": true,
       "source": "https://us.britax.com/shop/car-seats/galaxy360-slim-rotating-convertible-car-seat/variant/3865399"
+    },
+    "priceUsd": {
+      "value": 429.99,
+      "source": "https://us.britax.com/shop/car-seats/galaxy360-slim-rotating-convertible-car-seat",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

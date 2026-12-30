@@ -73,6 +73,12 @@
     "status": {
       "value": "Current",
       "source": "https://nunababy.com/usa/all-products"
+    },
+    "priceUsd": {
+      "value": 500,
+      "source": "https://nunababy.com/usa/all-products/mixx-series-bassinet-and-stand",
+      "note": "Starting price",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": []

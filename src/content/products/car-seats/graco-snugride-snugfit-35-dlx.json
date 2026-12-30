@@ -89,6 +89,11 @@
       "value": 7,
       "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-dlx-infant-car-seat/SAP_2156211.html",
       "note": "From the date of manufacture"
+    },
+    "priceUsd": {
+      "value": 239.99,
+      "source": "https://www.gracobaby.com/shop/car-seats/infant-car-seats/snugride-snugfit-dlx-infant-car-seat/SAP_2156211.html",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],

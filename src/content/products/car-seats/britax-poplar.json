@@ -127,6 +127,11 @@
     "faaApproved": {
       "value": true,
       "source": "https://cdne1britaxus.azureedge.net/bri/uploads/user-guides-videos-and-comparison-charts/User-Guides/P15154500_A-1_UG-POPLAR-SIP-US-compressed.pdf"
+    },
+    "priceUsd": {
+      "value": 349.99,
+      "source": "https://us.britax.com/shop/car-seats/poplar-convertible-car-seat",
+      "asOf": "2026-12-30"
     }
   },
   "conflicts": [],
