@@ -115,6 +115,8 @@ const best = defineCollection({
     category: z.enum(categorySlugs),
     title: z.string(),
     short: z.string(),
+    /** Other words people type to find this list. Only used by the site search. */
+    search: z.string().optional(),
     intro: z.string(),
     // dim picks one side of a size (0 = L, 1 = W, 2 = H); without it a size compares by volume.
     rules: z.array(z.object({ spec: z.string(), op: z.enum(['gte', 'lte', 'eq']), value: z.union([z.number(), z.boolean(), z.string()]), dim: z.number().int().min(0).max(2).optional() })).min(1),

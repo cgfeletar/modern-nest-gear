@@ -2,6 +2,7 @@
   "category": "cribs",
   "title": "Cribs that become a twin or full-size bed",
   "short": "Becomes a big-kid bed",
+  "search": "convertible 4-in-1",
   "intro": "Buy once, use until they're arguing about bedtime in full sentences. Each of these converts to a twin or full-size bed, per the manufacturer. The bed rails or kit usually cost extra, and the list says which.",
   "rules": [{ "spec": "bigKidBed", "op": "eq", "value": true }],
   "ruleText": "Converts to a twin or full-size bed",

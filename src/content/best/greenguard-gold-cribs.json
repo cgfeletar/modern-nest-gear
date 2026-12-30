@@ -2,6 +2,7 @@
   "category": "cribs",
   "title": "GREENGUARD Gold certified cribs",
   "short": "GREENGUARD Gold",
+  "search": "certification low emissions",
   "intro": "GREENGUARD Gold is a third-party certification for low chemical emissions. Every crib here has it according to its manufacturer. If a brand doesn't list it, the crib isn't here, even if it might qualify.",
   "rules": [{ "spec": "greenguardGold", "op": "eq", "value": true }],
   "ruleText": "GREENGUARD Gold certified, per the manufacturer",
