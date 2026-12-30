@@ -4,109 +4,117 @@ Products where the brand's own page couldn't be reached, didn't list a spec, or 
 
 **The rule:** the brand is the source of truth. If the brand lists a number, use it, even if every store says something else. A "sources disagree" note only appears when the brand says nothing and the stores disagree.
 
-Last updated: Dec 29, 2026
+Last updated: Dec 30, 2026
 
 ---
+
+# Strollers
+
+Checked against the brands' own US pages, manuals and help centers on Dec 30, 2026. A ticked item needs nothing else. An open item says what's left: **To do** is an edit to the product file, **Ask** needs an answer from the brand, **Decide** is your call.
 
 ## Joolz
 
 ### Joolz Aer2 (`joolz-aer2`)
-- [ ] **Brand link.** No Joolz product page for the Aer2 turned up, so the link goes to the joolz.com home page. Find the US product page and swap it into `productUrl`.
-- [ ] **Every spec is from stores** (Target, Babylist, Albee, Pottery Barn Kids, Mamas & Papas). Check these on the Joolz page:
-  - Weight: 14.3 lb (Target). Babylist says 14.5 lb.
-  - Folded: 20.9 × 17.3 × 9.2 in. Unfolded: 33.5 × 17.7 × 41.9 in.
-  - Wheels: 5.7 in front, 6.1 in rear (Target).
-  - Basket: 17.6 lb (Albee). Babylist says 18 lb.
-  - Warranty: 2 years, or 10 if registered within 6 months (Babylist).
+Joolz's US page is https://www.joolz.com/us/en/strollers/440200-M.html (loaded Dec 30). It lists nearly everything we took from stores.
+- [ ] **Brand link.** Ours goes to the joolz.com home page. **To do:** swap `productUrl` to the page above.
+- [x] **Weight.** Joolz says 14.3 lb, which is what we show.
+- [ ] **Wheels and warranty.** Joolz confirms 5.7 in front, 6.1 in rear, and 2 years or 10 if registered within 6 months. **To do:** swap the sources from Target and Babylist to Joolz's page.
+- [ ] **Folded and unfolded size.** Joolz's page says 20.87 × 17.32 × 9.06 in folded and 33.46 × 17.72 × 42.13 in unfolded (length, width, height). Its manual says 20.9 × 17.5 × 9.3 and 33.5 × 17.5 × 41.9. We show Target's 20.9 × 17.3 × 9.2 and 33.5 × 17.7 × 41.9. **To do:** use the product page's numbers and note the manual's.
+- [ ] **Basket.** The manual says 8 kg / 17 lb, which we show. The US page's spec table says 4 lb, which looks like a typo, but our rule on limits is to show the lower number. **Ask** Joolz, then **decide**.
 
 ## Mockingbird
 
 ### Single-to-Double 2.0 (`mockingbird-single-to-double-2`)
-- [ ] **Brand link** goes to Mockingbird's collection page. Find the product page URL.
-- [ ] **Specs are from Babylist and Target.** Check on hellomockingbird.com:
-  - Weight: 27 lb (Babylist). Target says 26.5 lb. Shown as "sources disagree".
-  - Folded size, basket limit, wheel sizes.
-  - Handlebar: "six positions", but no heights found.
+- [ ] **Brand link is dead.** The bassinet bundle page is a 404, and Mockingbird only has the 3.0 now (https://hellomockingbird.com/products/mockingbird-double-stroller). **Decide:** drop the link, or mark the 2.0 as an older version.
+- [ ] **Weight and folded size.** Mockingbird's FAQ says about 27 lb as a single, 35 lb as a double, and 34 in tall × 25.5 in wide × 18 in deep folded. All match ours. The FAQ doesn't name a version. **To do:** swap the sources to https://hellomockingbird.com/pages/faq
+- [ ] **Basket limit.** Mockingbird's FAQ and manual both say 25 lb, which we show. Our source is the dead bundle page, which also backs the seat limit, age range and one-hand fold. **To do:** swap the basket source to the manual (https://air-original.imgix.net/760da96e-a763-4654-8f66-a14e76e8c159.pdf, page 3) and find new sources for the other three.
+- [ ] **Wheel sizes.** Mockingbird says about 7 in front and 9.5 in rear, without naming a version (https://help.hellomockingbird.com/what-are-the-mockingbird-stroller-wheel-sizes-Bk22swfkWe). **Ask** Mockingbird if that covers the 2.0, then add them.
+- [ ] **Handlebar.** Six positions, still no low and high. The FAQ gives one height, 40 in from wheels to handlebar. **Ask** Mockingbird for the range.
 
 ## Baby Jogger
 
 ### City Tour 2 (`baby-jogger-city-tour-2`)
-- [ ] **Brand page loaded without specs.** Check on babyjogger.com:
-  - Newborn use: Babylist and Walmart say from birth. Albee says 6 months. Shown as "sources disagree".
-  - Folded size: Albee says 21.6 × 16.9 × 6.8 in. Snuggle Bugz says 23 × 19.4 × 7.4 in. Shown as "sources disagree".
-  - Handlebar height (John Lewis lists 99 cm, about 39 in, but that's a UK store).
-
-## Baby Jogger (double)
+- [x] **Newborn use.** Baby Jogger says from birth to 45 lb.
+- [x] **Handlebar.** Baby Jogger says 39.5 in, which is what we show.
+- [ ] **Folded size.** Baby Jogger's US help center says 21.6 × 16.9 × 6.8 in (length, width, height). We show 23.4 × 19.5 × 7.5 from Baby Jogger Australia. **To do:** switch to the US numbers: https://help.babyjogger.com/s/article/CITY-TOUR-2-SPECIFICATIONS
+- [ ] **Brand link is dead.** Our page comes up blank. The only single City Tour 2 page that loads is the Eco version: https://www.babyjogger.com/strollers/shop-all-strollers/compact-and-lightweight/city-tour-2/city-tour-2-eco-stroller/SAP_2205373.html. **Decide:** link the Eco or drop the link.
 
 ### City Mini GT2 Double (`baby-jogger-city-mini-gt2-double`)
-- [ ] **Weight.** Babylist and Bloomingdale's say 36.5 lb, Target 35.9 lb, Snuggle Bugz 35.3 lb. Baby Jogger's page didn't show a weight. Shown as "sources disagree".
-- [ ] Handlebar height: Pottery Barn Kids says 43 in, John Lewis says adjustable. Left blank until Baby Jogger confirms.
+- [ ] **Car seat fit.** We say most Britax, Cybex, Graco and Maxi-Cosi, from Babylist. Baby Jogger's April 2026 chart says no Britax and no Chicco. It lists Baby Jogger, Graco, Cybex, Maxi-Cosi and some Nuna PIPA seats, all with an adapter and only with the canopy off. **To do:** take Britax off, add the canopy rule, and use the chart as the source: https://s7d1.scene7.com/is/content/NewellBrands/bbj_stroller_ics_compatibility_chart_apr_2026pdf
+- [ ] **Brand link is dead.** Our page comes up blank. **To do:** swap `productUrl` to https://www.babyjogger.com/strollers/shop-all-strollers/double-strollers/city-mini-gt2-double-stroller/SP_291459.html (loaded Dec 30).
+- [ ] **Weight and handlebar height.** Neither is on Baby Jogger's US page or in the manual. It only says the handlebar adjusts. Weight stays at Babylist's 36.5 lb and the handlebar stays blank. **Ask** Baby Jogger for both.
 
 ## Bugaboo
 
-Bugaboo's US pages block our research tool, so most Bugaboo specs come from Bugaboo's European pages. Worth a look on the US pages to confirm they match.
+The US pages loaded in Chrome on Dec 30, so these were checked there.
 
 ### Butterfly 2 (`bugaboo-butterfly-2`)
-- [ ] **Recline.** Bugaboo (European page) says lay-flat to fully upright. Babylist says "not a fully flat recline". We now go with Bugaboo. Confirm on the US page.
+- [x] **Recline.** Settled Dec 28: Bugaboo says lay-flat, so we do too. The US site only has the Butterfly 2 Plus now, and its page uses the same words.
 - [x] **Warranty.** Bugaboo says an extended 4-year warranty on all new strollers.
 
 ### Dragonfly (`bugaboo-dragonfly`)
-- [ ] Specs from Bugaboo's Belgian and French pages. Confirm the wheel sizes (7 in and 8.5 in) and the age range on the US page.
+- [ ] **Brand link is dead.** The US site only has the Dragonfly Plus now. **Decide:** link one of Bugaboo's European Dragonfly pages, or drop the link.
+- [x] **Wheels and age range.** No US page for this model is left to check, so these stay with Bugaboo's Belgian and French pages. The US Dragonfly Plus page lists the same 7 in and 8.5 in wheels and 0 to 48 months.
 
 ### Fox 5 (`bugaboo-fox-5`)
-- [ ] Bugaboo US lists 8.5 in and 12 in wheels and a 50 lb seat limit. Bugaboo's European pages say 8.7 in, 11.81 in and 48.5 lb. We use the US numbers.
-- [ ] The brand link is Bugaboo's US support page for the Fox 5. Swap in the shop page if there's a better one.
+- [x] **Wheels and seat limit.** Bugaboo's US page says 8.5 in, 12 in and 50 lb, which is what we show.
+- [ ] **Brand link.** Ours is a support page. **To do:** swap `productUrl` to https://www.bugaboo.com/us-en/strollers/bugaboo-fox-5/bugaboo-fox-5-2-in-1-stroller-PM006095.html (loaded Dec 30).
 
 ### Donkey 6 (`bugaboo-donkey-6`)
-- [ ] **Brand link is Bugaboo's Japan (English) page**, the only Bugaboo page with Donkey 6 specs we could reach. Swap in the US page.
-- [ ] **Sizes left blank.** Babylist lists folded 22 × 24.2 × 35.4 in and unfolded 34.2 × 23.6 × 43.7 in without saying which number is which. Bugaboo says 23.6 in wide as a single and 29.1 in as a double. Weight (33.7 lb with seat) is from Babylist.
+- [x] **Brand link and weight.** We already link the US page, and it says 33.7 lb with the seat.
+- [ ] **Size order.** Bugaboo gives 22 × 24.2 × 35.4 in folded and 34.2 × 23.6 × 43.7 in unfolded. The only number it labels is the 23.6 in single width. We show the folded size as 35.4 × 24.2 × 22, and Bugaboo doesn't back that order. **To do:** note that Bugaboo doesn't label them. **Ask** Bugaboo which is which.
 
 ### Kangaroo (`bugaboo-kangaroo`)
 - [x] **Weight.** Bugaboo says 28.77 lb fully assembled. All Kangaroo sizes now come from Bugaboo.
-- [ ] **Handlebar.** Pottery Barn Kids says 39 to 42.5 in. Albee says 38.9 to 42.5 in.
+- [x] **Handlebar.** Bugaboo says 38.9 to 42.5 in, which is what we show.
 
 ## Cybex
 
 ### Gazelle S (`cybex-gazelle-s`)
-- [ ] **Older version.** Our numbers (27.7 lb, folded 12 × 25.4 × 32.5 in) are from a Cybex page now marked "no longer available". The current Gazelle S page lists 28.4 lb, unfolded 41.9 × 25.4 × 42.7 in, folded 32.9 × 25.4 × 12.2 in. Decide whether to switch to the current model.
+- [ ] **Older version.** Our numbers match Cybex's page for the original. The current one is a separate product, the Gazelle S 2: 28.4 lb, folded 12.6 L × 25.4 W × 29.3 H in, unfolded 36.6 to 41.7 L × 25.4 W × 39.4 to 43.3 H in (https://www.cybex-online.com/en/us/p/st-go-gazelle-s-3.html). **Decide:** add the S 2 next to this one, or switch to it.
 
 ## Nuna
 
 ### DEMI next (`nuna-demi-next`)
-- [ ] **Nuna lists two heights.** One US page says 43.5 in tall, another says 49 in (49 matches the DEMI icon, so it may be a copy error). We show 43.5 in.
+- [ ] **Height.** Nuna now says 49 in on the product page, both travel system pages and the FAQ. The 43.5 in we show is what Nuna lists for the older DEMI grow. **To do:** change it to 49 in. Sources: https://nunababy.com/usa/demi-next-stroller and https://usasupport.nunababy.com/hc/en-us/articles/55996237237908-DEMI-NEXT-FAQ
+- [ ] **Basket limit.** Three Nuna numbers: 20 lb in an older manual hosted by a store (we show this), 22 lb on the product page and 30 lb in the current US manual (https://dl.nunababy.eu/Instruction_Manual/US/DEMI-next/Nuna_DEMInext_UserManual_US.pdf). We keep the lowest. **To do:** note the other two. **Ask** Nuna.
 
 ## Graco
 
 ### Modes Nest (`graco-modes-nest`)
-- [ ] **No sizes yet.** Babylist lists dimensions but doesn't say which number is length, width or height, so we left them blank. Graco's own pages list the travel system (34.61 lb with car seat), not the stroller alone. Find stroller-only weight and folded size.
+Both are on https://www.gracobaby.com/shop/strollers/full-size-strollers/modes-nest-stroller/SP_1961558.html
+- [ ] **Weight.** Graco says 21.96 lb for the stroller. We show 23 from Babylist. **To do:** switch to Graco's.
+- [ ] **Size.** Graco lists 38.07 in deep, 26.77 in wide and 41.85 in high. **To do:** add that as the unfolded size. The folded size isn't on the page or in the manual. **Ask** Graco.
 
 ### Ready2Grow 2.0 (`graco-ready2grow-2`)
-- [ ] **Folded size is blank.** The only labeled folded size looked like the shipping box. Graco's page wouldn't load. Check folded size and rear wheel size.
+- [ ] **Folded size and rear wheel.** Not on Graco's page, which links no manual. Both stay blank. **Ask** Graco.
 
 ## Thule
 
 ### Shine (`thule-shine`)
-- [ ] Thule's US page returned a different product when we checked, so most specs are from stores (Albee, Babylist, Dillard's). Confirm weight (21.6 lb), basket (22 lb) and wheel size on thule.com.
+- [ ] **Gone from Thule's US site.** Our link now lands on Thule's list of travel strollers. That's also the only "Check price" link. **Decide:** mark it Discontinued and drop the button?
+- [ ] **Basket.** Thule's US news page confirms 22 lb. **To do:** swap the source from the Australian page to https://www.thule.com/en-us/news/thule-shine-the-comfortable-and-compact-city-stroller
+- [ ] **Weight and wheel size.** Neither is in the manual or on a US page. Weight stays at 21.6 lb from Thule Australia, and wheel size stays blank. **Ask** Thule.
 
 ## Joovy
 
 ### Zoom 360 Ultralight (`joovy-zoom-360-ultralight`)
-- [ ] Seat width (13 in), seat back (18 in) and recline (145° to 170°) come from Joovy customer support answers on Target, not a spec sheet. Joovy's page didn't load its spec table.
+- [ ] **Seat width, seat back and recline angle.** Not on Joovy's page or in the manual, which only say "multi-position recline". They stay with Joovy support's answers on Target. **Ask** Joovy if you want a better source.
 
 ## Stokke
 
 ### YOYO3 (`stokke-yoyo3`)
-- [ ] **Unfolded size order.** Babylist lists 41.7 L × 17.3 W × 33.9 H. Albee lists 41.7 × 33.8 × 17.3. Stokke's page has no dimensions. Confirm which is height.
+- [ ] **Unfolded size.** Not on Stokke's US page, in the US manual or in the help center. We show 33.9 × 17.3 × 41.7 in, from a Singapore store that labels 41.7 as the height. **Ask** Stokke.
 
 ## gb
 
 ### Pockit+ All-City (`gb-pockit-plus-all-city`)
-- [ ] We now use gb's own weight, 6 kg (13.2 lb). Folded and unfolded sizes still come from Pottery Barn Kids. Check them against gb's spec page.
+- [ ] **Folded and unfolded size.** gb-online.com wouldn't load on several tries, so both still come from Pottery Barn Kids. Try it yourself: https://gb-online.com/en-us/strollers/pockit-all-city/functions
 
 ## Evenflo
 
 ### Pivot Xpand (`evenflo-pivot-xpand`)
-- [ ] Evenflo's page said 30.2 lb when we first checked and 30.70 lb on Dec 6. We show 30.7 lb. Worth a glance in case it changes again.
+- [ ] **Which version?** Evenflo still says 30.70 lb, which we show, but our link now lands on the Pivot Xpand NXT (https://www.evenflo.com/products/pivot-xpand-nxt-stroller). **Ask** Evenflo if the NXT replaced it, then **decide** whether to rename the page.
 
 # Car seats
 
@@ -193,7 +201,7 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 ## Specs from stores, not the brand
 - [x] **Maxi-Cosi Iora:** Maxi-Cosi says 38.5 in deep, 26 in wide and 24 lb. It gives no height, so overall size is blank and those two show as the footprint.
 - [ ] **Chicco Close to You:** mattress size (29.5 × 18 in) is Chicco's answer on Target. It isn't on Chicco's product page, its replacement mattress or sheet pages, or in the manual (checked Dec 29). Ask Chicco.
-- [ ] **SNOO:** sound and motion levels. Happiest Baby's product page says both 5 and 4, and its help center says 4. We show 5, from Babylist.
+- [ ] **SNOO:** sound and motion levels. We show 5, from Babylist. Happiest Baby's product page says "4 levels of gradually increasing motion", though 5 also shows up on it, and its help center says 4. Its FDA page (https://www.happiestbaby.com/pages/fda) shows five button colors, counting the gentle blue baseline, which may explain both. **To do:** say 4 levels above a baseline, and use Happiest Baby as the source.
 - [ ] **HALO 2-in-1 Bedside Sleeper:** HALO's page still lists 25.35 lb in the specs and 23.35 lb in an image (checked Dec 29). We show 25.35 with a note. Ask HALO.
 - [ ] **HALO BassiNest 4.0 Air:** HALO's page still says beds up to 29 in in one place and 30 in in another, and the manual gives no number (checked Dec 29). Bed height stays blank. Ask HALO.
 
@@ -293,6 +301,7 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 - [x] **Open NHTSA investigation, not a recall.** PE26005 (opened July 6, 2026), about carry handles separating on 2020 to 2024 Doona+ seats. Decided Dec 28: the product page shows it as a note and the seat stays in lists. Remove the `investigation` entry in `data-src/carseats_5.py` when NHTSA closes it.
 
 ### Nuna REVV (`nuna-revv`)
+- [ ] **Rear-facing limit, look at this first.** We show 5 to 40 lb and up to 43 in, from the manual, and call the 30 lb and 34 in "Nuna's old product page". Nuna's US FAQ still says 30 lb and 34 in (Dec 30): https://usasupport.nunababy.com/hc/en-us/articles/12836164926735-REVV-Convertible-Car-Seat-FAQ. Our rule on limits is to show the lower number. **To do:** go back to 5 to 30 lb and 34 in, and note the manual's numbers. **Ask** Nuna which is right.
 - [x] **Open NHTSA investigation, not a recall.** PE24-026 (opened October 24, 2024) covers harness complaints on the Rava, REVV and Exec. Was shown as a note on the page until it closed.
 - [x] **PE24-026 is closed.** NHTSA closed it April 22, 2025 (https://static.nhtsa.gov/odi/inv/2024/INCLA-PE24026-61750.pdf). The closing document covers 2020 to 2022 RAVA seats and doesn't name the REVV, so the note came off the REVV page on Dec 28, 2026.
 - [ ] **Width** isn't in Nuna's manual, and its US page is gone. Needs a real seat or an email to Nuna.
@@ -307,6 +316,13 @@ Several brand sites wouldn't load product pages for us, so some links go to a co
 
 ## Car seat fit pages (Dec 29, 2026)
 
-- [ ] **Bumbleride Indie Twin and Nuna PIPA.** Bumbleride's adapter page lists the PIPA Lite models and the Aire RX, so both pages now say that. It leaves out the PIPA and PIPA rx without saying why. Ask Bumbleride if they're ruled out.
-- [ ] **Cybex Gazelle S adapters.** Cybex says car seat adapters are included and describes them as for Cybex seats. It doesn't say the ones in the box fit Nuna. Ask Cybex, or check a box.
-- [ ] **Left off until we have a source:** City Mini GT2 Double with the PIPA; BOB Revolution Flex 3.0 and Bugaboo Donkey 6 with the KeyFit.
+Checked again Dec 30. "Baby Jogger's chart" is its April 2026 car seat list: https://s7d1.scene7.com/is/content/NewellBrands/bbj_stroller_ics_compatibility_chart_apr_2026pdf
+
+- [ ] **City Mini GT2 Double and Nuna PIPA.** Baby Jogger's chart says yes for the PIPA rx, Lite, Lite R, Lite LX and Lite RX, with adapter 2104669 and the canopy off. It says no for the original PIPA and the PIPA aire. The urbn and aire rx aren't on it. **To do:** add it to the PIPA page for the rx only, with the canopy note.
+- [ ] **City Mini GT2 Double and Graco SnugRide.** Baby Jogger's chart confirms it, with adapter 2104668 and the canopy off. It also says the SnugRide fits the single GT2, and our note says it doesn't. **To do:** swap the source from Babylist, add the canopy rule and fix the note.
+- [ ] **City Select 2.** Baby Jogger's chart says yes for the SnugRide (adapter 1967362), the KeyFit 30 and 35 (1967361) and the PIPA rx (2013551). We list only the KeyFit 30 on the KeyFit page. **To do:** add the KeyFit 35 and swap all three sources from Babylist. UPPAbaby isn't on the chart, so the Mesa match still rests on Babylist. **Ask** Baby Jogger about that one.
+- [ ] **City Tour 2 and Graco SnugRide.** Baby Jogger's chart confirms it (adapter 2082703). **To do:** swap the source from Babylist.
+- [ ] **BOB Revolution Flex 3.0 and Chicco KeyFit.** BOB's January 2025 chart says yes for the KeyFit 30 and 35, with adapter S12045900 (https://www.bobgear.com/carseatadapters, page 2). **To do:** add it to the KeyFit page.
+- [x] **Bugaboo Donkey 6 and Chicco KeyFit.** Bugaboo's adapter page lists only Bugaboo, Maxi-Cosi and Nuna seats, so it stays off (https://www.bugaboo.com/us-en/accessories/adapters/bugaboo-donkey-6-car-seat-adapters---single-double-200074MI.html).
+- [ ] **Bumbleride Indie Twin and Nuna PIPA.** Bumbleride's Clek, Maxi-Cosi, Cybex and Nuna adapter page lists the PIPA aire, aire rx, Lite, Lite R, Lite LX and Lite RX (https://bumbleride.com/products/indie-twin-car-seat-adapter-single-clek-maxi-cosi-cybex-nuna). It leaves out the PIPA and PIPA rx without saying why. **To do:** add the PIPA aire to our notes. **Ask** Bumbleride if the other two are ruled out.
+- [ ] **Cybex Gazelle S adapters.** Cybex says car seat adapters are in the box, but not which kind. The adapter it sells on its own fits Cybex, Maxi-Cosi Mico 30 and Nuna PIPA seats (https://www.cybex-online.com/en/us/p/ac-go-adapter-cs-gazelle-s.html). **Ask** Cybex, or check a box.
