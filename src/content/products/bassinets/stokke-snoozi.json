@@ -4,7 +4,7 @@
   "model": "Snoozi Bassinet",
   "category": "bassinets",
   "subtype": "Standalone",
-  "summary": "A light oval bassinet on beech legs with breathable 3D mesh sides. Stokke rates it to 33 lb and 9 months, longer than most bassinets here.",
+  "summary": "A light oval bassinet on beech legs with breathable 3D mesh sides and two mattress heights. Stokke lists it to 33 lb and 9 months, but the upper height stops at 19.8 lb or when baby pushes up on hands and knees.",
   "lastChecked": "2026-12-06",
   "recall": {
     "status": "none",
@@ -21,7 +21,7 @@
     "weightLimitLb": {
       "value": 33,
       "source": "https://www.stokke.com/USA/en-us/nursery/6437.html",
-      "note": "Listed as 15 kg / 33 lbs"
+      "note": "Listed as 15 kg / 33 lbs. Upper mattress position: 19.8 lb"
     },
     "ageRange": {
       "value": "Birth to 9 months",
@@ -69,7 +69,17 @@
     "status": {
       "value": "Current",
       "source": "https://www.stokke.com/USA/en-us/nursery/6437.html"
+    },
+    "useLimit": {
+      "value": "Upper position: baby begins to push up on hands and knees, or reaches 19.8 lb. Lower position: child can climb out, or reaches 35 in",
+      "source": "https://www.stokke.com/on/demandware.static/-/Sites-stokke-master-catalog/en_US/v1798528044299/documents/inriverdocuments/1062657_A%20Stokke%20Snoozi%20user%20guide%20USCA%20-%20WEB.pdf"
+    },
+    "heightPositions": {
+      "value": 2,
+      "source": "https://www.stokke.com/USA/en-us/nursery/6437.html",
+      "note": "Two mattress heights"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://www.stokke.com/on/demandware.static/-/Sites-stokke-master-catalog/en_US/v1798528044299/documents/inriverdocuments/1062657_A%20Stokke%20Snoozi%20user%20guide%20USCA%20-%20WEB.pdf"
 }

@@ -23,13 +23,14 @@
   ],
   "specs": {
     "weightLimitLb": {
-      "value": 20,
-      "source": "https://www.wayfair.com/Cradlewise-Convertible-Smart-Bassinet-and-Crib-L397-K~CPDL1000.html",
+      "value": 18,
+      "source": "https://assets.cradlewise.com/ebooks/user-manual-V11.pdf",
       "note": "Bassinet mode; crib mode to 33 lb"
     },
     "useLimit": {
-      "value": "Bassinet mode: after about 5 months, or once baby begins to push up on hands and knees",
-      "source": "https://cradlewise.com/en-US/faq/"
+      "value": "Bassinet mode: baby begins to push up on hands and knees, or reaches 18 lb, whichever comes first",
+      "source": "https://assets.cradlewise.com/ebooks/user-manual-V11.pdf",
+      "note": "Cradlewise's FAQ also says after about 5 months"
     },
     "ageRange": {
       "value": "Birth to about 2 years, in crib mode up to 33 lb",
@@ -85,5 +86,6 @@
       "source": "https://cradlewise.com/en-US/product/smart-crib"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://assets.cradlewise.com/ebooks/user-manual-V11.pdf"
 }

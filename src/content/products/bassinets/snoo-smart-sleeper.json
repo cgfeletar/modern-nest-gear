@@ -10,7 +10,7 @@
     "status": "none",
     "checkedAt": "2026-12-06"
   },
-  "productUrl": "https://happiestbaby.com/products/snoo-smart-sleeper",
+  "productUrl": "https://www.happiestbaby.com/products/snoo-smart-bassinet",
   "retailers": [
     {
       "name": "Babylist",
@@ -20,8 +20,7 @@
   "specs": {
     "weightLimitLb": {
       "value": 25,
-      "source": "https://happiestbaby-support-us.gorgias.help/en-US/what-is-the-maximum-baby-weight-and-age-for-using-snoo-2540664",
-      "note": "Happiest Baby's help center says 25 lb; the FDA labeling page lists 33 lb"
+      "source": "https://cdn.shopify.com/s/files/1/1407/3324/files/SNOO_User_Guide.pdf"
     },
     "useLimit": {
       "value": "Baby can push up on hands and knees, or reaches 6 months, whichever comes first",
@@ -50,7 +49,7 @@
     },
     "meshSides": {
       "value": true,
-      "source": "https://babylist.com/gp/happiest-baby-snoo-smart-sleeper-bassinet/18388/52298"
+      "source": "https://www.happiestbaby.com/pages/fda"
     },
     "power": {
       "value": "App-controlled; basic functions work without a subscription",
@@ -58,44 +57,45 @@
     },
     "mattressIncluded": {
       "value": true,
-      "source": "https://babylist.com/gp/happiest-baby-snoo-smart-sleeper-bassinet/18388/52298"
+      "source": "https://www.happiestbaby.com/pages/fda"
     },
     "includes": {
-      "value": "3 organic cotton SNOO Sacks, mattress, organic cotton fitted sheet",
-      "source": "https://babylist.com/gp/happiest-baby-snoo-smart-sleeper-bassinet/18388/52298"
+      "value": "3 organic cotton SNOO Sleep Sacks (S, M, L), mattress, water-resistant cover, organic cotton sheet, 4 legs, cable guide, power supply",
+      "source": "https://www.happiestbaby.com/pages/fda"
     },
     "priceUsd": {
       "value": 1995,
-      "source": "https://happiestbaby.com/products/snoo-smart-sleeper",
+      "source": "https://www.happiestbaby.com/products/snoo-smart-bassinet",
       "asOf": "2026-12-28"
     },
     "status": {
       "value": "Current",
-      "source": "https://happiestbaby.com/products/snoo-smart-sleeper"
+      "source": "https://www.happiestbaby.com/products/snoo-smart-bassinet"
     },
     "warranty": {
       "value": "1-year limited warranty",
-      "source": "https://happiestbaby.com/products/snoo-smart-sleeper"
+      "source": "https://www.happiestbaby.com/products/snoo-smart-bassinet"
     }
   },
   "conflicts": [],
+  "manualUrl": "https://cdn.shopify.com/s/files/1/1407/3324/files/SNOO_User_Guide.pdf",
   "addOns": [
     {
       "name": "Extra fitted sheet",
       "price": 24.95,
-      "source": "https://happiestbaby.com/products/snoo-smart-sleeper",
+      "source": "https://www.happiestbaby.com/products/snoo-smart-bassinet",
       "asOf": "2026-12-28"
     },
     {
       "name": "Extra SNOO Sleep Sack",
       "price": 36.95,
-      "source": "https://happiestbaby.com/products/snoo-smart-sleeper",
+      "source": "https://www.happiestbaby.com/products/snoo-smart-bassinet",
       "asOf": "2026-12-28"
     },
     {
       "name": "SNOO Low Legs",
       "price": 69.95,
-      "source": "https://happiestbaby.com/products/snoo-smart-sleeper",
+      "source": "https://www.happiestbaby.com/products/snoo-smart-bassinet",
       "asOf": "2026-12-28"
     }
   ]
