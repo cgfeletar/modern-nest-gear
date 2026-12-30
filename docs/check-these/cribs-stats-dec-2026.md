@@ -6,11 +6,11 @@
 - [ ] **Stokke Sleepi V3 lowest mattress height.** Stokke lists 15 cm for the base with the wheels on, but doesn't say it's measured from the floor or name the version. Left out.
 - [ ] **Stokke Sleepi V3 warranty.** The 7 years comes from Albee Baby. Stokke's site only says "up to 7-year extended warranty on select items".
 - [ ] **Stokke Sleepi V3 wheels.** Stokke now sells the wheels separately (changed in 2026). Some stores still describe the bed with wheels, maybe from older stock.
-- [ ] **Babyletto mini cribs weight limit.** Babyletto's support page says 30 lb for mini cribs. The Gelato Mini and Origami Mini product pages said 45 lb, which is what we show.
+- [ ] **Babyletto mini cribs weight limit.** Moved to `docs/check-these.md` (Cribs). Babyletto's help center still says 30 lb and the Gelato Mini page still says 45 lb (Dec 30).
 - [ ] **Babyletto and DaVinci finish prices.** We show the lowest regular price and note the range. The Lolly shows $499 as regular, marked down to $319 in some colors, so we list $499.
 - [ ] **Hudson and Scoot junior bed kit.** Babyletto has a page for one, but it isn't in the current conversion kit list. No price, so it's not in the calculator.
 - [ ] **Oeuf Classic is sold out** on Oeuf's site. Status is blank until we know if it's coming back.
-- [ ] **Ubabub Nifty Timber** isn't in Babyletto's current crib list (the Nifty Clear is). It may be discontinued.
+- [ ] **Ubabub Nifty Timber** isn't in Babyletto's current crib list (the Nifty Clear is), and its product page is now a 404 (Dec 30). It may be discontinued. See `docs/check-these.md`.
 - [ ] **IKEA SNIGLAR** says "Conversion kit included" but doesn't say what it converts to, so "Converts to" is blank.
 
 ## Prices we saw but didn't use
@@ -29,6 +29,6 @@
 - [ ] Warranty for Delta, IKEA and Namesake.
 - [ ] Release years for everything except the Sleepi.
 - [ ] Lowest mattress height for everything except the Kalon Caravan (the pages we read don't give it).
-- [ ] "Stop using when" for the full-size Babyletto, Oeuf, IKEA, Delta, Namesake, Kalon, Bloom, Ubabub, Nursery Works and Stokke cribs. The manuals are the next place to look.
+- [ ] "Stop using when" for the full-size Babyletto cribs other than the Hudson and Lolly, plus IKEA, Namesake, Ubabub and Nursery Works. The manuals are the next place to look. Found Dec 30 for the Hudson, Lolly, Oeuf, Kalon and Stokke, and partly for Bloom: see `docs/check-these.md`. Delta was already done.
 - [ ] A clear "no" on wheels. Most pages don't mention wheels at all.
 - [ ] Inside size for the cribs still missing it.
