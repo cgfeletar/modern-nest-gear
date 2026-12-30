@@ -1,0 +1,149 @@
+{
+  "order": 2,
+  "title": "Strollers that fit UPPAbaby Mesa and Aria",
+  "seat": "UPPAbaby Mesa or Aria",
+  "short": "UPPAbaby Mesa and Aria",
+  "seats": [
+    "uppababy-mesa-v3",
+    "uppababy-mesa-v2",
+    "uppababy-aria-v2",
+    "uppababy-aria"
+  ],
+  "description": "Which strollers fit an UPPAbaby Mesa or Aria car seat, from UPPAbaby and other brands, and whether you need an adapter. Each match has a source.",
+  "intro": "On a Vista or Cruz, both seats click straight on. Everything else here needs an adapter, including UPPAbaby's own Minu and Ridge.",
+  "tracked": [
+    {
+      "id": "mesa-v3",
+      "name": "Mesa V3"
+    },
+    {
+      "id": "mesa-v2",
+      "name": "Mesa V2"
+    },
+    {
+      "id": "aria-v2",
+      "name": "Aria V2"
+    }
+  ],
+  "rows": [
+    {
+      "product": "uppababy-vista-v3",
+      "fit": "direct",
+      "by": "UPPAbaby",
+      "source": "https://support.uppababy.com/hc/en-us/articles/40280628103703-What-car-seats-are-compatible-with-UPPAbaby-strollers",
+      "models": "all"
+    },
+    {
+      "product": "uppababy-cruz-v3",
+      "fit": "direct",
+      "by": "UPPAbaby",
+      "source": "https://support.uppababy.com/hc/en-us/articles/40280628103703-What-car-seats-are-compatible-with-UPPAbaby-strollers",
+      "models": "all"
+    },
+    {
+      "product": "uppababy-vista-v2",
+      "fit": "direct",
+      "by": "UPPAbaby",
+      "source": "https://support.uppababy.com/hc/en-us/articles/40280628103703-What-car-seats-are-compatible-with-UPPAbaby-strollers",
+      "models": "all"
+    },
+    {
+      "product": "uppababy-cruz-v2",
+      "fit": "direct",
+      "by": "UPPAbaby",
+      "source": "https://support.uppababy.com/hc/en-us/articles/40280628103703-What-car-seats-are-compatible-with-UPPAbaby-strollers",
+      "models": "all"
+    },
+    {
+      "product": "uppababy-minu-v3",
+      "fit": "adapter",
+      "by": "UPPAbaby",
+      "source": "https://uppababy.com/accessories/adapters/",
+      "models": "all",
+      "note": "Buy the Minu V3 version. Older Minu adapters are different"
+    },
+    {
+      "product": "uppababy-ridge-v2",
+      "fit": "adapter",
+      "by": "UPPAbaby",
+      "source": "https://support.uppababy.com/hc/en-us/articles/40280628103703-What-car-seats-are-compatible-with-UPPAbaby-strollers",
+      "models": "all"
+    },
+    {
+      "product": "mockingbird-single-to-double-3",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://www.babylist.com/gp/mockingbird-mockingbird-car-seat-adapter/15467/705637",
+      "models": [
+        "mesa-v3",
+        "mesa-v2",
+        "aria-v2"
+      ],
+      "note": "Get the UPPAbaby style. Mockingbird says the Aria and Mesa Max don't work with two car seats on"
+    },
+    {
+      "product": "mockingbird-single-to-double-2",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://www.babylist.com/gp/mockingbird-mockingbird-car-seat-adapter/15467/705637",
+      "models": [
+        "mesa-v3",
+        "mesa-v2",
+        "aria-v2"
+      ],
+      "note": "Get the UPPAbaby style. Mockingbird says the Aria and Mesa Max don't work with two car seats on"
+    },
+    {
+      "product": "zoe-twin-v3",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://www.babylist.com/gp/zoe-twin-v3-uppababy-car-seat-adapter/84624/3404323",
+      "models": [
+        "mesa-v3",
+        "mesa-v2",
+        "aria-v2"
+      ],
+      "note": "Holds one car seat at a time"
+    },
+    {
+      "product": "thule-urban-glide-3",
+      "fit": "adapter",
+      "by": "Thule",
+      "source": "https://www.thule.com/-/s/approved/std.lang.all/61/12/1476112.pdf?rev=1.2",
+      "models": [
+        "mesa-v2"
+      ],
+      "note": "Universal adapter. Thule's list has the Mesa V2 and Mesa Max, up to 20 lb"
+    },
+    {
+      "product": "baby-jogger-city-select-2",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://www.babylist.com/gp/baby-jogger-city-select-2-stroller/22658/882947",
+      "note": "Listed for the Mesa only, with no version given"
+    },
+    {
+      "product": "bob-revolution-flex-3",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/hello-baby/strollers-compatible-with-uppababy-mesa-infant-car-seat",
+      "note": "Listed for the Mesa"
+    },
+    {
+      "product": "bob-alterrain-pro",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/hello-baby/strollers-compatible-with-uppababy-mesa-infant-car-seat",
+      "note": "Listed for the Mesa"
+    },
+    {
+      "product": "joovy-zoom-360-ultralight",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/hello-baby/strollers-compatible-with-uppababy-mesa-infant-car-seat",
+      "note": "Listed for the Mesa"
+    }
+  ],
+  "caution": [],
+  "checked": "2026-12-29"
+}

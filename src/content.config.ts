@@ -153,4 +153,34 @@ const compare = defineCollection({
   }),
 });
 
-export const collections = { products, best, compare };
+// Strollers that fit a car seat family (/compatible-with/<slug>). Every match carries the page that says so.
+const compatible = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/compatible' }),
+  schema: z.object({
+    order: z.number(),
+    title: z.string(),
+    /** "Nuna PIPA": used mid-sentence. */
+    seat: z.string(),
+    short: z.string(),
+    description: z.string(),
+    intro: z.string(),
+    checked: z.coerce.date(),
+    /** Car seats on this site the page is for, so their pages can link here. */
+    seats: z.array(z.string()),
+    /** Models shown as columns. */
+    tracked: z.array(z.object({ id: z.string(), name: z.string() })),
+    rows: z.array(z.object({
+      product: z.string(),
+      fit: z.enum(['direct', 'included', 'adapter']),
+      /** Who says it fits. */
+      by: z.string(),
+      source: z.url(),
+      /** 'all', or the tracked models the source names. Left out when the source names no models. */
+      models: z.union([z.literal('all'), z.array(z.string())]).optional(),
+      note: z.string().optional(),
+    })).min(5),
+    caution: z.array(z.object({ product: z.string(), text: z.string(), label: z.string(), source: z.url() })),
+  }),
+});
+
+export const collections = { products, best, compare, compatible };

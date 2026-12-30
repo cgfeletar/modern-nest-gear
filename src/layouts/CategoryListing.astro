@@ -9,6 +9,7 @@ import SuggestProduct from '../components/SuggestProduct.astro';
 import type { Category, View } from '../lib/categories';
 import { getProducts, inView, getPublishedLists, productHref, bestHref, formatValue, sortValue, meets, monthYear } from '../lib/catalog';
 import { compareHref, getComparisons } from '../lib/compare';
+import { compatibleHref, getCompatible } from '../lib/compatible';
 
 // Headline numbers for the top of each hub: [spec, min or max, label].
 const highlights: Record<string, [string, 'min' | 'max', string][]> = {
@@ -27,6 +28,7 @@ const noun = products.length === 1 ? cat.singular : view ? view.name.toLowerCase
 // A quick filter every product passes (like "converts to a double" on the double page), or none does, is noise.
 const quick = cat.filters.filter((f) => !products.every((p) => meets(p, f)) && products.some((p) => meets(p, f)));
 const lists = await getPublishedLists(cat.slug);
+const fits = ['strollers', 'car-seats'].includes(cat.slug) ? await getCompatible() : [];
 const comparisons = (await getComparisons({ category: cat.slug })).filter(({ a, b }) => products.some((p) => p.id === a.id) || products.some((p) => p.id === b.id));
 // A column no product on this page fills (rear-facing limits on the booster page) is left off.
 const filled = cat.fields.filter((f) => f.table && products.some((p) => p.data.specs[f.key]));
@@ -111,6 +113,15 @@ const itemList = {
               <span class="small count">{ps.length} {cat.plural}</span>
             </a>
           ))}
+        </div>
+      </section>
+    )}
+
+    {fits.length > 0 && (
+      <section aria-labelledby="fits-h" class="stack-sm">
+        <h2 id="fits-h">Strollers that fit your car seat</h2>
+        <div class="chips">
+          {fits.map((x) => <a class="chip" href={compatibleHref(x)}>{x.data.short}</a>)}
         </div>
       </section>
     )}

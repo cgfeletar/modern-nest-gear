@@ -8,6 +8,7 @@ import CategoryIcon from '../components/CategoryIcon.astro';
 import { categories, categoryBySlug } from '../lib/categories';
 import { inView, getProducts, getPublishedLists, bestHref, formatValue, sortValue, monthYear } from '../lib/catalog';
 import { compareHref, getComparisons } from '../lib/compare';
+import { compatibleHref, getCompatible } from '../lib/compatible';
 
 export async function getStaticPaths() {
   const out = [];
@@ -23,6 +24,7 @@ const cat = categoryBySlug[category!];
 const views = cat.views ?? [];
 const products = await getProducts(cat.slug);
 const lists = await getPublishedLists(cat.slug);
+const fits = ['strollers', 'car-seats'].includes(cat.slug) ? await getCompatible() : [];
 const comparisons = await getComparisons({ category: cat.slug });
 const lastChecked = new Date(Math.max(...products.map((p) => p.data.lastChecked.getTime())));
 const weight = cat.fields.find((f) => f.key === 'weightLb');
@@ -94,6 +96,15 @@ const itemList = {
                 <span class="small count">{ps.length} {ps.length === 1 ? cat.singular : cat.plural}</span>
               </a>
             ))}
+          </div>
+        </section>
+      )}
+
+      {fits.length > 0 && (
+        <section aria-labelledby="fits-h" class="stack-sm">
+          <h2 id="fits-h">Strollers that fit your car seat</h2>
+          <div class="chips">
+            {fits.map((x) => <a class="chip" href={compatibleHref(x)}>{x.data.short}</a>)}
           </div>
         </section>
       )}

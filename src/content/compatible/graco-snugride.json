@@ -1,0 +1,94 @@
+{
+  "order": 4,
+  "title": "Strollers compatible with Graco SnugRide",
+  "seat": "Graco SnugRide",
+  "short": "Graco SnugRide",
+  "seats": [
+    "graco-snugride-snugfit-35-dlx"
+  ],
+  "description": "Which strollers fit a Graco SnugRide infant car seat, from Graco and other brands, and whether you need an adapter. Each match links to its source.",
+  "intro": "Graco's own strollers click on with nothing extra. Babylist says the adapters below work with every SnugRide, on either base, but the stroller maker's list still gets the last word.",
+  "tracked": [],
+  "rows": [
+    {
+      "product": "graco-modes-nest",
+      "fit": "direct",
+      "by": "Babylist",
+      "source": "https://www.babylist.com/gp/graco-modes-nest-stroller-and-gomax-baseless-infant-car-seat-bundle/87440/3704901"
+    },
+    {
+      "product": "graco-ready2grow-2",
+      "fit": "direct",
+      "by": "Graco",
+      "source": "https://www.gracobaby.com/strollers/double-strollers/ready2grow-2.0-double-stroller/SAP_2140042.html",
+      "note": "Takes two car seats at once"
+    },
+    {
+      "product": "baby-jogger-city-select-2",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/hello-baby/strollers-compatible-with-graco-snugride-car-seat-series"
+    },
+    {
+      "product": "baby-jogger-city-tour-2",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/hello-baby/strollers-compatible-with-graco-snugride-car-seat-series"
+    },
+    {
+      "product": "baby-jogger-city-mini-gt2-double",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/hello-baby/strollers-compatible-with-graco-snugride-car-seat-series",
+      "note": "The double only. Babylist says the City Mini GT2 single doesn't fit Graco seats"
+    },
+    {
+      "product": "bob-revolution-flex-3",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/hello-baby/strollers-compatible-with-graco-snugride-car-seat-series"
+    },
+    {
+      "product": "bob-revolution-flex-3-duallie",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/hello-baby/strollers-compatible-with-graco-snugride-car-seat-series"
+    },
+    {
+      "product": "cybex-gazelle-s",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/hello-baby/strollers-compatible-with-graco-snugride-car-seat-series",
+      "note": "Sold as the Graco/Chicco/Peg Perego adapter"
+    },
+    {
+      "product": "evenflo-pivot-xpand",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/hello-baby/strollers-compatible-with-graco-snugride-car-seat-series"
+    },
+    {
+      "product": "mockingbird-single-to-double-3",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/hello-baby/strollers-compatible-with-graco-snugride-car-seat-series",
+      "note": "Get the Graco/Chicco style of the adapter"
+    },
+    {
+      "product": "mockingbird-single-to-double-2",
+      "fit": "adapter",
+      "by": "Babylist",
+      "source": "https://babylist.com/hello-baby/strollers-compatible-with-graco-snugride-car-seat-series",
+      "note": "Get the Graco/Chicco style of the adapter"
+    },
+    {
+      "product": "zoe-twin-v3",
+      "fit": "adapter",
+      "by": "Zoe",
+      "source": "https://zoebaby.com/products/zoe-twin-double-stroller",
+      "note": "Holds one car seat at a time"
+    }
+  ],
+  "caution": [],
+  "checked": "2026-12-29"
+}
