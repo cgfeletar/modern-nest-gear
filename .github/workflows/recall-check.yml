@@ -1,0 +1,55 @@
+# Checks CPSC and NHTSA for new recalls every Monday and opens an issue for each possible match.
+# To run it by hand: Actions tab, "Recall check", "Run workflow".
+name: Recall check
+on:
+  schedule:
+    - cron: '23 14 * * 1' # Mondays, 6:23am Pacific (7:23am in summer)
+  workflow_dispatch:
+  # A change to the check runs it for real, but opens no issues.
+  pull_request:
+    paths: ['scripts/recall-check.mjs', '.github/workflows/recall-check.yml']
+
+permissions:
+  contents: read
+  issues: write
+  actions: write
+
+concurrency: recall-check
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Try the check on the last year
+        if: github.event_name == 'pull_request'
+        run: node scripts/recall-check.mjs --days 365
+      # GitHub pauses schedules in a public repo after 60 days without a commit. This resets that clock.
+      - name: Keep the schedule on
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable recall-check.yml --repo "$GITHUB_REPOSITORY"
+      - name: Check for new recalls
+        if: github.event_name != 'pull_request'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/recall-check.mjs --open
+      - name: Say so if the check failed
+        if: failure() && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="The weekly recall check didn't finish"
+          url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title \"$title\"" --json number --jq '.[0].number')
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --repo "$GITHUB_REPOSITORY" --body "It failed again: $url"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --assignee "$GITHUB_REPOSITORY_OWNER" --body "New recalls may have been missed. Run it again from the Actions tab, or ask Claude to look at $url"
+          fi
