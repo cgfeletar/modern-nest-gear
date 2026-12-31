@@ -13,7 +13,9 @@ Built from Caitlyn's [site-starter](https://github.com/cgfeletar/website-builder
 ```bash
 npm install
 npm run dev
-npm run verify      # build, screenshots, site checks
+npm run verify      # build, site checks, screenshots of one page of each kind
+npm run verify -- terms cribs   # same, but shoots only the pages you name
+npm run verify:all  # shoots every page (slow: before launch or a sitewide design change)
 ```
 
 Third-party skills are pinned in `skills.lock.json` and gitignored. Install them with the site-starter's `scripts/install-skills.sh <this-folder>`.
