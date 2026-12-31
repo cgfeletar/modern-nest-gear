@@ -43,11 +43,6 @@
       "value": true,
       "source": "https://shop.motorolanursery.com/products/vm75"
     },
-    "batteryHours": {
-      "value": 17,
-      "source": "https://shop.motorolanursery.com/products/vm75",
-      "note": "Motorola's product page says up to 17 hours, but its US quick start guide says 4 hours on a charge"
-    },
     "screenIn": {
       "value": 5,
       "source": "https://shop.motorolanursery.com/products/vm75"

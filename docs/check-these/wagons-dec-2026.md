@@ -6,7 +6,7 @@ Added 2026-12-31, second pass the same day. Searches of the CPSC recall database
 - [x] 3-seat wagon: added the [BOB Gear Renegade](https://www.bobgear.com/wagon), the only one in that subtype.
 
 ## BOB Gear Renegade (`bob-gear-renegade-wagon`)
-- [ ] **Decide** whether to keep it. BOB Gear still lists it ($649.99, on sale for $389.99), and [ANB Baby](https://www.anbbaby.com/products/bob-gear-renegade-wagon-nightfall) had it in stock. But [Albee Baby](https://albeebaby.com/bob-renegade-3-seater-stroller-wagon-nightfall.html) and [Babylist](https://babylist.com/gp/bob-gear-renegade-stroller-wagon/38465/1496953) call it discontinued.
+- [x] **Decide** whether to keep it. BOB Gear still lists it ($649.99, on sale for $389.99), and [ANB Baby](https://www.anbbaby.com/products/bob-gear-renegade-wagon-nightfall) had it in stock. But [Albee Baby](https://albeebaby.com/bob-renegade-3-seater-stroller-wagon-nightfall.html) and [Babylist](https://babylist.com/gp/bob-gear-renegade-stroller-wagon/38465/1496953) call it discontinued. **Settled (Caitlyn, Dec 31): left out.**
 - [ ] **Ask** BOB Gear for a minimum age in months. The manual only says the child must sit unassisted; Babylist says 12 months and up.
 
 ## WonderFold (`wonderfold-w4-elite-pro`, `wonderfold-w2-elite-pro`)

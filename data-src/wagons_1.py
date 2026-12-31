@@ -254,3 +254,6 @@ PRODUCTS = {
 }
 for _d in PRODUCTS.values():
     _d.setdefault('lastChecked', D); _d.setdefault('recallChecked', D)
+
+# Left out (Caitlyn, Dec 31, 2026): two stores call the BOB Renegade discontinued.
+HELD = {k: PRODUCTS.pop(k) for k in ('bob-gear-renegade-wagon',)}

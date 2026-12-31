@@ -6,7 +6,7 @@ Added 2026-12-31. 20 products. CPSC's recall data lists every recall with "monit
 
 - [ ] Decide: **Recalled monitors we left out.** Babysense Max View (VBM55), about 81,800 units, fire hazard when charging, February 2026 ([recall](https://cpsc.gov/Recalls/2026/Babysense-Max-View-Baby-Monitors-Recalled-Due-to-Fire-Hazard-Manufactured-by-Hisense)). It isn't the HD S2 we list. Philips Avent SCD630 and SCD843 were recalled in 2023 ([recall](https://www.cpsc.gov/Recalls/2023/Philips-Avent-Digital-Video-Baby-Monitors-Recalled-by-Philips-Personal-Health-Due-to-Burn-Hazard)). It isn't the SCD973 we list. Do you want either on the site with a badge?
 - [x] **Harbor without Wi-Fi.** Yes. In Direct mode the monitor links straight to the camera, at about 50 ft, with no app ([Harbor help](https://harbor.gorgias.help/en-US/connection-modes-800797)). Hybrid is right.
-- [ ] Decide: **Harbor preorder.** Still a preorder at $499, shipping mid-January ([page](https://harbor.co/products/harbor)). Babylist no longer sells it. Keep it now or wait?
+- [x] Decide: **Harbor preorder.** Still a preorder at $499, shipping mid-January ([page](https://harbor.co/products/harbor)). Babylist no longer sells it. Keep it now or wait? **Settled (Caitlyn, Dec 31): held until it ships.**
 - [x] **HelloBaby HB6550.** One camera with the 1-year warranty is in stock at $99.99. The sold-out sets are the ones with a stand or case.
 
 ## Prices
@@ -22,7 +22,7 @@ Added 2026-12-31. 20 products. CPSC's recall data lists every recall with "monit
 
 ## Specs
 
-- [ ] Decide: **Motorola VM75 battery.** The product page says 17 hours. The US quick start guide says 4 hours ([guide](https://motorolanursery.com/media/eggfrdsw/vm75-qsg-en_es_fr-us-v8.pdf), [page](https://shop.motorolanursery.com/products/vm75)). We show 17 with a note, per the project rule. Show 4 instead?
+- [x] Decide: **Motorola VM75 battery.** The product page says 17 hours. The US quick start guide says 4 hours ([guide](https://motorolanursery.com/media/eggfrdsw/vm75-qsg-en_es_fr-us-v8.pdf), [page](https://shop.motorolanursery.com/products/vm75)). We show 17 with a note, per the project rule. Show 4 instead? **Settled (Caitlyn, Dec 31): left blank.**
 - [ ] Ask: **Motorola PIP1515 battery.** The brand says 17 hours, Babylist says about 7 ([brand](https://shop.motorolanursery.com/products/pip1515-connect), [Babylist](https://www.babylist.com/gp/motorola-pip1515-connect-wi-fi-video-baby-monitor-with-5-screen/88333/3994397)). No manual found. Ask which mode the 17 is for, plus range and night vision type.
 - [x] **Motorola PIP11 battery.** 10 hours in use, 15 on standby, from the manual.
 - [ ] Ask: **Battery with no mode.** Maxi-Cosi See Pro (10), HelloBaby HB6550 (16) and VTech DM221 (8; Target says 18). The Maxi-Cosi and HelloBaby manuals don't say.

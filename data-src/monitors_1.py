@@ -52,7 +52,7 @@ PRODUCTS = {
   retailers=[{'name':'Babylist','url':'https://www.babylist.com/gp/motorola-vm75-5-pan-tilt-non-wifi-video-baby-monitor/22486/862940'},{'name':'Motorola Nursery','url':'https://shop.motorolanursery.com/products/vm75'}],
   sources=dict(mm='https://motorolanursery.com/media/bnxl434d/vm75_ug_en_v11.pdf', mq='https://motorolanursery.com/media/eggfrdsw/vm75-qsg-en_es_fr-us-v8.pdf', mo='https://shop.motorolanursery.com/products/vm75'),
   specs=dict(worksWithoutWifi=(True,'mo'), phoneApp=(False,'mo','Motorola says no Wi-Fi, no app'), rangeFt=(1000,'mo'), encryption=('FHSS wireless, private direct connection','mo'),
-   parentUnit=(True,'mo'), batteryHours=(17,'mo',"Motorola's product page says up to 17 hours, but its US quick start guide says 4 hours on a charge"), screenIn=(5,'mo'), panTilt=(True,'mo'), zoom=('2x','mm'), nightVision=('Infrared','mm'), cameraRes=('0.3 megapixel sensor','mm'), maxCameras=(4,'mm'), splitScreen=(True,'mm'),
+   parentUnit=(True,'mo'), screenIn=(5,'mo'), panTilt=(True,'mo'), zoom=('2x','mm'), nightVision=('Infrared','mm'), cameraRes=('0.3 megapixel sensor','mm'), maxCameras=(4,'mm'), splitScreen=(True,'mm'),
    twoWayTalk=(True,'mo'), roomTemp=(True,'mo'), sounds=(True,'mo'), includes=('Parent unit, camera, 2 power adapters','mm'), warranty=('2 years','mq','90 days on accessories'), priceUsd=(69.99,'mo',None,D))),
  'babysense-hd-s2': _p(
   name='Babysense HD S2', brand='Babysense', model='HD S2', subtype='No-Wi-Fi video',
@@ -224,3 +224,6 @@ PRODUCTS = {
   specs=dict(worksWithoutWifi=(True,'mo'), rangeFt=(1000,'mo','Outdoors; up to 160 ft indoors'), parentUnit=(True,'mo'), batteryHours=(10,'mm','In use'), batteryEcoHours=(15,'mm','Standby'), soundActivated=(True,'mm'), twoWayTalk=(True,'mo'), cryAlert=(True,'mo','Sound level indicators'),
    roomTemp=(True,'mo'), sounds=(True,'mm','5 lullabies'), nightLight=(True,'mo'), includes=('Parent unit, baby unit, rechargeable batteries, 2 power adapters','mm'), warranty=('2 years','mm','90 days on accessories'), priceUsd=(39.99,'mo',None,D))),
 }
+
+# On hold (Caitlyn, Dec 31, 2026): Harbor is on preorder. Delete this line once it ships.
+HELD = {k: PRODUCTS.pop(k) for k in ('harbor-baby-monitor',)}
