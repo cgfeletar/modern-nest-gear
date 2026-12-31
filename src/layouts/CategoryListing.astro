@@ -7,7 +7,7 @@ import JsonLd from '../components/JsonLd.astro';
 import CategoryTable from '../components/CategoryTable';
 import SuggestProduct from '../components/SuggestProduct.astro';
 import type { Category, View } from '../lib/categories';
-import { getProducts, inView, startOrder, getPublishedLists, productHref, bestHref, formatValue, sortValue, meets, monthYear } from '../lib/catalog';
+import { getProducts, inView, startOrder, getPublishedLists, productHref, bestHref, formatValue, sortValue, passesFilter, monthYear } from '../lib/catalog';
 import { compareHref, getComparisons } from '../lib/compare';
 import { compatibleHref, getCompatible } from '../lib/compatible';
 
@@ -26,7 +26,7 @@ const all = await getProducts(cat.slug);
 const products = startOrder(view ? inView(all, view) : all, cat, all);
 const noun = products.length === 1 ? cat.singular : view ? view.name.toLowerCase() : cat.plural;
 // A quick filter every product passes (like "converts to a double" on the double page), or none does, is noise.
-const quick = cat.filters.filter((f) => !products.every((p) => meets(p, f)) && products.some((p) => meets(p, f)));
+const quick = cat.filters.filter((f) => !products.every((p) => passesFilter(p, f)) && products.some((p) => passesFilter(p, f)));
 const lists = await getPublishedLists(cat.slug);
 const fits = ['strollers', 'car-seats'].includes(cat.slug) ? await getCompatible() : [];
 const comparisons = (await getComparisons({ category: cat.slug })).filter(({ a, b }) => products.some((p) => p.id === a.id) || products.some((p) => p.id === b.id));
@@ -56,15 +56,17 @@ const rows = products.map((p) => ({
     const v = p.data.specs[f.key].value;
     return [f.key, { text: formatValue(f, v), sort: sortValue(f, v), raw: v }];
   })),
-  matches: Object.fromEntries(cat.filters.map((f) => [f.id, meets(p, f)])),
+  matches: Object.fromEntries(cat.filters.map((f) => [f.id, passesFilter(p, f)])),
   buy: p.data.retailers.at(0),
   old: ['Newer version out', 'Discontinued'].includes(String(p.data.specs.status?.value)) ? String(p.data.specs.status.value) : undefined,
 }));
 const columns = tableFields.map((f) => ({ key: f.key, label: view?.swap?.find((s) => s.spec === f.key)?.short ?? f.short ?? f.label, unit: f.unit === 'years' ? 'yr' : f.unit === 'usd' ? undefined : f.unit, kind: f.type, dims: f.dims }));
 
-// Phone cards show six specs. If a pick has no data on this page, the next short column fills in so the grid stays even.
-const cardSpecs = [...new Set([...(view?.card ?? cat.card), ...columns.filter((c) => c.kind !== 'text').map((c) => c.key)])]
-  .filter((k) => columns.some((c) => c.key === k))
+// Phone cards show the price by the name, then six specs. The short column the most products have fills in when the category's own picks run short.
+const known = (key: string) => products.filter((p) => p.data.specs[key]).length;
+const spare = columns.filter((c) => c.kind !== 'text').map((c) => c.key).sort((a, b) => known(b) - known(a));
+const cardSpecs = [...new Set([...(view?.card ?? cat.card), ...spare])]
+  .filter((k) => k !== 'priceUsd' && columns.some((c) => c.key === k))
   .slice(0, 6);
 
 const heading = view ? view.name : cat.name;
@@ -101,7 +103,7 @@ const itemList = {
         <h2 id="table-h">Every {cat.singular}, side by side</h2>
         <Disclosure />
       </div>
-      <CategoryTable client:visible noun={noun} columns={columns} cardSpecs={cardSpecs} rows={rows} filters={quick.map(({ id, label, spec }) => ({ id, label, spec }))} />
+      <CategoryTable client:visible noun={noun} columns={columns} cardSpecs={cardSpecs} rows={rows} filters={quick.map((f) => ({ id: f.id, label: f.label, specs: f.any ? f.any.map((x) => x.spec) : f.spec ? [f.spec] : [] }))} />
       <p class="small muted">Open any {cat.singular} for every spec and a link to where each number came from. A dash means we haven't found it yet, not that the answer is no.</p>
     </section>
 

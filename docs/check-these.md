@@ -183,6 +183,10 @@ Checked against the brands' own US pages, manuals and help centers on Dec 30, 20
 - [ ] **Baby Delight Beside Me Dreamer:** 20 or 30 lb? Baby Delight's Tan Sherpa page says 20 lb. The manual linked from both the Tan Sherpa and Charcoal Tweed pages says 30 lb and covers both. We show 20 and tell people to go by their label. Ask Baby Delight. Its page also says both 8 and 6 height positions; we show 6.
 - [ ] **Maxi-Cosi Starling:** size and weight aren't on Maxi-Cosi's page or in the manual (checked Dec 29). Ask Maxi-Cosi.
 
+## Do these fold?
+- [ ] **Newton Baby Bedside Sleeper:** comes with a carry bag for travel and storage, but Newton doesn't say it folds. Left blank. **Ask** Newton.
+- [ ] **Baby Delight Beside Me Dreamer:** Target's listing says it folds; Baby Delight doesn't mention it. Target says the same about the Graco SmartSense, which Graco's own chart says doesn't fold, so we left this blank. **Ask** Baby Delight.
+
 ## Specs from stores, not the brand
 - [x] **Maxi-Cosi Iora:** Maxi-Cosi says 38.5 in deep, 26 in wide and 24 lb. It gives no height, so overall size is blank and those two show as the footprint.
 - [ ] **Chicco Close to You:** mattress size (29.5 × 18 in) is Chicco's answer on Target. It isn't on Chicco's product page, its replacement mattress or sheet pages, or in the manual (checked Dec 29). Ask Chicco.

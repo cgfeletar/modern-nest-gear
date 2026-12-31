@@ -96,6 +96,10 @@
     "includes": {
       "value": "Pad, fitted sheet",
       "source": "https://www.halosleep.com/products/bassinest-swivel-sleeper-3-0-4792"
+    },
+    "foldsForTravel": {
+      "value": false,
+      "source": "https://www.babylist.com/gp/halo-bassinest-swivel-sleeper-essentia-2-0/15854/304670"
     }
   },
   "conflicts": [],

@@ -90,6 +90,11 @@
       "value": true,
       "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html",
       "note": "The sides lower to turn it into a changing table"
+    },
+    "foldsForTravel": {
+      "value": false,
+      "source": "https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/87292.html",
+      "note": "Assumed: we found no mention of a fold"
     }
   },
   "conflicts": []

@@ -98,6 +98,11 @@
       "value": 24.5,
       "source": "https://cdn.shopify.com/s/files/1/0708/2259/2731/files/23442_Bassinest_2_in_1_Bedside_Owners_Manual_ENG_6_WEB_2.pdf",
       "note": "Bedside mode; and at least 19.7 in"
+    },
+    "foldsForTravel": {
+      "value": false,
+      "source": "https://www.halosleep.com/products/2-in-1-bedside-baby-bassinet-sleeper",
+      "note": "Assumed: we found no mention of a fold"
     }
   },
   "conflicts": [],

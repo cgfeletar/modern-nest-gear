@@ -1,6 +1,6 @@
 import startOrders from '../data/start-order.json';
 import { getCollection, type CollectionEntry } from 'astro:content';
-import { categories, categoryBySlug, type Filter, type SpecField, type View } from './categories';
+import { categories, categoryBySlug, type Filter, type Rule, type SpecField, type View } from './categories';
 
 export type Product = CollectionEntry<'products'>;
 export type BestList = CollectionEntry<'best'>;
@@ -92,12 +92,20 @@ function pick(field: SpecField | undefined, v: Value | undefined, dim?: number) 
   return sortValue(field, v);
 }
 
-export function meets(p: Product, rule: Pick<Filter, 'spec' | 'op' | 'value'> & { dim?: number }): boolean {
+/** Does the product pass a quick-filter chip? */
+export function passesFilter(p: Product, f: Filter): boolean {
+  if (f.subtype) return p.data.subtype === f.subtype;
+  if (f.any) return f.any.some((r) => meets(p, r));
+  return meets(p, f as Rule);
+}
+
+export function meets(p: Product, rule: Rule): boolean {
   const field = fieldOf(p.data.category, rule.spec);
   const v = pick(field, p.data.specs[rule.spec]?.value, rule.dim);
   if (v === undefined) return false;
   const target = typeof rule.value === 'boolean' ? (rule.value ? 1 : 0) : rule.value;
   if (rule.op === 'eq') return v === target;
+  if (rule.op === 'match') return new RegExp(String(rule.value), 'i').test(String(v));
   if (typeof v !== 'number' || typeof target !== 'number') return false;
   return rule.op === 'gte' ? v >= target : v <= target;
 }

@@ -75,6 +75,11 @@
       "value": "1 year",
       "source": "https://www.halosleep.com/pages/halo-1-year-warranty",
       "note": "Register it with HALO when you buy it, or the coverage is void"
+    },
+    "foldsForTravel": {
+      "value": false,
+      "source": "https://www.halosleep.com/products/portable-bassinet-bassinest-lite",
+      "note": "Assumed: we found no mention of a fold"
     }
   },
   "conflicts": []

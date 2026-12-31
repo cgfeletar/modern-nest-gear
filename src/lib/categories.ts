@@ -24,12 +24,21 @@ export interface SpecField {
   unless?: string;
 }
 
-export interface Filter {
+export interface Rule {
+  spec: string;
+  /** `match` looks for a pattern in a text spec. */
+  op: 'gte' | 'lte' | 'eq' | 'match';
+  value: number | boolean | string;
+  /** Which number of a size or range to check (0 is the low end of a range). Otherwise ranges use the top. */
+  dim?: number;
+}
+
+/** A quick-filter chip: one rule, any of several rules, or a subtype. */
+export interface Filter extends Partial<Rule> {
   id: string;
   label: string;
-  spec: string;
-  op: 'gte' | 'lte' | 'eq';
-  value: number | boolean | string;
+  any?: Rule[];
+  subtype?: string;
 }
 
 /** A slice of a category with its own page, like single or double strollers.
@@ -288,15 +297,17 @@ const base: Category[] = [
       f('includes', 'In the box', 'Comfort and extras', 'text'),
     ],
     filters: [
-      { id: 'newborn', label: 'No insert needed', spec: 'newbornNoInsert', op: 'eq', value: true },
+      { id: 'newborn', label: 'Newborn ready', spec: 'childWeightLb', op: 'lte', value: 8, dim: 0 },
+      { id: 'plus-size', label: 'Plus size friendly', any: [{ spec: 'waistIn', op: 'gte', value: 48 }, { spec: 'wearerSizes', op: 'match', value: '\\b(XXL|[2-9]XL)|plus' }] },
       { id: 'out', label: 'Facing out', spec: 'facingOut', op: 'eq', value: true },
       { id: 'back', label: 'Back carry', spec: 'backCarry', op: 'eq', value: true },
-      { id: 'mesh', label: 'Mesh panel', spec: 'meshPanel', op: 'eq', value: true },
     ],
     card: ['childWeightLb', 'priceUsd', 'facingOut', 'hipCarry', 'backCarry', 'machineWashable'],
     defaultSort: { spec: 'childWeightLb', dir: 'desc' },
     glossary: [
       { term: 'Child weight range', text: 'The smallest and largest child the manufacturer says the carrier is for. Some positions, like facing out or back carry, start later. The product page lists those.' },
+      { term: 'Newborn ready', text: 'The quick filter shows carriers the manufacturer rates from 8 lb or less. Some need an insert or a certain position at that size, so check the manual.' },
+      { term: 'Plus size friendly', text: 'The quick filter shows carriers with a waist belt that reaches 48 in or more, or that the manufacturer lists for XXL, 2XL and up, or plus sizes.' },
       { term: 'Waist belt range', text: 'The smallest and largest waist the belt fits, from the manufacturer. Some brands sell extenders separately.' },
       { term: 'IHDI hip-healthy', text: 'The International Hip Dysplasia Institute has acknowledged the carrier as hip-healthy when used as directed.' },
     ],
@@ -377,6 +388,7 @@ const base: Category[] = [
       f('warranty', 'Warranty', 'Build', 'text', { table: true }),
     ],
     filters: [
+      { id: 'mini', label: 'Mini cribs', subtype: 'Mini' },
       { id: 'greenguard', label: 'GREENGUARD Gold', spec: 'greenguardGold', op: 'eq', value: true },
       { id: 'wheels', label: 'Wheels', spec: 'wheels', op: 'eq', value: true },
       { id: 'big-kid-bed', label: 'Becomes a twin or full bed', spec: 'bigKidBed', op: 'eq', value: true },

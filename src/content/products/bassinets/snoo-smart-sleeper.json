@@ -76,6 +76,11 @@
     "warranty": {
       "value": "1-year limited warranty",
       "source": "https://www.happiestbaby.com/products/snoo-smart-bassinet"
+    },
+    "foldsForTravel": {
+      "value": false,
+      "source": "https://www.happiestbaby.com/products/snoo-smart-bassinet",
+      "note": "Assumed: we found no mention of a fold"
     }
   },
   "conflicts": [],
