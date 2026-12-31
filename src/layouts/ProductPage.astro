@@ -169,21 +169,19 @@ const productLd = {
         <p class="small muted"><span class="dot" aria-hidden="true"></span>Each dot links to the page the number came from.</p>
       </div>
       <SpecSheet product={product} />
-      <div class="notes">
-        {p.conflicts.map((c) => {
-          const f = fieldOf(p.category, c.spec)!;
-          return (
-            <div class="card notice disagree">
-              <p class="notice-title">Sources disagree on {f.label.toLowerCase()}</p>
-              <p>We show {formatWithUnit(f, p.specs[c.spec].value)} from {host(p.specs[c.spec].source)}. <a href={c.source} rel="nofollow noopener" target="_blank">{host(c.source)}</a> lists {formatWithUnit(f, c.otherValue)}.</p>
-            </div>
-          );
-        })}
-        <div class="card notice">
-          <p class="notice-title">Limits come from the manufacturer</p>
-          <p>Your product's own label and manual always win. {p.manualUrl && <a href={p.manualUrl} rel="nofollow noopener" target="_blank">Read the {p.name} manual</a>}{p.manualUrl && p.productUrl && ' or '}{p.productUrl && <a href={p.productUrl} rel="nofollow noopener" target="_blank">{p.manualUrl ? 'see' : 'See'} {p.brand}'s page for it</a>}{(p.manualUrl || p.productUrl) && '.'}</p>
+      {p.conflicts.length > 0 && (
+        <div class="notes">
+          {p.conflicts.map((c) => {
+            const f = fieldOf(p.category, c.spec)!;
+            return (
+              <div class="card notice disagree">
+                <p class="notice-title">Sources disagree on {f.label.toLowerCase()}</p>
+                <p>We show {formatWithUnit(f, p.specs[c.spec].value)} from {host(p.specs[c.spec].source)}. <a href={c.source} rel="nofollow noopener" target="_blank">{host(c.source)}</a> lists {formatWithUnit(f, c.otherValue)}.</p>
+              </div>
+            );
+          })}
         </div>
-      </div>
+      )}
     </section>
 
     <VersionCompare product={product} />

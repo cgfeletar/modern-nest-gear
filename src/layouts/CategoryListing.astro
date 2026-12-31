@@ -128,6 +128,7 @@ const itemList = {
       </div>
       <CategoryTable client:visible noun={noun} columns={columns} cardSpecs={card} sorts={cat.sorts.filter((s) => columns.some((c) => c.key === s.spec))} rows={rows} filters={quick.map((f) => ({ id: f.id, label: f.label, specs: f.any ? f.any.map((x) => x.spec) : f.spec ? [f.spec] : [] }))} />
       <p class="small muted">Open any {cat.singular} for every spec and a link to where each number came from. A dash means we haven't found it yet, not that the answer is no.</p>
+      <p class="small"><strong>Check weight, height and age limits on the product's own label and manual before you buy or use it.</strong> Ours can be wrong or out of date.</p>
     </section>
 
     <SuggestProduct cat={cat} page={heading} />
