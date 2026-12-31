@@ -69,7 +69,7 @@ const specCount = all.reduce((t, p) => t + Object.keys(p.data.specs).length, 0);
 const wideCount = [0, 4, 2][cats.length % 3];
 const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage', 'tint-soft', 'tint-match'];
 ---
-<Base title={`${site.name}: ${site.tagline.toLowerCase()}`} rawTitle shareTitle={site.shareTitle} description={site.description}>
+<Base title={site.homeTitle} rawTitle description={site.description}>
   <section class="hero" aria-labelledby="hero-h">
     {heroPhoto && (
       <div class="scene">

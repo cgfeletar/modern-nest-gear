@@ -16,16 +16,14 @@ interface Props {
   noindex?: boolean;
   /** Full title as-is; otherwise " | Modern Nest Gear" is added. */
   rawTitle?: boolean;
-  /** Link preview text, when it should differ from the page's own title or description. */
-  shareTitle?: string;
+  /** Link preview text, when it should differ from the page's own description. */
   shareDescription?: string;
 }
-const { title, description, image = '/og.jpg', noindex = false, rawTitle = false, shareTitle, shareDescription } = Astro.props;
+const { title, description, image = '/og.jpg', noindex = false, rawTitle = false, shareDescription } = Astro.props;
 const fullTitle = rawTitle ? title : `${title} | ${site.name}`;
-const ogTitle = shareTitle ?? fullTitle;
 // Messages on iPhone appears to cut the site name out of a preview title when it matches og:site_name.
 // Fine for "Zoe Twin v3 specs | Modern Nest Gear"; on a title that leads with the name, leave the tag off.
-const showSiteName = !ogTitle.startsWith(site.name);
+const showSiteName = !fullTitle.startsWith(site.name);
 const canonical = new URL(Astro.url.pathname.replace(/(\.html)?\/?$/, '').replace(/\/index$/, '') || '/', Astro.site).toString();
 const ogImage = new URL(image, Astro.site).toString();
 const org = {
@@ -53,7 +51,7 @@ const org = {
 
     <meta property="og:type" content="website" />
     {showSiteName && <meta property="og:site_name" content={site.name} />}
-    <meta property="og:title" content={ogTitle} />
+    <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={shareDescription ?? description} />
     {!noindex && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={ogImage} />
