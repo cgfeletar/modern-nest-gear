@@ -7,9 +7,30 @@ import './GearList.css';
 // What's on screen is what gets shared, emailed or printed.
 
 type Entry = GearItem & { id: string };
-interface Props { categories: { href: string; name: string }[] }
+interface Props { categories: { href: string; name: string }[]; brand: { name: string; logo: string } }
 
-export default function GearList({ categories }: Props) {
+const CARDS_PER_PAGE = 6;
+// Rough printed heights in inches: a table's title and header row, each row, and what fits under the logo.
+const TABLE_TOP = 0.95, TABLE_ROW = 0.47, PAGE_ROOM = 8.4;
+
+/** Splits the list into printed pages up front, so every page can start with the logo. Browsers don't all repeat a header by themselves. */
+function toPages<T extends { items: Entry[] }>(view: View, groups: T[]): { cards: Entry[]; tables: T[] }[] {
+  if (view === 'cards') {
+    const all = groups.flatMap((g) => g.items);
+    return Array.from({ length: Math.ceil(all.length / CARDS_PER_PAGE) }, (_, i) => ({ cards: all.slice(i * CARDS_PER_PAGE, (i + 1) * CARDS_PER_PAGE), tables: [] }));
+  }
+  const pages: { cards: Entry[]; tables: T[] }[] = [];
+  let used = Infinity;
+  for (const g of groups) {
+    const tall = TABLE_TOP + g.items.length * TABLE_ROW;
+    if (used + tall > PAGE_ROOM) { pages.push({ cards: [], tables: [] }); used = 0; }
+    pages[pages.length - 1].tables.push(g);
+    used += tall;
+  }
+  return pages;
+}
+
+export default function GearList({ categories, brand }: Props) {
   const saved = useSyncExternalStore(subscribe, getSaved, noneSaved);
   const [gear, setGear] = useState<Gear | 'failed'>();
   const [shared, setShared] = useState<ReturnType<typeof readShared>>();
@@ -107,9 +128,13 @@ export default function GearList({ categories }: Props) {
         </div>
       </div>
 
-      {view === 'cards'
-        ? <ul className="gl-cards" role="list">{groups.flatMap((g) => g.items).map((x) => <Card key={x.id} x={x} gear={gear} own={!shared} />)}</ul>
-        : groups.map((g) => <Table key={g.slug} slug={g.slug} items={g.items} gear={gear} own={!shared} />)}
+      {toPages(view, groups).map((page, i, pages) => (
+        <div className="gl-page" key={i}>
+          <div className="print-head" aria-hidden="true"><img src={brand.logo} alt="" width={53} height={53} />{brand.name}<span>My baby gear list{pages.length > 1 && `, page ${i + 1} of ${pages.length}`}</span></div>
+          {page.cards.length > 0 && <ul className="gl-cards" role="list">{page.cards.map((x) => <Card key={x.id} x={x} gear={gear} own={!shared} />)}</ul>}
+          {page.tables.map((g) => <Table key={g.slug} slug={g.slug} items={g.items} gear={gear} own={!shared} />)}
+        </div>
+      ))}
 
       <p className="small muted gl-foot">List prices are the regular US price on the date shown, not a store's price today. A dash means we haven't found that number yet. Your product's own label and manual always win.<span className="gl-print"> Printed from modernnestgear.com on {new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}.</span></p>
       {gone}
