@@ -1,3 +1,4 @@
+import startOrders from '../data/start-order.json';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { categories, categoryBySlug, type Filter, type SpecField, type View } from './categories';
 
@@ -122,6 +123,24 @@ export async function getVersionPair(p: Product): Promise<{ newer: Product; olde
   const older = all.find((x) => productSlug(x) === p.data.previousVersion);
   if (!older) throw new Error(`${p.id}: previousVersion "${p.data.previousVersion}" isn't a product in ${p.data.category}`);
   return { newer: p, older };
+}
+
+/**
+ * The order a category table opens in: the names in start-order.json first, then the rest by the
+ * category's default spec, with replaced and discontinued models last. A starting point, not a ranking.
+ */
+export function startOrder(products: Product[], cat: { slug: string; defaultSort: { spec: string; dir: 'asc' | 'desc' } }, all: Product[]): Product[] {
+  const first = (startOrders as Record<string, string[]>)[cat.slug] ?? [];
+  const unknown = first.filter((slug) => !all.some((p) => productSlug(p) === slug));
+  if (unknown.length) throw new Error(`start-order.json: no ${cat.slug} product called ${unknown.join(', ')}`);
+  const isOld = (p: Product) => ['Newer version out', 'Discontinued'].includes(String(p.data.specs.status?.value));
+  const place = (p: Product) => {
+    if (isOld(p)) return first.length + 1;
+    const i = first.indexOf(productSlug(p));
+    return i < 0 || p.data.recall.status === 'open' ? first.length : i;
+  };
+  // sort() is stable, so products in the same place keep the spec order.
+  return sortProducts(products, cat.slug, cat.defaultSort.spec, cat.defaultSort.dir).sort((a, b) => place(a) - place(b));
 }
 
 /** Products on a "best for" list: every rule met, no open recall, still sold somewhere, sorted. */
