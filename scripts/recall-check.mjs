@@ -172,7 +172,7 @@ async function main() {
       opened++;
     }
   }
-  for (const { r, m } of hits) console.log(`${m.likely.length ? 'MODEL' : 'BRAND'}  ${r.source} ${r.id} ${r.date}  ${r.title}\n       ${(m.likely.length ? m.likely : m.brand).map((p) => p.path).join(', ')}`);
+  for (const { r, m } of hits) console.log(`${m.likely.length ? 'MODEL' : 'BRAND'}  ${r.source} ${r.id} ${r.date}  ${r.title}\n       Named: ${clean(r.names.join('; '), 600)}\n       ${clean(r.about, 700)}\n       On the site: ${(m.likely.length ? m.likely : m.brand).map((p) => p.path).join(', ')}`);
   const count = (i) => results[i].value?.length ?? 'failed';
   console.log(`Since ${since}: ${count(0)} CPSC recalls and ${count(1)} NHTSA child seat recalls checked against ${products.length} products. ${hits.length} to look at, ${opened} new issues opened.`);
   const failed = results.filter((r) => r.status === 'rejected');
