@@ -22,6 +22,8 @@ const num = (n: number) => String(Math.round(n * 100) / 100);
 const all = await getProducts();
 const live = all.filter((p) => p.data.recall.status !== 'open');
 const lists = await getPublishedLists();
+// One list per category, picked in home.json. A list that stops publishing just drops out.
+const featured = home.featuredLists.flatMap((id) => lists.find(({ list }) => list.id === id) ?? []);
 
 const cats = [];
 for (const c of categories) {
@@ -145,14 +147,14 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
     </div>
   </section>
 
-  {lists.length > 0 && (
+  {featured.length > 0 && (
     <section class="wrap section" aria-labelledby="lists-h">
       <div class="section-head">
         <h2 id="lists-h">{home.listsHeading}</h2>
         <p class="muted">{home.listsLede}</p>
       </div>
       <div class="lists">
-        {lists.slice(0, 6).map(({ list, products }, i) => (
+        {featured.map(({ list, products }, i) => (
           <a href={bestHref(list)} class="card list-card">
             <span class={`list-icon ${tints[(i + 1) % tints.length]}`}><CategoryIcon category={list.data.category} size={56} /></span>
             <span class="list-title">{list.data.title}</span>
