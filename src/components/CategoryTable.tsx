@@ -27,9 +27,9 @@ interface Props {
   columns: Column[];
   /** Columns kept on the phone cards, in order. The rest only show there while filtered on. */
   cardSpecs: string[];
+  /** Already in the order the table opens in. */
   rows: Row[];
   filters: FilterDef[];
-  defaultSort: { key: string; dir: 'asc' | 'desc' };
 }
 
 // One value per filter field. Empty string means "not set".
@@ -67,14 +67,14 @@ function passes(col: Column, raw: Raw | undefined, f: FieldState): boolean {
   }
 }
 
-export default function CategoryTable({ noun, columns, cardSpecs, rows, filters, defaultSort }: Props) {
+export default function CategoryTable({ noun, columns, cardSpecs, rows, filters }: Props) {
   const cardOrder = (key: string) => { const i = cardSpecs.indexOf(key); return i < 0 ? cardSpecs.length : i; };
   const [active, setActive] = useState<string[]>([]);
   const [fields, setFields] = useState<Record<string, FieldState>>({});
   const [nameQ, setNameQ] = useState('');
   const [types, setTypes] = useState<string[]>([]);
   const [open, setOpen] = useState(false);
-  const [sort, setSort] = useState(defaultSort);
+  const [sort, setSort] = useState<{ key: string; dir: 'asc' | 'desc' } | null>(null);
 
   const subtypes = useMemo(() => [...new Set(rows.map((r) => r.subtype))].sort(), [rows]);
   const isSet = (key: string) => Object.values(fields[key] ?? {}).some((v) => v !== '');
@@ -91,6 +91,7 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters,
         words(nameQ).every((w) => r.name.toLowerCase().includes(w)) &&
         columns.every((c) => passes(c, r.cells[c.key]?.raw, fields[c.key] ?? {})),
     );
+    if (!sort) return list;
     return list.sort((a, b) => {
       const av = sort.key === 'name' ? a.name : a.cells[sort.key]?.sort;
       const bv = sort.key === 'name' ? b.name : b.cells[sort.key]?.sort;
@@ -120,7 +121,7 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters,
   const toggleType = (t: string) => setTypes((a) => (a.includes(t) ? a.filter((x) => x !== t) : [...a, t]));
   const setField = (key: string, part: string, value: string) => setFields((f) => ({ ...f, [key]: { ...(f[key] ?? {}), [part]: value } }));
   const clearAll = () => { setActive([]); setFields({}); setNameQ(''); setTypes([]); };
-  const sortBy = (key: string) => setSort((s) => (s.key === key ? { key, dir: s.dir === 'asc' ? 'desc' : 'asc' } : { key, dir: 'asc' }));
+  const sortBy = (key: string) => setSort((s) => (s?.key === key ? { key, dir: s.dir === 'asc' ? 'desc' : 'asc' } : { key, dir: 'asc' }));
   const fmt = (n: number | undefined) => (n === undefined ? '' : String(Math.round(n * 100) / 100));
   const dimNames = (c: Column) => (c.dims ?? 'L × W × H').split('×').map((s) => s.trim());
   const dimWord: Record<string, string> = { L: 'length', W: 'width', H: 'height', D: 'depth' };
@@ -224,12 +225,12 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters,
           <caption className="visually-hidden">All {noun}, sortable by each column</caption>
           <thead>
             <tr>
-              <th scope="col" aria-sort={sort.key === 'name' ? (sort.dir === 'asc' ? 'ascending' : 'descending') : 'none'}>
-                <button type="button" onClick={() => sortBy('name')}>Name{sort.key === 'name' && <Arrow dir={sort.dir} />}</button>
+              <th scope="col" aria-sort={sort?.key === 'name' ? (sort.dir === 'asc' ? 'ascending' : 'descending') : 'none'}>
+                <button type="button" onClick={() => sortBy('name')}>Name{sort?.key === 'name' && <Arrow dir={sort.dir} />}</button>
               </th>
               {columns.map((c) => (
-                <th key={c.key} scope="col" className={c.kind === 'text' ? 'ct-text' : undefined} aria-sort={sort.key === c.key ? (sort.dir === 'asc' ? 'ascending' : 'descending') : 'none'}>
-                  <button type="button" onClick={() => sortBy(c.key)}>{c.label}{sort.key === c.key && <Arrow dir={sort.dir} />}</button>
+                <th key={c.key} scope="col" className={c.kind === 'text' ? 'ct-text' : undefined} aria-sort={sort?.key === c.key ? (sort.dir === 'asc' ? 'ascending' : 'descending') : 'none'}>
+                  <button type="button" onClick={() => sortBy(c.key)}>{c.label}{sort?.key === c.key && <Arrow dir={sort.dir} />}</button>
                 </th>
               ))}
               <th scope="col"><span className="visually-hidden">Where to buy</span></th>

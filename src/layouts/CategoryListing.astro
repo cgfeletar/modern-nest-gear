@@ -7,7 +7,7 @@ import JsonLd from '../components/JsonLd.astro';
 import CategoryTable from '../components/CategoryTable';
 import SuggestProduct from '../components/SuggestProduct.astro';
 import type { Category, View } from '../lib/categories';
-import { getProducts, inView, getPublishedLists, productHref, bestHref, formatValue, sortValue, meets, monthYear } from '../lib/catalog';
+import { getProducts, inView, startOrder, getPublishedLists, productHref, bestHref, formatValue, sortValue, meets, monthYear } from '../lib/catalog';
 import { compareHref, getComparisons } from '../lib/compare';
 import { compatibleHref, getCompatible } from '../lib/compatible';
 
@@ -23,7 +23,7 @@ const highlights: Record<string, [string, 'min' | 'max', string][]> = {
 interface Props { cat: Category; view?: View }
 const { cat, view } = Astro.props;
 const all = await getProducts(cat.slug);
-const products = view ? inView(all, view) : all;
+const products = startOrder(view ? inView(all, view) : all, cat, all);
 const noun = products.length === 1 ? cat.singular : view ? view.name.toLowerCase() : cat.plural;
 // A quick filter every product passes (like "converts to a double" on the double page), or none does, is noise.
 const quick = cat.filters.filter((f) => !products.every((p) => meets(p, f)) && products.some((p) => meets(p, f)));
@@ -101,7 +101,7 @@ const itemList = {
         <h2 id="table-h">Every {cat.singular}, side by side</h2>
         <Disclosure />
       </div>
-      <CategoryTable client:visible noun={noun} columns={columns} cardSpecs={cardSpecs} rows={rows} filters={quick.map(({ id, label, spec }) => ({ id, label, spec }))} defaultSort={{ key: cat.defaultSort.spec, dir: cat.defaultSort.dir }} />
+      <CategoryTable client:visible noun={noun} columns={columns} cardSpecs={cardSpecs} rows={rows} filters={quick.map(({ id, label, spec }) => ({ id, label, spec }))} />
       <p class="small muted">Open any {cat.singular} for every spec and a link to where each number came from. A dash means we haven't found it yet, not that the answer is no.</p>
     </section>
 
