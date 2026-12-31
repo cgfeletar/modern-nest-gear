@@ -165,6 +165,8 @@ PRODUCTS = {
    greenguardGold=(True,'u'), materials=('Triple-layer air mesh mattress; organic cotton mattress cover','u'), warranty=('3 years','u'),
    priceUsd=(299.99,'b','From Babylist, which no longer sells it','2026-12-24'), status=('Newer version out','u','The Remi V2'))),
  'bugaboo-stardust': dict(
+  recallAbroad=dict(country='Canada', url='https://recalls-rappels.canada.ca/en/alert-recall/bugaboo-stardust-play-yard-s-bassinet-inlay-recalled-due-potential-suffocation-hazard',
+   about='On June 17, 2022, Health Canada recalled the bassinet inlay on models 951000ZW01, 951000GM01 and 951000ST01, sold there from July 2020 to June 2022, for a possible suffocation hazard. The notice says not to use the inlay without its mattress support board, and to contact Bugaboo for a free kit that keeps the board in place: 1-800-460-2922 or service.us@bugaboo.com.'),
   name='Bugaboo Stardust', brand='Bugaboo', model='Stardust', subtype='Standard',
   summary="A 16.7 lb pack and play that folds to 5.5 in thick. It comes with a zip-in bassinet for the first months.",
   productUrl='https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html', retailers=[{'name':'Babylist','url':'https://www.babylist.com/gp/bugaboo-stardust-playard/20385/1890601'}],

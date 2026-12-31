@@ -23,7 +23,7 @@ def write(slug, cat, d):
     out = {
         'name': d['name'], 'brand': d['brand'], 'model': d['model'], 'category': cat, 'subtype': d['subtype'],
         'summary': d['summary'], 'lastChecked': d.get('lastChecked', TODAY),
-        'recall': {'status': d.get('recall', 'none'), 'checkedAt': d.get('recallChecked', RECALL_CHECKED), **({'url': d['recallUrl']} if d.get('recallUrl') else {}), **({'note': d['recallNote']} if d.get('recallNote') else {}), **({'investigation': d['investigation']} if d.get('investigation') else {})},
+        'recall': {'status': d.get('recall', 'none'), 'checkedAt': d.get('recallChecked', RECALL_CHECKED), **({'url': d['recallUrl']} if d.get('recallUrl') else {}), **({'note': d['recallNote']} if d.get('recallNote') else {}), **({'investigation': d['investigation']} if d.get('investigation') else {}), **({'abroad': d['recallAbroad']} if d.get('recallAbroad') else {})},
         # Left out when the brand has no page for it anymore.
         **({'productUrl': d['productUrl']} if d.get('productUrl') else {}),
         'retailers': d['retailers'],
