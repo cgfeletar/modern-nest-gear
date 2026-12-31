@@ -1,0 +1,12 @@
+{
+  "category": "strollers",
+  "title": "Strollers for big kids up to 55 lb",
+  "short": "Big kids",
+  "search": "toddler older kid preschooler high weight limit capacity 4 year old 5 year old",
+  "intro": "For the kid who is far too big for a stroller until about ten minutes into the zoo. Many strollers stop at 50 lb. The seat on each of these is rated for 55 lb or more. Makers set a height limit too, and some count cargo toward the total, so open the spec sheet for the details.",
+  "rules": [{ "spec": "seatLimitLb", "op": "gte", "value": 55 }],
+  "ruleText": "Seat weight limit of 55 lb or more",
+  "sort": { "spec": "seatLimitLb", "dir": "desc" },
+  "highlight": ["seatLimitLb"],
+  "related": ["strollers-for-tall-parents", "lightweight-strollers"]
+}

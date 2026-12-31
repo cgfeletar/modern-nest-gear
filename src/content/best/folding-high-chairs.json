@@ -1,0 +1,12 @@
+{
+  "category": "high-chairs",
+  "title": "High chairs that fold",
+  "short": "Folds",
+  "search": "folding foldable collapsible portable travel storage small space",
+  "intro": "For kitchens where the high chair has to disappear between meals. This list covers full-size chairs that fold for the closet, plus hook-on seats and boosters that pack up for dinner out.",
+  "rules": [{ "spec": "folds", "op": "eq", "value": true }],
+  "ruleText": "Folds, per the maker",
+  "sort": { "spec": "weightLb", "dir": "asc" },
+  "highlight": ["folds"],
+  "related": ["narrow-high-chairs", "high-chairs-with-a-dishwasher-safe-tray"]
+}

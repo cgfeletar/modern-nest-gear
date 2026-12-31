@@ -1,0 +1,12 @@
+{
+  "category": "car-seats",
+  "title": "Car seats that rear-face to 50 lb",
+  "short": "Rear-facing to 50 lb",
+  "search": "extended rear facing longer convertible high weight limit toddler",
+  "intro": "Many convertible seats stop rear-facing at 40 lb. These are rated to 50 lb by their makers. Height limits apply too, and on some seats the top number only counts with a certain install method. The spec sheet has the details, and the label on your seat always wins.",
+  "rules": [{ "spec": "rearFacingLb", "op": "gte", "value": 50 }],
+  "ruleText": "Rear-facing limit of 50 lb or more",
+  "sort": { "spec": "widthIn", "dir": "asc" },
+  "highlight": ["rearFacingLb"],
+  "related": ["rotating-car-seats", "car-seats-three-across"]
+}

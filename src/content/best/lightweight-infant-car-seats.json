@@ -1,0 +1,12 @@
+{
+  "category": "car-seats",
+  "title": "Light infant car seats, 9 lb or less",
+  "short": "Light infant seats",
+  "search": "lightweight lightest infant carrier bucket seat easy to carry",
+  "intro": "The baby gets heavier every week, so it helps if the seat doesn't start out heavy too. Every carrier here weighs 9 lb or less without the base. Some makers weigh it without the canopy or newborn insert, and one doesn't say what it counted. The notes are on each spec sheet.",
+  "rules": [{ "spec": "carrierWeightLb", "op": "lte", "value": 9 }],
+  "ruleText": "Carrier weighs 9 lb or less, without the base",
+  "sort": { "spec": "carrierWeightLb", "dir": "asc" },
+  "highlight": ["carrierWeightLb"],
+  "related": []
+}

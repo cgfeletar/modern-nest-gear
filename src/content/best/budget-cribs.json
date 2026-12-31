@@ -1,0 +1,12 @@
+{
+  "category": "cribs",
+  "title": "Cribs with a list price of $300 or less",
+  "short": "$300 or less",
+  "search": "cheap affordable inexpensive budget low cost under 300",
+  "intro": "Babies are expensive enough before the furniture. Every crib here lists for $300 or less, before any sale. Mattresses usually cost extra, and some finishes cost more than the price shown, so check the color you want.",
+  "rules": [{ "spec": "priceUsd", "op": "lte", "value": 300 }],
+  "ruleText": "List price of $300 or less",
+  "sort": { "spec": "priceUsd", "dir": "asc" },
+  "highlight": ["priceUsd"],
+  "related": ["cribs-for-small-spaces", "greenguard-gold-cribs"]
+}
