@@ -7,7 +7,8 @@ import JsonLd from '../components/JsonLd.astro';
 import CategoryTable from '../components/CategoryTable';
 import SuggestProduct from '../components/SuggestProduct.astro';
 import type { Category, View } from '../lib/categories';
-import { cardSpecs, getProducts, inView, startOrder, getPublishedLists, productHref, bestHref, formatValue, sortValue, passesFilter, monthYear } from '../lib/catalog';
+import shortAges from '../data/short-ages.json';
+import { applies, cardSpecs, sides, unknownFor, getProducts, inView, startOrder, getPublishedLists, productHref, bestHref, formatValue, sortValue, passesFilter, monthYear } from '../lib/catalog';
 import { compareHref, getComparisons } from '../lib/compare';
 import { compatibleHref, getCompatible } from '../lib/compatible';
 
@@ -47,6 +48,16 @@ const stats = (highlights[cat.slug] ?? []).flatMap(([key, pick, label]) => {
   return [{ label, value: shown, unit: field.unit }];
 });
 
+// Starting ages are written out in full on the product page. Here they're cut to the start, keyed by the exact
+// wording in the data, so a product whose wording changes shows the full text until short-ages.json catches up.
+const shortAge = (v: unknown) => (shortAges as Record<string, string>)[String(v)];
+const hasShortAges = products.some((p) => shortAge(p.data.specs.ageRange?.value));
+const startMonths = (text: string) => {
+  if (/^(from )?(birth|newborn)/i.test(text)) return 0;
+  const m = text.match(/(\d+)\+? (week|month)/);
+  return m ? (m[2] === 'week' ? Number(m[1]) / 4.345 : Number(m[1])) : undefined;
+};
+
 const rows = products.map((p) => ({
   href: productHref(p),
   name: p.data.name,
@@ -54,13 +65,28 @@ const rows = products.map((p) => ({
   recall: p.data.recall.status === 'open',
   cells: Object.fromEntries(tableFields.filter((f) => p.data.specs[f.key]).map((f) => {
     const v = p.data.specs[f.key].value;
-    return [f.key, { text: formatValue(f, v), sort: sortValue(f, v), raw: v }];
+    if (f.key === 'ageRange' && hasShortAges) {
+      const text = shortAge(v) ?? String(v);
+      return [f.key, { text, sort: startMonths(text), raw: `${text} ${v}` }];
+    }
+    return [f.key, { text: formatValue(f, v), sort: sortValue(f, v), raw: f.type === 'dims' ? sides(f, v as number[]) : v }];
   })),
-  matches: Object.fromEntries(cat.filters.map((f) => [f.id, passesFilter(p, f)])),
+  matches: Object.fromEntries(quick.map((f) => [f.id, passesFilter(p, f) ? 'yes' as const : unknownFor(p, f) ? 'unknown' as const : 'no' as const])),
+  na: tableFields.filter((f) => !p.data.specs[f.key] && !applies(f, p)).map((f) => f.key),
   buy: p.data.retailers.at(0),
   old: ['Newer version out', 'Discontinued'].includes(String(p.data.specs.status?.value)) ? String(p.data.specs.status.value) : undefined,
 }));
-const columns = tableFields.map((f) => ({ key: f.key, label: view?.swap?.find((s) => s.spec === f.key)?.short ?? f.short ?? f.label, unit: f.unit === 'years' ? 'yr' : f.unit === 'usd' ? undefined : f.unit, kind: f.type, dims: f.dims }));
+// Columns that are blank for most products here start hidden, behind "Show all stats".
+const known = (key: string) => products.filter((p) => p.data.specs[key]).length;
+const isLimit = (f: (typeof tableFields)[number]) => /limit|fit$/i.test(f.group) || f.key === 'ageRange';
+const columns = tableFields.map((f) => ({
+  key: f.key,
+  label: f.key === 'ageRange' && hasShortAges ? 'Starting age' : view?.swap?.find((s) => s.spec === f.key)?.short ?? f.short ?? f.label,
+  sparse: known(f.key) < products.length / 2,
+  limit: isLimit(f),
+  wide: f.type === 'text' && isLimit(f) && rows.some((r) => (r.cells[f.key]?.text.length ?? 0) > 90),
+  anyWay: f.anyWay,
+  unit: f.unit === 'years' ? 'yr' : f.unit === 'usd' ? undefined : f.unit, kind: f.type, dims: f.dims }));
 
 // Phone cards show the price by the name, then six specs. The short column the most products have fills in when the category's own picks run short.
 const card = cardSpecs(view?.card ?? cat.card, tableFields, products);
@@ -86,12 +112,13 @@ const itemList = {
       <div class="intro">
         <h1>{heading}, compared by the numbers</h1>
         <p class="lede">{products.length} {noun}. {view ? view.intro : cat.intro}</p>
+        <p class="small muted checked">Specs last checked {monthYear(lastChecked)}.</p>
       </div>
-      <div class="stats">
-        <Stat label={`${view ? view.short : cat.name} listed`} value={String(products.length)} />
-        {stats.map((s) => <Stat label={s.label} value={s.value} unit={s.unit} />)}
-        <Stat label="Specs last checked" value={monthYear(lastChecked)} />
-      </div>
+      {stats.length > 0 && (
+        <div class="stats">
+          {stats.map((s) => <Stat label={s.label} value={s.value} unit={s.unit} />)}
+        </div>
+      )}
     </section>
 
     <section aria-labelledby="table-h" class="stack-sm">
@@ -99,7 +126,7 @@ const itemList = {
         <h2 id="table-h">Every {cat.singular}, side by side</h2>
         <Disclosure />
       </div>
-      <CategoryTable client:visible noun={noun} columns={columns} cardSpecs={card} rows={rows} filters={quick.map((f) => ({ id: f.id, label: f.label, specs: f.any ? f.any.map((x) => x.spec) : f.spec ? [f.spec] : [] }))} />
+      <CategoryTable client:visible noun={noun} columns={columns} cardSpecs={card} sorts={cat.sorts.filter((s) => columns.some((c) => c.key === s.spec))} rows={rows} filters={quick.map((f) => ({ id: f.id, label: f.label, specs: f.any ? f.any.map((x) => x.spec) : f.spec ? [f.spec] : [] }))} />
       <p class="small muted">Open any {cat.singular} for every spec and a link to where each number came from. A dash means we haven't found it yet, not that the answer is no.</p>
     </section>
 
@@ -154,7 +181,10 @@ const itemList = {
   .hero { display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-end; justify-content: space-between; }
   .intro { flex: 1 1 32rem; max-width: 40rem; }
   .intro p { margin: 0; }
-  .stats { flex: 0 1 28rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+  .intro .checked { margin-top: 0.5rem; }
+  .stats { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(12rem, 1fr); gap: 0.75rem; }
+  /* On phones the products come first. */
+  @media (max-width: 47.99rem) { .page { gap: 1.75rem; } .stats { display: none; } }
   .section-head { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: baseline; justify-content: space-between; }
   .section-head h2 { margin: 0; }
   .list-card { padding: 1.25rem 1.5rem; display: flex; flex-direction: column; gap: 0.375rem; }

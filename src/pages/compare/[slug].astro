@@ -6,8 +6,8 @@ import BuyButtons from '../../components/BuyButtons.astro';
 import SaveButton from '../../components/SaveButton.astro';
 import JsonLd from '../../components/JsonLd.astro';
 import { categoryBySlug } from '../../lib/categories';
-import { bestHref, fieldOf, fullDate, getPublishedLists, productHref, usd } from '../../lib/catalog';
-import { compareHref, fill, getComparisons, getFit, getRows, getSetups, showSpec, type Comparison, type Key } from '../../lib/compare';
+import { bestHref, fieldOf, formatWithUnit, fullDate, getPublishedLists, productHref, usd } from '../../lib/catalog';
+import { compareHref, fill, getComparisons, getFit, getRows, getSetups, type Comparison, type Key } from '../../lib/compare';
 
 export async function getStaticPaths() {
   return (await getComparisons()).map((c) => ({ params: { slug: c.compare.id }, props: { c } }));
@@ -30,7 +30,7 @@ const headline = d.headline.map((h) => {
   const values = sides.map(({ k, product, short }) => {
     const v = setup ? setup[k].total : product.data.specs[h.spec!]?.value;
     if (v === undefined) throw new Error(`compare/${c.compare.id}: ${product.data.name} has no ${h.spec}`);
-    return { short, text: setup ? usd(v as number) : showSpec(field!, v), n: typeof v === 'number' ? v : undefined };
+    return { short, text: setup ? usd(v as number) : formatWithUnit(field!, v), n: typeof v === 'number' ? v : undefined };
   });
   const top = Math.max(...values.map((v) => v.n ?? 0));
   return { ...h, text: fill(h.text, c), values: values.map((v) => ({ ...v, width: v.n && top ? `${(v.n / top) * 100}%` : undefined })) };

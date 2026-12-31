@@ -70,7 +70,9 @@ Source: Google Fonts, self-hosted through Astro's font API. Two families only.
 - Specs grouped under small-caps labels on `Surface soft` ("Size and fit", "Weight and limits", "Safety and certifications", "Materials").
 - First column (product) is sticky on horizontal scroll, with a soft fade at the scroll edge.
 - Sorting: click a column header; the active sort shows a small sage arrow.
-- Matches for the current filter get `Match tint`. Missing values show an en dash in muted, never a blank.
+- Column labels stay pinned to the top of the screen while the table scrolls.
+- Text cells stop at two lines, except limits and starting ages, which are never cut.
+- Matches for the current filter get `Match tint`, and those columns move next to the name. Missing values show an en dash in muted, never a blank.
 - Each value has a tiny source link (superscript dot or "source" on hover and focus) that opens the cited page.
 - On phones: the category table becomes stacked product cards with the list price across from the name, then six key specs, two to a row (`card` in `src/lib/categories.ts`), plus any spec being filtered on. Tapping the card or its outline "All specs" button (left) opens the product page with everything; the store button (right) is its own link. Compare tables scroll sideways with the sticky first column.
 
@@ -79,7 +81,8 @@ Source: Google Fonts, self-hosted through Astro's font API. Two families only.
 - Buttons: 12px radius. Primary (`See at Target`) is rust with white text. Secondary is outline in sage with primary-green text. Press scales to 0.98.
 - Links: primary green, underline offset 3px, thicker underline on hover.
 - Filter chips: pill shape. Inactive: sage outline, primary text. Active: primary fill, cream text, small check icon.
-- Stat cards (like the reference's progress cards): the key number large in Solway, label small and muted, an optional ring or bar in sage.
+- Stat cards (like the reference's progress cards): the key number large in Solway, label small and muted. On product pages, a pale sage track with a primary green dot shows where the number sits between the lowest and highest we list.
+- Shortlist and fit rows: every row uses the same column widths, and store buttons are one width, so numbers line up down the page.
 - Cards: 16px radius, hairline border, 24px padding.
 - Badges: "Last checked Dec 2026" (muted), "Recall issued" (alert colors), "Sources disagree" (tan outline).
 - Header: not sticky. Logo wordmark left, search box right, no category links (Caitlyn, Dec 30, 2026). On phones the search box gets its own row under the logo. The empty box lists the categories, so they're one tap away on every page.

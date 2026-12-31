@@ -6,7 +6,7 @@ import BuyButtons from '../../components/BuyButtons.astro';
 import SaveButton from '../../components/SaveButton.astro';
 import JsonLd from '../../components/JsonLd.astro';
 import { categoryBySlug } from '../../lib/categories';
-import { getPublishedLists, productHref, bestHref, formatValue, type BestList, type Product } from '../../lib/catalog';
+import { fullDate, getPublishedLists, productHref, bestHref, formatValue, type BestList, type Product } from '../../lib/catalog';
 
 export async function getStaticPaths() {
   const published = await getPublishedLists();
@@ -17,9 +17,14 @@ const { list, products, all } = Astro.props as { list: BestList; products: Produ
 const l = list.data;
 const cat = categoryBySlug[l.category];
 const highlight = new Set(l.highlight);
-const cols = [...l.highlight, ...cat.fields.filter((f) => f.table && !highlight.has(f.key)).map((f) => f.key)]
-  .slice(0, 4)
+// The rule's own specs, the price, then the first specs most of this list has a number for.
+const filled = (key: string) => products.filter((p) => p.data.specs[key]).length > products.length / 2;
+const more = cat.fields.filter((f) => f.table && !['ageRange', 'priceUsd'].includes(f.key) && !highlight.has(f.key) && filled(f.key)).map((f) => f.key);
+const cols = [...new Set([...l.highlight, ...more.slice(0, Math.max(0, 4 - l.highlight.length)), 'priceUsd'])]
   .map((k) => cat.fields.find((f) => f.key === k)!);
+// Every row uses the same column widths, so the numbers line up down the page.
+const colWidths = cols.map((f) => (f.type === 'dims' || f.type === 'text' ? 'minmax(0, 1.7fr)' : f.type === 'range' ? 'minmax(0, 1.25fr)' : 'minmax(0, 1fr)')).join(' ');
+const priceDates = products.flatMap((p) => p.data.specs.priceUsd?.asOf?.getTime() ?? []);
 const related = [...l.related.map((id) => all.find((x) => x.id === id)).filter(Boolean), ...all.filter((x) => x.data.category === l.category && x.id !== list.id)]
   .filter((x, i, arr) => x && x.id !== list.id && arr.indexOf(x) === i)
   .slice(0, 4) as BestList[];
@@ -64,7 +69,7 @@ const itemList = {
         <h2 id="list-h">{products.length} {cat.plural} make the cut</h2>
         <Disclosure />
       </div>
-      <ol class="list">
+      <ol class="list" style={`--cols:${colWidths}`}>
         {products.map((p, i) => (
           <li class="card item">
             <span class="rank" aria-hidden="true">{i + 1}</span>
@@ -77,7 +82,7 @@ const itemList = {
               {cols.map((f) => (
                 <div class={highlight.has(f.key) ? 'hl' : undefined}>
                   <dt>{f.short ?? f.label}</dt>
-                  <dd>{formatValue(f, p.data.specs[f.key]?.value)}{p.data.specs[f.key] && f.unit && f.type !== 'bool' && <span class="unit">{f.unit === 'years' ? 'yr' : f.unit}</span>}</dd>
+                  <dd>{formatValue(f, p.data.specs[f.key]?.value)}{p.data.specs[f.key] && f.unit && f.unit !== 'usd' && f.type !== 'bool' && <span class="unit">{f.unit === 'years' ? 'yr' : f.unit}</span>}</dd>
                 </div>
               ))}
             </dl>
@@ -85,7 +90,7 @@ const itemList = {
           </li>
         ))}
       </ol>
-      <p class="small muted">Tinted values are the ones this list is built on. Open any {cat.singular} for every spec and its sources.</p>
+      <p class="small muted">Tinted values are the ones this list is built on. Open any {cat.singular} for every spec and its sources.{priceDates.length > 0 && ` List prices are the brand's regular price, the oldest from ${fullDate(new Date(Math.min(...priceDates)))}. Stores change them.`}</p>
     </section>
 
     {related.length > 0 && (
@@ -114,19 +119,26 @@ const itemList = {
   .section-head { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: baseline; justify-content: space-between; }
   .section-head h2 { margin: 0; }
   .list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.75rem; }
-  .item { display: grid; grid-template-columns: 2.5rem minmax(12rem, 1.4fr) auto minmax(0, 3fr) auto; align-items: center; gap: 1rem 1.5rem; padding: 1rem 1.5rem; }
+  .item { display: grid; grid-template-columns: 2.5rem minmax(0, 1.2fr) 2.75rem minmax(0, 3.2fr) 12.25rem; align-items: center; gap: 1rem 1.25rem; padding: 1rem 1.5rem; }
   .rank { font-family: var(--font-display); font-size: 1.5rem; color: var(--color-primary); }
   .name { display: flex; flex-direction: column; }
   .name a { color: var(--color-ink); font-weight: 500; text-decoration: none; }
   .name a:hover { color: var(--color-primary); text-decoration: underline; }
-  .vals { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: 0.5rem; }
+  .vals { margin: 0; display: grid; grid-template-columns: var(--cols); gap: 0.25rem; }
+  .item :global(.buy .btn) { width: 100%; }
   .vals div { padding: 0.375rem 0.75rem; border-radius: 10px; }
   .vals dt { font-size: 0.75rem; color: var(--color-muted); }
   .vals dd { margin: 0; }
   .hl { background: var(--color-match); }
   .chips { display: flex; flex-wrap: wrap; gap: 0.625rem; }
-  @media (max-width: 52rem) {
-    .item { grid-template-columns: 2rem 1fr auto; }
+  @media (max-width: 66rem) {
+    .item { grid-template-columns: 2rem minmax(0, 1fr) auto; }
+    .item :global(.buy .btn) { width: auto; min-width: 12.25rem; }
     .vals, .item :global(.buy) { grid-column: 1 / -1; }
+  }
+  @media (max-width: 40rem) {
+    .item { padding: 1rem 1.125rem; }
+    .vals { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
+    .item :global(.buy .btn) { width: 100%; }
   }
 </style>

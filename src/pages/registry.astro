@@ -25,7 +25,7 @@ const listOf = (id: string) => lists.find((x) => x.list.id === id)?.list;
 // Floor plan, in inches. The room and bed are fixed; the four items use the smallest sizes above.
 const room = { w: 144, h: 120 };
 const bed = { x: 42, y: 1, w: 60, h: 80 };
-const dimsOf = (id: string) => smallest.find((g) => g.id === id)!.ranked[0].dims;
+const dimsOf = (id: string) => smallest.find((g) => g.id === id)!.ranked[0].floor;
 const [cribL, cribW] = dimsOf('cribs');
 const [basL, basW] = dimsOf('bassinets');
 const [chairW, chairD] = dimsOf('high-chairs');
@@ -133,7 +133,7 @@ const itemList = {
       <p class="sub">{data.small.lede}</p>
       <div class="space">
         <figure class="card plan">
-          <svg viewBox={`-2 -2 ${room.w + 4} ${room.h + 4}`} role="img" aria-label={`Floor plan of a 12 by 10 foot room with a queen bed and, to scale, ${smallest.map((g) => `the smallest ${g.name.toLowerCase()} at ${g.ranked[0].dims.slice(0, 2).map(num).join(' by ')} inches`).join(', ')}.`}>
+          <svg viewBox={`-2 -2 ${room.w + 4} ${room.h + 4}`} role="img" aria-label={`Floor plan of a 12 by 10 foot room with a queen bed and, to scale, ${smallest.map((g) => `the smallest ${g.name.toLowerCase()} at ${g.ranked[0].floor.slice(0, 2).map(num).join(' by ')} inches`).join(', ')}.`}>
             <rect class="floor" x="0" y="0" width={room.w} height={room.h} />
             {Array.from({ length: 11 }, (_, i) => <line class="grid" x1={(i + 1) * 12} x2={(i + 1) * 12} y1="0" y2={room.h} />)}
             {Array.from({ length: 9 }, (_, i) => <line class="grid" y1={(i + 1) * 12} y2={(i + 1) * 12} x1="0" x2={room.w} />)}

@@ -5,15 +5,11 @@
 //   {gap.setup.two}             the price difference for a setup
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { categoryBySlug, PRICE_GROUP, type SpecField } from './categories';
-import { fieldOf, formatWithUnit, getProducts, productSlug, usd, type Product } from './catalog';
+import { dimsLabel, fieldOf, formatWithUnit, getProducts, productSlug, usd, type Product } from './catalog';
 
 export type Compare = CollectionEntry<'compare'>;
 export type Key = 'a' | 'b';
 export const compareHref = (c: Compare) => `/compare/${c.id}`;
-// Brands list the sides of a folded product in different orders, so line them up longest first.
-const LONGEST_FIRST = new Set(['foldedIn']);
-/** A spec as text, with folded sizes in the same order on both sides. */
-export const showSpec = (f: SpecField, v: Parameters<typeof formatWithUnit>[1]) => formatWithUnit(f, LONGEST_FIRST.has(f.key) && Array.isArray(v) ? [...v].sort((x, y) => y - x) : v);
 const cents = (n: number) => Math.round(n * 100) / 100;
 
 export interface Comparison { compare: Compare; a: Product; b: Product }
@@ -71,7 +67,7 @@ export function fill(text: string, c: Comparison) {
       return typeof x === 'number' && typeof y === 'number' ? formatWithUnit(field, cents(Math.abs(x - y))) : fail();
     }
     const v = who === 'a' ? val(a, key) : who === 'b' ? val(b, key) : fail();
-    return v === undefined ? fail() : showSpec(field, v);
+    return v === undefined ? fail() : formatWithUnit(field, v);
   });
 }
 
@@ -97,14 +93,14 @@ export function getRows({ compare, a, b }: Comparison) {
   const text = (f: SpecField, p: Product) => {
     const v = val(p, f.key);
     if (v === undefined) return undefined;
-    return showSpec(f, v);
+    return formatWithUnit(f, v);
   };
   const rows = cat.fields.filter((f) => !SKIP.has(f.key) && (a.data.specs[f.key] || b.data.specs[f.key])).map((f) => {
     const [ta, tb] = [text(f, a), text(f, b)];
     const measured = f.type !== 'text' || compare.data.differs.includes(f.key);
     return {
       field: f,
-      dims: LONGEST_FIRST.has(f.key) ? 'longest side first' : f.dims,
+      dims: dimsLabel(f),
       cells: [{ text: ta, spec: a.data.specs[f.key], product: a }, { text: tb, spec: b.data.specs[f.key], product: b }],
       differs: measured && ta !== undefined && tb !== undefined && ta !== tb,
     };

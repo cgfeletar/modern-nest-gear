@@ -12,6 +12,9 @@ export interface SpecField {
   unit?: Unit;
   /** For dims: what the three numbers are, e.g. "L × W × H". */
   dims?: string;
+  /** A size that can go in any way round (a folded stroller in a trunk). Makers list the sides in different orders,
+   *  so we show the longest first, and the size filter tries it every way. */
+  anyWay?: boolean;
   /** Shown as a column in the category table (in this order). */
   table?: boolean;
   /** Short column label for the table. */
@@ -40,6 +43,9 @@ export interface Filter extends Partial<Rule> {
   any?: Rule[];
   subtype?: string;
 }
+
+/** One choice in the phone "Sort by" menu. Left out on pages without that column. */
+export interface SortOption { spec: string; dir: 'asc' | 'desc'; label: string }
 
 /** A slice of a category with its own page, like single or double strollers.
  *  A product can sit in more than one view. */
@@ -88,6 +94,8 @@ export interface Category {
   /** The six specs on each phone card, in order, two to a row. Pick table columns most products fill. */
   card: string[];
   defaultSort: { spec: string; dir: 'asc' | 'desc' };
+  /** The "Sort by" menu on phones, where there are no column headers to tap. Price is added for every category. */
+  sorts: SortOption[];
   glossary: { term: string; text: string }[];
   views?: View[];
   /** Heading above the view cards on the category hub. */
@@ -126,7 +134,7 @@ const base: Category[] = [
       f('weightIncludes', 'What the weight counts', 'Weight and limits', 'text'),
       f('ageRange', 'Age range', 'Weight and limits', 'text', { table: true, short: 'Age range' }),
       f('flatForNewborn', 'Newborn use', 'Weight and limits', 'text'),
-      f('foldedIn', 'Folded size', 'Size and fit', 'dims', { unit: 'in', dims: 'L × W × H', table: true, short: 'Folded', stat: true }),
+      f('foldedIn', 'Folded size', 'Size and fit', 'dims', { unit: 'in', dims: 'L × W × H', anyWay: true, table: true, short: 'Folded', stat: true }),
       f('unfoldedIn', 'Unfolded size', 'Size and fit', 'dims', { unit: 'in', dims: 'L × W × H', table: true, short: 'Unfolded' }),
       f('handlebarMinIn', 'Handlebar height, lowest', 'Size and fit', 'number', { unit: 'in', table: true, short: 'Handlebar min' }),
       f('handlebarMaxIn', 'Handlebar height, highest', 'Size and fit', 'number', { unit: 'in', table: true, short: 'Handlebar max', stat: true }),
@@ -165,6 +173,12 @@ const base: Category[] = [
     ],
     card: ['weightLb', 'priceUsd', 'foldedIn', 'unfoldedIn', 'seatLimitLb', 'basketLimitLb'],
     defaultSort: { spec: 'weightLb', dir: 'asc' },
+    sorts: [
+      { spec: 'weightLb', dir: 'asc', label: 'Lightest' },
+      { spec: 'foldedIn', dir: 'asc', label: 'Smallest fold' },
+      { spec: 'seatLimitLb', dir: 'desc', label: 'Highest seat limit' },
+      { spec: 'handlebarMaxIn', dir: 'desc', label: 'Tallest handlebar' },
+    ],
     viewsHeading: 'One kid or two?',
     views: [
       {
@@ -185,7 +199,8 @@ const base: Category[] = [
     ],
     glossary: [
       { term: 'Stroller weight', text: 'The stroller with its main seat, without add-ons like a bassinet or cup holder. Some brands also leave out the canopy or arm bar; the product page says when. On the double page, it is the weight with two seats.' },
-      { term: 'Folded size', text: 'Length, width and height with the stroller folded, as the manufacturer measures it. Compare it to your trunk with a tape measure, not a guess.' },
+      { term: 'Folded size', text: 'The three sides with the stroller folded, from the manufacturer. Brands list them in different orders, so we always put the longest first. Compare it to your trunk with a tape measure, not a guess.' },
+      { term: 'Starting age', text: 'The youngest age the manufacturer gives. "With add-on" means a bassinet, infant insert or infant car seat, often sold separately. The product page has the full wording and the upper limit.' },
       { term: 'Handlebar height', text: 'Measured from the ground to the top of the handlebar at its lowest and highest settings.' },
       { term: 'Seat weight limit', text: 'The most a child can weigh in the main seat, from the manual. Check your label too.' },
       { term: 'Carry-on size', text: 'Only marked yes when the manufacturer says the fold meets common cabin bag limits. Airlines set their own rules, so check yours.' },
@@ -243,6 +258,13 @@ const base: Category[] = [
     ],
     card: ['widthIn', 'weightLb', 'rearFacingLb', 'forwardFacingLb', 'expirationYears', 'priceUsd'],
     defaultSort: { spec: 'widthIn', dir: 'asc' },
+    sorts: [
+      { spec: 'widthIn', dir: 'asc', label: 'Narrowest' },
+      { spec: 'weightLb', dir: 'asc', label: 'Lightest seat' },
+      { spec: 'carrierWeightLb', dir: 'asc', label: 'Lightest carrier' },
+      { spec: 'rearFacingLb', dir: 'desc', label: 'Highest rear-facing limit' },
+      { spec: 'expirationYears', dir: 'desc', label: 'Longest before it expires' },
+    ],
     recallAgency: 'NHTSA',
     viewsHeading: 'Pick a stage',
     views: [
@@ -304,6 +326,9 @@ const base: Category[] = [
     ],
     card: ['childWeightLb', 'priceUsd', 'facingOut', 'hipCarry', 'backCarry', 'machineWashable'],
     defaultSort: { spec: 'childWeightLb', dir: 'desc' },
+    sorts: [
+      { spec: 'childWeightLb', dir: 'desc', label: 'Highest child weight' },
+    ],
     glossary: [
       { term: 'Child weight range', text: 'The smallest and largest child the manufacturer says the carrier is for. Some positions, like facing out or back carry, start later. The product page lists those.' },
       { term: 'Newborn ready', text: 'The quick filter shows carriers the manufacturer rates from 8 lb or less. Some need an insert or a certain position at that size, so check the manual.' },
@@ -355,6 +380,11 @@ const base: Category[] = [
     ],
     card: ['weightLimitLb', 'priceUsd', 'dimsIn', 'weightLb', 'meshSides', 'foldsForTravel'],
     defaultSort: { spec: 'weightLimitLb', dir: 'desc' },
+    sorts: [
+      { spec: 'weightLimitLb', dir: 'desc', label: 'Highest weight limit' },
+      { spec: 'weightLb', dir: 'asc', label: 'Lightest' },
+      { spec: 'dimsIn', dir: 'asc', label: 'Smallest' },
+    ],
     glossary: [
       { term: 'Stop using when', text: 'The manufacturer\'s developmental limit, such as when a baby can roll over or push up. It often comes before the weight limit.' },
       { term: 'Mattress height', text: 'From the floor to the top of the mattress, lowest to highest setting. Folding the side down doesn\'t change it. We leave it blank when the maker only lists the overall height.' },
@@ -395,6 +425,11 @@ const base: Category[] = [
     ],
     card: ['footprintIn', 'priceUsd', 'weightLimitLb', 'mattressPositions', 'bigKidBed', 'greenguardGold'],
     defaultSort: { spec: 'footprintIn', dir: 'asc' },
+    sorts: [
+      { spec: 'footprintIn', dir: 'asc', label: 'Smallest' },
+      { spec: 'weightLb', dir: 'asc', label: 'Lightest' },
+      { spec: 'weightLimitLb', dir: 'desc', label: 'Highest weight limit' },
+    ],
     glossary: [
       { term: 'GREENGUARD Gold', text: 'A third-party certification for low chemical emissions. We only mark it when the manufacturer lists it.' },
       { term: 'Stop using when', text: 'The manufacturer\'s limit, often a child\'s height or the point they start climbing out. Your crib\'s own label and manual always win.' },
@@ -410,21 +445,21 @@ const base: Category[] = [
     subtypes: ['Full-size', 'Convertible', 'Compact', 'Hook-on', 'Booster'],
     fields: [
       f('footprintIn', 'Size, set up', 'Size', 'dims', { unit: 'in', dims: 'W × D × H', table: true, short: 'Size', stat: true }),
-      f('foldedIn', 'Folded size', 'Size', 'dims', { unit: 'in', dims: 'W × D × H', table: true, short: 'Folded' }),
+      f('foldedIn', 'Folded size', 'Size', 'dims', { unit: 'in', dims: 'W × D × H', anyWay: true, table: true, short: 'Folded' }),
       f('weightLb', 'Chair weight', 'Size', 'number', { unit: 'lb', table: true, short: 'Weight', stat: true }),
       f('weightLimitLb', 'Child weight limit as a high chair', 'Limits from the manual', 'number', { unit: 'lb', table: true, short: 'Limit', stat: true }),
       f('chairLimitLb', 'Weight limit as a kid or adult chair', 'Limits from the manual', 'number', { unit: 'lb' }),
-      f('ageRange', 'Age range', 'Limits from the manual', 'text'),
+      f('ageRange', 'Age range', 'Limits from the manual', 'text', { table: true, short: 'Age' }),
       f('heightPositions', 'Height positions', 'Adjustments', 'number'),
       f('recline', 'Reclines', 'Adjustments', 'bool'),
       f('sitsUpright', 'Sits fully upright', 'Adjustments', 'bool', { table: true, short: 'Fully upright' }),
       f('seatAngle', 'Seat angle', 'Adjustments', 'text'),
       f('footrestAdjusts', 'Adjustable footrest', 'Adjustments', 'bool', { table: true, short: 'Footrest adjusts' }),
       f('footrestRange', 'Footrest range', 'Adjustments', 'text'),
-      f('harnessPoints', 'Harness points', 'Adjustments', 'number'),
+      f('harnessPoints', 'Harness points', 'Adjustments', 'number', { table: true }),
       f('wheels', 'Wheels', 'Adjustments', 'bool'),
       f('folds', 'Folds', 'Size', 'bool', { table: true, short: 'Folds' }),
-      f('trayIncluded', 'Tray included', 'Tray and cleaning', 'bool'),
+      f('trayIncluded', 'Tray included', 'Tray and cleaning', 'bool', { table: true }),
       f('trayDishwasher', 'Dishwasher-safe tray', 'Tray and cleaning', 'bool', { table: true, short: 'Dishwasher tray' }),
       f('strapsRemovable', 'Straps come off', 'Tray and cleaning', 'bool', { table: true, short: 'Straps come off' }),
       f('strapsWashable', 'Machine-washable straps', 'Tray and cleaning', 'bool', { table: true, short: 'Washable straps' }),
@@ -436,7 +471,7 @@ const base: Category[] = [
       f('soldSeparately', 'Sold separately', 'In the box', 'text'),
       f('convertsToToddler', 'Converts to a toddler chair', 'Converts', 'bool', { table: true, short: 'Grows with child' }),
       f('convertsTo', 'Converts to', 'Converts', 'text'),
-      f('material', 'Material', 'Materials', 'text'),
+      f('material', 'Material', 'Materials', 'text', { table: true }),
       f('greenguardGold', 'GREENGUARD Gold certified', 'Materials', 'bool'),
       f('warranty', 'Warranty', 'Materials', 'text', { table: true }),
     ],
@@ -447,6 +482,11 @@ const base: Category[] = [
     ],
     card: ['footprintIn', 'priceUsd', 'weightLb', 'weightLimitLb', 'trayDishwasher', 'footrestAdjusts'],
     defaultSort: { spec: 'weightLb', dir: 'asc' },
+    sorts: [
+      { spec: 'weightLb', dir: 'asc', label: 'Lightest' },
+      { spec: 'footprintIn', dir: 'asc', label: 'Smallest' },
+      { spec: 'weightLimitLb', dir: 'desc', label: 'Highest weight limit' },
+    ],
     glossary: [
       { term: 'Two weight limits', text: 'Grow-with-me chairs list one limit with the baby seat or harness in place and a much higher one as a plain chair. We show both, straight from the manufacturer.' },
       { term: 'Size, set up', text: 'Width × depth × height as the manufacturer lists it, usually without the tray.' },
@@ -477,12 +517,20 @@ const base: Category[] = [
     ],
     card: ['dimsIn', 'priceUsd', 'swivel', 'glide', 'performanceFabric', 'recline'],
     defaultSort: { spec: 'dimsIn', dir: 'asc' },
+    sorts: [
+      { spec: 'dimsIn', dir: 'asc', label: 'Smallest' },
+    ],
     glossary: [],
   },
 ];
 
 export const categories: Category[] = base.map((c) => ({
   ...c,
+  sorts: [
+    { spec: 'priceUsd', dir: 'asc', label: 'Price, low to high' },
+    { spec: 'priceUsd', dir: 'desc', label: 'Price, high to low' },
+    ...c.sorts,
+  ],
   fields: [...c.fields, ...common],
   glossary: [
     ...c.glossary,
