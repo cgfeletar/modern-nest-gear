@@ -93,6 +93,8 @@ export interface Category {
   plural: string;
   intro: string;
   subtypes: string[];
+  /** The types are already full names ("Swing"), so labels don't add the singular after them ("Swing bouncer or swing"). */
+  typeIsName?: boolean;
   fields: SpecField[];
   filters: Filter[];
   /** The six specs on each phone card, in order, two to a row. Pick table columns most products fill. */
@@ -636,6 +638,7 @@ const base: Category[] = [
     plural: 'bouncers and swings',
     intro: 'Footprints, limits, motions and what plugs in, so you can put the baby down for a minute and know where the thing will fit.',
     subtypes: ['Bouncer', 'Swing', 'Rocker', 'Swing and bouncer'],
+    typeIsName: true,
     fields: [
       f('weightLimitLb', 'Weight limit as a baby seat', 'Limits from the manual', 'number', { unit: 'lb', table: true, short: 'Weight limit', stat: true }),
       f('minWeightLb', 'Minimum weight', 'Limits from the manual', 'number', { unit: 'lb', table: true, short: 'Min weight' }),
@@ -729,6 +732,8 @@ const base: Category[] = [
       f('foldType', 'How it folds', 'Fold and travel', 'text'),
       f('takesCarSeat', 'Takes an infant car seat', 'Add-ons', 'bool', { table: true, short: 'Infant car seat' }),
       f('carSeatCompat', 'Infant car seats that fit', 'Add-ons', 'text', { unless: 'takesCarSeat' }),
+      f('takesBassinet', 'Takes a bassinet', 'Add-ons', 'bool', { table: true, short: 'Bassinet' }),
+      f('bassinet', 'Bassinet details', 'Add-ons', 'text', { unless: 'takesBassinet' }),
       f('basketIncluded', 'Storage basket included', 'Add-ons', 'bool', { table: true, short: 'Basket' }),
       f('cupHolder', 'Cup holder included', 'Add-ons', 'bool', { table: true, short: 'Cup holder' }),
       f('snackTray', 'Snack tray included', 'Add-ons', 'bool', { table: true, short: 'Snack tray' }),
@@ -757,6 +762,7 @@ const base: Category[] = [
     glossary: [
       { term: 'Wagon weight', text: 'The wagon with its seats, without the canopy or other add-ons. Some brands weigh it differently; the product page says when.' },
       { term: 'Seat, bench and total limits', text: 'Some makers set a limit per seat and some per bench, which two kids share. The total covers kids and cargo together. We list whichever ones the maker gives.' },
+      { term: 'Takes a bassinet', text: 'The maker sells or includes a bassinet made for this wagon. The product page says which, and its price is in the add-it-up calculator when it\'s extra.' },
       { term: 'Folded size', text: 'The three sides with the wagon folded, longest first. Compare it to your trunk with a tape measure, not a guess.' },
       { term: 'ASTM F833', text: 'The safety standard for strollers. We mark yes only when the maker says the wagon meets it.' },
     ],
@@ -776,6 +782,9 @@ export const categories: Category[] = base.map((c) => ({
     { term: 'List price', text: 'The brand\'s own US price on the day we checked, before sales. When the brand doesn\'t list one, a major store\'s regular price. Stores change prices all the time, so tap through for today\'s.' },
   ],
 }));
+
+/** "Travel stroller", or just "Swing" when the type is a full name. */
+export const typeLabel = (c: Category, subtype: string) => (c.typeIsName ? subtype : `${subtype} ${c.singular}`);
 
 export const categoryBySlug = Object.fromEntries(categories.map((c) => [c.slug, c])) as Record<string, Category>;
 export const categorySlugs = categories.map((c) => c.slug) as [string, ...string[]];

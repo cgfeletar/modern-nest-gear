@@ -1,5 +1,5 @@
 import type { APIRoute, ImageMetadata } from 'astro';
-import { typeIcons } from '../lib/categories';
+import { typeIcons, typeLabel } from '../lib/categories';
 import { bestHref, getLiveCategories, getProducts, getPublishedLists, productHref, productSlug, type Product } from '../lib/catalog';
 import { compareHref, getComparisons } from '../lib/compare';
 import { compatibleHref, getCompatible, getMatches } from '../lib/compatible';
@@ -16,7 +16,10 @@ const ALSO: Record<string, string> = {
   bassinets: 'bassinet cosleeper co-sleeper sleeper',
   cribs: 'crib cot',
   'high-chairs': 'high chair highchair highchairs feeding',
-  'nursery-chairs': 'nursery chair glider rocker recliner',
+  'travel-cribs': 'pack and play pack n play packnplay playard play yard playpen portable crib travel cot',
+  'baby-monitors': 'baby monitor video monitor camera audio',
+  'bouncers-and-swings': 'baby bouncer swing rocker seat',
+  wagons: 'wagon stroller wagon',
 };
 const files = import.meta.glob<ImageMetadata>('../assets/icons/*.svg', { eager: true, import: 'default' });
 
@@ -43,7 +46,7 @@ export const GET: APIRoute = async () => {
     const note = p.data.recall.status === 'open' ? ' · Open recall' : old ? ` · ${status}` : '';
     at.set(p.id, items.length);
     items.push({
-      kind: 'product', title: p.data.name, href: productHref(p), meta: `${p.data.subtype} ${c.singular}${note}`,
+      kind: 'product', title: p.data.name, href: productHref(p), meta: `${typeLabel(c, p.data.subtype)}${note}`,
       match: `${p.data.name} ${p.data.brand}`, also: `${p.data.subtype} ${ALSO[c.slug] ?? c.singular}`,
       icon: icon(c.slug, drawing && (!drawing.only || drawing.only.test(p.data.name)) ? drawing.icon : undefined),
       ...(old && { old }),

@@ -47,6 +47,8 @@ K. **"No" needs a reason.** A yes/no spec is `false` only when a source says so,
 
 L. **Weight is the base product.** (Caitlyn, Dec 29, 2026.) `weightLb` on a stroller is the stroller with its main seat, never with accessories like a bassinet or cup holder. `weightDoubleLb` is the weight with two seats on a single-to-double, and the double strollers page shows that instead. Only fill it when the brand or a store states the two-seat weight, or the brand states both the stroller and the second seat (then the note says so). Never add up store numbers; leave it blank. An infant car seat's weight is the seat without the base, since nobody carries the base (Caitlyn, Dec 31, 2026): read a maker's plain "weight" that way, with no note, unless it says the base is included.
 
+M. **What belongs in the newer categories.** (Caitlyn, Dec 31, 2026.) Travel cribs and playards are called "pack and play" in the copy. Baby monitors are camera and audio monitors only: no socks, clips or other wearables sold on their own. Wagons need kid seats and harnesses: no beach or garden wagons. No nursery chairs.
+
 ## House rules
 
 These win over any installed skill. Third-party skills are written for general use; this file is written for these clients.
@@ -104,7 +106,8 @@ These win over any installed skill. Third-party skills are written for general u
 - Starting ages: the stroller tables show a short version from `src/data/short-ages.json`, keyed by the exact `ageRange` wording. Add a line there for new wording; until then the table shows the full text. The product page always has the full wording.
 - Bars on product pages: each headline number shows where it sits between the lowest and highest in its own group (doubles against doubles, infant seats against infant seats). Specs with no value are one "Not found yet" line under the sheet, not rows of dashes.
 - Search: the box in the header (`SiteSearch.astro`) and `/search`. The index is `src/pages/search.json.ts`, built from the same data as the pages, so new products, lists, comparisons and fit pages show up by themselves; a new kind of page needs a few lines there. Ranking is in `src/lib/search.ts` and runs in the browser. The header has no category links.
-- The footer and the empty search box only link categories that have products, and a "best for" list only builds with 5+ non-recalled matches.
+- A category stays completely off the site until it has 15 products (`MIN_CATEGORY_SIZE` in `catalog.ts`; Caitlyn, Dec 31, 2026). `MNG_FIXTURES=1` shows small ones, for checking layouts.
+- The footer and the empty search box only link categories that are live, and a "best for" list only builds with 5+ non-recalled matches.
 - Fonts: Solway (500 only, no italic) and DM Sans from `@fontsource` packages, registered with Astro's local font provider in `astro.config.mjs`. No font CDN.
 - Google titles (Caitlyn, Dec 31, 2026): they use the words people search, so they differ from the page headings. Products: `src/lib/titles.ts`, which only names specs the page has. Categories, views and "best for" lists: `searchTitle`, 41 characters at most.
 - URLs have no trailing slash and pages build as `page.html`. Link to `/strollers`, never `/strollers/`.
