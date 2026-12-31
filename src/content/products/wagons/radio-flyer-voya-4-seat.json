@@ -97,6 +97,50 @@
     "includes": {
       "value": "Snack tray, rear storage bag, cup holders, canopy, front storage pockets",
       "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    "pushAndPull": {
+      "value": true,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    "foldsWithSeats": {
+      "value": true,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "Folds with everything still attached"
+    },
+    "warranty": {
+      "value": "1 year, limited",
+      "source": "https://parts.radioflyer.com/warranty-policy",
+      "note": "2 years when bought from radioflyer.com"
+    },
+    "seatsRecline": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRemovable": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "oneHandFold": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "selfStanding": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "takesBassinet": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
     }
   },
   "conflicts": [],

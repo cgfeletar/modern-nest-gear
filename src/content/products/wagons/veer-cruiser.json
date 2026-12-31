@@ -122,6 +122,43 @@
     "soldSeparately": {
       "value": "Infant car seat adapter, Nap System, travel bag, beach wheels",
       "source": "https://www.goveer.com/cruisers"
+    },
+    "pushAndPull": {
+      "value": true,
+      "source": "https://www.goveer.com/cruisers"
+    },
+    "suspension": {
+      "value": "Yes",
+      "source": "https://www.goveer.com/cruisers"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.goveer.com/cruisers"
+    },
+    "strollerStandard": {
+      "value": true,
+      "source": "https://www.goveer.com/cruisers",
+      "note": "Veer says it meets or exceeds ASTM safety standards"
+    },
+    "basketIncluded": {
+      "value": false,
+      "source": "https://www.goveer.com/cruisers",
+      "note": "Sold separately"
+    },
+    "seatsRecline": {
+      "value": false,
+      "source": "https://www.goveer.com/cruisers",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRemovable": {
+      "value": false,
+      "source": "https://www.goveer.com/cruisers",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://www.goveer.com/cruisers",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
     }
   },
   "conflicts": [],

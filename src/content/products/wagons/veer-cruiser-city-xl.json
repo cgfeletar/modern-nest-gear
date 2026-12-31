@@ -147,6 +147,38 @@
     "soldSeparately": {
       "value": "Infant car seat adapter, Nap System, travel bag, beach wheels",
       "source": "https://goveer.com/products/cruiser-city-xl"
+    },
+    "pushAndPull": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-city-xl"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-city-xl"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-city-xl"
+    },
+    "basketIncluded": {
+      "value": false,
+      "source": "https://goveer.com/products/cruiser-city-xl",
+      "note": "Sold separately"
+    },
+    "seatsRecline": {
+      "value": false,
+      "source": "https://goveer.com/products/cruiser-city-xl",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRemovable": {
+      "value": false,
+      "source": "https://goveer.com/products/cruiser-city-xl",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://goveer.com/products/cruiser-city-xl",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
     }
   },
   "conflicts": [],

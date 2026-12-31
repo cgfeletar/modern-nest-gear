@@ -93,6 +93,45 @@
     "warranty": {
       "value": "1 year",
       "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver"
+    },
+    "snackTray": {
+      "value": true,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+      "note": "Child's tray with two cup holders"
+    },
+    "pushAndPull": {
+      "value": false,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRecline": {
+      "value": false,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRemovable": {
+      "value": false,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "oneHandFold": {
+      "value": false,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "takesBassinet": {
+      "value": false,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
     }
   },
   "conflicts": [

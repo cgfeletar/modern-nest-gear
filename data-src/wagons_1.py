@@ -257,3 +257,56 @@ for _d in PRODUCTS.values():
 
 # Left out (Caitlyn, Dec 31, 2026): two stores call the BOB Renegade discontinued.
 HELD = {k: PRODUCTS.pop(k) for k in ('bob-gear-renegade-wagon',)}
+
+# Second read of every maker's page, Dec 31, 2026: what they do say.
+_WF = 'https://www.wonderfold.com/products/car-seat-adapter'
+_PP = (True, 'Push like a stroller, pull like a wagon')
+_SEEN = {
+ 'baby-trend-expedition': dict(src='bt', brakes='Yes', snackTray=(True, 'Parent and child trays'), basketIncluded=(False, 'Sold separately')),
+ 'baby-trend-expedition-lte': dict(src='lt', brakes='Push brakes', takesCarSeat=(True, 'Adapter sold separately'), basketIncluded=(False, 'Sold separately')),
+ 'bombi-waggle': dict(src='bo', pushAndPull=True, basketIncluded=(False, 'Sold separately'), snackTray=(False, 'Sold separately'), rainCover=(False, 'Sold separately'), takesBassinet=(False, 'Bombi sells a nap mat, not a bassinet')),
+ 'evenflo-pivot-xplore': dict(src='ev', suspension='Yes'),
+ 'evenflo-pivot-xplore-dreamz': dict(src='ed', pushAndPull=True, suspension='Yes', brakes='Foot brake', strollerStandard=(True, 'JPMA certified, meets ASTM standards')),
+ 'gladly-family-anthem2': dict(src='g2', selfStanding=True, snackTray=(True, "Child's tray with two cup holders")),
+ 'gladly-family-anthem4': dict(src='g4', selfStanding=True, basketIncluded=(True, 'Removable'), cupHolder=(True, '4 for kids, 1 for parents')),
+ 'graco-ready2roll': dict(src='gr', pushAndPull=(True, 'Rotating handle'), selfStanding=True),
+ 'jeep-wrangler-stroller-wagon': dict(src='jw', pushAndPull=True, snackTray=(False, 'Sold separately')),
+ 'jeep-wrangler-deluxe-4-seater': dict(src='j4', brakes='One-step rear foot brake', seatsRemovable=True, cupHolder=(True, '2 for parents'), snackTray=True),
+ 'keenz-viva-4': dict(src='kz', seatsRemovable=True, cupHolder=(False, "Keenz's comparison chart leaves it out")),
+ 'larktale-caravan-coupe-v2': dict(src='lk', seatsRecline=True),
+ 'radio-flyer-voya-2-seat': dict(src='rf', brakes='Rear parking brake', foldsWithSeats=(True, 'Folds with everything still attached')),
+ 'radio-flyer-voya-4-seat': dict(src='rf4', pushAndPull=True, foldsWithSeats=(True, 'Folds with everything still attached')),
+ 'veer-cruiser': dict(src='v', pushAndPull=True, suspension='Yes', selfStanding=True, strollerStandard=(True, 'Veer says it meets or exceeds ASTM safety standards'), basketIncluded=(False, 'Sold separately')),
+ 'veer-cruiser-xl': dict(src='v', pushAndPull=True, oneHandFold=True, selfStanding=True, strollerStandard=(True, 'Veer says it meets or exceeds ASTM safety standards'), basketIncluded=(False, 'Sold separately')),
+ 'veer-cruiser-city': dict(src='v', pushAndPull=True, selfStanding=True, basketIncluded=(False, 'Sold separately')),
+ 'veer-cruiser-city-xl': dict(src='v', pushAndPull=True, oneHandFold=True, selfStanding=True, basketIncluded=(False, 'Sold separately')),
+ 'wonderfold-w2-elite-pro': dict(src='w2', pushAndPull=(True, 'Pull strap included'), selfStanding=True, cupHolder=(False, 'Sold separately'), snackTray=(False, 'Sold separately')),
+ 'wonderfold-w4-elite-pro': dict(src='w4', pushAndPull=(True, 'Pull strap included'), brakes='One-step foot brake', seatsRecline=True, seatsRemovable=True, selfStanding=True, cupHolder=(False, 'Sold separately'), snackTray=(False, 'Sold separately')),
+}
+for _k, _e in _SEEN.items():
+    _s = _e.pop('src')
+    for _f, _v in _e.items():
+        PRODUCTS[_k]['specs'].setdefault(_f, (_v[0], _s, _v[1]) if isinstance(_v, tuple) else (_v, _s))
+
+for _k in ('wonderfold-w2-elite-pro', 'wonderfold-w4-elite-pro'):
+    _p = PRODUCTS[_k]; _p['sources']['adp'] = _WF
+    _p['specs']['takesCarSeat'] = (True, 'adp', 'Adapter sold separately. WonderFold says it fits all its Pro wagons')
+    _p['specs'].setdefault('carSeatCompat', ('With an adapter, by brand: Nuna, Cybex, Maxi-Cosi, Clek, Graco, Britax or Chicco', 'adp', 'Check that your exact seat is on the list'))
+    _p['addOns'] = _p.get('addOns', []) + [('Car seat adapter', 99.99, 'adp', D, 'To use an infant car seat')]
+
+for _k, _u, _t, _n in (
+    ('wonderfold-w2-elite-pro', 'https://wonderfold.com/pages/customer-care', '1 year', None),
+    ('baby-trend-expedition', 'https://babytrend.com/pages/limited-warranty', '1 year, limited', None),
+    ('baby-trend-expedition-lte', 'https://babytrend.com/cdn/shop/files/WG02XXXA_CW02XXXA_3L_092324.pdf?v=5471754621939575464', '180 days, limited', "From this model's manual. Baby Trend's general policy says 1 year"),
+    ('jeep-wrangler-stroller-wagon', 'https://cdn.shopify.com/s/files/1/0522/6912/1736/files/60001-Jeep-Wrangler-Stroller-Wagon-IM-V18_11292022.pdf?v=1685998758', '90 days, limited', None),
+    ('jeep-wrangler-deluxe-4-seater', 'https://cdn.shopify.com/s/files/1/0522/6912/1736/files/60008A-XXX_Jeep4SeaterWagon_IM_09052023_V4.pdf', '90 days, limited', None),
+    ('radio-flyer-voya-4-seat', 'https://parts.radioflyer.com/warranty-policy', '1 year, limited', '2 years when bought from radioflyer.com')):
+    PRODUCTS[_k]['sources']['warr'] = _u
+    PRODUCTS[_k]['specs'].setdefault('warranty', (_t, 'warr', _n))
+
+# Rule K exception (Caitlyn, Dec 31, 2026): a feature the maker's page never mentions is an assumed no.
+# Never for the safety standard, "folds with the seats in" or a warranty: silence there doesn't mean no.
+for _p in PRODUCTS.values():
+    _s = next(k for k, u in _p['sources'].items() if u == _p['productUrl'])
+    for _f in ('pushAndPull', 'seatsRecline', 'seatsRemovable', 'oneHandFold', 'selfStanding', 'takesCarSeat', 'takesBassinet', 'basketIncluded', 'cupHolder', 'snackTray', 'rainCover'):
+        _p['specs'].setdefault(_f, (False, _s, "Not mentioned on the maker's page, so we're assuming no"))

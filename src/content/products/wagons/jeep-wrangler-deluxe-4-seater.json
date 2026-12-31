@@ -101,6 +101,62 @@
     "includes": {
       "value": "Large cooler bag",
       "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "brakes": {
+      "value": "One-step rear foot brake",
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "seatsRemovable": {
+      "value": true,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children",
+      "note": "2 for parents"
+    },
+    "snackTray": {
+      "value": true,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "warranty": {
+      "value": "90 days, limited",
+      "source": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/60008A-XXX_Jeep4SeaterWagon_IM_09052023_V4.pdf"
+    },
+    "pushAndPull": {
+      "value": false,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRecline": {
+      "value": false,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "oneHandFold": {
+      "value": false,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "selfStanding": {
+      "value": false,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "takesBassinet": {
+      "value": false,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "basketIncluded": {
+      "value": false,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
     }
   },
   "conflicts": [],

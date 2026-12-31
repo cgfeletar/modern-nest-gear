@@ -142,6 +142,43 @@
     "soldSeparately": {
       "value": "Infant car seat adapter, Nap System, travel bag, beach wheels",
       "source": "https://goveer.com/products/cruiser-xl"
+    },
+    "pushAndPull": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-xl"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-xl"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-xl"
+    },
+    "strollerStandard": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-xl",
+      "note": "Veer says it meets or exceeds ASTM safety standards"
+    },
+    "basketIncluded": {
+      "value": false,
+      "source": "https://goveer.com/products/cruiser-xl",
+      "note": "Sold separately"
+    },
+    "seatsRecline": {
+      "value": false,
+      "source": "https://goveer.com/products/cruiser-xl",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRemovable": {
+      "value": false,
+      "source": "https://goveer.com/products/cruiser-xl",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://goveer.com/products/cruiser-xl",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
     }
   },
   "conflicts": [],

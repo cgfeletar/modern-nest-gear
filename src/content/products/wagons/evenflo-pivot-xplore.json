@@ -102,6 +102,45 @@
     "warranty": {
       "value": "90 days, limited",
       "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html"
+    },
+    "suspension": {
+      "value": "Yes",
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html"
+    },
+    "seatsRecline": {
+      "value": false,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRemovable": {
+      "value": false,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "oneHandFold": {
+      "value": false,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "takesBassinet": {
+      "value": false,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "basketIncluded": {
+      "value": false,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "snackTray": {
+      "value": false,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
     }
   },
   "conflicts": [],

@@ -120,6 +120,40 @@
       "value": true,
       "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact",
       "note": "Keenz says it is tested to ASTM F833-21"
+    },
+    "seatsRemovable": {
+      "value": true,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact"
+    },
+    "cupHolder": {
+      "value": false,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact",
+      "note": "Keenz's comparison chart leaves it out"
+    },
+    "oneHandFold": {
+      "value": false,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "selfStanding": {
+      "value": false,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "takesCarSeat": {
+      "value": false,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "takesBassinet": {
+      "value": false,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
     }
   },
   "conflicts": []

@@ -101,6 +101,54 @@
     "carSeatCompat": {
       "value": "Adapter included. Graco SnugRide Click Connect 30, 35 and 40; Evenflo Nurture and Embrace; Britax B-Safe 35; Chicco KeyFit 30",
       "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon"
+    },
+    "pushAndPull": {
+      "value": true,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon"
+    },
+    "snackTray": {
+      "value": false,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon",
+      "note": "Sold separately"
+    },
+    "warranty": {
+      "value": "90 days, limited",
+      "source": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/60001-Jeep-Wrangler-Stroller-Wagon-IM-V18_11292022.pdf?v=1685998758"
+    },
+    "seatsRecline": {
+      "value": false,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRemovable": {
+      "value": false,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "oneHandFold": {
+      "value": false,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "selfStanding": {
+      "value": false,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "takesBassinet": {
+      "value": false,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "basketIncluded": {
+      "value": false,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
     }
   },
   "conflicts": [],

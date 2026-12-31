@@ -109,8 +109,73 @@
     "warranty": {
       "value": "1 year",
       "source": "https://www.albeebaby.com/collections/wonderfold-4-seater-wagons/products/wonderfold-w4-elite-pro-4-seater-stroller-wagon-charcoal-gray"
+    },
+    "pushAndPull": {
+      "value": true,
+      "source": "https://wonderfold.com/products/w4-elite-pro-quad-stroller-wagon-4-seater",
+      "note": "Pull strap included"
+    },
+    "brakes": {
+      "value": "One-step foot brake",
+      "source": "https://wonderfold.com/products/w4-elite-pro-quad-stroller-wagon-4-seater"
+    },
+    "seatsRecline": {
+      "value": true,
+      "source": "https://wonderfold.com/products/w4-elite-pro-quad-stroller-wagon-4-seater"
+    },
+    "seatsRemovable": {
+      "value": true,
+      "source": "https://wonderfold.com/products/w4-elite-pro-quad-stroller-wagon-4-seater"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://wonderfold.com/products/w4-elite-pro-quad-stroller-wagon-4-seater"
+    },
+    "cupHolder": {
+      "value": false,
+      "source": "https://wonderfold.com/products/w4-elite-pro-quad-stroller-wagon-4-seater",
+      "note": "Sold separately"
+    },
+    "snackTray": {
+      "value": false,
+      "source": "https://wonderfold.com/products/w4-elite-pro-quad-stroller-wagon-4-seater",
+      "note": "Sold separately"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://www.wonderfold.com/products/car-seat-adapter",
+      "note": "Adapter sold separately. WonderFold says it fits all its Pro wagons"
+    },
+    "carSeatCompat": {
+      "value": "With an adapter, by brand: Nuna, Cybex, Maxi-Cosi, Clek, Graco, Britax or Chicco",
+      "source": "https://www.wonderfold.com/products/car-seat-adapter",
+      "note": "Check that your exact seat is on the list"
+    },
+    "oneHandFold": {
+      "value": false,
+      "source": "https://wonderfold.com/products/w4-elite-pro-quad-stroller-wagon-4-seater",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "takesBassinet": {
+      "value": false,
+      "source": "https://wonderfold.com/products/w4-elite-pro-quad-stroller-wagon-4-seater",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://wonderfold.com/products/w4-elite-pro-quad-stroller-wagon-4-seater",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
     }
   },
   "conflicts": [],
-  "manualUrl": "https://online.flipbuilder.com/wonderfold/oumv/"
+  "manualUrl": "https://online.flipbuilder.com/wonderfold/oumv/",
+  "addOns": [
+    {
+      "name": "Car seat adapter",
+      "price": 99.99,
+      "source": "https://www.wonderfold.com/products/car-seat-adapter",
+      "asOf": "2026-12-31",
+      "neededFor": "To use an infant car seat"
+    }
+  ]
 }

@@ -62,3 +62,8 @@ Added 2026-12-31, second pass the same day. Searches of the CPSC recall database
 
 ## Checked live in Chrome, Dec 31
 - [x] Dead and removed: Target for Evenflo Pivot Xplore, Anthem2 and Anthem4. Each still has a live store.
+
+## Second read, Dec 31
+- [x] Features no maker mentions are now an assumed no, with a note (Caitlyn).
+- [x] WonderFold's Pro car seat adapter is on sale, $99.99, though the wagon pages still say "coming soon".
+- [ ] **Ask** Keenz how long the VIVA 4's warranty is. It has a policy page, but the product page doesn't give the length.

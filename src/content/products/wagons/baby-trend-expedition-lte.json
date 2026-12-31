@@ -90,6 +90,60 @@
     "materials": {
       "value": "100% polyester",
       "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon"
+    },
+    "brakes": {
+      "value": "Push brakes",
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon",
+      "note": "Adapter sold separately"
+    },
+    "basketIncluded": {
+      "value": false,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon",
+      "note": "Sold separately"
+    },
+    "warranty": {
+      "value": "180 days, limited",
+      "source": "https://babytrend.com/cdn/shop/files/WG02XXXA_CW02XXXA_3L_092324.pdf?v=5471754621939575464",
+      "note": "From this model's manual. Baby Trend's general policy says 1 year"
+    },
+    "seatsRecline": {
+      "value": false,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRemovable": {
+      "value": false,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "oneHandFold": {
+      "value": false,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "selfStanding": {
+      "value": false,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "takesBassinet": {
+      "value": false,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "snackTray": {
+      "value": false,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
     }
   },
   "conflicts": [],

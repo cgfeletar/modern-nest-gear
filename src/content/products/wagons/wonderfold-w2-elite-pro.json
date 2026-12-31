@@ -108,8 +108,65 @@
       "value": true,
       "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater",
       "note": "WonderFold lists ASTM F833-21"
+    },
+    "pushAndPull": {
+      "value": true,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater",
+      "note": "Pull strap included"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
+    },
+    "cupHolder": {
+      "value": false,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater",
+      "note": "Sold separately"
+    },
+    "snackTray": {
+      "value": false,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater",
+      "note": "Sold separately"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://www.wonderfold.com/products/car-seat-adapter",
+      "note": "Adapter sold separately. WonderFold says it fits all its Pro wagons"
+    },
+    "carSeatCompat": {
+      "value": "With an adapter, by brand: Nuna, Cybex, Maxi-Cosi, Clek, Graco, Britax or Chicco",
+      "source": "https://www.wonderfold.com/products/car-seat-adapter",
+      "note": "Check that your exact seat is on the list"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://wonderfold.com/pages/customer-care"
+    },
+    "oneHandFold": {
+      "value": false,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "takesBassinet": {
+      "value": false,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
     }
   },
   "conflicts": [],
-  "manualUrl": "https://online.flipbuilder.com/wonderfold/xubq/"
+  "manualUrl": "https://online.flipbuilder.com/wonderfold/xubq/",
+  "addOns": [
+    {
+      "name": "Car seat adapter",
+      "price": 99.99,
+      "source": "https://www.wonderfold.com/products/car-seat-adapter",
+      "asOf": "2026-12-31",
+      "neededFor": "To use an infant car seat"
+    }
+  ]
 }

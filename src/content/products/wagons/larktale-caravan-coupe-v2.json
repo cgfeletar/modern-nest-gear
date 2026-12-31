@@ -112,6 +112,40 @@
     "warranty": {
       "value": "2 years, limited",
       "source": "https://www.babylist.com/gp/larktale-caravan-coupe-v2-stroller-wagon/52213/1965826"
+    },
+    "seatsRecline": {
+      "value": true,
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon"
+    },
+    "pushAndPull": {
+      "value": false,
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRemovable": {
+      "value": false,
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "oneHandFold": {
+      "value": false,
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "selfStanding": {
+      "value": false,
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "takesBassinet": {
+      "value": false,
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "snackTray": {
+      "value": false,
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
     }
   },
   "conflicts": []
