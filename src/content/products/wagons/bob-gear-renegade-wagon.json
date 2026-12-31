@@ -1,0 +1,130 @@
+{
+  "name": "BOB Gear Renegade Wagon",
+  "brand": "BOB Gear",
+  "model": "Renegade Wagon",
+  "category": "wagons",
+  "subtype": "3-seat",
+  "summary": "The odd one out, in a good way: three seats, each with its own 5-point harness. It weighs 40 lb and folds to about 42 in long. The canopies come with the bundle, not the plain wagon.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.bobgear.com/wagon",
+  "retailers": [
+    {
+      "name": "BOB Gear",
+      "url": "https://www.bobgear.com/wagon"
+    },
+    {
+      "name": "ANB Baby",
+      "url": "https://www.anbbaby.com/products/bob-gear-renegade-wagon-nightfall"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 40,
+      "source": "https://www.rei.com/product/230970/bob-gear-renegade-wagon"
+    },
+    "priceUsd": {
+      "value": 649.99,
+      "source": "https://www.bobgear.com/wagon",
+      "note": "BOB Gear's list price, before its sale",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        41.73,
+        28.61,
+        18.5
+      ],
+      "source": "https://www.rei.com/product/230970/bob-gear-renegade-wagon"
+    },
+    "unfoldedIn": {
+      "value": [
+        49.62,
+        28.61,
+        27.83
+      ],
+      "source": "https://www.rei.com/product/230970/bob-gear-renegade-wagon"
+    },
+    "seatLimitLb": {
+      "value": 55,
+      "source": "https://www.bobgear.com/s/P14667800_A_USER-GUIDE_RENEGADE-web.pdf"
+    },
+    "totalLimitLb": {
+      "value": 165,
+      "source": "https://www.bobgear.com/s/P14667800_A_USER-GUIDE_RENEGADE-web.pdf",
+      "note": "Children and luggage together"
+    },
+    "childHeightMaxIn": {
+      "value": 44,
+      "source": "https://www.bobgear.com/s/P14667800_A_USER-GUIDE_RENEGADE-web.pdf"
+    },
+    "ageRange": {
+      "value": "Once a child can sit up unassisted",
+      "source": "https://www.bobgear.com/s/P14667800_A_USER-GUIDE_RENEGADE-web.pdf",
+      "note": "The manual gives no age in months. Babylist lists it for 12 months and up"
+    },
+    "frontWheelIn": {
+      "value": 8,
+      "source": "https://www.rei.com/product/230970/bob-gear-renegade-wagon"
+    },
+    "rearWheelIn": {
+      "value": 12,
+      "source": "https://www.rei.com/product/230970/bob-gear-renegade-wagon"
+    },
+    "wheels": {
+      "value": "All-terrain",
+      "source": "https://www.rei.com/product/230970/bob-gear-renegade-wagon"
+    },
+    "suspension": {
+      "value": "Yes",
+      "source": "https://babylist.com/gp/bob-gear-renegade-stroller-wagon/38465/1496953"
+    },
+    "brakes": {
+      "value": "One-step foot brake",
+      "source": "https://www.rei.com/product/230970/bob-gear-renegade-wagon"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.rei.com/product/230970/bob-gear-renegade-wagon"
+    },
+    "pushAndPull": {
+      "value": true,
+      "source": "https://babylist.com/gp/bob-gear-renegade-stroller-wagon/38465/1496953"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://babylist.com/gp/bob-gear-renegade-stroller-wagon/38465/1496953"
+    },
+    "canopyIncluded": {
+      "value": false,
+      "source": "https://babylist.com/gp/bob-gear-renegade-stroller-wagon/38465/1496953",
+      "note": "Babylist says the two canopies come with the bundle version"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://www.rei.com/product/230970/bob-gear-renegade-wagon",
+      "note": "2 cup holders for adults"
+    },
+    "snackTray": {
+      "value": true,
+      "source": "https://www.rei.com/product/230970/bob-gear-renegade-wagon"
+    },
+    "includes": {
+      "value": "Child snack tray, 2 adult cup holders",
+      "source": "https://www.rei.com/product/230970/bob-gear-renegade-wagon"
+    },
+    "materials": {
+      "value": "Welded aluminum frame, water-resistant fabric",
+      "source": "https://babylist.com/gp/bob-gear-renegade-stroller-wagon/38465/1496953"
+    },
+    "warranty": {
+      "value": "5 years on the frame, 1 year on parts and fabric",
+      "source": "https://www.bobgear.com/s/P14667800_A_USER-GUIDE_RENEGADE-web.pdf"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://www.bobgear.com/s/P14667800_A_USER-GUIDE_RENEGADE-web.pdf"
+}

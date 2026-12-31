@@ -10,6 +10,7 @@
     "status": "none",
     "checkedAt": "2026-12-31"
   },
+  "productUrl": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/smartsense-soothing-baby-swing/SAP_2184836.html",
   "retailers": [
     {
       "name": "Target",
@@ -26,13 +27,25 @@
       "source": "https://www.target.com/p/-/A-92331707"
     },
     "useLimit": {
-      "value": "Baby reaches the weight limit or tries to climb out",
-      "source": "https://www.gracobaby.com/baby-swing-guide.html",
-      "note": "Graco's swing guide, for its swings in general. Check the manual for yours"
+      "value": "Baby tries to climb out (approximately 9 months) or reaches 25 lb",
+      "source": "http://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0001466711B%20-%20IS%20-%201AU-r04"
+    },
+    "dimsIn": {
+      "value": [
+        28,
+        31,
+        33.5
+      ],
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/smartsense-soothing-baby-swing/SAP_2184836.html"
     },
     "weightLb": {
-      "value": 20.4,
-      "source": "https://www.target.com/p/-/A-92331707"
+      "value": 17.3,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/smartsense-soothing-baby-swing/SAP_2184836.html"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/smartsense-soothing-baby-swing/SAP_2184836.html",
+      "note": "Cover"
     },
     "powered": {
       "value": true,
@@ -77,9 +90,10 @@
     },
     "priceUsd": {
       "value": 349.99,
-      "source": "https://www.gracobaby.com/swings-comparision-chart.html",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/smartsense-soothing-baby-swing/SAP_2184836.html",
       "asOf": "2026-12-31"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "http://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0001466711B%20-%20IS%20-%201AU-r04"
 }

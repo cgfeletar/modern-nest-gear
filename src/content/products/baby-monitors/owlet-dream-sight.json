@@ -13,6 +13,10 @@
   "productUrl": "https://owletcare.com/products/dream-sight",
   "retailers": [
     {
+      "name": "Target",
+      "url": "https://www.target.com/p/owlet-dream-sight-monitor-camera-white/-/A-94712665"
+    },
+    {
       "name": "Owlet",
       "url": "https://owletcare.com/products/dream-sight"
     }

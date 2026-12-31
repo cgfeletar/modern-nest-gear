@@ -35,6 +35,11 @@
       "value": 600,
       "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
     },
+    "maxCameras": {
+      "value": 2,
+      "source": "https://images.salsify.com/image/upload/s--HSQ3ivhh--/c2mlwzllc5pjp4vaprg1",
+      "note": "Second camera sold separately"
+    },
     "splitScreen": {
       "value": true,
       "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
@@ -69,8 +74,8 @@
       "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
     },
     "zoom": {
-      "value": "Remote zoom, amount not given",
-      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+      "value": "2x and 4x",
+      "source": "https://images.salsify.com/image/upload/s--HSQ3ivhh--/c2mlwzllc5pjp4vaprg1"
     },
     "nightVision": {
       "value": "Yes, type not given",

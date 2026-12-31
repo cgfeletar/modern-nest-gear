@@ -13,6 +13,10 @@
   "productUrl": "https://nunababy.com/usa/paal-playard",
   "retailers": [
     {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/collections/nuna-playards-travel-cribs/products/nuna-paal-travel-cot-playard-biscotti"
+    },
+    {
       "name": "Babylist",
       "url": "https://www.babylist.com/gp/nuna-paal-travel-crib-playard/55019/2046080"
     }
@@ -45,15 +49,15 @@
     },
     "childHeightMaxIn": {
       "value": 35,
-      "source": "https://nunababy.com/usa/paal-playard"
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/PAAL/Nuna_PAAL_UserManual_US.pdf"
     },
     "bassinetLimitLb": {
       "value": 15,
-      "source": "https://nunababy.com/usa/paal-playard"
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/PAAL/Nuna_PAAL_UserManual_US.pdf"
     },
     "useLimit": {
-      "value": "Playard: child reaches 35 in. Bassinet: baby reaches 15 lb or can push up",
-      "source": "https://nunababy.com/usa/paal-playard"
+      "value": "Playard: child reaches 35 in or can climb out. Bassinet: baby reaches 15 lb or begins to push up on hands and knees",
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/PAAL/Nuna_PAAL_UserManual_US.pdf"
     },
     "ageRange": {
       "value": "From birth",
@@ -101,9 +105,9 @@
     },
     "priceUsd": {
       "value": 400,
-      "source": "https://nunababy.com/usa/travel-in-home-gear/travel-cribs-playards",
-      "note": "Listed as from $400",
-      "asOf": "2026-10-24"
+      "source": "https://www.albeebaby.com/collections/nuna-playards-travel-cribs/products/nuna-paal-travel-cot-playard-biscotti",
+      "note": "Albee Baby's regular price; Nuna's own list says from $299.99",
+      "asOf": "2026-12-31"
     },
     "status": {
       "value": "Current",
@@ -111,12 +115,13 @@
     }
   },
   "conflicts": [],
+  "manualUrl": "https://dl.nunababy.eu/Instruction_Manual/US/PAAL/Nuna_PAAL_UserManual_US.pdf",
   "addOns": [
     {
       "name": "Extra PAAL sheet",
       "price": 40,
       "source": "https://nunababy.com/usa/travel-in-home-gear/travel-cribs-playards",
-      "asOf": "2026-10-24"
+      "asOf": "2026-12-31"
     }
   ]
 }

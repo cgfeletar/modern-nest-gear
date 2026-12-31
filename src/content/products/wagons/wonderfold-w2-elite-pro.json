@@ -56,6 +56,10 @@
       "value": 200,
       "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
     },
+    "childHeightMaxIn": {
+      "value": 40,
+      "source": "https://online.flipbuilder.com/wonderfold/xubq/"
+    },
     "ageRange": {
       "value": "6 months+",
       "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
@@ -106,5 +110,6 @@
       "note": "WonderFold lists ASTM F833-21"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://online.flipbuilder.com/wonderfold/xubq/"
 }

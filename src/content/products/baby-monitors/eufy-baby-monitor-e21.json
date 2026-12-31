@@ -13,6 +13,10 @@
   "productUrl": "https://www.eufy.com/products/e8354121",
   "retailers": [
     {
+      "name": "Best Buy",
+      "url": "https://www.bestbuy.com/product/eufy-e21-baby-monitor-with-4k-camera-and-charging-base-white/JJ858RPCKY"
+    },
+    {
       "name": "eufy",
       "url": "https://www.eufy.com/products/e8354121"
     }
@@ -50,8 +54,8 @@
     },
     "batteryHours": {
       "value": 12,
-      "source": "https://www.eufy.com/products/e8354121",
-      "note": "eufy says 12 hours of constant display with its charging base"
+      "source": "https://service.eufy.com/article-description/How-long-does-the-Baby-Monitor-E20-E21-monitor-battery-last",
+      "note": "Showing live video the whole time"
     },
     "screenIn": {
       "value": 5,

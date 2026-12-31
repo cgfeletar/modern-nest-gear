@@ -40,6 +40,15 @@
       "value": true,
       "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies"
     },
+    "maxCameras": {
+      "value": 4,
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies"
+    },
+    "batteryHours": {
+      "value": 16,
+      "source": "https://manuals.online/hellobaby/baby-monitor/hb6550/user-manual/wm4v",
+      "note": "The maker doesn't say if this is with the screen on"
+    },
     "screenIn": {
       "value": 5,
       "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies"
@@ -54,8 +63,8 @@
       "note": "355° pan, 120° tilt"
     },
     "zoom": {
-      "value": "Remote zoom, amount not given",
-      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies"
+      "value": "Digital, amount not given",
+      "source": "https://manuals.online/hellobaby/baby-monitor/hb6550/user-manual/wm4v"
     },
     "nightVision": {
       "value": "Infrared",
@@ -85,6 +94,10 @@
       "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies",
       "note": "HelloBaby says no subscription is required"
     },
+    "includes": {
+      "value": "Parent unit, camera, 2 power adapters, user manual, wall mounting kit",
+      "source": "https://manuals.online/hellobaby/baby-monitor/hb6550/user-manual/wm4v"
+    },
     "soldSeparately": {
       "value": "Extra cameras",
       "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies"
@@ -96,6 +109,7 @@
     "priceUsd": {
       "value": 99.99,
       "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies",
+      "note": "One camera, 1-year warranty",
       "asOf": "2026-12-31"
     }
   },

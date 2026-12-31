@@ -20,34 +20,33 @@
   "specs": {
     "weightLimitLb": {
       "value": 25,
-      "source": "https://www.gracobaby.com/baby-swing-guide.html",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/soothe-my-way-swing-with-removable-rocker/SAP_2137842.html",
       "note": "As a swing"
     },
     "minWeightLb": {
       "value": 5.5,
-      "source": "https://www.gracobaby.com/baby-swing-guide.html"
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/soothe-my-way-swing-with-removable-rocker/SAP_2137842.html"
     },
     "bouncerLimitLb": {
       "value": 18,
-      "source": "https://www.gracobaby.com/baby-swing-guide.html",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/soothe-my-way-swing-with-removable-rocker/SAP_2137842.html",
       "note": "Graco calls the lift-off seat a rocker"
     },
     "useLimit": {
-      "value": "Baby reaches the weight limit or tries to climb out",
-      "source": "https://www.gracobaby.com/baby-swing-guide.html",
-      "note": "Graco's swing guide, for its swings in general. Check the manual for yours"
+      "value": "Swing: baby tries to climb out (approximately 9 months) or reaches 25 lb. Rocker: baby starts trying to sit up or reaches 18 lb, whichever comes first",
+      "source": "http://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0001153416E_V2-IS-1AP53"
     },
     "dimsIn": {
       "value": [
-        25.5,
+        26,
         28,
         35
       ],
-      "source": "https://www.target.com/p/-/A-82136118"
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/soothe-my-way-swing-with-removable-rocker/SAP_2137842.html"
     },
     "weightLb": {
-      "value": 22.53,
-      "source": "https://www.target.com/p/-/A-82136118"
+      "value": 22.5,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/soothe-my-way-swing-with-removable-rocker/SAP_2137842.html"
     },
     "powered": {
       "value": true,
@@ -73,6 +72,10 @@
     "power": {
       "value": "Plug-in, or 1 D battery (not included)",
       "source": "https://www.target.com/p/-/A-82136118"
+    },
+    "autoShutoff": {
+      "value": "Swing stops after 4 hours of running",
+      "source": "http://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0001153416E_V2-IS-1AP53"
     },
     "sounds": {
       "value": "10 melodies and 5 nature sounds",
@@ -102,9 +105,10 @@
     },
     "priceUsd": {
       "value": 239.99,
-      "source": "https://www.gracobaby.com/swings-comparision-chart.html",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/soothe-my-way-swing-with-removable-rocker/SAP_2137842.html",
       "asOf": "2026-12-31"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "http://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0001153416E_V2-IS-1AP53"
 }

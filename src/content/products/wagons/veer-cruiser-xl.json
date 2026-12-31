@@ -17,8 +17,8 @@
       "url": "https://www.babylist.com/gp/veer-cruiser-wagon-xl/37757/1428463"
     },
     {
-      "name": "REI",
-      "url": "https://www.rei.com/product/C10734/veer-all-terrain-cruiser-xl-bundle"
+      "name": "Veer",
+      "url": "https://goveer.com/products/cruiser-xl"
     }
   ],
   "specs": {
@@ -132,7 +132,7 @@
       "note": "Nap System sold separately"
     },
     "bassinet": {
-      "value": "Nap System, sold separately: from birth until 20 lb or baby can push up on hands and knees",
+      "value": "Nap System for 4-seat Cruisers (34 x 24 x 1 in), sold separately: from birth until 20 lb or baby can push up on hands and knees",
       "source": "https://goveer.com/products/cruiser-nap-system"
     },
     "includes": {
@@ -153,6 +153,13 @@
       "source": "https://goveer.com/products/infant-car-seat-adapter",
       "asOf": "2026-12-31",
       "neededFor": "To use an infant car seat"
+    },
+    {
+      "name": "Nap System",
+      "price": 119,
+      "source": "https://goveer.com/products/cruiser-nap-system",
+      "asOf": "2026-12-31",
+      "neededFor": "For a baby who can't push up on hands and knees yet"
     }
   ]
 }

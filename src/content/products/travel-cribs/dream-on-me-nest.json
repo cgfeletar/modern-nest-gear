@@ -10,6 +10,7 @@
     "status": "none",
     "checkedAt": "2026-12-31"
   },
+  "productUrl": "https://dreamonme.com/?p=14722",
   "retailers": [
     {
       "name": "Target",
@@ -23,32 +24,42 @@
   "specs": {
     "weightLb": {
       "value": 16.85,
-      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711",
-      "note": "The listing doesn't say what this counts"
+      "source": "https://dreamonme.com/?p=14722",
+      "note": "Dream On Me doesn't say what this counts"
+    },
+    "foldedIn": {
+      "value": [
+        28,
+        7.5,
+        7
+      ],
+      "source": "https://dreamonme.com/?p=14722",
+      "note": "With the pad, in its bag"
     },
     "dimsIn": {
       "value": [
         40,
         28,
-        27.5
+        24
       ],
-      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711"
+      "source": "https://dreamonme.com/?p=14722"
     },
     "hasWeightLimit": {
       "value": true,
-      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711"
+      "source": "https://dreamonme.com/vt1/wp-content/uploads/manuals/playpens-and-playards/Nest-Portable-Playard-Manual.pdf"
     },
     "weightLimitLb": {
       "value": 30,
-      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711"
+      "source": "https://dreamonme.com/vt1/wp-content/uploads/manuals/playpens-and-playards/Nest-Portable-Playard-Manual.pdf"
     },
     "childHeightMaxIn": {
       "value": 35,
-      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711"
+      "source": "https://dreamonme.com/vt1/wp-content/uploads/manuals/playpens-and-playards/Nest-Portable-Playard-Manual.pdf",
+      "note": "Dream On Me's product page says under 36 in"
     },
     "useLimit": {
-      "value": "Child reaches 35 in or 30 lb, or can climb out, whichever comes first",
-      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711"
+      "value": "Child reaches 35 in or 30 lb, or can climb out",
+      "source": "https://dreamonme.com/vt1/wp-content/uploads/manuals/playpens-and-playards/Nest-Portable-Playard-Manual.pdf"
     },
     "bassinetIncluded": {
       "value": false,
@@ -68,25 +79,25 @@
       "value": "Playard, folding mattress pad, carry bag",
       "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711"
     },
+    "coverWashable": {
+      "value": false,
+      "source": "https://dreamonme.com/vt1/wp-content/uploads/manuals/playpens-and-playards/Nest-Portable-Playard-Manual.pdf",
+      "note": "The manual says to wipe it clean"
+    },
     "warranty": {
       "value": "6 months",
       "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711"
+    },
+    "priceUsd": {
+      "value": 49.99,
+      "source": "https://dreamonme.com/?p=14722",
+      "asOf": "2026-12-31"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://dreamonme.com/?p=14722"
     }
   },
-  "conflicts": [
-    {
-      "spec": "weightLimitLb",
-      "otherValue": 25,
-      "source": "https://www.target.com/p/dream-on-me-nest-portable-play-yard/-/A-89008373"
-    },
-    {
-      "spec": "dimsIn",
-      "otherValue": [
-        40,
-        28,
-        24
-      ],
-      "source": "https://www.target.com/p/dream-on-me-nest-portable-play-yard/-/A-89008373"
-    }
-  ]
+  "conflicts": [],
+  "manualUrl": "https://dreamonme.com/vt1/wp-content/uploads/manuals/playpens-and-playards/Nest-Portable-Playard-Manual.pdf"
 }

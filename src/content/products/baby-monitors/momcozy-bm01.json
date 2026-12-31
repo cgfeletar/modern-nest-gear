@@ -13,6 +13,14 @@
   "productUrl": "https://momcozy.com/products/momcozy-video-baby-monitor",
   "retailers": [
     {
+      "name": "Target",
+      "url": "https://www.target.com/p/momcozy-video-baby-monitor-bm01/-/A-91251235"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/momcozy-5-1080p-non-wifi-video-baby-monitor-bm01/38622/1525463"
+    },
+    {
       "name": "Momcozy",
       "url": "https://momcozy.com/products/momcozy-video-baby-monitor"
     }
@@ -21,6 +29,11 @@
     "worksWithoutWifi": {
       "value": true,
       "source": "https://momcozy.com/products/momcozy-video-baby-monitor"
+    },
+    "rangeFt": {
+      "value": 960,
+      "source": "https://www.target.com/p/momcozy-video-baby-monitor-bm01/-/A-91251235",
+      "note": "Line of sight, from the brand's answer on Target"
     },
     "maxCameras": {
       "value": 4,
@@ -68,6 +81,14 @@
     "twoWayTalk": {
       "value": true,
       "source": "https://momcozy.com/products/momcozy-video-baby-monitor"
+    },
+    "includes": {
+      "value": "Parent unit, camera, 2 power cables, 2 adapters, wall mount bracket, screw and anchors, user guide",
+      "source": "https://www.babylist.com/gp/momcozy-5-1080p-non-wifi-video-baby-monitor-bm01/38622/1525463"
+    },
+    "mount": {
+      "value": "Wall bracket in the box",
+      "source": "https://www.babylist.com/gp/momcozy-5-1080p-non-wifi-video-baby-monitor-bm01/38622/1525463"
     },
     "warranty": {
       "value": "24 months",

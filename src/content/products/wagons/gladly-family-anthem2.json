@@ -99,7 +99,13 @@
       "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver"
     }
   },
-  "conflicts": [],
+  "conflicts": [
+    {
+      "spec": "weightLb",
+      "otherValue": 37,
+      "source": "https://www.albeebaby.com/collections/gladly-family/products/gladly-family-anthem2-all-terrain-2-seater-stroller-wagon-neon-indigo"
+    }
+  ],
   "addOns": [
     {
       "name": "Anthem Duo Adapter",

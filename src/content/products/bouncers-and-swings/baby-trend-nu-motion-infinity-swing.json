@@ -59,9 +59,18 @@
       "value": "USB-C adapter",
       "source": "https://babytrend.com/products/numotion-infinity-swing"
     },
+    "speeds": {
+      "value": 4,
+      "source": "https://babytrend.com/cdn/shop/files/SW03XXXA_071724.1_converted.pdf?v=18445930759417550734"
+    },
     "autoShutoff": {
-      "value": "Has a timer",
-      "source": "https://babytrend.com/products/numotion-infinity-swing"
+      "value": "Timer: 5, 10, 20, 30 or 45 minutes",
+      "source": "https://babytrend.com/cdn/shop/files/SW03XXXA_071724.1_converted.pdf?v=18445930759417550734"
+    },
+    "machineWashable": {
+      "value": false,
+      "source": "https://babytrend.com/cdn/shop/files/SW03XXXA_071724.1_converted.pdf?v=18445930759417550734",
+      "note": "The manual says to wipe the seat pad and not put it in water"
     },
     "sounds": {
       "value": "Melodies and nature sounds",
@@ -93,5 +102,6 @@
       "asOf": "2026-12-31"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://babytrend.com/cdn/shop/files/SW03XXXA_071724.1_converted.pdf?v=18445930759417550734"
 }

@@ -20,24 +20,51 @@
   "specs": {
     "weightLimitLb": {
       "value": 20,
-      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-begin"
+      "source": "https://a.storyblok.com/f/187315/x/50cebe7f7e/1545d-om-bouncer-begin-na.pdf",
+      "note": "15.5 lb in the lowest position, per the manual"
     },
     "minWeightLb": {
       "value": 6.2,
       "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-begin"
     },
     "useLimit": {
-      "value": "Baby starts trying to sit up, or reaches 20 lb",
-      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-begin"
+      "value": "Baby starts trying to sit up, or reaches 20 lb, whichever comes first",
+      "source": "https://a.storyblok.com/f/187315/x/50cebe7f7e/1545d-om-bouncer-begin-na.pdf"
     },
     "ageRange": {
       "value": "0 to 9 months",
       "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-begin"
     },
+    "dimsIn": {
+      "value": [
+        15.5,
+        31,
+        22
+      ],
+      "source": "https://a.storyblok.com/f/187315/x/50cebe7f7e/1545d-om-bouncer-begin-na.pdf",
+      "note": "Highest position"
+    },
+    "foldedIn": {
+      "value": [
+        15.5,
+        35,
+        4.5
+      ],
+      "source": "https://a.storyblok.com/f/187315/x/50cebe7f7e/1545d-om-bouncer-begin-na.pdf"
+    },
     "folds": {
       "value": true,
       "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-begin",
       "note": "Folds flat"
+    },
+    "weightLb": {
+      "value": 5,
+      "source": "https://a.storyblok.com/f/187315/x/50cebe7f7e/1545d-om-bouncer-begin-na.pdf"
+    },
+    "reclinePositions": {
+      "value": 3,
+      "source": "https://a.storyblok.com/f/187315/x/50cebe7f7e/1545d-om-bouncer-begin-na.pdf",
+      "note": "Plus a flat transport position"
     },
     "motion": {
       "value": "Natural rocking motion",
@@ -67,5 +94,6 @@
       "asOf": "2026-12-31"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://a.storyblok.com/f/187315/x/50cebe7f7e/1545d-om-bouncer-begin-na.pdf"
 }

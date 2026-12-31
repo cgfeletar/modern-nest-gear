@@ -28,7 +28,7 @@
     },
     "useLimit": {
       "value": "Baby starts trying to sit up, or has reached 20 lb, whichever comes first",
-      "source": "https://www.target.com/p/-/A-90748860"
+      "source": "https://images.salsify.com/image/upload/s--0DCWz-2L--/eyteef6va2acatgi4knr"
     },
     "dimsIn": {
       "value": [
@@ -38,6 +38,14 @@
       ],
       "source": "https://www.target.com/p/-/A-90748860"
     },
+    "foldedIn": {
+      "value": [
+        16.5,
+        27.5,
+        5.5
+      ],
+      "source": "https://www.babylist.com/gp/maxi-cosi-kori-2-in-1-rocker-1771629400/20004/1550991.md"
+    },
     "folds": {
       "value": true,
       "source": "https://www.maxicosi.com/us-en/kori-2-in-1-rocker-bn108-mc-us-en.html",
@@ -46,6 +54,15 @@
     "weightLb": {
       "value": 10,
       "source": "https://www.target.com/p/-/A-90748860"
+    },
+    "powered": {
+      "value": false,
+      "source": "https://www.babylist.com/gp/maxi-cosi-kori-2-in-1-rocker-1771629400/20004/1550991.md",
+      "note": "Babylist says no batteries"
+    },
+    "motion": {
+      "value": "Rocks, or stays still",
+      "source": "https://www.maxicosi.com/us-en/kori-2-in-1-rocker-bn108-mc-us-en.html"
     },
     "reclinePositions": {
       "value": 3,
@@ -74,5 +91,20 @@
       "asOf": "2026-12-31"
     }
   },
-  "conflicts": []
+  "conflicts": [
+    {
+      "spec": "weightLb",
+      "otherValue": 9,
+      "source": "https://www.babylist.com/gp/maxi-cosi-kori-2-in-1-rocker-1771629400/20004/1550991.md"
+    },
+    {
+      "spec": "dimsIn",
+      "otherValue": [
+        17.5,
+        30,
+        20
+      ],
+      "source": "https://www.babylist.com/gp/maxi-cosi-kori-2-in-1-rocker-1771629400/20004/1550991.md"
+    }
+  ]
 }

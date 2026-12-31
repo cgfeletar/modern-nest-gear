@@ -1,44 +1,61 @@
 # Wagons: things to check (December 2026 batch)
 
-Added 2026-12-31. Searches of the CPSC recall database (products named wagon, stroller or adapter, 2017 on) found no recall for these 20 wagons. cpsc.gov itself couldn't be opened, so the database at saferproducts.gov was used.
+Added 2026-12-31, second pass the same day. Searches of the CPSC recall database (products named wagon, stroller or adapter, 2017 on, and BOB) found no recall for these 21 wagons. cpsc.gov itself couldn't be opened, so the database at saferproducts.gov was used.
 
 ## The whole category
-- [ ] No 3-seat wagon turned up that we could source, so that subtype is empty. Hide it or name one to add.
+- [x] 3-seat wagon: added the [BOB Gear Renegade](https://www.bobgear.com/wagon), the only one in that subtype.
 
-## WonderFold W4 Elite Pro (`wonderfold-w4-elite-pro`)
-- [ ] [WonderFold](https://wonderfold.com/products/w4-elite-pro-quad-stroller-wagon-4-seater) says 99 lb "per seat" but the seats are two benches, and the [older W4 Elite](https://wonderfold.com/products/w4-elite-stroller-wagon-4-seater) says 99 lb "per bench". Stored as a bench limit with a note. Ask WonderFold.
-- [ ] Sizes for both WonderFold wagons are only in images on its site. The W4 sizes come from [Dillard's](https://www.dillards.com/p/wonderfold-w4-elite-pro-4-seater-stroller-wagon/520049339), the W2 sizes from [Babylist](https://www.babylist.com/gp/wonderfold-wagon-w2-elite-pro-stroller-wagon/71174/2351345.md).
-- [ ] WonderFold's pages for the [W2 Elite Pro](https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater) and W4 Elite Pro say the car seat adapter is "coming soon", so "Takes an infant car seat" is blank on both. Both also showed as sold out there.
+## BOB Gear Renegade (`bob-gear-renegade-wagon`)
+- [ ] **Decide** whether to keep it. BOB Gear still lists it ($649.99, on sale for $389.99), and [ANB Baby](https://www.anbbaby.com/products/bob-gear-renegade-wagon-nightfall) had it in stock. But [Albee Baby](https://albeebaby.com/bob-renegade-3-seater-stroller-wagon-nightfall.html) and [Babylist](https://babylist.com/gp/bob-gear-renegade-stroller-wagon/38465/1496953) call it discontinued.
+- [ ] **Ask** BOB Gear for a minimum age in months. The manual only says the child must sit unassisted; Babylist says 12 months and up.
+
+## WonderFold (`wonderfold-w4-elite-pro`, `wonderfold-w2-elite-pro`)
+- [x] W4 99 lb: per bench. The [manual](https://online.flipbuilder.com/wonderfold/oumv/) says so in two places, and WonderFold's blog agrees. Total stays 300 lb.
+- [x] Child height limit: 40 in on both, from the manuals.
+- [ ] **Ask** WonderFold for sizes in writing. Its site only shows them in images. The W4 sizes come from [Dillard's](https://www.dillards.com/p/wonderfold-w4-elite-pro-4-seater-stroller-wagon/520049339), the W2 sizes from [Babylist](https://www.babylist.com/gp/wonderfold-wagon-w2-elite-pro-stroller-wagon/71174/2351345).
+- [ ] **Ask** WonderFold when the car seat adapter ("coming soon") arrives. "Takes an infant car seat" stays blank on both. No bassinet is mentioned for either. Both pages show a sold out label next to an Add to Cart button.
 
 ## Veer Cruisers (`veer-cruiser`, `veer-cruiser-xl`, `veer-cruiser-city`, `veer-cruiser-city-xl`)
-- [x] Cruiser City total: settled. The manual gives 110 lb for the two children and 220 lb for cargo with no children aboard, so the numbers don't disagree.
-- [ ] Cruiser City XL: the [online guide](https://support.goveer.com/en-US/cruiser-city-xl-544127) says "up to two children" and 220 lb total, though the [product page](https://goveer.com/products/cruiser-city-xl) sells it with four seats at 55 lb each.
-- [ ] The [Nap System](https://goveer.com/products/cruiser-nap-system) costs $109 to $119 and the page doesn't say which size is which. $109 is in the calculator for the 2-seat Cruiser only. The page names the Cruiser and Cruiser XL; the City pages also offer it.
-- [ ] Veer lists the same size and weight for the All-Terrain and City versions. REI shows the same for the City XL.
+- [x] Cruiser City total: 110 lb for the two children, 220 lb cargo with no children aboard.
+- [x] Cruiser City XL: the manual says up to four children, 55 lb and 45 in each, 220 lb total.
+- [x] Nap System: $109 for 2-seat Cruisers (34 x 20 in), $119 for 4-seat (34 x 24 in). Added to the calculator for all four.
+- [ ] **Ask** Veer: the [2-seat Cruiser manual](https://goveer.com/cdn/shop/files/Cruiser_EN-FR_Web_D00012301.pdf) gives no child height limit, so it's blank (the other three say 45 in). It also recommends a total load of 118 lb; the 110 lb for children is what we show.
+- [ ] **Ask** Veer whether the All-Terrain and City versions really share the same size and weight, as its pages say.
 
 ## Radio Flyer Voya (`radio-flyer-voya-2-seat`, `radio-flyer-voya-4-seat`)
-- [ ] No folded size found for the 4-seat. The 2-seat's folded size is from [Abt](https://www.abt.com/Radio-Flyer-Voya-2.0-2-Seat-Stroller-Wagon-in-Black-3994Z/p/243715.html), which calls it the folded chassis.
-- [ ] Abt also says 50 lb "per bench" for the 2-seat. Radio Flyer gives only the total, so the seat limit is blank.
+- [ ] **Ask** Radio Flyer for the 4-seat's folded size, and for seat and height limits on both. Only a manual for a different model, the [Voya XT](https://radioflyerhelp.zendesk.com/hc/en-us/article_attachments/27713228817307), turned up. [Abt](https://www.abt.com/Radio-Flyer-Voya-2.0-2-Seat-Stroller-Wagon-in-Black-3994Z/p/243715.html) says 50 lb "per bench" for the 2-seat; left blank.
+- [ ] The [Zola listing](https://www.zola.com/shop/product/radioflyer_voya_2.0_4seat_stroller_wagon) for the 4-seat shows a different size (41.46 x 30.75 x 35.44 in), close to the older Voya Quad's. **Ask** Zola which model it ships, or drop the link.
 
 ## Graco Ready2Roll (`graco-ready2roll`)
-- [ ] [Graco's US page](https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html) shows no sizes, age or price, and says out of stock. A [Canadian Graco data sheet](https://sites.salsify.com/41c9c255-1884-40e0-bc05-ad8dd5617744/1621d677-25a8-482e-b187-46fec2ffb7d4/en-CA/product/SAP_2224000/Graco-Ready2Roll-Stroller-Wagon) gives folded 23.5 x 31 x 30 in and a 45 in height limit. Left out because it isn't the US version.
-- [ ] The price is [Walmart's](https://www.walmart.com/ip/17565571601) on that day. Check it wasn't a sale.
+- [x] Price: $299.99 on Graco's own page, same at Walmart, Target and Albee Baby.
+- [x] Folded size: 30 x 29 x 22 in, from Target.
+- [ ] **Ask** Graco for the open size and the US height and age limits. The Canadian data sheet says 45 in and a different folded size (23.5 x 31 x 30 in); left out.
 
 ## Jeep (`jeep-wrangler-stroller-wagon`, `jeep-wrangler-deluxe-4-seater`)
-- [ ] The [4 Seater page](https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children) shows two open sizes (44.5 x 30.5 x 49 and 42 x 30.25 x 51 in) and two prices ($599.99 on the page, $529.99 in its data).
-- [ ] The [2-seat Wrangler](https://deltachildren.com/products/jeep-wrangler-stroller-wagon) was out of stock at Delta.
+- [x] 2-seat limits: the manual says 55 lb and 42 in per child, 110 lb total.
+- [x] 4 Seater price: $599.99 is Grey Shadow, $529.99 is Black and Green.
+- [ ] **Ask** Delta which 4 Seater open size is right: 44.5 x 30.5 x 49 in (stored, and what Babylist shows) or 42 x 30.25 x 51 in.
+- [ ] 2-seat Wrangler: out of stock at Delta, which expects it at Target around January 5. Look again then.
 
 ## Evenflo (`evenflo-pivot-xplore`, `evenflo-pivot-xplore-dreamz`)
-- [ ] Evenflo's [support page](https://evenflo.com/products/pivot-xplore-all-terrain-stroller-wagon-support) gives the unfolded size as the folded size. The folded size is from the [product page](https://evenflo.com/s/evenflo/wagon/pivot-xplore.html).
-- [ ] The [Dreamz page](https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon) says $499.99 as the regular price and $225.91 in its data. The first is stored.
+- [x] Limits: both manuals say 55 lb and 39 in per seat, sitting unassisted, 3-point harness.
+- [x] Dreamz bassinet insert: 6 months minimum, stop at 33 lb.
+- [x] Dreamz price: $499.99 regular on Evenflo's page, and Babylist's list price matches.
+- [x] Folded size: the product page's numbers are used; the support page repeats the open size.
 
-## Gladly Family Anthem2 (`gladly-family-anthem2`)
-- [ ] The 40 lb weight is from a [Walmart listing](https://www.walmart.com/ip/seort/2244620847), because Gladly's page doesn't give one.
+## Gladly Family (`gladly-family-anthem2`, `gladly-family-anthem4`)
+- [ ] **Ask** Gladly for the Anthem2's weight. Gladly doesn't give one; Walmart and Target say 40 lb, Albee Baby says 37. The page shows 40 with a "sources disagree" note.
+- [ ] **Ask** Gladly for age and height limits. The product pages don't list them.
 
 ## Larktale Caravan Coupe V2 (`larktale-caravan-coupe-v2`)
-- [ ] Larktale's [home page](https://www.larktale.com/) showed it as sold out. Check that a store still has it.
+- [x] Sold out at Larktale, but Babylist listed two colors in stock.
 
-## Links and limits not confirmed by eye
-- [ ] Store links came from search results or a page we read. Target blocks our page reader, so click through every Target link before launch.
-- [ ] These linked manuals weren't read, so their limits come from the product pages: [Evenflo Pivot Xplore](http://images.salsify.com/image/upload/s--PgE44LBp--/nocnxqnzqnb4oxkfrqhz.pdf), [Evenflo Dreamz](http://images.salsify.com/image/upload/s--N2zGTF8o--/xrjqnt37wcrxfpgblaxj.pdf), [Jeep Wrangler](https://cdn.shopify.com/s/files/1/0522/6912/1736/files/60001-Jeep-Wrangler-Stroller-Wagon-IM-V18_11292022.pdf?v=1685998758), [Veer Cruiser City XL](https://goveer.com/cdn/shop/files/Cruiser_City_XL_EN_FR_Web_D01622303.pdf).
-- [ ] Baby Trend sells its $59.99 car seat adapter on the [Expedition page](https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight) but doesn't spell out that it fits this model.
+## Bombi Waggle (`bombi-waggle`)
+- [ ] **Decide** whether Bombi's $80 [Napper nap mat](https://bombigear.com/products/wagon) (up to 20 lb, or until baby rolls or pushes up) counts as a bassinet. "Takes a bassinet" is blank. The wagon was sold out and on backorder.
+
+## Baby Trend
+- [ ] **Ask** Baby Trend to confirm its $59.99 car seat adapter fits the [Expedition](https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight). The page sells it as part of the set but doesn't spell it out.
+
+## Links
+- [x] Fixed: the 2-seat Veer links at Babylist opened the XL versions; the Cruiser XL's REI link was a discontinued bundle (now Veer); Babylist no longer sells the Expedition (now Baby Trend).
+- [ ] Click through before launch, because only older or undated copies of these pages could be read: all six Target links (Evenflo, Expedition, Jeep, Anthem2, Anthem4, Larktale) plus Target's Graco page; Babylist for the Pivot Xplore, W4 Elite Pro and Cruiser City; REI for the City XL.

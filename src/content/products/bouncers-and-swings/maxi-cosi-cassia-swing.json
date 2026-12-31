@@ -23,12 +23,8 @@
       "source": "https://maxicosi.com/products/cassia-swing-sw128"
     },
     "useLimit": {
-      "value": "Approximately 6 months, or when baby can sit up unassisted",
-      "source": "https://www.babylist.com/gp/maxi-cosi-cassia-swing/24646/1550996.md"
-    },
-    "ageRange": {
-      "value": "0 to approximately 6 months",
-      "source": "https://www.babylist.com/gp/maxi-cosi-cassia-swing/24646/1550996.md"
+      "value": "Baby tries to climb out (approximately 9 months) or reaches 20 lb",
+      "source": "https://images.salsify.com/image/upload/s--2dZVJSyv--/o5pvfbr3v3bg7l1onrnv"
     },
     "dimsIn": {
       "value": [
@@ -57,8 +53,12 @@
       "source": "https://maxicosi.com/products/cassia-swing-sw128"
     },
     "power": {
-      "value": "AC adapter",
-      "source": "https://www.babylist.com/gp/maxi-cosi-cassia-swing/24646/1550996.md"
+      "value": "AC adapter (included) or 4 AA batteries",
+      "source": "https://images.salsify.com/image/upload/s--2dZVJSyv--/o5pvfbr3v3bg7l1onrnv"
+    },
+    "autoShutoff": {
+      "value": "Has 3 timer settings",
+      "source": "https://images.salsify.com/image/upload/s--2dZVJSyv--/o5pvfbr3v3bg7l1onrnv"
     },
     "sounds": {
       "value": "12 melodies and nature sounds",
@@ -105,5 +105,6 @@
       "asOf": "2026-12-31"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://images.salsify.com/image/upload/s--2dZVJSyv--/o5pvfbr3v3bg7l1onrnv"
 }

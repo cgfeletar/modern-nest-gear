@@ -4,22 +4,32 @@ Added 2026-12-31. 20 products. CPSC's recall data lists every recall with "monit
 
 ## Needs a decision
 
-- [ ] **Recalled monitors we left out.** Babysense Max View (VBM55), about 81,800 units, fire hazard when charging, February 2026 ([recall](https://cpsc.gov/Recalls/2026/Babysense-Max-View-Baby-Monitors-Recalled-Due-to-Fire-Hazard-Manufactured-by-Hisense)). It isn't the HD S2 we list. Philips Avent SCD630 and SCD843 were recalled in 2023 ([recall](https://www.cpsc.gov/Recalls/2023/Philips-Avent-Digital-Video-Baby-Monitors-Recalled-by-Philips-Personal-Health-Due-to-Burn-Hazard)). It isn't the SCD973 we list. Do you want either on the site with a badge?
-- [ ] **Harbor** is on preorder, shipping mid-January ([page](https://harbor.co/products/harbor)). Keep it now or wait? It says it works "with and without the internet", which may still mean home Wi-Fi, so "Works without Wi-Fi" is blank. That also decides if Hybrid is the right group.
-- [ ] **HelloBaby HB6550** shows both a normal price and the words "Sold out" ([page](https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies)). Is the one-camera version in stock?
+- [ ] Decide: **Recalled monitors we left out.** Babysense Max View (VBM55), about 81,800 units, fire hazard when charging, February 2026 ([recall](https://cpsc.gov/Recalls/2026/Babysense-Max-View-Baby-Monitors-Recalled-Due-to-Fire-Hazard-Manufactured-by-Hisense)). It isn't the HD S2 we list. Philips Avent SCD630 and SCD843 were recalled in 2023 ([recall](https://www.cpsc.gov/Recalls/2023/Philips-Avent-Digital-Video-Baby-Monitors-Recalled-by-Philips-Personal-Health-Due-to-Burn-Hazard)). It isn't the SCD973 we list. Do you want either on the site with a badge?
+- [x] **Harbor without Wi-Fi.** Yes. In Direct mode the monitor links straight to the camera, at about 50 ft, with no app ([Harbor help](https://harbor.gorgias.help/en-US/connection-modes-800797)). Hybrid is right.
+- [ ] Decide: **Harbor preorder.** Still a preorder at $499, shipping mid-January ([page](https://harbor.co/products/harbor)). Babylist no longer sells it. Keep it now or wait?
+- [x] **HelloBaby HB6550.** One camera with the 1-year warranty is in stock at $99.99. The sold-out sets are the ones with a stand or case.
 
 ## Prices
 
-- [ ] **CuboAi 3**: the page shows $199 and $239 with no labels. It could be sale and regular, or wall mount and floor stand. Left blank ([page](https://us.getcubo.com/products/cuboai-smart-baby-monitor)). The Premium plan is "$4.17/month" billed yearly, with no yearly total, so the yearly price is blank too ([plans](https://us.getcubo.com/pages/cuboai-care)).
-- [ ] **Infant Optics DXR-8 PRO**: $199.99 comes from the page's hidden data, because the visible price loads later ([page](https://www.infantoptics.com/product/dxr-8-pro)). The DXR-8 has no price for the same reason ([page](https://www.infantoptics.com/product/dxr-8)).
-- [ ] **VTech VM819 ($46.95) and DM221 ($36.95)**: labeled "Current price" with no higher price beside them. Could be sale prices ([VM819](https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523), [DM221](https://www.vtechbabycare.com/products/Digital-Audio-Baby-Monitor-with-up-to-1-000-ft-of-Range-Vibrating-Sound-Alert-Talk-Back-Intercom--Night-Light-Loop/1704)).
-- [ ] **Philips Avent SCD973**: no price on the Philips page. The Babylist link came from search results and wasn't opened ([listing](https://www.babylist.com/gp/philips-avent-premium-connected-baby-monitor-with-wall-mount/84338/3200883)).
+- [x] **CuboAi 3 price.** Wall mount set: $239 regular, $199 now. Floor stand set: $359 regular, $299 now. The page uses $239.
+- [ ] Ask: **CuboAi plan price per year.** The page only says "$4.17/month", billed yearly ([plans](https://us.getcubo.com/pages/cuboai-care)).
+- [x] **Infant Optics DXR-8 PRO price.** $199.99, and Target shows the same.
+- [ ] Ask: **Infant Optics DXR-8 price.** The brand page loads its price late and Target's copy showed none ([page](https://www.infantoptics.com/product/dxr-8), [Target](https://www.target.com/p/infant-optics-video-baby-monitor-dxr-8/-/A-52918573)). Best Buy no longer sells it new. Opening either page in a browser should settle it.
+- [ ] Decide: **VTech VM819 ($46.95) and DM221 ($36.95).** Every price on VTech's home page says "Current price", with no regular price anywhere, so we can't tell if these are sales. Other stores list more: VM819 $49.95 at Babylist, DM221 $76.99 regular at Target ([VTech](https://www.vtechbabycare.com/), [Target](https://www.target.com/p/vtech-safe-sound-digital-audio-baby-monitor/-/A-92030963)). Keep VTech's price or leave it blank?
+- [x] **Philips Avent SCD973.** Babylist's page works: $299.99 regular, on sale for $262.44.
+- [x] **Babysense HD S2 price.** Now $129.99 regular on the brand's site and at Babylist. It was $169.99 in our data.
+- [ ] **Two prices to look at once more.** Owlet Cam 2 ($159 regular, [Owlet](https://owletcare.com/products/cam); Target shows $79) and LeapFrog LF925HD ($149.99, [Target](https://www.target.com/p/leapfrog-smart-video-baby-monitor-with-5-34-hd-parent-viewer/-/A-89001404)). The page copies we read had no date.
 
 ## Specs
 
-- [ ] **Battery hours with no mode.** Motorola VM75 and PIP1515 (17 hours), PIP11 (10), Maxi-Cosi See Pro (10) and VTech DM221 (8) don't say if that's with the screen or sound on. They sit in the screen-on column with a note. Seventeen hours looks more like a power-saving number, so check those two manuals ([VM75](https://shop.motorolanursery.com/products/vm75), [PIP1515](https://shop.motorolanursery.com/products/pip1515-connect)).
-- [ ] **eufy E21 battery**: "12 hours of constant display with its charging base" could mean docked ([page](https://www.eufy.com/products/e8354121)).
-- [ ] **Babysense HD S2**: range, 720p screen, zoom and night light come from the 2-camera page for the same model. The 1-camera page also says it comes with 2 cameras, so the box list is blank ([1 camera](https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2), [2 cameras](https://www.babysensemonitors.com/products/hd-split-screen-2-camera-baby-video-monitor)).
-- [ ] **Momcozy BM04**: the 960 ft range is from Momcozy's comparison article, not the product page ([article](https://momcozy.com/blogs/babycare/momcozy-baby-monitor-comparison)).
-- [ ] **LeapFrog LF925HD**: "works without Wi-Fi" is from the Canadian guide for the same model ([guide](https://t7.leapfrog.com/images/l/LF925_CA_V3_20210929_parent-guide.pdf)).
-- [ ] **Owlet Cam 2**: Owlet's product page doesn't mention Owlet360, and the Owlet360 page doesn't split features by device, so "what's free" is short ([Cam 2](https://owletcare.com/products/cam), [Owlet360](https://owletcare.com/pages/owlet360)).
+- [ ] Decide: **Motorola VM75 battery.** The product page says 17 hours. The US quick start guide says 4 hours ([guide](https://motorolanursery.com/media/eggfrdsw/vm75-qsg-en_es_fr-us-v8.pdf), [page](https://shop.motorolanursery.com/products/vm75)). We show 17 with a note, per the project rule. Show 4 instead?
+- [ ] Ask: **Motorola PIP1515 battery.** The brand says 17 hours, Babylist says about 7 ([brand](https://shop.motorolanursery.com/products/pip1515-connect), [Babylist](https://www.babylist.com/gp/motorola-pip1515-connect-wi-fi-video-baby-monitor-with-5-screen/88333/3994397)). No manual found. Ask which mode the 17 is for, plus range and night vision type.
+- [x] **Motorola PIP11 battery.** 10 hours in use, 15 on standby, from the manual.
+- [ ] Ask: **Battery with no mode.** Maxi-Cosi See Pro (10), HelloBaby HB6550 (16) and VTech DM221 (8; Target says 18). The Maxi-Cosi and HelloBaby manuals don't say.
+- [ ] Ask: **Infant Optics DXR-8 PRO battery.** The brand's troubleshooting guide says 6 to 7 hours in normal use, but the only copy found is hosted by Amazon, which we don't use as a source ([guide](https://m.media-amazon.com/images/I/91mSQPgK4jL.pdf)). Left blank.
+- [ ] Ask: **Camera resolution.** Not published for Infant Optics DXR-8 and DXR-8 PRO, VTech VM819, Babysense HD S2 and HelloBaby HB6550. Makers give the screen's number or none.
+- [x] **eufy E21 battery.** 12 hours with live video showing the whole time, from eufy's help page.
+- [x] **Babysense HD S2.** The manual covers both sets: one camera in the 1-camera box. It says 960 ft, the page says 1,000, so we show 1,000 with a note.
+- [x] **Momcozy ranges.** BM04's 960 ft is Momcozy's own number, in its comparison article. BM01 is also 960 ft, from the brand's answer on Target.
+- [x] **LeapFrog LF925HD.** Confirmed: Direct mode streams with no Wi-Fi. The Canadian guide names the same model.
+- [ ] Ask: **Owlet Cam 2**: Owlet's product page doesn't mention Owlet360, and the Owlet360 page doesn't split features by device, so "what's free" is short ([Cam 2](https://owletcare.com/products/cam), [Owlet360](https://owletcare.com/pages/owlet360)).

@@ -33,7 +33,8 @@
         9.5,
         21
       ],
-      "source": "https://www.target.com/p/-/A-94266882"
+      "source": "https://www.target.com/p/-/A-94266882",
+      "note": "Chicco's own answer on Target says 26 × 9 × 23 in"
     },
     "dimsIn": {
       "value": [
@@ -52,19 +53,19 @@
     },
     "hasWeightLimit": {
       "value": true,
-      "source": "https://www.target.com/p/-/A-94266882"
+      "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dwa42e6c22/images/products/Manuals/alfa-lite/Alfa-Lite-Travel-Playard-Manual.pdf"
     },
     "weightLimitLb": {
       "value": 30,
-      "source": "https://www.target.com/p/-/A-94266882"
+      "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dwa42e6c22/images/products/Manuals/alfa-lite/Alfa-Lite-Travel-Playard-Manual.pdf"
     },
     "childHeightMaxIn": {
       "value": 35,
-      "source": "https://www.chiccousa.com/shop-our-products/playards/alfa-lite-lightweight-travel-playard/79656.html"
+      "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dwa42e6c22/images/products/Manuals/alfa-lite/Alfa-Lite-Travel-Playard-Manual.pdf"
     },
     "useLimit": {
       "value": "Child is over 30 lb, reaches 35 in or can climb out",
-      "source": "https://www.target.com/p/-/A-94266882"
+      "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dwa42e6c22/images/products/Manuals/alfa-lite/Alfa-Lite-Travel-Playard-Manual.pdf"
     },
     "bassinetIncluded": {
       "value": false,
@@ -110,5 +111,6 @@
       "source": "https://www.chiccousa.com/shop-our-products/playards/alfa-lite-lightweight-travel-playard/79656.html"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dwa42e6c22/images/products/Manuals/alfa-lite/Alfa-Lite-Travel-Playard-Manual.pdf"
 }

@@ -13,6 +13,14 @@
   "productUrl": "https://www.nanit.com/products/nanit-pro-camera",
   "retailers": [
     {
+      "name": "Target",
+      "url": "https://www.target.com/p/nanit-pro-camera-and-wall-mount/-/A-80234658"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/nanit-pro-smart-baby-monitor-and-wall-mount/21364/687870"
+    },
+    {
       "name": "Nanit",
       "url": "https://www.nanit.com/products/nanit-pro-camera"
     }
@@ -35,6 +43,18 @@
     "encryption": {
       "value": "256-bit AES",
       "source": "https://www.nanit.com/products/nanit-pro-camera"
+    },
+    "cameraRes": {
+      "value": "1080p",
+      "source": "https://www.target.com/p/nanit-pro-camera-and-wall-mount/-/A-80234658"
+    },
+    "zoom": {
+      "value": "Yes, amount not given",
+      "source": "https://www.babylist.com/gp/nanit-pro-smart-baby-monitor-and-wall-mount/21364/687870"
+    },
+    "nightVision": {
+      "value": "Yes, type not given",
+      "source": "https://www.babylist.com/gp/nanit-pro-smart-baby-monitor-and-wall-mount/21364/687870"
     },
     "twoWayTalk": {
       "value": true,
@@ -78,6 +98,10 @@
     },
     "mount": {
       "value": "Wall mount or floor stand, priced separately",
+      "source": "https://www.nanit.com/products/nanit-pro-camera"
+    },
+    "soldSeparately": {
+      "value": "8 in display, sold in a set with the camera from $449",
       "source": "https://www.nanit.com/products/nanit-pro-camera"
     },
     "warranty": {

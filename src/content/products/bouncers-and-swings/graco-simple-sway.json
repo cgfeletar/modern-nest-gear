@@ -23,9 +23,9 @@
       "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/simple-sway-baby-swing/SAP_2231531.html"
     },
     "useLimit": {
-      "value": "Baby reaches the weight limit or tries to climb out",
-      "source": "https://www.gracobaby.com/baby-swing-guide.html",
-      "note": "Graco's swing guide, for its swings in general. Check the manual for yours"
+      "value": "Baby tries to climb out or reaches 30 lb",
+      "source": "https://manualmachine.com/graco/simplesway/21388220-owners-manual",
+      "note": "From an earlier printing of the manual. Check the one in your box"
     },
     "dimsIn": {
       "value": [

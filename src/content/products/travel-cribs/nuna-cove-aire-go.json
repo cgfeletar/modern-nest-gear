@@ -13,6 +13,10 @@
   "productUrl": "https://nunababy.com/usa/all-products/cove-aire-go",
   "retailers": [
     {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/products/nuna-cove-aire-go-playard-frost"
+    },
+    {
       "name": "Nuna",
       "url": "https://nunababy.com/usa/all-products/cove-aire-go"
     }
@@ -45,24 +49,23 @@
     },
     "hasWeightLimit": {
       "value": true,
-      "source": "https://nunababy.com/usa/all-products/cove-aire-go"
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/COVE-aire-go/Nuna_COVEairego_UserManual_US.pdf"
     },
     "weightLimitLb": {
       "value": 30,
-      "source": "https://nunababy.com/usa/all-products/cove-aire-go"
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/COVE-aire-go/Nuna_COVEairego_UserManual_US.pdf"
     },
     "childHeightMaxIn": {
       "value": 35,
-      "source": "https://nunababy.com/usa/all-products/cove-aire-go"
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/COVE-aire-go/Nuna_COVEairego_UserManual_US.pdf"
     },
     "bassinetLimitLb": {
       "value": 15,
-      "source": "https://nunababy.com/usa/all-products/cove-aire-go",
-      "note": "About 5 months"
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/COVE-aire-go/Nuna_COVEairego_UserManual_US.pdf"
     },
     "useLimit": {
-      "value": "Play yard: 30 lb or 35 in. Bassinet: 15 lb",
-      "source": "https://nunababy.com/usa/all-products/cove-aire-go"
+      "value": "Play yard: child is over 30 lb, reaches 35 in or can climb out. Bassinet: baby reaches 15 lb or begins to push up on hands and knees",
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/COVE-aire-go/Nuna_COVEairego_UserManual_US.pdf"
     },
     "bassinetIncluded": {
       "value": true,
@@ -107,7 +110,7 @@
       "value": 400,
       "source": "https://nunababy.com/usa/travel-in-home-gear/travel-cribs-playards",
       "note": "Listed as from $400",
-      "asOf": "2026-10-24"
+      "asOf": "2026-12-31"
     },
     "status": {
       "value": "Current",
@@ -115,12 +118,13 @@
     }
   },
   "conflicts": [],
+  "manualUrl": "https://dl.nunababy.eu/Instruction_Manual/US/COVE-aire-go/Nuna_COVEairego_UserManual_US.pdf",
   "addOns": [
     {
       "name": "Extra COVE sheet",
       "price": 40,
       "source": "https://nunababy.com/usa/travel-in-home-gear/travel-cribs-playards",
-      "asOf": "2026-10-24"
+      "asOf": "2026-12-31"
     }
   ]
 }

@@ -18,6 +18,20 @@
     }
   ],
   "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://harbor.co/pages/harbor-baby-monitor-works-without-internet",
+      "note": "In Direct mode, the monitor connects straight to the camera; the app does not work in that mode"
+    },
+    "rangeFt": {
+      "value": 50,
+      "source": "https://harbor.gorgias.help/en-US/connection-modes-800797",
+      "note": "About 50 ft in Direct mode, without Wi-Fi. On your home Wi-Fi, it works as far as the Wi-Fi reaches"
+    },
+    "zoom": {
+      "value": "Yes, amount not given",
+      "source": "https://harbor.co/pages/faqs"
+    },
     "phoneApp": {
       "value": true,
       "source": "https://harbor.co/products/harbor",

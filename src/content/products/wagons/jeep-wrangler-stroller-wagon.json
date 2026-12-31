@@ -51,11 +51,15 @@
     },
     "seatLimitLb": {
       "value": 55,
-      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon"
+      "source": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/60001-Jeep-Wrangler-Stroller-Wagon-IM-V18_11292022.pdf?v=1685998758"
     },
     "totalLimitLb": {
       "value": 110,
-      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon"
+      "source": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/60001-Jeep-Wrangler-Stroller-Wagon-IM-V18_11292022.pdf?v=1685998758"
+    },
+    "childHeightMaxIn": {
+      "value": 42,
+      "source": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/60001-Jeep-Wrangler-Stroller-Wagon-IM-V18_11292022.pdf?v=1685998758"
     },
     "ageRange": {
       "value": "6 months+, or birth with the included adapter",
@@ -91,8 +95,8 @@
     },
     "takesCarSeat": {
       "value": true,
-      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon",
-      "note": "Adapter included"
+      "source": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/60001-Jeep-Wrangler-Stroller-Wagon-IM-V18_11292022.pdf?v=1685998758",
+      "note": "Adapter included. The manual says never to seat a child in the second seat while the adapter is in use"
     },
     "carSeatCompat": {
       "value": "Adapter included. Graco SnugRide Click Connect 30, 35 and 40; Evenflo Nurture and Embrace; Britax B-Safe 35; Chicco KeyFit 30",

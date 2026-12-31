@@ -36,9 +36,8 @@
       "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/duetconnect-lx-swing-and-bouncer/SAP_2216139.html"
     },
     "useLimit": {
-      "value": "Baby reaches the weight limit or tries to climb out",
-      "source": "https://www.gracobaby.com/baby-swing-guide.html",
-      "note": "Graco's swing guide, for its swings in general. Check the manual for yours"
+      "value": "Swing: baby tries to climb out (approximately 9 months) or reaches 30 lb. Bouncer: baby starts trying to sit up or reaches 18 lb, whichever comes first",
+      "source": "http://newellbrands.scene7.com/is/content/NewellRubbermaid/PD349098L%201W49"
     },
     "ageRange": {
       "value": "0 to 9 months",
@@ -105,5 +104,6 @@
       "asOf": "2026-12-31"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "http://newellbrands.scene7.com/is/content/NewellRubbermaid/PD349098L%201W49"
 }

@@ -13,6 +13,10 @@
   "productUrl": "https://shop.motorolanursery.com/products/pip1515-connect",
   "retailers": [
     {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/motorola-pip1515-connect-wi-fi-video-baby-monitor-with-5-screen/88333/3994397"
+    },
+    {
       "name": "Motorola Nursery",
       "url": "https://shop.motorolanursery.com/products/pip1515-connect"
     }
@@ -83,6 +87,10 @@
       "value": true,
       "source": "https://shop.motorolanursery.com/products/pip1515-connect",
       "note": "BeyondCry cry translation is an optional plan; no price on the page"
+    },
+    "includes": {
+      "value": "5 in parent unit, 1 camera",
+      "source": "https://www.babylist.com/gp/motorola-pip1515-connect-wi-fi-video-baby-monitor-with-5-screen/88333/3994397"
     },
     "priceUsd": {
       "value": 169.99,

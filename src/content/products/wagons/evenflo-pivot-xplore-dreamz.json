@@ -46,7 +46,7 @@
     },
     "seatLimitLb": {
       "value": 55,
-      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+      "source": "http://images.salsify.com/image/upload/s--N2zGTF8o--/xrjqnt37wcrxfpgblaxj.pdf"
     },
     "totalLimitLb": {
       "value": 110,
@@ -54,11 +54,16 @@
     },
     "childHeightMaxIn": {
       "value": 39,
-      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+      "source": "http://images.salsify.com/image/upload/s--N2zGTF8o--/xrjqnt37wcrxfpgblaxj.pdf"
     },
     "ageRange": {
       "value": "6 months to 5 years",
-      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon",
+      "note": "The manual adds that the child must sit up unassisted with good neck control"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "http://images.salsify.com/image/upload/s--N2zGTF8o--/xrjqnt37wcrxfpgblaxj.pdf"
     },
     "wheels": {
       "value": "All-terrain",
@@ -94,8 +99,8 @@
       "note": "Insert included"
     },
     "bassinet": {
-      "value": "Bassinet insert included, for 6 months up to 33 lb",
-      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+      "value": "Bassinet insert included, from 6 months. Stop using it at 33 lb",
+      "source": "http://images.salsify.com/image/upload/s--N2zGTF8o--/xrjqnt37wcrxfpgblaxj.pdf"
     },
     "includes": {
       "value": "Wagon frame, 2 canopies, storage basket, bassinet insert, snack tray",

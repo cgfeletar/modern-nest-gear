@@ -4,7 +4,7 @@
   "model": "LEAF Grow Baby Seat & Rocker",
   "category": "bouncers-and-swings",
   "subtype": "Rocker",
-  "summary": "Give it one push and it sways side to side for up to 2 minutes, no plug needed. Once your child can walk, it becomes a seat for kids up to 130 lb.",
+  "summary": "Give it one push and it sways side to side for up to 2 minutes, no plug needed. Once your child can walk, it becomes a seat for kids up to 130 lb. As a baby seat it stops at 20.",
   "lastChecked": "2026-12-31",
   "recall": {
     "status": "none",
@@ -15,21 +15,23 @@
     {
       "name": "Albee Baby",
       "url": "https://www.albeebaby.com/products/nuna-leaf-grow-baby-seat-rocker-cloud"
-    },
-    {
-      "name": "Bloomingdale's",
-      "url": "https://www.bloomingdales.com/shop/product/nuna-leaf-grow-baby-seat-rocker?ID=4587509"
     }
   ],
   "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/LEAF-grow/Nuna_LEAFgrow_UserManual_US.pdf",
+      "note": "Stage one, with the harness"
+    },
     "toddlerLimitLb": {
       "value": 130,
       "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker",
       "note": "Stage two, once the child can walk"
     },
     "useLimit": {
-      "value": "Stage one: infant can sit upright, push up on hands and knees or climb out unassisted (around 5 months)",
-      "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker"
+      "value": "Stage one: child starts trying to sit up, or reaches 20 lb (about 6 months), whichever comes first. Stage two: child reaches 130 lb",
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/LEAF-grow/Nuna_LEAFgrow_UserManual_US.pdf",
+      "note": "Nuna's product page says around 5 months, or when baby can sit upright, push up on hands and knees or climb out"
     },
     "ageRange": {
       "value": "Stage one: from birth until the child can sit upright or can climb out unassisted. Stage two: once the child can walk",
@@ -90,5 +92,6 @@
       "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://dl.nunababy.eu/Instruction_Manual/US/LEAF-grow/Nuna_LEAFgrow_UserManual_US.pdf"
 }

@@ -20,17 +20,18 @@
   "specs": {
     "weightLimitLb": {
       "value": 20,
-      "source": "https://manualslib.mx/manual/703200/Ingenuity-Keep-Cozy-3-In-1-Grow-With-Me-Bounce-And-Rock-Seat-Weaver.html?page=2",
+      "source": "https://images.salsify.com/image/upload/q_100,fl_attachment/ikgcggsg5j3oiqxxqoij.pdf",
       "note": "Bouncer mode, and the reclined position in rocker mode"
     },
     "toddlerLimitLb": {
       "value": 40,
-      "source": "https://manualslib.mx/manual/703200/Ingenuity-Keep-Cozy-3-In-1-Grow-With-Me-Bounce-And-Rock-Seat-Weaver.html?page=2",
+      "source": "https://images.salsify.com/image/upload/q_100,fl_attachment/ikgcggsg5j3oiqxxqoij.pdf",
       "note": "Rocker mode, sitting upright"
     },
     "useLimit": {
-      "value": "Bouncer mode: baby starts trying to sit up, or reaches 20 lb, whichever comes first",
-      "source": "https://manualslib.mx/manual/703200/Ingenuity-Keep-Cozy-3-In-1-Grow-With-Me-Bounce-And-Rock-Seat-Weaver.html?page=2"
+      "value": "Bouncer mode: baby starts trying to sit up, or reaches 20 lb, whichever comes first. Rocker mode: baby reaches 40 lb",
+      "source": "https://images.salsify.com/image/upload/q_100,fl_attachment/ikgcggsg5j3oiqxxqoij.pdf",
+      "note": "In rocker mode, stop using the reclined position when baby starts trying to sit up"
     },
     "ageRange": {
       "value": "0 to 30 months",
@@ -88,5 +89,6 @@
       "asOf": "2026-12-31"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://images.salsify.com/image/upload/q_100,fl_attachment/ikgcggsg5j3oiqxxqoij.pdf"
 }

@@ -22,6 +22,10 @@
       "value": 20,
       "source": "https://shop.kids2.com/products/playful-paradise-vibrating-bouncer"
     },
+    "useLimit": {
+      "value": "Baby starts trying to sit up, or reaches 20 lb, whichever comes first",
+      "source": "https://www.berceaumagique.com/support/pdf/9148/[bright-starts]-notice-transat-vibrant-animaux-playful-paradise.pdf"
+    },
     "ageRange": {
       "value": "0 to 6 months or up to 20 lbs",
       "source": "https://shop.kids2.com/products/playful-paradise-vibrating-bouncer"

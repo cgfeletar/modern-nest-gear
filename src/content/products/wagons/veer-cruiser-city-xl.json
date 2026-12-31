@@ -34,7 +34,7 @@
     "priceUsd": {
       "value": 799,
       "source": "https://goveer.com/products/cruiser-city-xl",
-      "asOf": "2026-12-31"
+      "asOf": "2026-12-17"
     },
     "foldedIn": {
       "value": [
@@ -60,12 +60,12 @@
     },
     "totalLimitLb": {
       "value": 220,
-      "source": "https://support.goveer.com/en-US/cruiser-city-xl-544127",
-      "note": "For all the children"
+      "source": "https://goveer.com/cdn/shop/files/Cruiser_City_XL_EN_FR_Web_D01622303.pdf",
+      "note": "For all four children"
     },
     "childHeightMaxIn": {
       "value": 45,
-      "source": "https://support.goveer.com/en-US/cruiser-city-xl-544127"
+      "source": "https://goveer.com/cdn/shop/files/Cruiser_City_XL_EN_FR_Web_D01622303.pdf"
     },
     "ageRange": {
       "value": "6 months+; younger with the car seat adapter or Nap System",
@@ -137,7 +137,7 @@
       "note": "Nap System sold separately"
     },
     "bassinet": {
-      "value": "Nap System, sold separately: from birth until 20 lb or baby can push up on hands and knees",
+      "value": "Nap System for 4-seat Cruisers (34 x 24 x 1 in), sold separately: from birth until 20 lb or baby can push up on hands and knees",
       "source": "https://goveer.com/products/cruiser-nap-system"
     },
     "includes": {
@@ -158,6 +158,13 @@
       "source": "https://goveer.com/products/infant-car-seat-adapter",
       "asOf": "2026-12-31",
       "neededFor": "To use an infant car seat"
+    },
+    {
+      "name": "Nap System",
+      "price": 119,
+      "source": "https://goveer.com/products/cruiser-nap-system",
+      "asOf": "2026-12-31",
+      "neededFor": "For a baby who can't push up on hands and knees yet"
     }
   ]
 }

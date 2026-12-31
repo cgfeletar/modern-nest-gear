@@ -105,7 +105,11 @@
     "priceUsd": {
       "value": 349,
       "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html",
-      "asOf": "2026-10-20"
+      "asOf": "2026-12-31"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/bugaboo-stardust-playard/20385/1890601"
     },
     "status": {
       "value": "Current",

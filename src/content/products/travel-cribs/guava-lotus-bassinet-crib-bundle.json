@@ -108,7 +108,7 @@
     "priceUsd": {
       "value": 449.9,
       "source": "https://www.guavafamily.com/products/lotus-bassinet",
-      "note": "Guava's regular price; on sale when we checked",
+      "note": "Guava's regular price",
       "asOf": "2026-12-31"
     },
     "status": {

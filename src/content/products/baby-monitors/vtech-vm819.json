@@ -13,6 +13,10 @@
   "productUrl": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523",
   "retailers": [
     {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/vtech-vm819-2-8-non-wifi-video-baby-monitor/25235/1166600"
+    },
+    {
       "name": "VTech",
       "url": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523"
     }
@@ -82,6 +86,10 @@
     "sounds": {
       "value": true,
       "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://www.babylist.com/gp/vtech-vm819-2-8-non-wifi-video-baby-monitor/25235/1166600"
     },
     "includes": {
       "value": "Camera, viewer, 2 AC adapters, quick start guide",

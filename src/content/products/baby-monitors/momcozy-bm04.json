@@ -13,6 +13,14 @@
   "productUrl": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04",
   "retailers": [
     {
+      "name": "Target",
+      "url": "https://www.target.com/p/momcozy-5-34-baby-monitor-with-wifi-white/-/A-94581680"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/momcozy-5-1080p-wifi-smart-video-baby-monitor-bm04/81267/3004833"
+    },
+    {
       "name": "Momcozy",
       "url": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
     }
@@ -85,6 +93,15 @@
     "mount": {
       "value": "Tabletop or wall",
       "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04",
+      "note": "Movement and crying alerts in the app"
     },
     "roomTemp": {
       "value": true,

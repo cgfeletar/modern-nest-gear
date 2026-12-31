@@ -13,6 +13,10 @@
   "productUrl": "https://www.infantoptics.com/product/dxr-8-pro",
   "retailers": [
     {
+      "name": "Target",
+      "url": "https://www.target.com/p/infant-optics-digital-video-monitor-dxr-8-pro/-/A-80641472"
+    },
+    {
       "name": "Infant Optics",
       "url": "https://www.infantoptics.com/product/dxr-8-pro"
     }
@@ -54,9 +58,8 @@
       "source": "https://www.infantoptics.com/product/dxr-8-pro"
     },
     "screenRes": {
-      "value": "HD",
-      "source": "https://www.infantoptics.com/product/dxr-8-pro",
-      "note": "No pixel count given"
+      "value": "720p",
+      "source": "https://www.target.com/p/infant-optics-digital-video-monitor-dxr-8-pro/-/A-80641472"
     },
     "panTilt": {
       "value": true,

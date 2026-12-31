@@ -21,11 +21,11 @@
   "specs": {
     "weightLimitLb": {
       "value": 25,
-      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+      "source": "https://www.manualslib.com/manual/2638494/4moms-Mamaroo.html"
     },
     "useLimit": {
       "value": "Baby reaches 25 lb or attempts to climb out (approximately 9 months), whichever comes first",
-      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+      "source": "https://www.manualslib.com/manual/2638494/4moms-Mamaroo.html"
     },
     "dimsIn": {
       "value": [
@@ -66,13 +66,13 @@
     },
     "harnessPoints": {
       "value": 5,
-      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743",
-      "note": "Converts to 3-point"
+      "source": "https://www.manualslib.com/manual/2638494/4moms-Mamaroo.html",
+      "note": "Converts to 3-point. The manual says to use the 5-point harness once baby can sit up"
     },
     "machineWashable": {
       "value": true,
-      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743",
-      "note": "Target lists machine washable fabric, but its care line says spot or wipe clean"
+      "source": "https://www.manualslib.com/manual/2638494/4moms-Mamaroo.html",
+      "note": "Cold, gentle cycle. Tumble dry low"
     },
     "warranty": {
       "value": "1 year limited",

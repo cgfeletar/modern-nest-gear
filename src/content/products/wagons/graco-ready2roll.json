@@ -28,9 +28,17 @@
     },
     "priceUsd": {
       "value": 299.99,
-      "source": "https://www.walmart.com/ip/17565571601",
-      "note": "Walmart's price; Graco's page doesn't show one",
+      "source": "https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html",
       "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        30,
+        29,
+        22
+      ],
+      "source": "https://www.target.com/p/graco-baby-stroller-wagon-black/-/A-94415109",
+      "note": "Target lists it as 30 H x 29 W x 22 D"
     },
     "seatLimitLb": {
       "value": 50,

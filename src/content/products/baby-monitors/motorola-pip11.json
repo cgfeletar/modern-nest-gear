@@ -13,6 +13,10 @@
   "productUrl": "https://shop.motorolanursery.com/products/pip11",
   "retailers": [
     {
+      "name": "Target",
+      "url": "https://www.target.com/p/motorola-audio-baby-monitor-with-2-way-communication-pip11/-/A-85623187"
+    },
+    {
       "name": "Motorola Nursery",
       "url": "https://shop.motorolanursery.com/products/pip11"
     }
@@ -24,7 +28,8 @@
     },
     "rangeFt": {
       "value": 1000,
-      "source": "https://shop.motorolanursery.com/products/pip11"
+      "source": "https://shop.motorolanursery.com/products/pip11",
+      "note": "Outdoors; up to 160 ft indoors"
     },
     "parentUnit": {
       "value": true,
@@ -32,8 +37,17 @@
     },
     "batteryHours": {
       "value": 10,
-      "source": "https://shop.motorolanursery.com/products/pip11",
-      "note": "Motorola doesn't say which mode"
+      "source": "https://motorolanursery.com/media/ugjdn2ua/pip11-en_eu_na_v5.pdf",
+      "note": "In use"
+    },
+    "batteryEcoHours": {
+      "value": 15,
+      "source": "https://motorolanursery.com/media/ugjdn2ua/pip11-en_eu_na_v5.pdf",
+      "note": "Standby"
+    },
+    "soundActivated": {
+      "value": true,
+      "source": "https://motorolanursery.com/media/ugjdn2ua/pip11-en_eu_na_v5.pdf"
     },
     "twoWayTalk": {
       "value": true,
@@ -50,11 +64,21 @@
     },
     "sounds": {
       "value": true,
-      "source": "https://shop.motorolanursery.com/products/pip11"
+      "source": "https://motorolanursery.com/media/ugjdn2ua/pip11-en_eu_na_v5.pdf",
+      "note": "5 lullabies"
     },
     "nightLight": {
       "value": true,
       "source": "https://shop.motorolanursery.com/products/pip11"
+    },
+    "includes": {
+      "value": "Parent unit, baby unit, rechargeable batteries, 2 power adapters",
+      "source": "https://motorolanursery.com/media/ugjdn2ua/pip11-en_eu_na_v5.pdf"
+    },
+    "warranty": {
+      "value": "2 years",
+      "source": "https://motorolanursery.com/media/ugjdn2ua/pip11-en_eu_na_v5.pdf",
+      "note": "90 days on accessories"
     },
     "priceUsd": {
       "value": 39.99,

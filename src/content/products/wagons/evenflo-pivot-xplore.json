@@ -50,7 +50,7 @@
     },
     "seatLimitLb": {
       "value": 55,
-      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html"
+      "source": "http://images.salsify.com/image/upload/s--PgE44LBp--/nocnxqnzqnb4oxkfrqhz.pdf"
     },
     "totalLimitLb": {
       "value": 110,
@@ -58,15 +58,16 @@
     },
     "childHeightMaxIn": {
       "value": 39,
-      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html"
+      "source": "http://images.salsify.com/image/upload/s--PgE44LBp--/nocnxqnzqnb4oxkfrqhz.pdf"
     },
     "ageRange": {
       "value": "6 months to 5 years",
-      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html"
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "The manual adds that the child must sit up unassisted with good neck control"
     },
     "harnessPoints": {
       "value": 3,
-      "source": "https://evenflo.com/products/pivot-xplore-all-terrain-stroller-wagon-support"
+      "source": "http://images.salsify.com/image/upload/s--PgE44LBp--/nocnxqnzqnb4oxkfrqhz.pdf"
     },
     "pushAndPull": {
       "value": true,

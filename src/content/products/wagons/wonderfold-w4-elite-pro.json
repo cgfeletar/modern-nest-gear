@@ -54,12 +54,16 @@
     },
     "benchLimitLb": {
       "value": 99,
-      "source": "https://wonderfold.com/products/w4-elite-pro-quad-stroller-wagon-4-seater",
-      "note": "WonderFold says 99 lb \"per seat\", and its seats are two benches. The older W4 Elite is listed at 99 lb per bench"
+      "source": "https://online.flipbuilder.com/wonderfold/oumv/",
+      "note": "For the two kids sharing a bench, per the manual. The product page says 99 lb \"per seat\", meaning the bench"
     },
     "totalLimitLb": {
       "value": 300,
       "source": "https://wonderfold.com/products/w4-elite-pro-quad-stroller-wagon-4-seater"
+    },
+    "childHeightMaxIn": {
+      "value": 40,
+      "source": "https://online.flipbuilder.com/wonderfold/oumv/"
     },
     "ageRange": {
       "value": "6 months+",
@@ -107,5 +111,6 @@
       "source": "https://www.albeebaby.com/collections/wonderfold-4-seater-wagons/products/wonderfold-w4-elite-pro-4-seater-stroller-wagon-charcoal-gray"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://online.flipbuilder.com/wonderfold/oumv/"
 }

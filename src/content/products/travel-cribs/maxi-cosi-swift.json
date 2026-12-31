@@ -43,25 +43,39 @@
       ],
       "source": "https://www.babylist.com/gp/maxi-cosi-swift-play-yard/24546/2903637"
     },
+    "mattressIn": {
+      "value": [
+        39,
+        31
+      ],
+      "source": "https://www.target.com/p/-/A-90748856",
+      "note": "From Maxi-Cosi's own answer on Target"
+    },
+    "mattressThickIn": {
+      "value": 1,
+      "source": "https://www.target.com/p/-/A-90748856",
+      "note": "About 1 in"
+    },
     "hasWeightLimit": {
       "value": true,
       "source": "https://www.target.com/p/-/A-90748856"
     },
     "weightLimitLb": {
       "value": 35,
-      "source": "https://www.target.com/p/-/A-90748856"
+      "source": "https://www.target.com/p/-/A-90748856",
+      "note": "Target's number; the Maxi-Cosi manual only gives the height and climbing limits"
     },
     "childHeightMaxIn": {
       "value": 35,
-      "source": "https://maxicosi.com/products/swift-play-yard-py430"
+      "source": "https://images.salsify.com/image/upload/s--nH_Cy_od--/zjciiq3dy16art0pt3db"
     },
     "bassinetLimitLb": {
       "value": 15,
-      "source": "https://maxicosi.com/products/swift-play-yard-py430"
+      "source": "https://images.salsify.com/image/upload/s--nH_Cy_od--/zjciiq3dy16art0pt3db"
     },
     "useLimit": {
       "value": "Play yard: child reaches 35 in or can climb out. Bassinet: baby reaches 15 lb or begins to push up on hands and knees",
-      "source": "https://www.target.com/p/-/A-90748856"
+      "source": "https://images.salsify.com/image/upload/s--nH_Cy_od--/zjciiq3dy16art0pt3db"
     },
     "ageRange": {
       "value": "Newborn to toddler",
@@ -90,7 +104,8 @@
     },
     "coverWashable": {
       "value": true,
-      "source": "https://www.target.com/p/-/A-90748856"
+      "source": "https://www.target.com/p/-/A-90748856",
+      "note": "Maxi-Cosi says to spot clean the mattress"
     },
     "jpma": {
       "value": true,
@@ -115,5 +130,6 @@
       "source": "https://maxicosi.com/products/swift-play-yard-py430"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "https://images.salsify.com/image/upload/s--nH_Cy_od--/zjciiq3dy16art0pt3db"
 }

@@ -105,7 +105,7 @@
     "priceUsd": {
       "value": 299.95,
       "source": "https://www.guavafamily.com/products/lotus-travel-crib",
-      "note": "Guava's regular price; on sale when we checked",
+      "note": "Guava's regular price",
       "asOf": "2026-12-31"
     },
     "status": {

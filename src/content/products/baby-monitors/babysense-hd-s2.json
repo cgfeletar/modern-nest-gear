@@ -13,6 +13,10 @@
   "productUrl": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2",
   "retailers": [
     {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/babysense-hd-split-screen-video-baby-monitor-hd-s2/22390/1416679"
+    },
+    {
       "name": "Babysense",
       "url": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2"
     }
@@ -24,7 +28,8 @@
     },
     "rangeFt": {
       "value": 1000,
-      "source": "https://www.babysensemonitors.com/products/hd-split-screen-2-camera-baby-video-monitor"
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-2-camera-baby-video-monitor",
+      "note": "The manual says up to 960 ft in open space"
     },
     "maxCameras": {
       "value": 4,
@@ -72,6 +77,10 @@
       "value": "2x and 4x",
       "source": "https://www.babysensemonitors.com/products/hd-split-screen-2-camera-baby-video-monitor"
     },
+    "nightVision": {
+      "value": "Infrared",
+      "source": "https://manualslib.fr/manual/904585/Babysense-Hd-S2.html"
+    },
     "twoWayTalk": {
       "value": true,
       "source": "https://www.babysensemonitors.com/products/hd-split-screen-2-camera-baby-video-monitor"
@@ -94,12 +103,16 @@
       "value": "Wall mounting set in the box",
       "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2"
     },
+    "includes": {
+      "value": "Parent unit, 1 camera, 2 power adapters, wall mounting set, user manual",
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2"
+    },
     "warranty": {
       "value": "1 year, or 18 months if you register online",
       "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2"
     },
     "priceUsd": {
-      "value": 169.99,
+      "value": 129.99,
       "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2",
       "note": "One camera",
       "asOf": "2026-12-31"

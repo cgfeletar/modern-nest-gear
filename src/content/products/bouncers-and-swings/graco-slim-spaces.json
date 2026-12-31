@@ -27,9 +27,8 @@
       "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/slim-spaces-compact-baby-swing/SAP_2156182.html"
     },
     "useLimit": {
-      "value": "Baby reaches the weight limit or tries to climb out",
-      "source": "https://www.gracobaby.com/baby-swing-guide.html",
-      "note": "Graco's swing guide, for its swings in general. Check the manual for yours"
+      "value": "Baby tries to climb out (approximately 9 months) or reaches 25 lb",
+      "source": "http://newellbrands.scene7.com/is/content/NewellRubbermaid/SLIM%20SPACES_1AM_PD349399M_USCA"
     },
     "dimsIn": {
       "value": [
@@ -87,5 +86,6 @@
       "asOf": "2026-12-31"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "manualUrl": "http://newellbrands.scene7.com/is/content/NewellRubbermaid/SLIM%20SPACES_1AM_PD349399M_USCA"
 }

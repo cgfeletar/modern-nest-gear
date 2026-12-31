@@ -13,6 +13,14 @@
   "productUrl": "https://www.vtechbabycare.com/products/Digital-Audio-Baby-Monitor-with-up-to-1-000-ft-of-Range-Vibrating-Sound-Alert-Talk-Back-Intercom--Night-Light-Loop/1704",
   "retailers": [
     {
+      "name": "Target",
+      "url": "https://www.target.com/p/vtech-safe-sound-digital-audio-baby-monitor/-/A-92030963"
+    },
+    {
+      "name": "Best Buy",
+      "url": "https://www.bestbuy.com/product/vtech-audio-baby-monitor-white/JXZP4VWYVX"
+    },
+    {
       "name": "VTech",
       "url": "https://www.vtechbabycare.com/products/Digital-Audio-Baby-Monitor-with-up-to-1-000-ft-of-Range-Vibrating-Sound-Alert-Talk-Back-Intercom--Night-Light-Loop/1704"
     }
@@ -52,6 +60,10 @@
     "nightLight": {
       "value": true,
       "source": "https://www.vtechbabycare.com/products/Digital-Audio-Baby-Monitor-with-up-to-1-000-ft-of-Range-Vibrating-Sound-Alert-Talk-Back-Intercom--Night-Light-Loop/1704"
+    },
+    "warranty": {
+      "value": "1 year limited",
+      "source": "https://www.target.com/p/vtech-safe-sound-digital-audio-baby-monitor/-/A-92030963"
     },
     "includes": {
       "value": "Parent unit, baby unit, 2 AC adapters, battery, user manual",

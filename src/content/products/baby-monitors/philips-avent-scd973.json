@@ -58,6 +58,15 @@
       "source": "https://www.usa.philips.com/c-p/SCD973_37/premium-connected-baby-monitor-connected",
       "note": "No pixel count given"
     },
+    "soundActivated": {
+      "value": true,
+      "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf",
+      "note": "In Eco mode"
+    },
+    "nightVision": {
+      "value": "Yes, type not given",
+      "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf"
+    },
     "cameraRes": {
       "value": "Full HD",
       "source": "https://www.usa.philips.com/c-p/SCD973_37/premium-connected-baby-monitor-connected"
@@ -68,7 +77,7 @@
       "note": "The manual says to tilt the camera by hand"
     },
     "zoom": {
-      "value": "Yes, amount not given",
+      "value": "2x",
       "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf"
     },
     "mount": {
@@ -113,6 +122,12 @@
     "warranty": {
       "value": "2 years",
       "source": "https://www.usa.philips.com/c-p/SCD973_37/premium-connected-baby-monitor-connected"
+    },
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://www.babylist.com/gp/philips-avent-premium-connected-baby-monitor-with-wall-mount/84338/3200883",
+      "note": "Babylist's regular price; Philips shows none",
+      "asOf": "2026-12-31"
     }
   },
   "conflicts": [],
