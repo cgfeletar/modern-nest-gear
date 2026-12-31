@@ -28,6 +28,9 @@
     { "list": "high-chairs-that-grow-with-your-child", "label": "High chairs that grow", "text": "convert to a toddler or kid chair" }
   ],
   "tileStats": {
+    "travel-cribs": {"spec": "weightLb", "text": "weights {min} to {max} lb"},
+    "bouncers-and-swings": {"spec": "weightLimitLb", "text": "weight limits {min} to {max} lb"},
+    "wagons": {"spec": "weightLb", "text": "weights {min} to {max} lb"},
     "strollers": {
       "spec": "weightLb",
       "text": "weights {min} to {max} lb"
