@@ -100,11 +100,15 @@
   .ct-all + .btn { min-width: 50%; }
   /* One row of chips you can swipe, then sort and filters side by side. */
   .ct-filters { gap: 0.625rem; padding: 0.875rem 1rem; }
-  .ct-quick { flex: 1 0 100%; width: 100%; flex-wrap: nowrap; gap: 0.5rem; overflow-x: auto; margin-inline: -1rem; padding: 3px 1rem; box-sizing: content-box; max-width: 100%; scrollbar-width: none; }
-  .ct-quick::-webkit-scrollbar { display: none; }
-  .ct-quick .chip { flex: none; padding-inline: 0.875rem; }
+  .ct-quick { flex: 1 0 100%; gap: 0.5rem; }
+  .ct-quick .chip { padding-inline: 0.875rem; }
   .ct-quick .ct-filter-label { display: none; }
-  .ct-sort { display: block; flex: 1 1 8rem; min-width: 0; min-height: 44px; padding: 0 0.75rem; border: 1px solid var(--color-sage); border-radius: 999px; background: var(--color-surface); color: var(--color-primary); font: inherit; font-size: 0.875rem; }
+  /* iPhones size a native select their own way, so it draws its own arrow and takes a set height to match the chips. */
+  .ct-sort {
+    display: block; flex: 1 1 8rem; min-width: 0; height: 44px; margin: 0; padding: 0 2.25rem 0 1rem; -webkit-appearance: none; appearance: none; text-overflow: ellipsis;
+    border: 1px solid var(--color-sage); border-radius: 999px; color: var(--color-primary); font: inherit; font-size: 0.875rem;
+    background: var(--color-surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%23476055' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E") no-repeat right 1rem center / 0.75rem auto;
+  }
   .ct-more { flex: 1 1 8rem; justify-content: center; }
   .ct-count { gap: 0 0.75rem; font-size: 0.875rem; }
 
