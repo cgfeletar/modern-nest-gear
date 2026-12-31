@@ -156,6 +156,13 @@ const productLd = {
       </div>
     )}
 
+    {p.recall.abroad && (
+      <div class="card notice disagree">
+        <p class="notice-title">Recalled in {p.recall.abroad.country}, no US recall found</p>
+        <p>{p.recall.abroad.about} <a href={p.recall.abroad.url}>Read the {p.recall.abroad.country} notice</a></p>
+      </div>
+    )}
+
     {p.recall.status === 'open' && (
       <div class="card notice alert">
         <p class="notice-title">This product has an open recall</p>

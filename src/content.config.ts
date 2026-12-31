@@ -47,6 +47,8 @@ const products = defineCollection({
         investigation: z
           .object({ id: z.string(), opened: z.coerce.date(), about: z.string().min(10), url: z.url() })
           .optional(),
+        // A recall in another country with no US one: shown as a note, product stays listed.
+        abroad: z.object({ country: z.string(), about: z.string().min(10), url: z.url() }).optional(),
       }),
       manualUrl: z.url().optional(),
       /** The brand's own page. Left out when the brand took it down and nothing replaced it. */

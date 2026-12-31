@@ -60,6 +60,8 @@ PRODUCTS = {
    materials=('Aluminum frame, insulated padded mattress; GREENGUARD Gold certified','gl'), warranty=('2 years','gl'),
    includes=('Lotus Travel Crib (fabric, mattress, frame), backpack, bassinet conversion kit','gl'))),
  'bugaboo-stardust': dict(
+  recallAbroad=dict(country='Canada', url='https://recalls-rappels.canada.ca/en/alert-recall/bugaboo-stardust-play-yard-s-bassinet-inlay-recalled-due-potential-suffocation-hazard',
+   about='On June 17, 2022, Health Canada recalled the bassinet inlay on models 951000ZW01, 951000GM01 and 951000ST01, sold there from July 2020 to June 2022, for a possible suffocation hazard. The notice says not to use the inlay without its mattress support board, and to contact Bugaboo for a free kit that keeps the board in place: 1-800-460-2922 or service.us@bugaboo.com.'),
   name='Bugaboo Stardust', brand='Bugaboo', model='Stardust', subtype='Travel',
   summary="A one-piece travel play yard with a zip-in bassinet for the first months. It folds flat with the mattress inside, to 5.5 in thick.",
   productUrl='https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html',
