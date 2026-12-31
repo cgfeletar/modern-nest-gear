@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
+import mark from '../assets/brand/mark.svg';
 import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import JsonLd from '../components/JsonLd.astro';
@@ -53,6 +54,7 @@ const itemList = {
     <div class="no-print"><Breadcrumbs items={[{ label: 'Baby registry checklist' }]} /></div>
 
     <section class="intro">
+      <div class="print-head" aria-hidden="true"><img src={mark.src} alt="" width="53" height="53" />{site.name}</div>
       <h1>{data.h1}</h1>
       <p class="lede no-print">{data.lede}</p>
       <nav class="chips no-print" aria-label="On this page">
@@ -65,7 +67,10 @@ const itemList = {
     <section aria-labelledby="list-h">
       <div class="head no-print">
         <h2 id="list-h">{data.checklistHeading}</h2>
-        <button type="button" class="btn btn-outline" id="print" hidden>Print the checklist</button>
+        <div class="send">
+          <a class="btn btn-outline" id="share" data-track="share_registry" hidden>Share or compare my picks</a>
+          <button type="button" class="btn btn-outline" id="print" data-track="print_registry" hidden>Print or save as PDF</button>
+        </div>
       </div>
       <ul class="card list" role="list" id="checklist">
         {items.map((i) => (
@@ -84,6 +89,7 @@ const itemList = {
               <a class="specs" hidden>See its specs</a>
             </div>
             <span class="write" aria-hidden="true"></span>
+            <div class="sheet" aria-hidden="true"></div>
           </li>
         ))}
       </ul>
@@ -91,7 +97,7 @@ const itemList = {
         <p data-nosave={data.checklistNoSave}>{data.checklistNote}</p>
         <button type="button" id="clear" hidden>Clear my list</button>
       </div>
-      <p class="print-only">{site.name} · modernnestgear.com/registry. Check your product's label and manual.</p>
+      <p class="print-only">{site.name} · modernnestgear.com/registry. List prices are the regular US price on the date shown. A dash means we haven't found that number yet. Check your product's label and manual.</p>
     </section>
 
     <section id="when" class="no-print" aria-labelledby="when-h">
@@ -200,6 +206,9 @@ const itemList = {
   </div>
 </Base>
 <script>
+  import type { Gear } from '../lib/gear';
+  import { shareHref } from '../lib/saved';
+
   // Picks live in this browser only (localStorage). Private windows and some settings block it, so every call is wrapped.
   const KEY = 'mng-registry';
   type Saved = Record<string, { pick: string; done: boolean }>;
@@ -215,10 +224,42 @@ const itemList = {
     select: row.querySelector('select')!,
     specs: row.querySelector<HTMLAnchorElement>('.specs')!,
     line: row.querySelector('.write')!,
+    sheet: row.querySelector<HTMLElement>('.sheet')!,
   }));
 
+  // The printout adds each pick's list price and six key specs. If they don't load, it prints the name alone.
+  let gear: Gear | undefined;
+  let asked = false;
+  const getSpecs = async () => {
+    if (asked) return;
+    asked = true;
+    try { const res = await fetch('/gear.json'); if (res.ok) { gear = await res.json(); show(); } else asked = false; } catch { asked = false; }
+  };
+  const el = (tag: string, text = '', cls = '') => { const n = document.createElement(tag); n.textContent = text; n.className = cls; return n; };
+  const fillSheet = (sheet: HTMLElement, pick: string) => {
+    sheet.replaceChildren();
+    const x = gear?.items[pick.slice(1)];
+    sheet.parentElement!.classList.toggle('has-sheet', Boolean(x));
+    if (!x) return;
+    const { fields, sets } = gear!.cats[x.cat];
+    const top = el('p', '', 'sheet-top');
+    top.append(el('b', x.name), el('span', [x.old, x.price ? `${x.price} list price, ${x.priceOn}` : 'No list price found'].filter(Boolean).join(' · ')));
+    const list = el('dl');
+    for (const k of sets[x.set]) {
+      const v = x.specs[k], unit = fields[k].unit, pair = el('div');
+      pair.append(el('dt', fields[k].label), el('dd', v === undefined ? '–' : unit ? `${v} ${unit}` : v));
+      list.append(pair);
+    }
+    sheet.append(top, list);
+  };
+
+  const share = document.getElementById('share') as HTMLAnchorElement;
   const show = () => {
+    const picks = rows.map((r) => r.select.value).filter(Boolean);
+    share.hidden = picks.length === 0;
+    if (picks.length) { share.href = shareHref([...new Set(picks.map((p) => p.slice(1)))], 'cards'); getSpecs(); }
     for (const r of rows) {
+      fillSheet(r.sheet, r.select.value);
       const pick = r.select.value;
       r.specs.hidden = !pick;
       if (pick) r.specs.href = pick; else r.specs.removeAttribute('href');
@@ -269,7 +310,8 @@ const itemList = {
   .after { margin: 1rem 0 0; }
   .head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem 1.5rem; margin-bottom: 1rem; }
   .head h2 { margin: 0; }
-  .print-only, .write { display: none; }
+  .send { display: flex; flex-wrap: wrap; gap: 0.625rem; }
+  .print-only, .write, .sheet { display: none; }
   [hidden] { display: none !important; }
 
   .list { list-style: none; margin: 0; padding: 0.5rem 1.75rem; }
@@ -378,12 +420,22 @@ const itemList = {
     :global(.site-header), :global(.site-footer), :global(.skip-link), .no-print { display: none !important; }
     .page { display: block; padding: 0; width: 100%; }
     .print-only { display: block; margin-top: 1rem; font-size: 0.8125rem; max-width: none; }
-    h1 { font-size: 2.25rem; }
+    .intro { max-width: none; }
+    h1 { font-size: 1.5rem; }
     .list { border-color: #999; }
     .row { grid-template-columns: 1.75rem 4.5rem minmax(0, 1fr) minmax(0, 1.4fr); padding: 0.625rem 0; break-inside: avoid; }
     .row input:checked { print-color-adjust: exact; }
     .row input, .thumb, .what { grid-row: auto; }
     .thumb { width: 4.5rem; height: 4.5rem; }
+    .has-sheet { grid-template-columns: 1.75rem 4.5rem 1.1in minmax(0, 1fr); }
+    .has-sheet .what label { font-size: 1rem; }
+    .has-sheet .write { display: none !important; }
+    .has-sheet .sheet { display: block; font-size: 8.5pt; line-height: 1.3; }
+    .sheet :global(.sheet-top) { margin: 0 0 0.05in; max-width: none; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 0.15in; }
+    .sheet :global(b) { font-size: 10.5pt; font-weight: 500; }
+    .sheet :global(dl) { margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.05in 0.12in; }
+    .sheet :global(dt) { font-size: 7.5pt; color: var(--color-muted); }
+    .sheet :global(dd) { margin: 0; }
     .write { display: block; align-self: center; min-height: 1.75rem; border-bottom: 1px solid #777; font-weight: 500; line-height: 1.5; }
   }
 </style>

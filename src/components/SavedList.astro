@@ -1,0 +1,57 @@
+---
+// On every page: the heart drawing, the heart clicks, the count in the header, and the short messages.
+---
+<svg width="0" height="0" class="sprite" aria-hidden="true"><symbol id="heart" viewBox="0 0 24 24"><path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" /></symbol></svg>
+<div class="toast" role="status" id="toast"></div>
+<script>
+  import { getSaved, subscribe, toggleSaved } from '../lib/saved';
+
+  const show = () => {
+    const saved = getSaved();
+    for (const b of document.querySelectorAll<HTMLElement>('[data-save]')) {
+      const on = saved.includes(b.dataset.save!);
+      b.setAttribute('aria-pressed', String(on));
+      const text = b.querySelector('[data-save-text]');
+      if (text) text.textContent = on ? 'Saved' : 'Save';
+    }
+    for (const n of document.querySelectorAll<HTMLElement>('[data-saved-count]')) {
+      n.textContent = String(saved.length);
+      n.hidden = saved.length === 0;
+    }
+  };
+  document.addEventListener('click', (e) => {
+    const b = e.target instanceof Element ? e.target.closest<HTMLElement>('[data-save]') : null;
+    if (b) toggleSaved(b.dataset.save!, b.dataset.name!);
+  });
+  subscribe(show);
+  show();
+
+  const toast = document.getElementById('toast')!;
+  let timer = 0;
+  const hide = () => toast.classList.remove('on');
+  const wait = () => { clearTimeout(timer); timer = window.setTimeout(hide, 5000); };
+  window.addEventListener('mng:say', (e) => {
+    const { text, link } = (e as CustomEvent<{ text: string; link: boolean }>).detail;
+    toast.textContent = text;
+    if (link && location.pathname !== '/list') {
+      const a = document.createElement('a');
+      a.href = '/list';
+      a.textContent = 'See my list';
+      toast.append(' ', a);
+    }
+    toast.classList.add('on');
+    wait();
+  });
+  // It stays put while someone is reaching for the link.
+  toast.addEventListener('pointerenter', () => clearTimeout(timer));
+  toast.addEventListener('focusin', () => clearTimeout(timer));
+  toast.addEventListener('pointerleave', wait);
+  toast.addEventListener('focusout', wait);
+</script>
+<style>
+  .sprite { position: absolute; }
+  .toast { position: fixed; z-index: 50; left: 50%; bottom: 1.25rem; width: max-content; max-width: min(30rem, calc(100vw - 2rem)); padding: 0.75rem 1.25rem; border-radius: var(--radius); background: var(--color-ink); color: var(--color-bg); font-size: 0.9375rem; line-height: 1.4; transform: translateX(-50%); opacity: 0; visibility: hidden; transition: opacity var(--dur) var(--ease), visibility var(--dur); }
+  .toast.on { opacity: 1; visibility: visible; }
+  .toast :global(a) { display: inline-block; padding: 0.25rem 0; color: var(--color-bg); font-weight: 500; }
+  @media print { .toast { display: none; } }
+</style>

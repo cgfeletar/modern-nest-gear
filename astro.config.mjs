@@ -28,7 +28,7 @@ export default defineConfig({
     },
   ],
   integrations: [
-    sitemap({ filter: (page) => !/\/(404|thanks|search)$/.test(page) }),
+    sitemap({ filter: (page) => !/\/(404|thanks|search|list)$/.test(page) }),
     react(),
   ],
 });

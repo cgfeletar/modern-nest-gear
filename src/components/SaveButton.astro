@@ -1,0 +1,13 @@
+---
+// The heart that saves a product to the visitor's list. The clicks are handled once, in SavedList.astro.
+// The category table has its own copy in React (CategoryTable.tsx).
+import { productHref, type Product } from '../lib/catalog';
+interface Props { product: Product; text?: boolean }
+const { product, text = false } = Astro.props;
+const id = productHref(product).slice(1);
+const name = product.data.name;
+---
+<button type="button" class:list={['save', { 'save-text': text }]} data-save={id} data-name={name} aria-pressed="false" aria-label={`Save ${name} to my list`}>
+  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><use href="#heart"></use></svg>
+  {text && <span data-save-text>Save</span>}
+</button>

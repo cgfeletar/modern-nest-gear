@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Disclosure from '../../components/Disclosure.astro';
 import BuyButtons from '../../components/BuyButtons.astro';
+import SaveButton from '../../components/SaveButton.astro';
 import JsonLd from '../../components/JsonLd.astro';
 import { fullDate, getProducts, productHref, productSlug } from '../../lib/catalog';
 import { compatibleHref, getCompatible, getMatches, type Compatible } from '../../lib/compatible';
@@ -67,11 +68,11 @@ const answer = (fits?: boolean) => (fits === undefined ? "Doesn't say" : fits ? 
         <ul class="list" role="list">
           {g.rows.map((r) => (
             <li class:list={['card item', { plain: d.tracked.length === 0 }]}>
-              <div class="name">
+              <div class="name-row"><SaveButton product={r.product} /><div class="name">
                 <a href={productHref(r.product)}>{r.product.data.name}</a>
                 <span class="small muted">{r.product.data.subtype}{r.old && ', older version'}</span>
                 {r.note && <span class="small note">{r.note}.</span>}
-              </div>
+              </div></div>
               {d.tracked.length > 0 && (
                 <dl class="models">
                   {r.named.map((m) => <div class:list={{ yes: m.fits, no: m.fits === false }}><dt>{m.name}</dt><dd>{answer(m.fits)}</dd></div>)}
@@ -111,6 +112,7 @@ const answer = (fits?: boolean) => (fits === undefined ? "Doesn't say" : fits ? 
   .list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.75rem; }
   .item { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.6fr) 9rem auto; align-items: center; gap: 0.75rem 1.5rem; padding: 1rem 1.5rem; }
   .plain { grid-template-columns: minmax(0, 1fr) 12rem auto; }
+  .name-row { display: flex; align-items: center; gap: 0.25rem; margin-left: -0.625rem; }
   .name { display: flex; flex-direction: column; }
   .name a { color: var(--color-ink); font-weight: 500; text-decoration: none; }
   .name a:hover { color: var(--color-primary); text-decoration: underline; }
@@ -128,7 +130,7 @@ const answer = (fits?: boolean) => (fits === undefined ? "Doesn't say" : fits ? 
   .chips { display: flex; flex-wrap: wrap; gap: 0.625rem; }
   @media (max-width: 60rem) {
     .item, .plain { grid-template-columns: minmax(0, 1fr) auto; }
-    .name, .models { grid-column: 1 / -1; }
+    .name-row, .models { grid-column: 1 / -1; }
   }
   @media (max-width: 40rem) { .item { padding: 1rem 1.125rem; } .models div { padding: 0.375rem 0.625rem; } }
 </style>

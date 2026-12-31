@@ -7,6 +7,7 @@ import Stat from '../components/Stat.astro';
 import SpecSheet from '../components/SpecSheet.astro';
 import VersionCompare from '../components/VersionCompare.astro';
 import AddItUp from '../components/AddItUp.astro';
+import SaveButton from '../components/SaveButton.astro';
 import CategoryIcon from '../components/CategoryIcon.astro';
 import JsonLd from '../components/JsonLd.astro';
 import { categoryBySlug, PRICE_GROUP, typeIcons } from '../lib/categories';
@@ -86,6 +87,7 @@ const productLd = {
           <span class="badge badge-ok">No open {agency} recalls as of {fullDate(p.recall.checkedAt)}</span>
         )}
         <span class="badge">Specs checked {fullDate(p.lastChecked)}</span>
+        <SaveButton product={product} text />
       </div>
       <div class="intro">
         <p class="lede">{p.summary}</p>
@@ -199,7 +201,7 @@ const productLd = {
   .title-row > div { min-width: 0; }
   .title-row :global(.category-icon) { flex: none; width: 3.5rem; height: 3.5rem; }
   .title-row h1, .title-row .eyebrow { margin: 0; }
-  .badges { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .badges { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
   .top :global(.disclosure) { max-width: none; }
   .intro .lede { margin: 0; max-width: 46rem; }
   .stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }

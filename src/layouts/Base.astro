@@ -4,6 +4,7 @@ import { Font } from 'astro:assets';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Analytics from '../components/Analytics.astro';
+import SavedList from '../components/SavedList.astro';
 import JsonLd from '../components/JsonLd.astro';
 import site from '../data/site.json';
 
@@ -61,5 +62,6 @@ const org = {
       <slot />
     </main>
     <Footer />
+    <SavedList />
   </body>
 </html>

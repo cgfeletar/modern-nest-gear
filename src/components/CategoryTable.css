@@ -32,6 +32,8 @@
 .ct-table tbody tr:hover { background: #FAF7F1; }
 .ct-scroll-hint { display: none; margin: 0; }
 .ct-name { font-weight: 400; min-width: 13rem; white-space: normal !important; }
+.ct-name-in { display: flex; align-items: center; gap: 0.25rem; margin-left: -0.625rem; }
+.ct-name-in .save { position: relative; z-index: 1; margin-block: -0.5rem; }
 .ct-text { white-space: normal !important; min-width: 11rem; max-width: 16rem; line-height: 1.4; }
 /* Wide screens: the name column stays put while the specs scroll sideways. */
 @media (min-width: 48rem) {

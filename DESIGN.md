@@ -83,6 +83,7 @@ Source: Google Fonts, self-hosted through Astro's font API. Two families only.
 - Cards: 16px radius, hairline border, 24px padding.
 - Badges: "Last checked Dec 2026" (muted), "Recall issued" (alert colors), "Sources disagree" (tan outline).
 - Header: not sticky. Logo wordmark left, search box right, no category links (Caitlyn, Dec 30, 2026). On phones the search box gets its own row under the logo. The empty box lists the categories, so they're one tap away on every page.
+- Hearts: Tabler outline heart in primary green, filled when saved. Header has "My list" with a count (logo row on phones). Saved list opens as a table when everything is one category and as cards when it's mixed. PDFs fit six cards to a page, and every page starts with the logo and name in Solway.
 - Search results: white panel under the box, each row a small line icon, a title and one muted line. Grouped into Products and Pages.
 - Footer: categories, How we get our numbers, affiliate disclosure, corrections email, Pinterest.
 - Icons: Tabler outline at 1.5px stroke, sage or primary.
