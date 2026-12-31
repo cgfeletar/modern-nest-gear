@@ -72,6 +72,11 @@
       "value": 119.99,
       "source": "https://www.babydelight.com/products/beside-me-nova-bassinet-with-stand",
       "asOf": "2026-12-30"
+    },
+    "foldsForTravel": {
+      "value": false,
+      "source": "https://cdn.shopify.com/s/files/1/0648/1402/2870/files/06080_BESIDEME_Nova_IB.pdf",
+      "note": "The stand comes apart, and the bassinet's own short legs fold under it"
     }
   },
   "conflicts": []

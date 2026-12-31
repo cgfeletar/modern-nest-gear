@@ -68,6 +68,11 @@
     "useLimit": {
       "value": "Baby reaches 12 months or 25 lb, whichever comes first",
       "source": "https://shop.kids2.com/products/ingenuity-dream-and-grow-bedside-bassinet"
+    },
+    "foldsForTravel": {
+      "value": false,
+      "source": "https://www.kids2.com/products/26032-000-summer-by-ingenuity-dream-and-grow-bedside-bassinet",
+      "note": "Assumed: we found no mention of a fold"
     }
   },
   "conflicts": []

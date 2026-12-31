@@ -68,6 +68,11 @@
     "status": {
       "value": "Current",
       "source": "https://www.newtonbaby.com/collections/bassinets"
+    },
+    "foldsForTravel": {
+      "value": false,
+      "source": "https://www.newtonbaby.com/products/smart-bassinet",
+      "note": "Assumed: we found no mention of a fold"
     }
   },
   "conflicts": [],

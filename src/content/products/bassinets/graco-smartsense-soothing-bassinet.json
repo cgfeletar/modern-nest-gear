@@ -68,6 +68,10 @@
       "value": 399.99,
       "source": "https://gracobaby.com/home-and-gear/bassinets",
       "asOf": "2026-12-28"
+    },
+    "foldsForTravel": {
+      "value": false,
+      "source": "https://www.gracobaby.com/bassinets-comparison-chart.html"
     }
   },
   "conflicts": []

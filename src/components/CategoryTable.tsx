@@ -21,7 +21,8 @@ export interface Row {
   /** Set when there's a newer version or it's discontinued. */
   old?: string;
 }
-export interface FilterDef { id: string; label: string; spec: string }
+/** `specs` are the columns to tint while the filter is on. */
+export interface FilterDef { id: string; label: string; specs: string[] }
 interface Props {
   noun: string;
   columns: Column[];
@@ -81,7 +82,7 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters 
   const panelCount = columns.filter((c) => isSet(c.key)).length + (nameQ.trim() ? 1 : 0) + (types.length ? 1 : 0);
   const anyActive = active.length > 0 || panelCount > 0;
 
-  const tinted = new Set([...filters.filter((f) => active.includes(f.id)).map((f) => f.spec), ...columns.filter((c) => isSet(c.key)).map((c) => c.key)]);
+  const tinted = new Set([...filters.filter((f) => active.includes(f.id)).flatMap((f) => f.specs), ...columns.filter((c) => isSet(c.key)).map((c) => c.key)]);
 
   const shown = useMemo(() => {
     const list = rows.filter(
@@ -244,7 +245,7 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters 
                   <span className="ct-sub-type">{r.subtype}{r.old && <span className="badge">{r.old}</span>}{r.recall && <span className="badge badge-alert">Recall</span>}</span>
                 </th>
                 {columns.map((c) => (
-                  <td key={c.key} data-label={c.label} style={{ '--card-order': cardOrder(c.key) } as CSSProperties} className={[cardSpecs.includes(c.key) || tinted.has(c.key) ? '' : 'ct-extra', c.kind === 'text' ? 'ct-text' : '', tinted.has(c.key) ? 'ct-match' : '', c.key === 'priceUsd' && r.cells[c.key] ? 'ct-price' : ''].filter(Boolean).join(' ') || undefined}>
+                  <td key={c.key} data-label={c.label} style={{ '--card-order': cardOrder(c.key) } as CSSProperties} className={[cardSpecs.includes(c.key) || tinted.has(c.key) ? '' : 'ct-extra', c.kind === 'text' ? 'ct-text' : '', tinted.has(c.key) && r.cells[c.key] ? 'ct-match' : '', c.key === 'priceUsd' && r.cells[c.key] ? 'ct-price' : ''].filter(Boolean).join(' ') || undefined}>
                     {r.cells[c.key] ? (
                       <span>
                         {r.cells[c.key].text}

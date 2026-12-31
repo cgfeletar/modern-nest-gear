@@ -79,6 +79,11 @@
       "value": 2,
       "source": "https://www.stokke.com/USA/en-us/nursery/6437.html",
       "note": "Two mattress heights"
+    },
+    "foldsForTravel": {
+      "value": false,
+      "source": "https://www.stokke.com/USA/en-us/643701.html",
+      "note": "Comes apart without tools. Stokke sells a travel bag"
     }
   },
   "conflicts": [],

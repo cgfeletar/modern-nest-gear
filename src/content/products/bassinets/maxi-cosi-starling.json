@@ -55,6 +55,11 @@
     "useLimit": {
       "value": "Baby begins to push up on hands and knees, or reaches 20 lb, whichever comes first",
       "source": "https://images.salsify.com/image/upload/s--DiUovWzM--/sy3gzyhqqubhhl2acinw"
+    },
+    "foldsForTravel": {
+      "value": false,
+      "source": "https://maxicosi.com/products/starling-smart-bassinet-bt099",
+      "note": "Assumed: we found no mention of a fold"
     }
   },
   "conflicts": [],
