@@ -33,8 +33,7 @@
     },
     "carrierWeightLb": {
       "value": 12,
-      "source": "https://cybex-online.com/en/us/p/10104179.html",
-      "note": "Cybex lists \"Weight 12 lbs\" without saying whether that is the carrier"
+      "source": "https://cybex-online.com/en/us/p/10104179.html"
     },
     "rearFacingLb": {
       "value": [

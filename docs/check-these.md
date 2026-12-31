@@ -133,7 +133,7 @@ Checked against the brands' own pages and manuals on Dec 29, 2026. What's left i
 ## Cybex
 
 ### Aton G2 (`cybex-aton-g2`)
-- [ ] Cybex lists "Weight 9 lbs" without saying whether that's the carrier. We show it as carrier weight, the way Babylist does. Base weight isn't listed, and the manual gives neither. Ask Cybex.
+- [x] Cybex lists "Weight 9 lbs". It's the seat without the base (Caitlyn, Dec 31, 2026).
 
 # Carriers
 
@@ -244,7 +244,7 @@ Checked against the brands' own US pages, manuals and help centers on Dec 30, 20
 ## Car seats added Dec 17, 2026
 
 ### Cybex Cloud T (`cybex-cloud-t`)
-- [ ] **Weight.** Cybex lists "Weight 12 lbs" without saying whether that's the carrier. It's shown as the carrier weight with a note. We didn't find a weight in the manual. Ask Cybex, and get the base weight too.
+- [x] **Weight.** Cybex lists "Weight 12 lbs". It's the seat without the base (Caitlyn, Dec 31, 2026).
 
 ### UPPAbaby Aria V2 (`uppababy-aria-v2`)
 - [ ] **Base weight.** The product page says 12.8 lb; UPPAbaby's travel system page says 12.6 lb. We show 12.8 with a note.
