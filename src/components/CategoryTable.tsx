@@ -261,7 +261,7 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters 
                   ) : !r.buy ? (
                     <a className="btn btn-outline" href={r.href}>See specs</a>
                   ) : (
-                    <><span className="ct-all" aria-hidden="true">All specs →</span><a className="btn" href={r.buy.url} rel="sponsored noopener" target="_blank" data-track="check_price" aria-label={`See ${r.name} at ${r.buy.name}`}>See at {r.buy.name}</a></>
+                    <><a className="btn btn-outline ct-all" href={r.href} aria-label={`All specs for ${r.name}`}>All specs</a><a className="btn" href={r.buy.url} rel="sponsored noopener" target="_blank" data-track="check_price" aria-label={`See ${r.name} at ${r.buy.name}`}>See at {r.buy.name}</a></>
                   )}
                 </td>
               </tr>

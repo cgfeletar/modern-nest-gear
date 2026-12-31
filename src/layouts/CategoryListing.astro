@@ -62,12 +62,8 @@ const rows = products.map((p) => ({
 }));
 const columns = tableFields.map((f) => ({ key: f.key, label: view?.swap?.find((s) => s.spec === f.key)?.short ?? f.short ?? f.label, unit: f.unit === 'years' ? 'yr' : f.unit === 'usd' ? undefined : f.unit, kind: f.type, dims: f.dims }));
 
-const known = (key: string) => products.filter((p) => p.data.specs[key]).length;
-const spare = columns.filter((c) => c.kind !== 'text').map((c) => c.key).sort((a, b) => known(b) - known(a));
-// Phone cards show the price by the name, then six specs. If a pick has no data on this page, the short column the most products have fills in so the grid stays even.
-const cardSpecs = [...new Set([...(view?.card ?? cat.card), ...spare])]
-  .filter((k) => k !== 'priceUsd' && columns.some((c) => c.key === k))
-  .slice(0, 6);
+// Phone cards show the price by the name, then these specs (the category's own picks, minus the price).
+const cardSpecs = (view?.card ?? cat.card).filter((k) => k !== 'priceUsd' && columns.some((c) => c.key === k));
 
 const heading = view ? view.name : cat.name;
 const long = `${heading} compared by the numbers`;
