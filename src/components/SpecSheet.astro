@@ -22,6 +22,8 @@ const asListed = (f: (typeof fields)[number]) => {
 const groups = [...new Set(fields.map((f) => f.group))]
   .sort((a, b) => Number(b === PRICE_GROUP) - Number(a === PRICE_GROUP))
   .map((g) => ({ name: g, fields: fields.filter((f) => f.group === g) }));
+// The check-the-label note sits with the first group of limits (weight, height, age). With no limits listed, it goes at the end.
+const limitGroup = groups.find((g) => /limit|^fit$/i.test(g.name))?.name ?? groups.at(-1)?.name;
 const conflicted = new Set(p.conflicts.map((c) => c.spec));
 let host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
 ---
@@ -49,6 +51,9 @@ let host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
           );
         })}
       </dl>
+      {g.name === limitGroup && (
+        <p class="limits-note"><strong>Check the limits before you buy or use it.</strong> Ours can be wrong or out of date. Your product's own label and manual always win. {p.manualUrl && <a href={p.manualUrl} rel="nofollow noopener" target="_blank">Read the {p.name} manual</a>}{p.manualUrl && p.productUrl && ' or '}{p.productUrl && <a href={p.productUrl} rel="nofollow noopener" target="_blank">{p.manualUrl ? 'see' : 'See'} {p.brand}'s page for it</a>}{(p.manualUrl || p.productUrl) && '.'}</p>
+      )}
     </section>
   ))}
 </div>
@@ -59,6 +64,8 @@ let host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
   .sheet { overflow: hidden; columns: 3 20rem; column-gap: 0; column-rule: 1px solid var(--color-line); }
   .group { break-inside: avoid; }
   .group-name { margin: 0; padding: 0.625rem 1.25rem; background: var(--color-surface-soft); font-family: var(--font-body); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-primary); }
+  .limits-note { margin: 0; padding: 0.75rem 1.25rem; border-top: 1px solid var(--color-line); font-size: 0.875rem; line-height: 1.5; }
+  .limits-note strong { font-weight: 500; }
   .missing { margin: 0; max-width: 60rem; line-height: 1.6; }
   .missing strong { font-weight: 500; color: var(--color-ink); }
   dl { margin: 0; }
