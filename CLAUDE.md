@@ -82,6 +82,8 @@ These win over any installed skill. Third-party skills are written for general u
 
 ## Checks
 
+**Shoot only what changed** (Caitlyn, Dec 30, 2026). Name the pages you touched: `npm run verify -- terms cribs/bloom-alma-grow`. With no names it shoots one page of each kind. `npm run verify:all` shoots every page: only before launch or after a sitewide design change.
+
 `npm run verify` = type check + build + screenshots at 390, 768 and 1440 into `.claude/pipeline/screenshots/` (fails on sideways scroll and console errors) + `check-site` (titles, one h1, alt text, JSON-LD, placeholders, broken internal links, phone links, forms that send nowhere, sitemap, robots, generic-copy warnings). Look at the screenshots, not just the code. Nothing goes to an approval gate unless verify passes.
 
 `npm run check:launch` runs the same checks with launch blockers (example.com, which also catches fixtures; no og.jpg; starter favicon) as failures. It must pass before going live. `check-site` also fails a page whose retailer link isn't `rel="sponsored"` or comes before the affiliate disclosure.

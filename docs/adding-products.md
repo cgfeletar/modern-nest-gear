@@ -11,7 +11,7 @@ Read project rules A to D in `CLAUDE.md` first. The short version: every value h
    For a stroller's `ageRange`, also add the wording to `src/data/short-ages.json` with a short starting age ("3 months+, birth with add-on"). Without it the table shows the full text.
 6. **Summary.** One or two sentences in the brief's voice, from the specs only: no claims about how it rides, feels or holds up.
 7. **Retailers.** The first retailer is the main store button ("See at Target"). Once Amazon Associates is approved, use tagged links.
-8. **Run** `npm run verify` and look at the product page screenshot.
+8. **Run** `npm run verify -- <category>/<slug>` and look at the product page screenshot.
 
 ## Where the product data is written
 

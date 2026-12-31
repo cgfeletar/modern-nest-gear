@@ -31,7 +31,7 @@ Mark each item ✅ done, ➖ not applicable, or ⏳ waiting on [who].
 - [ ] Old site's URLs redirected (301) in `netlify.toml` if the domain or paths changed
 
 ## Speed and quality
-- [ ] `npm run verify` passes
+- [ ] `npm run verify:all` passes
 - [ ] PageSpeed Insights mobile: performance 90+, accessibility 100 (or noted why not)
 - [ ] site-reviewer verdict is Ready, P2s logged
 
