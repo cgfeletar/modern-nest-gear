@@ -3,8 +3,10 @@
 import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import site from '../data/site.json';
+// Same switch as Analytics.astro, so this page always matches what's running.
+const plausible = import.meta.env.PUBLIC_PLAUSIBLE_DOMAIN;
 ---
-<Base title="Privacy" description="What Modern Nest Gear collects (very little), the analytics we use, and how affiliate links work.">
+<Base title="Privacy" description="What Modern Nest Gear collects (very little), how your saved list works, and how affiliate links work.">
   <div class="wrap stack page">
     <Breadcrumbs items={[{ label: 'Privacy' }]} />
     <article class="prose">
@@ -14,7 +16,11 @@ import site from '../data/site.json';
       <p>No accounts and no newsletter. If you email us, we use your email only to reply.</p>
       <p>If you suggest a product, we get the product, the link and your email if you add one. Netlify, which hosts this site, stores it for us. We use your email only to write to you about that product.</p>
       <h2>Analytics</h2>
-      <p>We use Plausible, a privacy-friendly analytics tool that doesn't use cookies or collect personal information. It counts page views and clicks on store buttons ("See at...") and on the share, email and print buttons, but not what's on your list, so we know which pages help.</p>
+      {plausible ? (
+        <p>We use Plausible, a privacy-friendly analytics tool that doesn't use cookies or collect personal information. It counts page views and clicks on store buttons ("See at...") and on the share, email and print buttons, but not what's on your list, so we know which pages help.</p>
+      ) : (
+        <p>We don't run an analytics tool on this site. Google Search Console shows us totals, like which searches lead here and how many people click, but not who they are.</p>
+      )}
       <h2>Your saved list</h2>
       <p>The products you save with the heart are kept in your own browser. They aren't sent to us. "Clear my list" on <a href="/list">your list</a> deletes them. If you share your list, the items are part of the link itself, after the #, which browsers don't send to our server. Anyone with the link can see them. "Email it" opens your own email app, so we never see who you send it to.</p>
       <h2>Registry checklist</h2>
