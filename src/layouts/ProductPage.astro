@@ -10,6 +10,7 @@ import AddItUp from '../components/AddItUp.astro';
 import SaveButton from '../components/SaveButton.astro';
 import CategoryIcon from '../components/CategoryIcon.astro';
 import JsonLd from '../components/JsonLd.astro';
+import { productTitle } from '../lib/titles';
 import { categoryBySlug, PRICE_GROUP, typeIcons } from '../lib/categories';
 import { getProducts, getPublishedLists, getVersionPair, inView, productHref, bestHref, formatValue, formatWithUnit, fullDate, fieldOf, usd, type Product } from '../lib/catalog';
 import { compareHref, getComparisons } from '../lib/compare';
@@ -72,8 +73,7 @@ const tableFields = cat.fields.filter((f) => f.table && f.type !== 'bool').slice
 const price = p.specs.priceUsd;
 const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
 
-// Keep the full title (with " | Modern Nest Gear") at 60 characters or less.
-const title = `${p.name} specs`.length <= 40 ? `${p.name} specs` : p.name;
+const { title, rawTitle } = productTitle(cat.slug, p.name, Object.keys(p.specs));
 const top = stats.slice(0, 3).map((f) => `${(f.short ?? f.label).toLowerCase()} ${formatWithUnit(f, p.specs[f.key].value)}`).join(', ');
 const description = `${p.name} ${cat.singular} specs with sources: ${top}. Every spec links to where it came from.`.slice(0, 158);
 const productLd = {
@@ -88,7 +88,7 @@ const productLd = {
   ...(p.gtin ? { gtin: p.gtin } : {}),
 };
 ---
-<Base title={title} description={description}>
+<Base title={title} rawTitle={rawTitle} description={description}>
   <JsonLd slot="head" data={productLd} />
   <div class="wrap stack page">
     <Breadcrumbs items={[{ label: cat.name, href: `/${cat.slug}` }, { label: p.name }]} />

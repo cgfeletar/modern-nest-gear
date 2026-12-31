@@ -34,7 +34,7 @@ const cards = views.filter((v) => products.some((p) => v.includes(p.data))).map(
   return { v, count: ps.length, lightest: ws.length ? formatValue(weight!, Math.min(...ws)) : undefined, both: ps.filter((p) => views.filter((o) => o.includes(p.data)).length > 1).length };
 });
 
-const title = `${cat.name} compared by the numbers`;
+const title = cat.searchTitle ?? `${cat.name} compared by the numbers`;
 const description = `${products.length} ${cat.plural} with a source for every spec, split into ${views.map((v) => v.name.toLowerCase()).join(' and ')}.`;
 const itemList = {
   '@context': 'https://schema.org',

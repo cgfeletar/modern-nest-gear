@@ -114,6 +114,8 @@ const best = defineCollection({
   schema: z.object({
     category: z.enum(categorySlugs),
     title: z.string(),
+    /** The browser tab and Google title, in words people search. 41 characters at most. Uses `title` when left out. */
+    searchTitle: z.string().max(41).optional(),
     short: z.string(),
     /** Other words people type to find this list. Only used by the site search. */
     search: z.string().optional(),

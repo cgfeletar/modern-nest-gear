@@ -2,6 +2,21 @@
 import { defineConfig, fontProviders } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import react from '@astrojs/react';
+import { readdirSync, readFileSync } from 'node:fs';
+
+// Sitemap dates: the "last checked" date each product page shows. A category's own
+// page shows its newest one. Other pages have no date we can stand behind, so they get none.
+/** @type {Map<string, string>} */
+const lastmod = new Map();
+const productDir = './src/content/products';
+for (const cat of readdirSync(productDir)) {
+  const dates = readdirSync(`${productDir}/${cat}`).filter((f) => f.endsWith('.json')).map((f) => {
+    const date = new Date(JSON.parse(readFileSync(`${productDir}/${cat}/${f}`, 'utf8')).lastChecked).toISOString();
+    lastmod.set(`/${cat}/${f.replace('.json', '')}`, date);
+    return date;
+  });
+  if (dates.length) lastmod.set(`/${cat}`, dates.sort()[dates.length - 1]);
+}
 
 export default defineConfig({
   site: 'https://modernnestgear.com',
@@ -28,7 +43,10 @@ export default defineConfig({
     },
   ],
   integrations: [
-    sitemap({ filter: (page) => !/\/(404|thanks|search|list)$/.test(page) }),
+    sitemap({
+      filter: (page) => !/\/(404|thanks|search|list)$/.test(page),
+      serialize: (item) => ({ ...item, lastmod: lastmod.get(new URL(item.url).pathname) }),
+    }),
     react(),
   ],
 });
