@@ -33,7 +33,7 @@ From the kiwi palette, with navy from the ginkgo palette for text. Contrast chec
 | Muted | `#5A6B63` | Labels, units, secondary text (5.1:1 on background, 4.8:1 on surface soft) |
 | Primary | `#476055` | Headings accents, active filters, links, rings (6.2:1) |
 | Sage | `#9BA99A` | Lines, inactive chips, chart strokes, icons. Never for text under 18px. |
-| Accent | `#B15F2D` | "Check price" buttons only (white text 4.6:1) |
+| Accent | `#B15F2D` | Store buttons only, "See at Target" (white text 4.6:1) |
 | Accent hover | `#9A4F22` | Hover and press on accent |
 | Match tint | `#F6E9DC` | Highlights the cells that meet a "best for" rule |
 | Tan | `#D89E6D` | Small badges and one decorative mark per page. Never for text. |
@@ -72,11 +72,11 @@ Source: Google Fonts, self-hosted through Astro's font API. Two families only.
 - Sorting: click a column header; the active sort shows a small sage arrow.
 - Matches for the current filter get `Match tint`. Missing values show an en dash in muted, never a blank.
 - Each value has a tiny source link (superscript dot or "source" on hover and focus) that opens the cited page.
-- On phones: the category table becomes stacked product cards with six key specs, two to a row (`card` in `src/lib/categories.ts`), plus any spec being filtered on. Tapping the card opens the product page with everything; "Check price" stays its own link. Compare tables scroll sideways with the sticky first column.
+- On phones: the category table becomes stacked product cards with the list price across from the name, then six key specs, two to a row (`card` in `src/lib/categories.ts`), plus any spec being filtered on. Tapping the card opens the product page with everything; the store button stays its own link. Compare tables scroll sideways with the sticky first column.
 
 ## 5. Components
 
-- Buttons: 12px radius. Primary (`Check price`) is rust with white text. Secondary is outline in sage with primary-green text. Press scales to 0.98.
+- Buttons: 12px radius. Primary (`See at Target`) is rust with white text. Secondary is outline in sage with primary-green text. Press scales to 0.98.
 - Links: primary green, underline offset 3px, thicker underline on hover.
 - Filter chips: pill shape. Inactive: sage outline, primary text. Active: primary fill, cream text, small check icon.
 - Stat cards (like the reference's progress cards): the key number large in Solway, label small and muted, an optional ring or bar in sage.
@@ -108,7 +108,7 @@ The data pages stay calm. The home page is allowed to draw people in:
 - Category tiles can take photos at `src/assets/home/categories/<slug>.(jpg|png|webp)`: Caitlyn's own photos or images from an approved retailer image API only, never scraped. They now hold Caitlyn's category paintings. Without a file the tile shows the line icon on a tint.
 - A full-width primary green band for "how this works".
 - One hero entrance (a 600ms fade and rise), off under reduced motion.
-- Rust still only on Check price. Home buttons are primary green or cream.
+- Rust still only on store buttons. Home buttons are primary green or cream.
 
 ## 7. Motion
 
@@ -121,7 +121,7 @@ Quiet only (see CLAUDE.md house rules).
 
 ## 8. Voice in the interface
 
-Plain and friendly. "Check price", "Show specs", "Clear filters", "Compare these 3". Empty filter state gets a little humor: "Nothing folds that small and still fits a toddler. Try loosening one filter." No exclamation points.
+Plain and friendly. "See at Target", "Show specs", "Clear filters", "Compare these 3". Empty filter state gets a little humor: "Nothing folds that small and still fits a toddler. Try loosening one filter." No exclamation points.
 
 ## 9. Do and don't
 
@@ -130,7 +130,7 @@ Plain and friendly. "Check price", "Show specs", "Clear filters", "Compare these
 | Let the numbers be big and calm | Cram 20 columns at 12px |
 | Show units small and muted | Repeat units in every header and cell |
 | Use cream, sage and air | Use pure white and gray gridlines |
-| Use rust only on "Check price" | Use rust for headings or decoration |
+| Use rust only on store buttons | Use rust for headings or decoration |
 | Use the one category icon set | Mix icon sets or use stock photos |
 | Show sources and dates quietly | Hide where numbers came from |
 

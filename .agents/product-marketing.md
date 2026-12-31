@@ -18,7 +18,7 @@ This is not a local business. It's a spec-comparison site for baby gear that ear
 
 ## The main action
 
-- Main action: find the product that fits their constraint, then click through to a retailer ("Check price").
+- Main action: find the product that fits their constraint, then click through to a retailer ("See at Target").
 - Secondary action: save a "best for" list to Pinterest.
 - There is no contact form as a main action. A plain email link for corrections is enough.
 
