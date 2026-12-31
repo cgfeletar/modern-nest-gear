@@ -1,0 +1,106 @@
+{
+  "name": "Infant Optics DXR-8 PRO",
+  "brand": "Infant Optics",
+  "model": "DXR-8 PRO",
+  "category": "baby-monitors",
+  "subtype": "No-Wi-Fi video",
+  "summary": "A 5 in screen, a camera you can turn from the couch, and no app at all. It also comes with a zoom lens you can swap in.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.infantoptics.com/product/dxr-8-pro",
+  "retailers": [
+    {
+      "name": "Infant Optics",
+      "url": "https://www.infantoptics.com/product/dxr-8-pro"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://www.infantoptics.com/product/dxr-8-pro"
+    },
+    "phoneApp": {
+      "value": false,
+      "source": "https://www.infantoptics.com/product/dxr-8-pro",
+      "note": "Infant Optics says no apps are required"
+    },
+    "rangeFt": {
+      "value": 1000,
+      "source": "https://www.infantoptics.com/product/dxr-8-pro",
+      "note": "Line of sight"
+    },
+    "maxCameras": {
+      "value": 4,
+      "source": "https://www.infantoptics.com/product/dxr-8-pro"
+    },
+    "splitScreen": {
+      "value": false,
+      "source": "https://www.infantoptics.com/product/dxr-8-pro",
+      "note": "Listed as single view; the DXR-8 PRO SS is the split-screen version"
+    },
+    "encryption": {
+      "value": "2nd Gen FHSS private signal",
+      "source": "https://www.infantoptics.com/product/dxr-8-pro"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://www.infantoptics.com/product/dxr-8-pro"
+    },
+    "screenIn": {
+      "value": 5,
+      "source": "https://www.infantoptics.com/product/dxr-8-pro"
+    },
+    "screenRes": {
+      "value": "HD",
+      "source": "https://www.infantoptics.com/product/dxr-8-pro",
+      "note": "No pixel count given"
+    },
+    "panTilt": {
+      "value": true,
+      "source": "https://www.infantoptics.com/product/dxr-8-pro"
+    },
+    "zoom": {
+      "value": "Digital, plus an optical zoom lens in the box",
+      "source": "https://www.infantoptics.com/product/dxr-8-pro"
+    },
+    "nightVision": {
+      "value": "Automatic infrared, no visible red glow",
+      "source": "https://www.infantoptics.com/product/dxr-8-pro"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://www.infantoptics.com/product/dxr-8-pro"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://www.infantoptics.com/product/dxr-8-pro",
+      "note": "Sound-activated LED bar"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://www.infantoptics.com/product/dxr-8-pro"
+    },
+    "hasPlan": {
+      "value": false,
+      "source": "https://www.infantoptics.com/product/dxr-8-pro",
+      "note": "Infant Optics says no subscription and no monthly fees"
+    },
+    "includes": {
+      "value": "Parent monitor, camera, optical zoom lens, 2 power adapters, USB power cable, wall screw and anchor",
+      "source": "https://www.infantoptics.com/product/dxr-8-pro"
+    },
+    "warranty": {
+      "value": "1 year limited",
+      "source": "https://www.infantoptics.com/product/dxr-8-pro"
+    },
+    "priceUsd": {
+      "value": 199.99,
+      "source": "https://www.infantoptics.com/product/dxr-8-pro",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

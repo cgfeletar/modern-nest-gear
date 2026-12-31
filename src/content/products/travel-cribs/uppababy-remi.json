@@ -1,0 +1,108 @@
+{
+  "name": "UPPAbaby Remi Playard",
+  "brand": "UPPAbaby",
+  "model": "Remi Playard",
+  "category": "travel-cribs",
+  "subtype": "Standard",
+  "summary": "The first Remi: a 20 lb pack and play with a bassinet and an organic cotton mattress cover. It's lighter than the V2, but no changing station comes with it.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://uppababy.com/at-home/playard/remi/",
+  "retailers": [],
+  "specs": {
+    "weightLb": {
+      "value": 20,
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "weightIncludes": {
+      "value": "Playard and mattress",
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "foldedIn": {
+      "value": [
+        11,
+        10,
+        28.5
+      ],
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "dimsIn": {
+      "value": [
+        40.5,
+        26,
+        28.5
+      ],
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "childHeightMaxIn": {
+      "value": 35,
+      "source": "https://back.prod.uppababy.com/media/06/b9/4a/1748279563/1601-REM-US_RemiManual_010424.pdf"
+    },
+    "bassinetLimitLb": {
+      "value": 20,
+      "source": "https://back.prod.uppababy.com/media/06/b9/4a/1748279563/1601-REM-US_RemiManual_010424.pdf"
+    },
+    "useLimit": {
+      "value": "Playard: child can climb out or reaches 35 in. Bassinet: baby starts to push up on hands and knees or reaches 20 lb",
+      "source": "https://back.prod.uppababy.com/media/06/b9/4a/1748279563/1601-REM-US_RemiManual_010424.pdf"
+    },
+    "ageRange": {
+      "value": "From birth",
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "bassinetIncluded": {
+      "value": true,
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "changerIncluded": {
+      "value": false,
+      "source": "https://uppababy.com/at-home/playard/remi/",
+      "note": "Not in UPPAbaby's list of what's included"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/uppababy-remi-travel-crib-playard/24435/1052638"
+    },
+    "carryBag": {
+      "value": "Storage bag included",
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "includes": {
+      "value": "Playard, bassinet, mattress, organic cotton mattress cover, storage bag",
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://uppababy.com/at-home/playard/remi/",
+      "note": "Mattress; the manual says to spot clean the playard and bassinet fabric"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "materials": {
+      "value": "Triple-layer air mesh mattress; organic cotton mattress cover",
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "warranty": {
+      "value": "3 years",
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://www.babylist.com/gp/uppababy-remi-travel-crib-playard/24435/1052638",
+      "note": "From Babylist, which no longer sells it",
+      "asOf": "2026-12-24"
+    },
+    "status": {
+      "value": "Newer version out",
+      "source": "https://uppababy.com/at-home/playard/remi/",
+      "note": "The Remi V2"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://back.prod.uppababy.com/media/06/b9/4a/1748279563/1601-REM-US_RemiManual_010424.pdf"
+}

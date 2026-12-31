@@ -1,0 +1,98 @@
+{
+  "name": "Ergobaby Evolve 3-in-1 Bouncer",
+  "brand": "Ergobaby",
+  "model": "Evolve 3-in-1 Bouncer",
+  "category": "bouncers-and-swings",
+  "subtype": "Bouncer",
+  "summary": "Starts at 5.5 lb with a newborn insert, bounces to 20 lb, then becomes a toddler chair to 29 lb. No motor. Your baby runs the show.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://ergobaby.com/ergobaby-3-in-1-evolve-bouncer-cream",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/ergobaby-evolve-bouncer/26684/2625718"
+    },
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://www.potterybarnkids.com/products/ergobaby-evolve-3-in-1-baby-bouncer/"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.ergobaby.com/cdn/shop/files/IM-Evolve_Bouncer_250412_V1.pdf"
+    },
+    "minWeightLb": {
+      "value": 5.5,
+      "source": "https://ergobaby.com/ergobaby-3-in-1-evolve-bouncer-cream"
+    },
+    "toddlerLimitLb": {
+      "value": 29,
+      "source": "https://www.ergobaby.com/cdn/shop/files/IM-Evolve_Bouncer_250412_V1.pdf"
+    },
+    "useLimit": {
+      "value": "Baby starts trying to sit up, or reaches 20 lb, whichever comes first",
+      "source": "https://www.ergobaby.com/cdn/shop/files/IM-Evolve_Bouncer_250412_V1.pdf"
+    },
+    "ageRange": {
+      "value": "0 to 24 months",
+      "source": "https://ergobaby.com/ergobaby-3-in-1-evolve-bouncer-cream"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/ergobaby-evolve-bouncer/26684/1277855.md",
+      "note": "Folds flat"
+    },
+    "powered": {
+      "value": false,
+      "source": "https://ergobaby.com/ergobaby-3-in-1-evolve-bouncer-cream",
+      "note": "Ergobaby calls it a motor-free design"
+    },
+    "motion": {
+      "value": "Baby-led bounce",
+      "source": "https://ergobaby.com/ergobaby-3-in-1-evolve-bouncer-cream"
+    },
+    "newbornInsert": {
+      "value": "Newborn insert, up to 12 lb or until baby is longer than the insert",
+      "source": "https://www.ergobaby.com/cdn/shop/files/IM-Evolve_Bouncer_250412_V1.pdf"
+    },
+    "toddlerSeat": {
+      "value": true,
+      "source": "https://www.ergobaby.com/cdn/shop/files/IM-Evolve_Bouncer_250412_V1.pdf",
+      "note": "Once the child can walk and sit on their own"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://ergobaby.com/ergobaby-3-in-1-evolve-bouncer-cream",
+      "note": "Cold, then hang or air dry"
+    },
+    "toyBar": {
+      "value": false,
+      "source": "https://www.babylist.com/gp/ergobaby-evolve-bouncer/26684/1277855.md",
+      "note": "Sold separately"
+    },
+    "materials": {
+      "value": "Soft Knit: 79% polyester, 17% viscose, 4% elastane. Mesh: 100% polyester",
+      "source": "https://ergobaby.com/ergobaby-3-in-1-evolve-bouncer-cream"
+    },
+    "warranty": {
+      "value": "ErgoPromise lifetime guarantee",
+      "source": "https://ergobaby.com/ergobaby-3-in-1-evolve-bouncer-cream"
+    },
+    "soldSeparately": {
+      "value": "Toy bar",
+      "source": "https://www.babylist.com/gp/ergobaby-evolve-bouncer/26684/1277855.md"
+    },
+    "priceUsd": {
+      "value": 199,
+      "source": "https://ergobaby.com/ergobaby-3-in-1-evolve-bouncer-cream",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://www.ergobaby.com/cdn/shop/files/IM-Evolve_Bouncer_250412_V1.pdf"
+}

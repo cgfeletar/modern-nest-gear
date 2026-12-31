@@ -1,0 +1,85 @@
+{
+  "name": "Graco SmartSense Soothing Swing",
+  "brand": "Graco",
+  "model": "SmartSense Soothing Swing",
+  "category": "bouncers-and-swings",
+  "subtype": "Swing",
+  "summary": "Graco's priciest swing listens for crying. Four motions, three speeds, 15 songs and vibration, for babies up to 25 lb.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/graco-smart-sense-soothing-baby-swing-rori/-/A-92331707"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 25,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html"
+    },
+    "minWeightLb": {
+      "value": 4,
+      "source": "https://www.target.com/p/-/A-92331707"
+    },
+    "useLimit": {
+      "value": "Baby reaches the weight limit or tries to climb out",
+      "source": "https://www.gracobaby.com/baby-swing-guide.html",
+      "note": "Graco's swing guide, for its swings in general. Check the manual for yours"
+    },
+    "weightLb": {
+      "value": 20.4,
+      "source": "https://www.target.com/p/-/A-92331707"
+    },
+    "powered": {
+      "value": true,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html",
+      "note": "Has cry detection"
+    },
+    "motion": {
+      "value": "Swing, rock, cradle or glide",
+      "source": "https://www.target.com/p/-/A-92331707"
+    },
+    "motions": {
+      "value": 4,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html"
+    },
+    "speeds": {
+      "value": 3,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html"
+    },
+    "vibration": {
+      "value": true,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html"
+    },
+    "power": {
+      "value": "Plug-in, no batteries",
+      "source": "https://www.target.com/p/-/A-92331707"
+    },
+    "sounds": {
+      "value": "15 songs",
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html"
+    },
+    "reclinePositions": {
+      "value": 3,
+      "source": "https://www.target.com/p/-/A-92331707"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.target.com/p/-/A-92331707"
+    },
+    "toyBar": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-92331707"
+    },
+    "priceUsd": {
+      "value": 349.99,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

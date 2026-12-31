@@ -1,0 +1,120 @@
+{
+  "name": "Guava Lotus Bassinet + Crib Bundle",
+  "brand": "Guava Family",
+  "model": "Lotus Bassinet Kit & Crib Bundle",
+  "category": "travel-cribs",
+  "subtype": "Travel",
+  "summary": "The Lotus travel crib plus the kit that turns it into a bassinet for the early months. The bassinet is done at 18 lb; the crib keeps going until your kid climbs out.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.guavafamily.com/products/lotus-bassinet",
+  "retailers": [
+    {
+      "name": "Guava Family",
+      "url": "https://www.guavafamily.com/products/lotus-bassinet"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 15,
+      "source": "https://www.guavafamily.com/products/lotus-bassinet",
+      "note": "Including the carry bag; Guava lists the same weight for the crib without the bassinet kit"
+    },
+    "foldedIn": {
+      "value": [
+        24,
+        12,
+        8
+      ],
+      "source": "https://www.guavafamily.com/products/lotus-bassinet",
+      "note": "In its backpack"
+    },
+    "dimsIn": {
+      "value": [
+        45.5,
+        31.5,
+        25.5
+      ],
+      "source": "https://www.guavafamily.com/products/lotus-bassinet",
+      "note": "As a crib; as a bassinet it is 50 × 31 × 26 in"
+    },
+    "mattressIn": {
+      "value": [
+        41.5,
+        23.5
+      ],
+      "source": "https://www.guavafamily.com/products/lotus-bassinet",
+      "note": "Crib mattress; the bassinet is 29 × 21 in"
+    },
+    "mattressThickIn": {
+      "value": 1.4,
+      "source": "https://www.guavafamily.com/products/lotus-bassinet"
+    },
+    "hasWeightLimit": {
+      "value": false,
+      "source": "https://www.guavafamily.com/products/lotus-bassinet",
+      "note": "Guava says the crib has no weight limit; the bassinet stops at 18 lb"
+    },
+    "bassinetLimitLb": {
+      "value": 18,
+      "source": "https://www.guavafamily.com/products/lotus-bassinet"
+    },
+    "useLimit": {
+      "value": "Bassinet: baby reaches 18 lb, or can push up on hands and knees or sit unassisted. Crib: child can climb out",
+      "source": "https://www.guavafamily.com/products/lotus-bassinet",
+      "note": "The crib's limit is on Guava's crib page"
+    },
+    "ageRange": {
+      "value": "Newborn to 3+ years",
+      "source": "https://www.guavafamily.com/products/lotus-bassinet"
+    },
+    "bassinetIncluded": {
+      "value": true,
+      "source": "https://www.guavafamily.com/products/lotus-bassinet"
+    },
+    "mattressOnFloor": {
+      "value": true,
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib",
+      "note": "As a crib"
+    },
+    "carryBag": {
+      "value": "Backpack included",
+      "source": "https://www.guavafamily.com/products/lotus-bassinet"
+    },
+    "sheetIncluded": {
+      "value": false,
+      "source": "https://www.guavafamily.com/products/lotus-bassinet",
+      "note": "Only in the larger sets"
+    },
+    "includes": {
+      "value": "Crib frame, fabric, mattress, backpack, bassinet conversion kit",
+      "source": "https://www.guavafamily.com/products/lotus-bassinet"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://www.guavafamily.com/products/lotus-bassinet"
+    },
+    "materials": {
+      "value": "Aluminum frame; insulated padded mattress",
+      "source": "https://www.guavafamily.com/products/lotus-bassinet"
+    },
+    "warranty": {
+      "value": "2 years",
+      "source": "https://www.guavafamily.com/products/lotus-bassinet"
+    },
+    "priceUsd": {
+      "value": 449.9,
+      "source": "https://www.guavafamily.com/products/lotus-bassinet",
+      "note": "Guava's regular price; on sale when we checked",
+      "asOf": "2026-12-31"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.guavafamily.com/products/lotus-bassinet"
+    }
+  },
+  "conflicts": []
+}

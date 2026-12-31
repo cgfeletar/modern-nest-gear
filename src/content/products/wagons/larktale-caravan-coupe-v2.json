@@ -1,0 +1,118 @@
+{
+  "name": "Larktale Caravan Coupe V2 Stroller Wagon",
+  "brand": "Larktale",
+  "model": "Caravan Coupe V2",
+  "category": "wagons",
+  "subtype": "2-seat",
+  "summary": "A drop-down footwell for short legs and a handlebar that goes from 28 to 43 in for tall and short grown-ups. Each seat takes a kid up to 65 lb, and the rain cover is included.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/larktale-caravan-coupe-v2-compact-stroller-wagon/-/A-92613315"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/larktale-caravan-coupe-v2-stroller-wagon/52213/1965826"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 39.8,
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon"
+    },
+    "priceUsd": {
+      "value": 649.99,
+      "source": "https://www.larktale.com/",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        38,
+        25,
+        15
+      ],
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon",
+      "note": "Listed as 15 x 25 x 38"
+    },
+    "unfoldedIn": {
+      "value": [
+        49.5,
+        25,
+        42.5
+      ],
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon"
+    },
+    "seatLimitLb": {
+      "value": 65,
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon"
+    },
+    "totalLimitLb": {
+      "value": 152,
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon"
+    },
+    "ageRange": {
+      "value": "6 months+",
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon"
+    },
+    "handlebarMinIn": {
+      "value": 28,
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon"
+    },
+    "handlebarMaxIn": {
+      "value": 43,
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon"
+    },
+    "wheels": {
+      "value": "Rubber, non-flat",
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon"
+    },
+    "suspension": {
+      "value": "All wheels",
+      "source": "https://www.babylist.com/gp/larktale-caravan-coupe-v2-stroller-wagon/52213/1965826"
+    },
+    "canopyIncluded": {
+      "value": true,
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon"
+    },
+    "canopy": {
+      "value": "Two canopies with zip-out mesh panels",
+      "source": "https://www.babylist.com/gp/larktale-caravan-coupe-v2-stroller-wagon/52213/1965826"
+    },
+    "basketIncluded": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/larktale-caravan-coupe-v2-stroller-wagon/52213/1965826"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon"
+    },
+    "rainCover": {
+      "value": true,
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon",
+      "note": "Adapter sold separately"
+    },
+    "carSeatCompat": {
+      "value": "Maxi-Cosi, Nuna and Clek infant seats, with adapters sold separately",
+      "source": "https://larktale.com/products/caravan-coupe-v2-compact-stroller-wagon"
+    },
+    "includes": {
+      "value": "Sun canopies, stroller organizer, storage console, storage basket, cup holder, rain cover",
+      "source": "https://www.babylist.com/gp/larktale-caravan-coupe-v2-stroller-wagon/52213/1965826"
+    },
+    "warranty": {
+      "value": "2 years, limited",
+      "source": "https://www.babylist.com/gp/larktale-caravan-coupe-v2-stroller-wagon/52213/1965826"
+    }
+  },
+  "conflicts": []
+}

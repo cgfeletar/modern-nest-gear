@@ -1,0 +1,95 @@
+{
+  "name": "Nanit Pro",
+  "brand": "Nanit",
+  "model": "Pro Smart Baby Monitor",
+  "category": "baby-monitors",
+  "subtype": "Wi-Fi video",
+  "summary": "Everything lives in the app: video, two-way audio, a night light and white noise, no plan needed. The yearly plans add the sleep data and saved memories.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.nanit.com/products/nanit-pro-camera",
+  "retailers": [
+    {
+      "name": "Nanit",
+      "url": "https://www.nanit.com/products/nanit-pro-camera"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": false,
+      "source": "https://www.nanit.com/products/nanit-pro-camera",
+      "note": "Nanit says it works through the app and an internet connection"
+    },
+    "phoneApp": {
+      "value": true,
+      "source": "https://www.nanit.com/products/nanit-pro-camera"
+    },
+    "splitScreen": {
+      "value": true,
+      "source": "https://www.nanit.com/blogs/parent-confidently/nanit-insights-plan-guide",
+      "note": "2 kids at once, 3 on Android"
+    },
+    "encryption": {
+      "value": "256-bit AES",
+      "source": "https://www.nanit.com/products/nanit-pro-camera"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://www.nanit.com/products/nanit-pro-camera"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://www.nanit.com/blogs/parent-confidently/nanit-insights-plan-guide",
+      "note": "Sound and motion notifications"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://www.nanit.com/products/nanit-pro-camera",
+      "note": "Humidity too"
+    },
+    "sounds": {
+      "value": true,
+      "source": "https://www.nanit.com/products/nanit-pro-camera"
+    },
+    "nightLight": {
+      "value": true,
+      "source": "https://www.nanit.com/products/nanit-pro-camera"
+    },
+    "tracks": {
+      "value": "Breathing motion, when baby wears Breathing Wear",
+      "source": "https://www.nanit.com/blogs/parent-confidently/nanit-insights-plan-guide"
+    },
+    "hasPlan": {
+      "value": true,
+      "source": "https://www.nanit.com/blogs/parent-confidently/nanit-insights-plan-guide"
+    },
+    "planUsd": {
+      "value": 100,
+      "source": "https://www.nanit.com/blogs/parent-confidently/nanit-insights-plan-guide",
+      "note": "Sleep Plan; the Memories plan is $120 and Milestones is $300",
+      "asOf": "2026-12-31"
+    },
+    "withoutPlan": {
+      "value": "Breathing motion monitoring with Breathing Wear, two-way audio, night light and sounds, sound and motion alerts, temperature and humidity, care log, split screen, 2 users",
+      "source": "https://www.nanit.com/blogs/parent-confidently/nanit-insights-plan-guide"
+    },
+    "mount": {
+      "value": "Wall mount or floor stand, priced separately",
+      "source": "https://www.nanit.com/products/nanit-pro-camera"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://www.nanit.com/products/nanit-pro-camera"
+    },
+    "priceUsd": {
+      "value": 299,
+      "source": "https://www.nanit.com/products/nanit-pro-camera",
+      "note": "Wall mount version; the floor stand version is $349",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

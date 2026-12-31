@@ -1,0 +1,122 @@
+{
+  "name": "Baby Trend Expedition 2-in-1 Stroller Wagon",
+  "brand": "Baby Trend",
+  "model": "Expedition 2-in-1",
+  "category": "wagons",
+  "subtype": "2-seat",
+  "summary": "Flip the handle and it goes from pushed stroller to pulled wagon. Two seats, trays for you and the kids, and a list price near the low end of this page.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/baby-trend-expedition-2-in-1-stroller-wagon/-/A-86496377"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/baby-trend-expedition-2-in-1-stroller-wagon/23039/937833"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 37.88,
+      "source": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight"
+    },
+    "priceUsd": {
+      "value": 219.99,
+      "source": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        45,
+        26.25,
+        18.5
+      ],
+      "source": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight",
+      "note": "Listed as 26.25 x 45 x 18.5"
+    },
+    "unfoldedIn": {
+      "value": [
+        48,
+        26.25,
+        43
+      ],
+      "source": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight",
+      "note": "Listed as 26.25 x 48 x 43"
+    },
+    "seatLimitLb": {
+      "value": 55,
+      "source": "https://babytrend.com/cdn/shop/files/WG01XXXB_2L_040423.1_EX.pdf?v=4316118178864415850"
+    },
+    "totalLimitLb": {
+      "value": 110,
+      "source": "https://babytrend.com/cdn/shop/files/WG01XXXB_2L_040423.1_EX.pdf?v=4316118178864415850",
+      "note": "Includes accessories"
+    },
+    "ageRange": {
+      "value": "6 months+, sitting up unassisted",
+      "source": "https://babytrend.com/cdn/shop/files/WG01XXXB_2L_040423.1_EX.pdf?v=4316118178864415850"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight"
+    },
+    "pushAndPull": {
+      "value": true,
+      "source": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight"
+    },
+    "frontWheelIn": {
+      "value": 8,
+      "source": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight"
+    },
+    "rearWheelIn": {
+      "value": 11,
+      "source": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight"
+    },
+    "canopyIncluded": {
+      "value": true,
+      "source": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight"
+    },
+    "canopy": {
+      "value": "UPF 50+, with mosquito netting",
+      "source": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight"
+    },
+    "snackTray": {
+      "value": true,
+      "source": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight",
+      "note": "Adapter sold separately"
+    },
+    "carSeatCompat": {
+      "value": "With Baby Trend's stroller wagon adapter, sold separately",
+      "source": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight"
+    },
+    "materials": {
+      "value": "100% polyester",
+      "source": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://babytrend.com/cdn/shop/files/WG01XXXB_2L_040423.1_EX.pdf?v=4316118178864415850",
+  "addOns": [
+    {
+      "name": "Stroller Wagon Infant Car Seat Adapter",
+      "price": 59.99,
+      "source": "https://babytrend.com/products/expedition-2-in-1-stroller-wagon-liberty-midnight",
+      "asOf": "2026-12-31",
+      "neededFor": "To use an infant car seat"
+    }
+  ]
+}

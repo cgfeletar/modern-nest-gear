@@ -1,0 +1,108 @@
+{
+  "name": "Infant Optics DXR-8",
+  "brand": "Infant Optics",
+  "model": "DXR-8",
+  "category": "baby-monitors",
+  "subtype": "No-Wi-Fi video",
+  "summary": "The smaller Infant Optics: a 3.5 in screen, a remote-control camera and no internet. Room for up to 4 cameras if your family grows.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.infantoptics.com/product/dxr-8",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/infant-optics-video-baby-monitor-dxr-8/-/A-52918573"
+    },
+    {
+      "name": "Infant Optics",
+      "url": "https://www.infantoptics.com/product/dxr-8"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://www.infantoptics.com/product/dxr-8"
+    },
+    "rangeFt": {
+      "value": 700,
+      "source": "https://www.infantoptics.com/product/dxr-8",
+      "note": "Line of sight"
+    },
+    "maxCameras": {
+      "value": 4,
+      "source": "https://www.infantoptics.com/product/dxr-8"
+    },
+    "splitScreen": {
+      "value": false,
+      "source": "https://www.infantoptics.com/product/dxr-8",
+      "note": "Listed as single view"
+    },
+    "encryption": {
+      "value": "FHSS",
+      "source": "https://www.infantoptics.com/product/dxr-8"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://www.infantoptics.com/product/dxr-8"
+    },
+    "batteryHours": {
+      "value": 6,
+      "source": "https://www.target.com/p/infant-optics-video-baby-monitor-dxr-8/-/A-52918573",
+      "note": "From the brand's answer on Target: up to 6 hours screen on, or 10 hours standby"
+    },
+    "screenIn": {
+      "value": 3.5,
+      "source": "https://www.infantoptics.com/product/dxr-8"
+    },
+    "screenRes": {
+      "value": "QVGA",
+      "source": "https://www.infantoptics.com/product/dxr-8"
+    },
+    "panTilt": {
+      "value": true,
+      "source": "https://www.infantoptics.com/product/dxr-8"
+    },
+    "zoom": {
+      "value": "Digital, plus an optical zoom lens in the box",
+      "source": "https://www.infantoptics.com/product/dxr-8"
+    },
+    "nightVision": {
+      "value": "Automatic infrared, no visible red glow",
+      "source": "https://www.infantoptics.com/product/dxr-8"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://www.infantoptics.com/product/dxr-8"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://www.infantoptics.com/product/dxr-8",
+      "note": "Sound-activated LED bar"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://www.infantoptics.com/product/dxr-8"
+    },
+    "hasPlan": {
+      "value": false,
+      "source": "https://www.infantoptics.com/product/dxr-8",
+      "note": "Infant Optics says no cloud or subscription"
+    },
+    "includes": {
+      "value": "Parent monitor, camera, optical zoom lens, 2 power adapters, USB power cable, wall screw and anchor",
+      "source": "https://www.infantoptics.com/product/dxr-8"
+    },
+    "soldSeparately": {
+      "value": "Wide-angle lens, replacement battery",
+      "source": "https://www.infantoptics.com/product/dxr-8"
+    },
+    "warranty": {
+      "value": "1 year limited",
+      "source": "https://www.infantoptics.com/product/dxr-8"
+    }
+  },
+  "conflicts": []
+}

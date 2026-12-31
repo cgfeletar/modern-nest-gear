@@ -1,0 +1,97 @@
+{
+  "name": "Baby Trend Expedition LTE 2-in-1 Stroller Wagon",
+  "brand": "Baby Trend",
+  "model": "Expedition LTE 2-in-1",
+  "category": "wagons",
+  "subtype": "2-seat",
+  "summary": "The lighter Expedition, at 24.5 lb. The limits are lighter too: 45 lb per kid and 94 lb in all, bags and snacks included.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/baby-trend-expedition-lte-2-in-1-stroller-wagon/88155/3920152"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 24.5,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon"
+    },
+    "priceUsd": {
+      "value": 169.99,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        42,
+        27.5,
+        15.5
+      ],
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon",
+      "note": "Listed as 27.5 x 42 x 15.5"
+    },
+    "unfoldedIn": {
+      "value": [
+        39.75,
+        27.5,
+        40.88
+      ],
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon",
+      "note": "Listed as 27.5 x 39.75 x 40.88"
+    },
+    "seatLimitLb": {
+      "value": 45,
+      "source": "https://babytrend.com/cdn/shop/files/WG02XXXA_CW02XXXA_3L_092324.pdf?v=5471754621939575464"
+    },
+    "totalLimitLb": {
+      "value": 94,
+      "source": "https://babytrend.com/cdn/shop/files/WG02XXXA_CW02XXXA_3L_092324.pdf?v=5471754621939575464",
+      "note": "Includes accessories"
+    },
+    "ageRange": {
+      "value": "6 months+, sitting up unassisted",
+      "source": "https://babytrend.com/cdn/shop/files/WG02XXXA_CW02XXXA_3L_092324.pdf?v=5471754621939575464"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon"
+    },
+    "pushAndPull": {
+      "value": true,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon"
+    },
+    "frontWheelIn": {
+      "value": 7,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon"
+    },
+    "rearWheelIn": {
+      "value": 9,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon"
+    },
+    "canopyIncluded": {
+      "value": true,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon"
+    },
+    "canopy": {
+      "value": "Ratcheting, with extended visors",
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon",
+      "note": "2 for parents, 2 for kids"
+    },
+    "materials": {
+      "value": "100% polyester",
+      "source": "https://babytrend.com/collections/all/products/expedition-lte-2-in-1-stroller-wagon"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://babytrend.com/cdn/shop/files/WG02XXXA_CW02XXXA_3L_092324.pdf?v=5471754621939575464"
+}

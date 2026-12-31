@@ -1,0 +1,94 @@
+{
+  "name": "Motorola PIP1515 Connect",
+  "brand": "Motorola Nursery",
+  "model": "PIP1515 Connect",
+  "category": "baby-monitors",
+  "subtype": "Hybrid video",
+  "summary": "A 5 in screen that keeps going if your Wi-Fi drops, plus 1080p on your phone. Lullabies are built in, so you can save your voice.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://shop.motorolanursery.com/products/pip1515-connect",
+  "retailers": [
+    {
+      "name": "Motorola Nursery",
+      "url": "https://shop.motorolanursery.com/products/pip1515-connect"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip1515-connect",
+      "note": "Motorola says the screen keeps working if the Wi-Fi drops"
+    },
+    "phoneApp": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip1515-connect"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip1515-connect"
+    },
+    "batteryHours": {
+      "value": 17,
+      "source": "https://shop.motorolanursery.com/products/pip1515-connect",
+      "note": "The maker doesn't say if this is with the screen on"
+    },
+    "screenIn": {
+      "value": 5,
+      "source": "https://shop.motorolanursery.com/products/pip1515-connect"
+    },
+    "cameraRes": {
+      "value": "1080p",
+      "source": "https://shop.motorolanursery.com/products/pip1515-connect",
+      "note": "On your phone"
+    },
+    "panTilt": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip1515-connect"
+    },
+    "zoom": {
+      "value": "Remote zoom, amount not given",
+      "source": "https://shop.motorolanursery.com/products/pip1515-connect"
+    },
+    "nightVision": {
+      "value": "Yes, type not given",
+      "source": "https://shop.motorolanursery.com/products/pip1515-connect"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip1515-connect"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip1515-connect",
+      "note": "Cry, motion and sound"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip1515-connect",
+      "note": "Alerts in the app"
+    },
+    "sounds": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip1515-connect"
+    },
+    "tracks": {
+      "value": "Motion, sound, humidity",
+      "source": "https://shop.motorolanursery.com/products/pip1515-connect"
+    },
+    "hasPlan": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip1515-connect",
+      "note": "BeyondCry cry translation is an optional plan; no price on the page"
+    },
+    "priceUsd": {
+      "value": 169.99,
+      "source": "https://shop.motorolanursery.com/products/pip1515-connect",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

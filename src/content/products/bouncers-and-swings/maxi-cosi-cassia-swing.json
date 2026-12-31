@@ -1,0 +1,109 @@
+{
+  "name": "Maxi-Cosi Cassia Swing",
+  "brand": "Maxi-Cosi",
+  "model": "Cassia Swing",
+  "category": "bouncers-and-swings",
+  "subtype": "Swing",
+  "summary": "The seat turns all the way around, so your baby can face you wherever you've landed. Five speeds, a touch screen, and about 10 lb to carry.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://maxicosi.com/products/cassia-swing-sw128",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/maxi-cosi-cassia-swing/24646/1550996"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://maxicosi.com/products/cassia-swing-sw128"
+    },
+    "useLimit": {
+      "value": "Approximately 6 months, or when baby can sit up unassisted",
+      "source": "https://www.babylist.com/gp/maxi-cosi-cassia-swing/24646/1550996.md"
+    },
+    "ageRange": {
+      "value": "0 to approximately 6 months",
+      "source": "https://www.babylist.com/gp/maxi-cosi-cassia-swing/24646/1550996.md"
+    },
+    "dimsIn": {
+      "value": [
+        27,
+        28,
+        34.6
+      ],
+      "source": "https://www.babylist.com/gp/maxi-cosi-cassia-swing/24646/1550996.md"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://maxicosi.com/products/cassia-swing-sw128"
+    },
+    "weightLb": {
+      "value": 10,
+      "source": "https://maxicosi.com/products/cassia-swing-sw128",
+      "note": "Maxi-Cosi says about 10 lb"
+    },
+    "powered": {
+      "value": true,
+      "source": "https://maxicosi.com/products/cassia-swing-sw128",
+      "note": "Can start by itself when it senses motion"
+    },
+    "speeds": {
+      "value": 5,
+      "source": "https://maxicosi.com/products/cassia-swing-sw128"
+    },
+    "power": {
+      "value": "AC adapter",
+      "source": "https://www.babylist.com/gp/maxi-cosi-cassia-swing/24646/1550996.md"
+    },
+    "sounds": {
+      "value": "12 melodies and nature sounds",
+      "source": "https://maxicosi.com/products/cassia-swing-sw128"
+    },
+    "reclinePositions": {
+      "value": 2,
+      "source": "https://maxicosi.com/products/cassia-swing-sw128"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://maxicosi.com/products/cassia-swing-sw128"
+    },
+    "seatTurns": {
+      "value": true,
+      "source": "https://maxicosi.com/products/cassia-swing-sw128",
+      "note": "360°"
+    },
+    "newbornInsert": {
+      "value": "Removable newborn inlay",
+      "source": "https://maxicosi.com/products/cassia-swing-sw128"
+    },
+    "toyBar": {
+      "value": true,
+      "source": "https://maxicosi.com/products/cassia-swing-sw128",
+      "note": "Mobile with 2 felt toys"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://maxicosi.com/products/cassia-swing-sw128",
+      "note": "Inlay and cover"
+    },
+    "materials": {
+      "value": "100% recycled fabric",
+      "source": "https://maxicosi.com/products/cassia-swing-sw128"
+    },
+    "includes": {
+      "value": "Mobile with 2 felt toys, newborn inlay",
+      "source": "https://maxicosi.com/products/cassia-swing-sw128"
+    },
+    "priceUsd": {
+      "value": 199.99,
+      "source": "https://maxicosi.com/products/cassia-swing-sw128",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

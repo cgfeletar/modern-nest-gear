@@ -1,0 +1,122 @@
+{
+  "name": "UPPAbaby Remi V2 Playard",
+  "brand": "UPPAbaby",
+  "model": "Remi V2 Playard",
+  "category": "travel-cribs",
+  "subtype": "Standard",
+  "summary": "A pack and play with a bassinet for the early months and a changing station, both in the box. It opens with one hand, so the other can hold the baby.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://uppababy.com/at-home/playard/remi-v2/",
+  "retailers": [
+    {
+      "name": "Strolleria",
+      "url": "https://strolleria.com/products/uppababy-remi-v2-playard"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 24.6,
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "weightIncludes": {
+      "value": "Playard and mattress",
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "foldedIn": {
+      "value": [
+        14.2,
+        12.6,
+        28.4
+      ],
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "dimsIn": {
+      "value": [
+        42.1,
+        28.4,
+        29
+      ],
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "childHeightMaxIn": {
+      "value": 35,
+      "source": "https://back.uppababy.com/media/5b/f3/0e/1788959538/NA_1602-REM_RemiV2manual_090126.pdf?ts=1788959538"
+    },
+    "bassinetLimitLb": {
+      "value": 20,
+      "source": "https://back.uppababy.com/media/5b/f3/0e/1788959538/NA_1602-REM_RemiV2manual_090126.pdf?ts=1788959538"
+    },
+    "useLimit": {
+      "value": "Playard: child can climb out or reaches 35 in. Bassinet: baby starts to push up on hands and knees or reaches 20 lb",
+      "source": "https://back.uppababy.com/media/5b/f3/0e/1788959538/NA_1602-REM_RemiV2manual_090126.pdf?ts=1788959538"
+    },
+    "ageRange": {
+      "value": "From birth",
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "bassinetIncluded": {
+      "value": true,
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "changerIncluded": {
+      "value": true,
+      "source": "https://uppababy.com/at-home/playard/remi-v2/",
+      "note": "Up to 30 lb"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "carryBag": {
+      "value": "Storage bag included",
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "foldType": {
+      "value": "One-hand open",
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "includes": {
+      "value": "Playard, changing station, bassinet, mattress, storage bag",
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://back.uppababy.com/media/5b/f3/0e/1788959538/NA_1602-REM_RemiV2manual_090126.pdf?ts=1788959538",
+      "note": "Mattress pad; the manual says to spot clean the playard and bassinet fabric"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "warranty": {
+      "value": "3 years",
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://strolleria.com/products/uppababy-remi-v2-playard",
+      "note": "Strolleria's price; UPPAbaby's page doesn't show one",
+      "asOf": "2026-12-31"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://uppababy.com/at-home/playard/remi-v2/"
+    },
+    "replaces": {
+      "value": "Remi",
+      "source": "https://uppababy.com/at-home/playard/remi/"
+    },
+    "whatChanged": {
+      "value": "The changing station is included; it weighs 24.6 lb instead of 20 lb and is a bit larger, open and folded",
+      "source": "https://uppababy.com/at-home/playard/remi-v2/",
+      "note": "The first Remi's numbers are on its own UPPAbaby page"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://back.uppababy.com/media/5b/f3/0e/1788959538/NA_1602-REM_RemiV2manual_090126.pdf?ts=1788959538",
+  "previousVersion": "uppababy-remi"
+}

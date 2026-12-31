@@ -1,0 +1,133 @@
+{
+  "name": "Momcozy BM04",
+  "brand": "Momcozy",
+  "model": "BM04",
+  "category": "baby-monitors",
+  "subtype": "Hybrid video",
+  "summary": "A 5 in screen for home and an app for everywhere else, with up to 4 cameras. The screen can sleep until your baby makes a sound.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04",
+  "retailers": [
+    {
+      "name": "Momcozy",
+      "url": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    },
+    "phoneApp": {
+      "value": true,
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    },
+    "rangeFt": {
+      "value": 960,
+      "source": "https://momcozy.com/blogs/babycare/momcozy-baby-monitor-comparison"
+    },
+    "maxCameras": {
+      "value": 4,
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    },
+    "splitScreen": {
+      "value": true,
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04",
+      "note": "2 views"
+    },
+    "encryption": {
+      "value": "FHSS to the parent unit; AES-128 for app data",
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    },
+    "batteryHours": {
+      "value": 10,
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04",
+      "note": "Screen on the whole time"
+    },
+    "batteryEcoHours": {
+      "value": 20,
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04",
+      "note": "VOX mode"
+    },
+    "screenIn": {
+      "value": 5,
+      "source": "https://momcozy.com/blogs/babycare/momcozy-baby-monitor-comparison"
+    },
+    "soundActivated": {
+      "value": true,
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    },
+    "cameraRes": {
+      "value": "1080p",
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    },
+    "panTilt": {
+      "value": true,
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04",
+      "note": "350° pan, 110° tilt"
+    },
+    "zoom": {
+      "value": "4x",
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    },
+    "nightVision": {
+      "value": "Infrared",
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    },
+    "mount": {
+      "value": "Tabletop or wall",
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04",
+      "note": "With alerts"
+    },
+    "sounds": {
+      "value": true,
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04",
+      "note": "8 lullabies"
+    },
+    "hasPlan": {
+      "value": true,
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04",
+      "note": "Optional cloud storage"
+    },
+    "withoutPlan": {
+      "value": "The core monitoring features",
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    },
+    "localRecording": {
+      "value": true,
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04",
+      "note": "Card sold separately"
+    },
+    "includes": {
+      "value": "Parent unit, 1 camera",
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    },
+    "soldSeparately": {
+      "value": "microSD card, extra cameras",
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    },
+    "warranty": {
+      "value": "24 months",
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04"
+    },
+    "priceUsd": {
+      "value": 189.99,
+      "source": "https://momcozy.com/products/5-inch-dual-mode-smart-baby-monitor-bm04",
+      "note": "One camera",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

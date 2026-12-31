@@ -1,0 +1,110 @@
+{
+  "name": "WonderFold W2 Elite Pro Stroller Wagon",
+  "brand": "WonderFold",
+  "model": "W2 Elite Pro",
+  "category": "wagons",
+  "subtype": "2-seat",
+  "summary": "Two raised seats that recline, come out, and face in or out. It holds 200 lb in all and weighs 45.2 lb before anyone climbs in, so plan on lifting with your legs.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/wonderfold-wagon-w2-elite-pro-stroller-wagon/71174/2351345"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 45.2,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
+    },
+    "weightIncludes": {
+      "value": "With seats",
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
+    },
+    "priceUsd": {
+      "value": 499,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        44.5,
+        25,
+        20
+      ],
+      "source": "https://www.babylist.com/gp/wonderfold-wagon-w2-elite-pro-stroller-wagon/71174/2351345.md",
+      "note": "Listed as 25 W x 20 D x 44.5 H"
+    },
+    "unfoldedIn": {
+      "value": [
+        48,
+        25,
+        54
+      ],
+      "source": "https://www.babylist.com/gp/wonderfold-wagon-w2-elite-pro-stroller-wagon/71174/2351345.md"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
+    },
+    "totalLimitLb": {
+      "value": 200,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
+    },
+    "ageRange": {
+      "value": "6 months+",
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
+    },
+    "seatsRecline": {
+      "value": true,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
+    },
+    "seatsRemovable": {
+      "value": true,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
+    },
+    "seating": {
+      "value": "Face in or out",
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
+    },
+    "wheels": {
+      "value": "All-terrain; front wheels swivel or lock",
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
+    },
+    "brakes": {
+      "value": "Foot brake with red and green lock indicators",
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
+    },
+    "canopyIncluded": {
+      "value": true,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
+    },
+    "canopy": {
+      "value": "UPF 50+, removable, with roll-out shade and mesh",
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
+    },
+    "basketIncluded": {
+      "value": true,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
+    },
+    "includes": {
+      "value": "Seats with harness pads, wheels, canopy, rear basket, baseboard, pull strap",
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater"
+    },
+    "strollerStandard": {
+      "value": true,
+      "source": "https://wonderfold.com/products/w2-elite-pro-double-stroller-wagon-2-seater",
+      "note": "WonderFold lists ASTM F833-21"
+    }
+  },
+  "conflicts": []
+}

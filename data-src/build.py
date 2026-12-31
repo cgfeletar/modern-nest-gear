@@ -6,7 +6,11 @@ REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'src', 'co
 TODAY = '2026-12-06'
 RECALL_CHECKED = '2026-12-05'
 
+# Pack and plays that used to be listed as bassinets (Caitlyn, Dec 31, 2026). Their data is in travelcribs_1.py now.
+MOVED = {('bassinets', x) for x in ('uppababy-remi', 'uppababy-remi-v2', 'bugaboo-stardust', 'guava-lotus-bassinet-crib-bundle')}
+
 def write(slug, cat, d):
+    if (cat, slug) in MOVED: return
     src = d['sources']
     specs = {}
     for k, v in d['specs'].items():

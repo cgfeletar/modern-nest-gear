@@ -1,0 +1,111 @@
+{
+  "name": "Evenflo Pivot Xplore Dreamz Stroller Wagon",
+  "brand": "Evenflo",
+  "model": "Pivot Xplore Dreamz",
+  "category": "wagons",
+  "subtype": "2-seat",
+  "summary": "The Pivot Xplore with a bassinet insert in the box. Read the fine print on that name, though: the insert starts at 6 months, not birth.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/evenflo-pivot-xplore-dreamz-all-terrain-stroller-wagon-with-bassinet-insert/46023/1818728"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 37,
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+    },
+    "priceUsd": {
+      "value": 499.99,
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        39,
+        27.5,
+        21.5
+      ],
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon",
+      "note": "Listed as 27.5 W x 21.5 D x 39 H"
+    },
+    "unfoldedIn": {
+      "value": [
+        45,
+        27.5,
+        39
+      ],
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+    },
+    "seatLimitLb": {
+      "value": 55,
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+    },
+    "totalLimitLb": {
+      "value": 110,
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+    },
+    "childHeightMaxIn": {
+      "value": 39,
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+    },
+    "ageRange": {
+      "value": "6 months to 5 years",
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+    },
+    "wheels": {
+      "value": "All-terrain",
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+    },
+    "canopyIncluded": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+    },
+    "canopy": {
+      "value": "2 canopies",
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+    },
+    "basketIncluded": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+    },
+    "snackTray": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+    },
+    "carSeatCompat": {
+      "value": "Evenflo says it takes an infant car seat but doesn't list which ones",
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+    },
+    "takesBassinet": {
+      "value": true,
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon",
+      "note": "Insert included"
+    },
+    "bassinet": {
+      "value": "Bassinet insert included, for 6 months up to 33 lb",
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+    },
+    "includes": {
+      "value": "Wagon frame, 2 canopies, storage basket, bassinet insert, snack tray",
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+    },
+    "warranty": {
+      "value": "90 days, limited",
+      "source": "https://www.evenflo.com/products/pivot-xplore-dreamz-stroller-wagon"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "http://images.salsify.com/image/upload/s--N2zGTF8o--/xrjqnt37wcrxfpgblaxj.pdf"
+}

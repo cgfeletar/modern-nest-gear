@@ -1,0 +1,126 @@
+{
+  "name": "Nuna COVE aire go",
+  "brand": "Nuna",
+  "model": "COVE aire go",
+  "category": "travel-cribs",
+  "subtype": "Standard",
+  "summary": "Nuna's slim pack and play: 24.5 in wide, for rooms that are mostly bed. The bassinet and sheet are included, but there's no changer for it.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://nunababy.com/usa/all-products/cove-aire-go",
+  "retailers": [
+    {
+      "name": "Nuna",
+      "url": "https://nunababy.com/usa/all-products/cove-aire-go"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 22,
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go",
+      "note": "Without the bassinet, which adds about 2.6 lb"
+    },
+    "weightIncludes": {
+      "value": "Playard without the bassinet",
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go"
+    },
+    "foldedIn": {
+      "value": [
+        14.5,
+        10,
+        34.5
+      ],
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go"
+    },
+    "dimsIn": {
+      "value": [
+        40,
+        24.5,
+        30
+      ],
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go"
+    },
+    "hasWeightLimit": {
+      "value": true,
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go"
+    },
+    "weightLimitLb": {
+      "value": 30,
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go"
+    },
+    "childHeightMaxIn": {
+      "value": 35,
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go"
+    },
+    "bassinetLimitLb": {
+      "value": 15,
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go",
+      "note": "About 5 months"
+    },
+    "useLimit": {
+      "value": "Play yard: 30 lb or 35 in. Bassinet: 15 lb",
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go"
+    },
+    "bassinetIncluded": {
+      "value": true,
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go"
+    },
+    "changerIncluded": {
+      "value": false,
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go",
+      "note": "Nuna says there is no changer attachment"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/nuna-cove-aire-go-playard/25806/1297335"
+    },
+    "carryBag": {
+      "value": "Included",
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go"
+    },
+    "sheetIncluded": {
+      "value": true,
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go",
+      "note": "Organic cotton"
+    },
+    "includes": {
+      "value": "Playard, mattress, bassinet, organic cotton sheet, travel bag",
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go",
+      "note": "Mattress cover; dryer is fine too"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go"
+    },
+    "materials": {
+      "value": "Aluminum frame; GOTS organic cotton sheet",
+      "source": "https://nunababy.com/usa/all-products/cove-aire-go"
+    },
+    "priceUsd": {
+      "value": 400,
+      "source": "https://nunababy.com/usa/travel-in-home-gear/travel-cribs-playards",
+      "note": "Listed as from $400",
+      "asOf": "2026-10-24"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://nunababy.com/usa/travel-in-home-gear/travel-cribs-playards"
+    }
+  },
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Extra COVE sheet",
+      "price": 40,
+      "source": "https://nunababy.com/usa/travel-in-home-gear/travel-cribs-playards",
+      "asOf": "2026-10-24"
+    }
+  ]
+}

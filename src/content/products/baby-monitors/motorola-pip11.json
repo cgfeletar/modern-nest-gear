@@ -1,0 +1,66 @@
+{
+  "name": "Motorola PIP11",
+  "brand": "Motorola Nursery",
+  "model": "PIP11",
+  "category": "baby-monitors",
+  "subtype": "Audio",
+  "summary": "An audio monitor with extras: talk back, lullabies, a night light, and the room temperature on a little screen.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://shop.motorolanursery.com/products/pip11",
+  "retailers": [
+    {
+      "name": "Motorola Nursery",
+      "url": "https://shop.motorolanursery.com/products/pip11"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip11"
+    },
+    "rangeFt": {
+      "value": 1000,
+      "source": "https://shop.motorolanursery.com/products/pip11"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip11"
+    },
+    "batteryHours": {
+      "value": 10,
+      "source": "https://shop.motorolanursery.com/products/pip11",
+      "note": "Motorola doesn't say which mode"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip11"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip11",
+      "note": "Sound level indicators"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip11"
+    },
+    "sounds": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip11"
+    },
+    "nightLight": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip11"
+    },
+    "priceUsd": {
+      "value": 39.99,
+      "source": "https://shop.motorolanursery.com/products/pip11",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

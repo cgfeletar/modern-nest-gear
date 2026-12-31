@@ -1,0 +1,73 @@
+{
+  "name": "Baby Trend Sit N' Sway Portable Swing",
+  "brand": "Baby Trend",
+  "model": "Sit N' Sway Portable Swing",
+  "category": "bouncers-and-swings",
+  "subtype": "Swing",
+  "summary": "A 7.72 lb swing that runs on USB-C or batteries, with three speeds, eight melodies and a remote. Small swing, full entertainment system.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://babytrend.com/products/sit-n-sway-portable-swing",
+  "retailers": [
+    {
+      "name": "Baby Trend",
+      "url": "https://babytrend.com/products/sit-n-sway-portable-swing"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://babytrend.com/products/sit-n-sway-portable-swing"
+    },
+    "useLimit": {
+      "value": "Infant attempts to climb out (approximately 9 months) or has reached 20 lb, whichever comes first",
+      "source": "https://babytrend.com/products/sit-n-sway-portable-swing"
+    },
+    "ageRange": {
+      "value": "Up to 9 months",
+      "source": "https://babytrend.com/products/sit-n-sway-portable-swing"
+    },
+    "weightLb": {
+      "value": 7.72,
+      "source": "https://babytrend.com/products/sit-n-sway-portable-swing"
+    },
+    "powered": {
+      "value": true,
+      "source": "https://babytrend.com/products/sit-n-sway-portable-swing"
+    },
+    "speeds": {
+      "value": 3,
+      "source": "https://babytrend.com/products/sit-n-sway-portable-swing"
+    },
+    "power": {
+      "value": "USB-C adapter or 4 C batteries",
+      "source": "https://babytrend.com/products/sit-n-sway-portable-swing"
+    },
+    "sounds": {
+      "value": "8 melodies",
+      "source": "https://babytrend.com/products/sit-n-sway-portable-swing"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://babytrend.com/products/sit-n-sway-portable-swing"
+    },
+    "newbornInsert": {
+      "value": "Removable headrest",
+      "source": "https://babytrend.com/products/sit-n-sway-portable-swing"
+    },
+    "toyBar": {
+      "value": true,
+      "source": "https://babytrend.com/products/sit-n-sway-portable-swing",
+      "note": "Detachable, with 2 hanging toys"
+    },
+    "priceUsd": {
+      "value": 89.99,
+      "source": "https://babytrend.com/products/sit-n-sway-portable-swing",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

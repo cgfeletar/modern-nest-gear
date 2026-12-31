@@ -1,0 +1,109 @@
+{
+  "name": "Ingenuity ConvertMe Swing-2-Seat",
+  "brand": "Ingenuity",
+  "model": "ConvertMe Swing-2-Seat",
+  "category": "bouncers-and-swings",
+  "subtype": "Swing",
+  "summary": "A compact swing that also works as a still baby seat, with five speeds, vibration and 16 melodies and sounds. The cord is included. The wall plug is on you.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/ingenuity-convert-me-baby-swing-wynn/-/A-89298662"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+    },
+    "minWeightLb": {
+      "value": 6,
+      "source": "https://www.target.com/p/-/A-89298662"
+    },
+    "useLimit": {
+      "value": "Baby reaches 9 months or 20 lb, whichever comes first, or can sit up unassisted",
+      "source": "https://www.target.com/p/-/A-89298662"
+    },
+    "ageRange": {
+      "value": "0 to 9 months",
+      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+    },
+    "dimsIn": {
+      "value": [
+        31.1,
+        23.23,
+        26.38
+      ],
+      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn",
+      "note": "Ingenuity also lists it with the depth and height swapped"
+    },
+    "weightLb": {
+      "value": 10.87,
+      "source": "https://www.target.com/p/-/A-89298662"
+    },
+    "foldedIn": {
+      "value": [
+        23.23,
+        9,
+        28
+      ],
+      "source": "https://www.target.com/p/-/A-89298662"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-89298662"
+    },
+    "powered": {
+      "value": true,
+      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+    },
+    "speeds": {
+      "value": 5,
+      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+    },
+    "vibration": {
+      "value": true,
+      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+    },
+    "power": {
+      "value": "USB cord (wall adapter not included). 1 C battery for vibration, not included",
+      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+    },
+    "sounds": {
+      "value": "12 melodies and 4 nature sounds",
+      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.target.com/p/-/A-89298662"
+    },
+    "toyBar": {
+      "value": true,
+      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+    },
+    "materials": {
+      "value": "60% metal, 34% plastic, 6% fabric",
+      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+    },
+    "warranty": {
+      "value": "90 days limited",
+      "source": "https://www.target.com/p/-/A-89298662"
+    },
+    "includes": {
+      "value": "Toy bar with 2 toys, USB cord",
+      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+    },
+    "priceUsd": {
+      "value": 109.99,
+      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

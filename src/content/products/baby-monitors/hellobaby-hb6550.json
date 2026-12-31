@@ -1,0 +1,103 @@
+{
+  "name": "HelloBaby HB6550",
+  "brand": "HelloBaby",
+  "model": "HB6550",
+  "category": "baby-monitors",
+  "subtype": "No-Wi-Fi video",
+  "summary": "A 5 in screen, 8 lullabies and a camera that turns almost all the way around (355°). No Wi-Fi, app or subscription to deal with.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies",
+  "retailers": [
+    {
+      "name": "HelloBaby",
+      "url": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies"
+    },
+    "phoneApp": {
+      "value": false,
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies",
+      "note": "HelloBaby says no app is required"
+    },
+    "rangeFt": {
+      "value": 1000,
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies",
+      "note": "In open areas"
+    },
+    "encryption": {
+      "value": "FHSS",
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies"
+    },
+    "screenIn": {
+      "value": 5,
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies"
+    },
+    "soundActivated": {
+      "value": true,
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies"
+    },
+    "panTilt": {
+      "value": true,
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies",
+      "note": "355° pan, 120° tilt"
+    },
+    "zoom": {
+      "value": "Remote zoom, amount not given",
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies"
+    },
+    "nightVision": {
+      "value": "Infrared",
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies",
+      "note": "Sound wakes the screen"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies",
+      "note": "With alerts"
+    },
+    "sounds": {
+      "value": true,
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies",
+      "note": "8 lullabies"
+    },
+    "hasPlan": {
+      "value": false,
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies",
+      "note": "HelloBaby says no subscription is required"
+    },
+    "soldSeparately": {
+      "value": "Extra cameras",
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies"
+    },
+    "warranty": {
+      "value": "1 year; a 2-year option is offered",
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies"
+    },
+    "priceUsd": {
+      "value": 99.99,
+      "source": "https://www.hellobaby-monitor.com/products/hellobaby-video-monitor-with-5display-pan-tilt-zoom-video-baby-camera-no-wifi-night-vision-temperature-lullabies",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

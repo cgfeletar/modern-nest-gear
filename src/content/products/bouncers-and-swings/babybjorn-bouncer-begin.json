@@ -1,0 +1,71 @@
+{
+  "name": "BabyBjörn Bouncer Begin",
+  "brand": "BabyBjörn",
+  "model": "Bouncer Begin",
+  "category": "bouncers-and-swings",
+  "subtype": "Bouncer",
+  "summary": "BabyBjörn's lower-priced bouncer, for babies from 6.2 to 20 lb. It folds flat and skips the toddler years.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.babybjorn.com/products/baby-bouncers/bouncer-begin",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/babybjorn-bouncer-begin/85184/3517357"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-begin"
+    },
+    "minWeightLb": {
+      "value": 6.2,
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-begin"
+    },
+    "useLimit": {
+      "value": "Baby starts trying to sit up, or reaches 20 lb",
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-begin"
+    },
+    "ageRange": {
+      "value": "0 to 9 months",
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-begin"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-begin",
+      "note": "Folds flat"
+    },
+    "motion": {
+      "value": "Natural rocking motion",
+      "source": "https://www.babylist.com/gp/babybjorn-bouncer-begin/85184/3517357"
+    },
+    "toddlerSeat": {
+      "value": false,
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-begin",
+      "note": "BabyBjörn lists it for 0 to 9 months and up to 20 lb only"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-begin",
+      "note": "Warm, 104°F"
+    },
+    "materials": {
+      "value": "Brushed woven: 100% recycled polyester. Airy mesh: 100% polyester",
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-begin"
+    },
+    "warranty": {
+      "value": "10-year guarantee",
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-begin"
+    },
+    "priceUsd": {
+      "value": 209.99,
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-begin",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

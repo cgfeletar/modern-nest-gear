@@ -19,6 +19,10 @@ const highlights: Record<string, [string, 'min' | 'max', string][]> = {
   carriers: [['weightLb', 'min', 'Lightest'], ['waistIn', 'max', 'Widest waist fit']],
   bassinets: [['weightLimitLb', 'max', 'Highest weight limit']],
   'high-chairs': [['weightLb', 'min', 'Lightest']],
+  'travel-cribs': [['weightLb', 'min', 'Lightest']],
+  'baby-monitors': [['rangeFt', 'max', 'Longest range']],
+  'bouncers-and-swings': [['weightLb', 'min', 'Lightest']],
+  wagons: [['weightLb', 'min', 'Lightest'], ['totalLimitLb', 'max', 'Highest total limit']],
 };
 
 interface Props { cat: Category; view?: View }

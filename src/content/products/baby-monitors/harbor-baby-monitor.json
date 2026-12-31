@@ -1,0 +1,102 @@
+{
+  "name": "Harbor Baby Monitor",
+  "brand": "Harbor",
+  "model": "Camera and Monitor",
+  "category": "baby-monitors",
+  "subtype": "Hybrid video",
+  "summary": "The big-screen one: a 10.1 in monitor that shows up to 4 cameras at once and works with or without the internet. The price is also big-screen.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://harbor.co/products/harbor",
+  "retailers": [
+    {
+      "name": "Harbor",
+      "url": "https://harbor.co/products/harbor"
+    }
+  ],
+  "specs": {
+    "phoneApp": {
+      "value": true,
+      "source": "https://harbor.co/products/harbor",
+      "note": "Mac and Windows apps too"
+    },
+    "maxCameras": {
+      "value": 4,
+      "source": "https://harbor.co/products/harbor"
+    },
+    "splitScreen": {
+      "value": true,
+      "source": "https://harbor.co/products/harbor",
+      "note": "Up to 4 views"
+    },
+    "encryption": {
+      "value": "End-to-end encryption, mutual TLS",
+      "source": "https://harbor.co/products/harbor"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://harbor.co/products/harbor"
+    },
+    "batteryHours": {
+      "value": 12,
+      "source": "https://harbor.co/products/harbor",
+      "note": "Harbor says it depends on usage"
+    },
+    "screenIn": {
+      "value": 10.1,
+      "source": "https://harbor.co/products/harbor"
+    },
+    "cameraRes": {
+      "value": "2K",
+      "source": "https://harbor.co/products/harbor"
+    },
+    "nightVision": {
+      "value": "Infrared, 940 nm",
+      "source": "https://harbor.co/products/harbor"
+    },
+    "mount": {
+      "value": "Wall; floor stand adapter sold separately",
+      "source": "https://harbor.co/products/harbor"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://harbor.co/products/harbor",
+      "note": "You set the noise, motion and time thresholds"
+    },
+    "tracks": {
+      "value": "Motion, noise",
+      "source": "https://harbor.co/products/harbor"
+    },
+    "hasPlan": {
+      "value": true,
+      "source": "https://harbor.co/products/harbor",
+      "note": "AI alerts and sleep insights"
+    },
+    "withoutPlan": {
+      "value": "The core features",
+      "source": "https://harbor.co/products/harbor",
+      "note": "The plan is listed only by the month, at $14.99"
+    },
+    "includes": {
+      "value": "Camera, monitor, mobile app",
+      "source": "https://harbor.co/products/harbor"
+    },
+    "soldSeparately": {
+      "value": "Floor stand adapter",
+      "source": "https://harbor.co/products/harbor"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://harbor.co/products/harbor"
+    },
+    "priceUsd": {
+      "value": 499,
+      "source": "https://harbor.co/products/harbor",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

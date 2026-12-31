@@ -1,0 +1,115 @@
+{
+  "name": "Jeep Wrangler Deluxe 4 Seater Stroller Wagon",
+  "brand": "Jeep",
+  "model": "Wrangler Deluxe 4 Seater by Delta Children",
+  "category": "wagons",
+  "subtype": "4-seat",
+  "summary": "Four seats, 5-point harnesses and a large cooler bag that hooks on the front, back or side. At 56.7 lb, it's the tailgate of stroller wagons.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children",
+  "retailers": [
+    {
+      "name": "Delta Children",
+      "url": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/delta-children-jeep-wrangler-deluxe-4-seater-stroller-wagon/55786/2095381"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 56.7,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "priceUsd": {
+      "value": 599.99,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        43.5,
+        29.6,
+        29.6
+      ],
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "unfoldedIn": {
+      "value": [
+        44.5,
+        30.5,
+        49
+      ],
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children",
+      "note": "Delta also shows 42 x 30.25 x 51 on the same page"
+    },
+    "totalLimitLb": {
+      "value": 200,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "childHeightMaxIn": {
+      "value": 42,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "ageRange": {
+      "value": "6 months until 42 in tall",
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "frontWheelIn": {
+      "value": 8,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "rearWheelIn": {
+      "value": 12,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "wheels": {
+      "value": "Puncture-proof",
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "suspension": {
+      "value": "Shock-absorbing wheels",
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "canopyIncluded": {
+      "value": true,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "canopy": {
+      "value": "Removable, UV protection, roll-down mesh screens",
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children",
+      "note": "Adapter sold separately"
+    },
+    "carSeatCompat": {
+      "value": "With the Wagon 5-in-1 Car Seat Adapter, sold separately",
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    },
+    "includes": {
+      "value": "Large cooler bag",
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children"
+    }
+  },
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Wagon 5-in-1 Car Seat Adapter",
+      "price": 49.99,
+      "source": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-deluxe-4-seater-stroller-wagon-by-delta-children",
+      "asOf": "2026-12-31",
+      "neededFor": "To use an infant car seat"
+    }
+  ]
+}

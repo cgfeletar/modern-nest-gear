@@ -1,0 +1,109 @@
+{
+  "name": "Babysense HD S2",
+  "brand": "Babysense",
+  "model": "HD S2",
+  "category": "baby-monitors",
+  "subtype": "No-Wi-Fi video",
+  "summary": "Split screen without Wi-Fi: pair up to 4 cameras and watch two rooms at once. It has a night light and white noise too.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2",
+  "retailers": [
+    {
+      "name": "Babysense",
+      "url": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2"
+    },
+    "rangeFt": {
+      "value": 1000,
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-2-camera-baby-video-monitor"
+    },
+    "maxCameras": {
+      "value": 4,
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2"
+    },
+    "splitScreen": {
+      "value": true,
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2"
+    },
+    "encryption": {
+      "value": "FHSS",
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2"
+    },
+    "batteryHours": {
+      "value": 12,
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2",
+      "note": "Regular mode"
+    },
+    "batteryEcoHours": {
+      "value": 20,
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2",
+      "note": "ECO mode"
+    },
+    "screenIn": {
+      "value": 5,
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2"
+    },
+    "screenRes": {
+      "value": "720p",
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-2-camera-baby-video-monitor"
+    },
+    "soundActivated": {
+      "value": true,
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2"
+    },
+    "panTilt": {
+      "value": true,
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2"
+    },
+    "zoom": {
+      "value": "2x and 4x",
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-2-camera-baby-video-monitor"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-2-camera-baby-video-monitor"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-2-camera-baby-video-monitor",
+      "note": "With temperature alerts"
+    },
+    "sounds": {
+      "value": true,
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2"
+    },
+    "nightLight": {
+      "value": true,
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-2-camera-baby-video-monitor",
+      "note": "3 brightness levels"
+    },
+    "mount": {
+      "value": "Wall mounting set in the box",
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2"
+    },
+    "warranty": {
+      "value": "1 year, or 18 months if you register online",
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2"
+    },
+    "priceUsd": {
+      "value": 169.99,
+      "source": "https://www.babysensemonitors.com/products/hd-split-screen-video-baby-monitor-1-camera-hd-s2",
+      "note": "One camera",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

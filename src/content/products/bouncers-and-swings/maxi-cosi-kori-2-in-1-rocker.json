@@ -1,0 +1,78 @@
+{
+  "name": "Maxi-Cosi Kori 2-in-1 Rocker",
+  "brand": "Maxi-Cosi",
+  "model": "Kori 2-in-1 Rocker",
+  "category": "bouncers-and-swings",
+  "subtype": "Rocker",
+  "summary": "A rocker that folds flat, with three recline heights you change with one hand. All the fabric comes off for the washing machine, because of course it will need to.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.maxicosi.com/us-en/kori-2-in-1-rocker-bn108-mc-us-en.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/maxi-cosi-kori-2-in-1-rocker-classic-oat/-/A-90748860"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.maxicosi.com/us-en/kori-2-in-1-rocker-bn108-mc-us-en.html"
+    },
+    "minWeightLb": {
+      "value": 5,
+      "source": "https://www.target.com/p/-/A-90748860"
+    },
+    "useLimit": {
+      "value": "Baby starts trying to sit up, or has reached 20 lb, whichever comes first",
+      "source": "https://www.target.com/p/-/A-90748860"
+    },
+    "dimsIn": {
+      "value": [
+        16.5,
+        30,
+        19
+      ],
+      "source": "https://www.target.com/p/-/A-90748860"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://www.maxicosi.com/us-en/kori-2-in-1-rocker-bn108-mc-us-en.html",
+      "note": "Folds flat"
+    },
+    "weightLb": {
+      "value": 10,
+      "source": "https://www.target.com/p/-/A-90748860"
+    },
+    "reclinePositions": {
+      "value": 3,
+      "source": "https://www.maxicosi.com/us-en/kori-2-in-1-rocker-bn108-mc-us-en.html"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "https://www.target.com/p/-/A-90748860"
+    },
+    "newbornInsert": {
+      "value": "Removable newborn inlay",
+      "source": "https://www.maxicosi.com/us-en/kori-2-in-1-rocker-bn108-mc-us-en.html"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.maxicosi.com/us-en/kori-2-in-1-rocker-bn108-mc-us-en.html",
+      "note": "All the fabric comes off"
+    },
+    "warranty": {
+      "value": "1 year limited",
+      "source": "https://www.target.com/p/-/A-90748860"
+    },
+    "priceUsd": {
+      "value": 139.99,
+      "source": "https://www.maxicosi.com/us-en/kori-2-in-1-rocker-bn108-mc-us-en.html",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

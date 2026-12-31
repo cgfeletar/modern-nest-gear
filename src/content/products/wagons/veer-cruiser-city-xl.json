@@ -1,0 +1,163 @@
+{
+  "name": "Veer Cruiser City XL",
+  "brand": "Veer",
+  "model": "Cruiser City XL",
+  "category": "wagons",
+  "subtype": "4-seat",
+  "summary": "The City, stretched to four seats. It folds to the same 37 x 24 x 14 in as the Cruiser XL, with small wheels up front and big ones by the handle.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://goveer.com/products/cruiser-city-xl",
+  "retailers": [
+    {
+      "name": "REI",
+      "url": "https://www.rei.com/product/242802/veer-cruiser-city-xl-4-seater-stroller-wagon"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://babylist.com/gp/veer-cruiser-city-wagon-xl/61930/1883285"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 36.7,
+      "source": "https://goveer.com/products/cruiser-city-xl",
+      "note": "28.7 lb with the wheels off"
+    },
+    "weightIncludes": {
+      "value": "With wheels",
+      "source": "https://goveer.com/products/cruiser-city-xl"
+    },
+    "priceUsd": {
+      "value": 799,
+      "source": "https://goveer.com/products/cruiser-city-xl",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        37,
+        24,
+        14
+      ],
+      "source": "https://goveer.com/products/cruiser-city-xl",
+      "note": "9 in tall with the wheels off"
+    },
+    "unfoldedIn": {
+      "value": [
+        37,
+        24,
+        23
+      ],
+      "source": "https://goveer.com/products/cruiser-city-xl",
+      "note": "Body only; 28 in wide overall"
+    },
+    "seatLimitLb": {
+      "value": 55,
+      "source": "https://goveer.com/products/cruiser-city-xl"
+    },
+    "totalLimitLb": {
+      "value": 220,
+      "source": "https://support.goveer.com/en-US/cruiser-city-xl-544127",
+      "note": "For all the children"
+    },
+    "childHeightMaxIn": {
+      "value": 45,
+      "source": "https://support.goveer.com/en-US/cruiser-city-xl-544127"
+    },
+    "ageRange": {
+      "value": "6 months+; younger with the car seat adapter or Nap System",
+      "source": "https://support.goveer.com/en-US/cruiser-city-xl-544127"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "https://goveer.com/products/cruiser-city-xl"
+    },
+    "wheels": {
+      "value": "Knobby foam",
+      "source": "https://goveer.com/products/cruiser-city-xl"
+    },
+    "brakes": {
+      "value": "One-touch foot brake",
+      "source": "https://goveer.com/products/cruiser-city-xl"
+    },
+    "materials": {
+      "value": "Aluminum frame, water- and stain-resistant fabric sides",
+      "source": "https://goveer.com/products/cruiser-city-xl"
+    },
+    "suspension": {
+      "value": "Front",
+      "source": "https://goveer.com/products/cruiser-city-xl"
+    },
+    "frontWheelIn": {
+      "value": 8,
+      "source": "https://www.rei.com/product/242802/veer-cruiser-city-xl-4-seater-stroller-wagon"
+    },
+    "rearWheelIn": {
+      "value": 12,
+      "source": "https://www.rei.com/product/242802/veer-cruiser-city-xl-4-seater-stroller-wagon"
+    },
+    "strollerStandard": {
+      "value": true,
+      "source": "https://support.goveer.com/en-US/cruiser-city-xl-544127",
+      "note": "Veer says it is made to comply with ASTM F833"
+    },
+    "warranty": {
+      "value": "2 years",
+      "source": "https://support.goveer.com/en-US/cruiser-city-xl-544127"
+    },
+    "canopyIncluded": {
+      "value": false,
+      "source": "https://goveer.com/products/cruiser-city-xl",
+      "note": "Veer's box contents leave it out"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-city-xl",
+      "note": "2 cup holders"
+    },
+    "snackTray": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-city-xl"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-city-xl",
+      "note": "Adapter sold separately"
+    },
+    "carSeatCompat": {
+      "value": "Graco, Britax, UPPAbaby, Chicco, Cybex, Maxi-Cosi, Nuna, Clek and Peg Perego seats, one at a time, with the adapter for your brand (sold separately)",
+      "source": "https://goveer.com/products/infant-car-seat-adapter"
+    },
+    "takesBassinet": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-city-xl",
+      "note": "Nap System sold separately"
+    },
+    "bassinet": {
+      "value": "Nap System, sold separately: from birth until 20 lb or baby can push up on hands and knees",
+      "source": "https://goveer.com/products/cruiser-nap-system"
+    },
+    "includes": {
+      "value": "2 cup holders, 1 drink and snack tray",
+      "source": "https://goveer.com/products/cruiser-city-xl"
+    },
+    "soldSeparately": {
+      "value": "Infant car seat adapter, Nap System, travel bag, beach wheels",
+      "source": "https://goveer.com/products/cruiser-city-xl"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://goveer.com/cdn/shop/files/Cruiser_City_XL_EN_FR_Web_D01622303.pdf",
+  "addOns": [
+    {
+      "name": "Infant Car Seat Adapter",
+      "price": 79,
+      "source": "https://goveer.com/products/infant-car-seat-adapter",
+      "asOf": "2026-12-31",
+      "neededFor": "To use an infant car seat"
+    }
+  ]
+}

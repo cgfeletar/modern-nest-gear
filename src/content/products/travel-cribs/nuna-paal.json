@@ -1,0 +1,122 @@
+{
+  "name": "Nuna PAAL Playard",
+  "brand": "Nuna",
+  "model": "PAAL",
+  "category": "travel-cribs",
+  "subtype": "Standard",
+  "summary": "A travel-minded pack and play with a bassinet, a side door that zips open and a bug net, for babies with outdoor plans.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://nunababy.com/usa/paal-playard",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/nuna-paal-travel-crib-playard/55019/2046080"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 19.8,
+      "source": "https://nunababy.com/usa/paal-playard",
+      "note": "Without the bassinet, which adds about 0.6 lb"
+    },
+    "weightIncludes": {
+      "value": "Playard without the bassinet",
+      "source": "https://nunababy.com/usa/paal-playard"
+    },
+    "foldedIn": {
+      "value": [
+        13,
+        11,
+        28.5
+      ],
+      "source": "https://nunababy.com/usa/paal-playard"
+    },
+    "dimsIn": {
+      "value": [
+        40,
+        26,
+        28.5
+      ],
+      "source": "https://nunababy.com/usa/paal-playard"
+    },
+    "childHeightMaxIn": {
+      "value": 35,
+      "source": "https://nunababy.com/usa/paal-playard"
+    },
+    "bassinetLimitLb": {
+      "value": 15,
+      "source": "https://nunababy.com/usa/paal-playard"
+    },
+    "useLimit": {
+      "value": "Playard: child reaches 35 in. Bassinet: baby reaches 15 lb or can push up",
+      "source": "https://nunababy.com/usa/paal-playard"
+    },
+    "ageRange": {
+      "value": "From birth",
+      "source": "https://nunababy.com/usa/paal-playard"
+    },
+    "bassinetIncluded": {
+      "value": true,
+      "source": "https://nunababy.com/usa/paal-playard",
+      "note": "Removable"
+    },
+    "sideOpens": {
+      "value": true,
+      "source": "https://nunababy.com/usa/paal-playard",
+      "note": "One side, with a clip lock"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://nunababy.com/usa/paal-playard"
+    },
+    "carryBag": {
+      "value": "Travel bag with duffel handles",
+      "source": "https://nunababy.com/usa/paal-playard"
+    },
+    "sheetIncluded": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/nuna-paal-travel-crib-playard/55019/2046080",
+      "note": "Organic cotton"
+    },
+    "includes": {
+      "value": "Playard, mattress, bassinet, organic cotton sheet, insect net, travel bag",
+      "source": "https://www.babylist.com/gp/nuna-paal-travel-crib-playard/55019/2046080"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://nunababy.com/usa/paal-playard",
+      "note": "Mattress cover"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://nunababy.com/usa/paal-playard"
+    },
+    "warranty": {
+      "value": "2 years",
+      "source": "https://www.babylist.com/gp/nuna-paal-travel-crib-playard/55019/2046080"
+    },
+    "priceUsd": {
+      "value": 400,
+      "source": "https://nunababy.com/usa/travel-in-home-gear/travel-cribs-playards",
+      "note": "Listed as from $400",
+      "asOf": "2026-10-24"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://nunababy.com/usa/travel-in-home-gear/travel-cribs-playards"
+    }
+  },
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Extra PAAL sheet",
+      "price": 40,
+      "source": "https://nunababy.com/usa/travel-in-home-gear/travel-cribs-playards",
+      "asOf": "2026-10-24"
+    }
+  ]
+}

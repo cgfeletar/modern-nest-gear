@@ -1,0 +1,111 @@
+{
+  "name": "Baby Trend Lil' Snooze Deluxe II Nursery Center",
+  "brand": "Baby Trend",
+  "model": "Lil' Snooze Deluxe II Nursery Center",
+  "category": "travel-cribs",
+  "subtype": "Standard",
+  "summary": "A pack and play with a lot attached: full bassinet, changing table, and a napper with a canopy and two plush toys. The add-ons are done at about 3 months.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://babytrend.com/products/lil-snooze-deluxe-ii-nursery-center",
+  "retailers": [
+    {
+      "name": "Baby Trend",
+      "url": "https://babytrend.com/products/lil-snooze-deluxe-ii-nursery-center"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 27.56,
+      "source": "https://babytrend.com/products/lil-snooze-deluxe-ii-nursery-center",
+      "note": "Baby Trend doesn't say if this counts the bassinet, changer and napper"
+    },
+    "foldedIn": {
+      "value": [
+        9.5,
+        9.5,
+        29.5
+      ],
+      "source": "https://babytrend.com/products/lil-snooze-deluxe-ii-nursery-center"
+    },
+    "dimsIn": {
+      "value": [
+        42.25,
+        28.5,
+        31.13
+      ],
+      "source": "https://babytrend.com/products/lil-snooze-deluxe-ii-nursery-center"
+    },
+    "hasWeightLimit": {
+      "value": true,
+      "source": "https://babytrend.com/cdn/shop/files/PY86xxxC_2L_021925.pdf?v=7892311974217341860"
+    },
+    "weightLimitLb": {
+      "value": 30,
+      "source": "https://babytrend.com/cdn/shop/files/PY86xxxC_2L_021925.pdf?v=7892311974217341860"
+    },
+    "childHeightMaxIn": {
+      "value": 35,
+      "source": "https://babytrend.com/cdn/shop/files/PY86xxxC_2L_021925.pdf?v=7892311974217341860"
+    },
+    "bassinetLimitLb": {
+      "value": 15,
+      "source": "https://babytrend.com/cdn/shop/files/PY86xxxC_2L_021925.pdf?v=7892311974217341860"
+    },
+    "useLimit": {
+      "value": "Playard: child can climb out, reaches 35 in or 30 lb. Bassinet: 25 in, 15 lb or 3 months, whichever comes first",
+      "source": "https://babytrend.com/cdn/shop/files/PY86xxxC_2L_021925.pdf?v=7892311974217341860"
+    },
+    "ageRange": {
+      "value": "From birth; bassinet, changer and napper to 3 months",
+      "source": "https://babytrend.com/products/lil-snooze-deluxe-ii-nursery-center"
+    },
+    "bassinetIncluded": {
+      "value": true,
+      "source": "https://babytrend.com/products/lil-snooze-deluxe-ii-nursery-center",
+      "note": "Full size, removable"
+    },
+    "changerIncluded": {
+      "value": true,
+      "source": "https://babytrend.com/products/lil-snooze-deluxe-ii-nursery-center",
+      "note": "Flips away; to 15 lb or 3 months"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://babytrend.com/products/lil-snooze-deluxe-ii-nursery-center",
+      "note": "Two, with brakes"
+    },
+    "carryBag": {
+      "value": "Tote bag included",
+      "source": "https://babytrend.com/products/lil-snooze-deluxe-ii-nursery-center"
+    },
+    "includes": {
+      "value": "Playard, full bassinet, changing table, napper with canopy and two plush toys, tote bag",
+      "source": "https://babytrend.com/products/lil-snooze-deluxe-ii-nursery-center"
+    },
+    "coverWashable": {
+      "value": false,
+      "source": "https://babytrend.com/cdn/shop/files/PY86xxxC_2L_021925.pdf?v=7892311974217341860",
+      "note": "The manual says do not machine wash"
+    },
+    "materials": {
+      "value": "Polyester playard; polyurethane foam bassinet pad",
+      "source": "https://babytrend.com/products/lil-snooze-deluxe-ii-nursery-center"
+    },
+    "priceUsd": {
+      "value": 109.99,
+      "source": "https://babytrend.com/products/lil-snooze-deluxe-ii-nursery-center",
+      "note": "Regular price; on sale when we checked",
+      "asOf": "2026-12-31"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://babytrend.com/products/lil-snooze-deluxe-ii-nursery-center"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://babytrend.com/cdn/shop/files/PY86xxxC_2L_021925.pdf?v=7892311974217341860"
+}

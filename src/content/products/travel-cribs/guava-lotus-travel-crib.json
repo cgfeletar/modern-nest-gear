@@ -1,0 +1,117 @@
+{
+  "name": "Guava Lotus Travel Crib",
+  "brand": "Guava Family",
+  "model": "Lotus Travel Crib",
+  "category": "travel-cribs",
+  "subtype": "Travel",
+  "summary": "A travel crib that packs into a backpack, so your hands are free for everything else you're carrying. The mattress sits on the floor, and there's no weight limit.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.guavafamily.com/products/lotus-travel-crib",
+  "retailers": [
+    {
+      "name": "Guava Family",
+      "url": "https://www.guavafamily.com/products/lotus-travel-crib"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 15,
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib",
+      "note": "Including the carry bag"
+    },
+    "weightIncludes": {
+      "value": "Crib and backpack",
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib"
+    },
+    "foldedIn": {
+      "value": [
+        24,
+        12,
+        8
+      ],
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib",
+      "note": "In its backpack"
+    },
+    "dimsIn": {
+      "value": [
+        45.5,
+        31.5,
+        25.5
+      ],
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib"
+    },
+    "mattressIn": {
+      "value": [
+        41.5,
+        23.5
+      ],
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib"
+    },
+    "mattressThickIn": {
+      "value": 1.4,
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib"
+    },
+    "hasWeightLimit": {
+      "value": false,
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib",
+      "note": "Guava says there is no weight limit, because the floor holds the mattress"
+    },
+    "useLimit": {
+      "value": "Child can climb out",
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib"
+    },
+    "ageRange": {
+      "value": "Newborn to 3 years",
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib"
+    },
+    "bassinetIncluded": {
+      "value": false,
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib",
+      "note": "Not in Guava's list; it comes in the Lotus Bassinet bundle"
+    },
+    "mattressOnFloor": {
+      "value": true,
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib"
+    },
+    "carryBag": {
+      "value": "Backpack included",
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib"
+    },
+    "sheetIncluded": {
+      "value": false,
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib",
+      "note": "Only in the larger sets"
+    },
+    "includes": {
+      "value": "Crib frame, fabric, mattress, backpack",
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib"
+    },
+    "materials": {
+      "value": "Aluminum frame; insulated padded mattress",
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib"
+    },
+    "warranty": {
+      "value": "2 years",
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib"
+    },
+    "priceUsd": {
+      "value": 299.95,
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib",
+      "note": "Guava's regular price; on sale when we checked",
+      "asOf": "2026-12-31"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.guavafamily.com/products/lotus-travel-crib"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,126 @@
+{
+  "name": "Keenz VIVA 4 Stroller Wagon",
+  "brand": "Keenz",
+  "model": "VIVA 4-Passenger",
+  "category": "wagons",
+  "subtype": "4-seat",
+  "summary": "Four raised seats, face to face, with a 326 lb total limit for kids and gear. Pop the wheels off and the folded height drops from 17.7 to 8.3 in.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact",
+  "retailers": [
+    {
+      "name": "Keenz",
+      "url": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 55.1,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact"
+    },
+    "priceUsd": {
+      "value": 399.99,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        39.8,
+        30.9,
+        17.7
+      ],
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact",
+      "note": "With wheels. 37.8 x 27.2 x 8.3 with the wheels off"
+    },
+    "interiorIn": {
+      "value": [
+        33.5,
+        21.5,
+        17.3
+      ],
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact"
+    },
+    "seatLimitLb": {
+      "value": 55,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact"
+    },
+    "totalLimitLb": {
+      "value": 326,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact",
+      "note": "Children and gear"
+    },
+    "ageRange": {
+      "value": "6 months+",
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact"
+    },
+    "handlebarMaxIn": {
+      "value": 42.5,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact"
+    },
+    "pushAndPull": {
+      "value": true,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact"
+    },
+    "frontWheelIn": {
+      "value": 7.9,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact"
+    },
+    "rearWheelIn": {
+      "value": 11.2,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact"
+    },
+    "wheels": {
+      "value": "EVA foam",
+      "source": "https://keenz.us/pages/comparison-chart"
+    },
+    "brakes": {
+      "value": "Rear foot brake",
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact"
+    },
+    "seatsRecline": {
+      "value": false,
+      "source": "https://keenz.us/pages/comparison-chart",
+      "note": "Keenz's comparison chart leaves it out for the VIVA and lists it for the MOOV"
+    },
+    "seating": {
+      "value": "Face to face",
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact"
+    },
+    "canopyIncluded": {
+      "value": true,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact"
+    },
+    "canopy": {
+      "value": "Built-in mosquito netting and mesh side windows",
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact"
+    },
+    "basketIncluded": {
+      "value": true,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact",
+      "note": "Storage bin"
+    },
+    "snackTray": {
+      "value": true,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact",
+      "note": "Activity tray"
+    },
+    "includes": {
+      "value": "Canopy, seats, activity tray, storage bin",
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact"
+    },
+    "strollerStandard": {
+      "value": true,
+      "source": "https://keenz.us/products/keenz-viva-4-passenger-stroller-wagon-big-adventures-made-compact",
+      "note": "Keenz says it is tested to ASTM F833-21"
+    }
+  },
+  "conflicts": []
+}

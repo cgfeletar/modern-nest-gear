@@ -1,0 +1,101 @@
+{
+  "name": "Bombi Waggle Stroller Wagon",
+  "brand": "Bombi",
+  "model": "Waggle 2-Seater",
+  "category": "wagons",
+  "subtype": "2-seat",
+  "summary": "A 36.9 lb two-seater that folds down to 24 x 23 x 18 in, one of the smaller folded shapes here. It comes with two canopies and two parent cup holders, because coffee.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://bombigear.com/products/wagon",
+  "retailers": [
+    {
+      "name": "Bombi",
+      "url": "https://bombigear.com/products/wagon"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 36.9,
+      "source": "https://bombigear.com/products/wagon"
+    },
+    "priceUsd": {
+      "value": 399,
+      "source": "https://bombigear.com/products/wagon",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        24,
+        23,
+        18
+      ],
+      "source": "https://bombigear.com/products/wagon"
+    },
+    "unfoldedIn": {
+      "value": [
+        38.5,
+        24,
+        24
+      ],
+      "source": "https://bombigear.com/products/wagon"
+    },
+    "seatLimitLb": {
+      "value": 55,
+      "source": "https://bombigear.com/products/wagon"
+    },
+    "totalLimitLb": {
+      "value": 110,
+      "source": "https://bombigear.com/products/wagon"
+    },
+    "ageRange": {
+      "value": "6 months+",
+      "source": "https://bombigear.com/products/wagon"
+    },
+    "handlebarMinIn": {
+      "value": 34.25,
+      "source": "https://bombigear.com/products/wagon",
+      "note": "5 positions"
+    },
+    "handlebarMaxIn": {
+      "value": 41,
+      "source": "https://bombigear.com/products/wagon"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "https://bombigear.com/products/wagon"
+    },
+    "wheels": {
+      "value": "Off-road, never flat",
+      "source": "https://bombigear.com/products/wagon"
+    },
+    "canopyIncluded": {
+      "value": true,
+      "source": "https://bombigear.com/products/wagon"
+    },
+    "canopy": {
+      "value": "Two canopies",
+      "source": "https://bombigear.com/products/wagon"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://bombigear.com/products/wagon"
+    },
+    "includes": {
+      "value": "Frame, padded seats, two canopies, four wheels, two parent cup holders, two child cup holders",
+      "source": "https://bombigear.com/products/wagon"
+    },
+    "materials": {
+      "value": "Oeko-Tex certified fabric from 100% recycled materials",
+      "source": "https://bombigear.com/products/wagon"
+    },
+    "warranty": {
+      "value": "Limited lifetime",
+      "source": "https://bombigear.com/products/wagon"
+    }
+  },
+  "conflicts": []
+}

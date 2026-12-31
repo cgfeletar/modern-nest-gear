@@ -1,0 +1,111 @@
+{
+  "name": "Owlet Dream Sight",
+  "brand": "Owlet",
+  "model": "Dream Sight",
+  "category": "baby-monitors",
+  "subtype": "Wi-Fi video",
+  "summary": "Owlet's 2K camera, on its own with no sock. Live video, cry alerts and room temperature are free in the app; white noise takes a subscription.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://owletcare.com/products/dream-sight",
+  "retailers": [
+    {
+      "name": "Owlet",
+      "url": "https://owletcare.com/products/dream-sight"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": false,
+      "source": "https://owletcare.com/products/dream-sight",
+      "note": "Connects over Wi-Fi; Bluetooth is only for setup"
+    },
+    "phoneApp": {
+      "value": true,
+      "source": "https://owletcare.com/products/dream-sight"
+    },
+    "encryption": {
+      "value": "256-bit encryption with elliptic curve authentication",
+      "source": "https://owletcare.com/products/dream-sight"
+    },
+    "parentUnit": {
+      "value": false,
+      "source": "https://owletcare.com/products/dream-sight",
+      "note": "You watch in the app; Owlet's box list has no parent unit"
+    },
+    "cameraRes": {
+      "value": "2K HD",
+      "source": "https://owletcare.com/products/dream-sight"
+    },
+    "zoom": {
+      "value": "4x digital",
+      "source": "https://owletcare.com/products/dream-sight"
+    },
+    "nightVision": {
+      "value": "Yes, type not given",
+      "source": "https://owletcare.com/products/dream-sight"
+    },
+    "cameraBattery": {
+      "value": false,
+      "source": "https://owletcare.com/products/dream-sight",
+      "note": "Listed power source is USB-C with a wall adapter"
+    },
+    "mount": {
+      "value": "Flat surface, or wall with the included kit",
+      "source": "https://owletcare.com/products/dream-sight"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://owletcare.com/products/dream-sight"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://owletcare.com/products/dream-sight",
+      "note": "Cry, sound and motion"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://owletcare.com/products/dream-sight",
+      "note": "Humidity too"
+    },
+    "sounds": {
+      "value": true,
+      "source": "https://owletcare.com/products/dream-sight",
+      "note": "White noise needs an Owlet360 subscription"
+    },
+    "tracks": {
+      "value": "Sound, motion, humidity",
+      "source": "https://owletcare.com/products/dream-sight"
+    },
+    "hasPlan": {
+      "value": true,
+      "source": "https://owletcare.com/products/dream-sight"
+    },
+    "withoutPlan": {
+      "value": "Live 2K video, temperature and humidity, motion and sound alerts, cry detection",
+      "source": "https://owletcare.com/products/dream-sight",
+      "note": "Owlet360 is listed only by the month, at $9.99"
+    },
+    "includes": {
+      "value": "Camera, power adapter, wall mounting kit with cable guards, quick start guide",
+      "source": "https://owletcare.com/products/dream-sight"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://owletcare.com/products/dream-sight"
+    },
+    "releasedYear": {
+      "value": 2025,
+      "source": "https://investors.owletcare.com/news/news-details/2025/Owlet-Makes-Premium-Monitoring-Possible-for-Every-Family-With-New-Dream-Sight-Video-Monitor/default.aspx"
+    },
+    "priceUsd": {
+      "value": 99.99,
+      "source": "https://owletcare.com/products/dream-sight",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

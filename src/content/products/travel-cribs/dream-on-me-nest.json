@@ -1,0 +1,92 @@
+{
+  "name": "Dream On Me Nest Portable Playard",
+  "brand": "Dream On Me",
+  "model": "Nest Portable Play Yard",
+  "category": "travel-cribs",
+  "subtype": "Standard",
+  "summary": "A no-extras pack and play: four mesh sides, a folding mattress pad and a bag with a shoulder strap. No tools to set it up.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/dream-on-me-nest-portable-play-yard/-/A-89008373"
+    },
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 16.85,
+      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711",
+      "note": "The listing doesn't say what this counts"
+    },
+    "dimsIn": {
+      "value": [
+        40,
+        28,
+        27.5
+      ],
+      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711"
+    },
+    "hasWeightLimit": {
+      "value": true,
+      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711"
+    },
+    "weightLimitLb": {
+      "value": 30,
+      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711"
+    },
+    "childHeightMaxIn": {
+      "value": 35,
+      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711"
+    },
+    "useLimit": {
+      "value": "Child reaches 35 in or 30 lb, or can climb out, whichever comes first",
+      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711"
+    },
+    "bassinetIncluded": {
+      "value": false,
+      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711",
+      "note": "The store's list of what's included has only the pad and carry bag"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711",
+      "note": "All four"
+    },
+    "carryBag": {
+      "value": "Included, with a shoulder strap",
+      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711"
+    },
+    "includes": {
+      "value": "Playard, folding mattress pad, carry bag",
+      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711"
+    },
+    "warranty": {
+      "value": "6 months",
+      "source": "https://www.walmart.com/ip/Dream-On-Me-Nest-Portable-Play-Yard-in-Gray/566971711"
+    }
+  },
+  "conflicts": [
+    {
+      "spec": "weightLimitLb",
+      "otherValue": 25,
+      "source": "https://www.target.com/p/dream-on-me-nest-portable-play-yard/-/A-89008373"
+    },
+    {
+      "spec": "dimsIn",
+      "otherValue": [
+        40,
+        28,
+        24
+      ],
+      "source": "https://www.target.com/p/dream-on-me-nest-portable-play-yard/-/A-89008373"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "name": "Newton Baby Compact Travel Crib",
+  "brand": "Newton Baby",
+  "model": "Compact Travel Crib & Play Yard",
+  "category": "travel-cribs",
+  "subtype": "Travel",
+  "summary": "A 13 lb travel crib that Newton says is small enough for the overhead bin. The bag turns into a backpack, one side zips open, and the mattress core rinses in the tub.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.newtonbaby.com/products/compact-travel-crib",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/newton-baby-compact-travel-crib-play-yard/77343/2676784"
+    },
+    {
+      "name": "Newton Baby",
+      "url": "https://www.newtonbaby.com/products/compact-travel-crib"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 13,
+      "source": "https://www.newtonbaby.com/products/compact-travel-crib"
+    },
+    "foldedIn": {
+      "value": [
+        24,
+        10,
+        10
+      ],
+      "source": "https://www.newtonbaby.com/products/compact-travel-crib"
+    },
+    "dimsIn": {
+      "value": [
+        43.2,
+        29.5,
+        23.2
+      ],
+      "source": "https://www.babylist.com/gp/newton-baby-compact-travel-crib-play-yard/77343/2676784"
+    },
+    "mattressIn": {
+      "value": [
+        38,
+        24
+      ],
+      "source": "https://www.newtonbaby.com/products/compact-travel-crib",
+      "note": "Sleep surface"
+    },
+    "hasWeightLimit": {
+      "value": false,
+      "source": "https://www.babylist.com/gp/newton-baby-compact-travel-crib-play-yard/77343/2676784",
+      "note": "The Babylist listing says there is no weight limit, because the mattress rests on the floor"
+    },
+    "childHeightMaxIn": {
+      "value": 35,
+      "source": "https://www.babylist.com/gp/newton-baby-compact-travel-crib-play-yard/77343/2676784"
+    },
+    "bassinetIncluded": {
+      "value": false,
+      "source": "https://www.newtonbaby.com/products/compact-travel-crib",
+      "note": "Not in Newton's list of what's included"
+    },
+    "sideOpens": {
+      "value": true,
+      "source": "https://www.newtonbaby.com/products/compact-travel-crib"
+    },
+    "mattressOnFloor": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/newton-baby-compact-travel-crib-play-yard/77343/2676784"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.newtonbaby.com/products/compact-travel-crib"
+    },
+    "carryBag": {
+      "value": "Travel bag, converts from duffel to backpack",
+      "source": "https://www.newtonbaby.com/products/compact-travel-crib"
+    },
+    "carryOn": {
+      "value": true,
+      "source": "https://www.newtonbaby.com/products/compact-travel-crib",
+      "note": "Newton says it meets carry-on and overhead bin sizes"
+    },
+    "sheetIncluded": {
+      "value": true,
+      "source": "https://www.newtonbaby.com/products/compact-travel-crib",
+      "note": "Muslin cotton"
+    },
+    "includes": {
+      "value": "Crib, mattress, fitted sheet, travel bag",
+      "source": "https://www.newtonbaby.com/products/compact-travel-crib"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://www.newtonbaby.com/products/compact-travel-crib",
+      "note": "Mattress cover; the core rinses clean"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://www.newtonbaby.com/products/compact-travel-crib"
+    },
+    "materials": {
+      "value": "Steel frame, mesh sides, Wovenaire mattress core",
+      "source": "https://www.newtonbaby.com/products/compact-travel-crib"
+    },
+    "warranty": {
+      "value": "2 years",
+      "source": "https://www.newtonbaby.com/products/compact-travel-crib",
+      "note": "Another spot on the page says 12 months"
+    },
+    "priceUsd": {
+      "value": 199.99,
+      "source": "https://www.newtonbaby.com/products/compact-travel-crib",
+      "asOf": "2026-12-31"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.newtonbaby.com/products/compact-travel-crib"
+    }
+  },
+  "conflicts": []
+}

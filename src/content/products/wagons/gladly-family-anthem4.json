@@ -1,0 +1,106 @@
+{
+  "name": "Gladly Family Anthem4 Stroller Wagon",
+  "brand": "Gladly Family",
+  "model": "Anthem4 Deluxe",
+  "category": "wagons",
+  "subtype": "4-seat",
+  "summary": "Seats four and weighs 42 lb. It folds to 15 in tall but stays 41 x 30 in the other ways, so think pancake, not suitcase.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://gladlyfamily.com/products/anthem4%E2%84%A2-deluxe-4-seater-all-terrain-wagon-stroller-in-neonindigo",
+  "retailers": [
+    {
+      "name": "Gladly Family",
+      "url": "https://gladlyfamily.com/products/anthem4%E2%84%A2-deluxe-4-seater-all-terrain-wagon-stroller-in-neonindigo"
+    },
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/gladly-family-anthem4-wagon-stroller-special-edition-graphite/-/A-90642406"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 42,
+      "source": "https://gladlyfamily.com/products/anthem4%E2%84%A2-deluxe-4-seater-all-terrain-wagon-stroller-in-neonindigo"
+    },
+    "priceUsd": {
+      "value": 699.99,
+      "source": "https://gladlyfamily.com/products/anthem4%E2%84%A2-deluxe-4-seater-all-terrain-wagon-stroller-in-neonindigo",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        41,
+        30,
+        15
+      ],
+      "source": "https://gladlyfamily.com/products/anthem4%E2%84%A2-deluxe-4-seater-all-terrain-wagon-stroller-in-neonindigo"
+    },
+    "unfoldedIn": {
+      "value": [
+        41,
+        30,
+        22.5
+      ],
+      "source": "https://gladlyfamily.com/products/anthem4%E2%84%A2-deluxe-4-seater-all-terrain-wagon-stroller-in-neonindigo"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://gladlyfamily.com/products/anthem4%E2%84%A2-deluxe-4-seater-all-terrain-wagon-stroller-in-neonindigo"
+    },
+    "totalLimitLb": {
+      "value": 250,
+      "source": "https://gladlyfamily.com/products/anthem4%E2%84%A2-deluxe-4-seater-all-terrain-wagon-stroller-in-neonindigo"
+    },
+    "handlebarMaxIn": {
+      "value": 42.5,
+      "source": "https://gladlyfamily.com/products/anthem4%E2%84%A2-deluxe-4-seater-all-terrain-wagon-stroller-in-neonindigo"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://gladlyfamily.com/products/anthem4%E2%84%A2-deluxe-4-seater-all-terrain-wagon-stroller-in-neonindigo"
+    },
+    "wheels": {
+      "value": "All-terrain, never flat",
+      "source": "https://gladlyfamily.com/products/anthem4%E2%84%A2-deluxe-4-seater-all-terrain-wagon-stroller-in-neonindigo"
+    },
+    "canopyIncluded": {
+      "value": true,
+      "source": "https://gladlyfamily.com/products/anthem4%E2%84%A2-deluxe-4-seater-all-terrain-wagon-stroller-in-neonindigo"
+    },
+    "canopy": {
+      "value": "2 XL canopies",
+      "source": "https://gladlyfamily.com/products/anthem4%E2%84%A2-deluxe-4-seater-all-terrain-wagon-stroller-in-neonindigo"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://gladlyfamily.com/products/anthem4%E2%84%A2-deluxe-4-seater-all-terrain-wagon-stroller-in-neonindigo",
+      "note": "Adapter sold separately"
+    },
+    "carSeatCompat": {
+      "value": "With the Anthem Duo Adapter (sold separately, holds 2): Graco SnugLock 30 and 35, Nuna Pipa and Pipa Lite, UPPAbaby Mesa, Clek Liing, Chicco KeyFit 30 and 35, Chicco Fit2 and others",
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem-duo-adapter"
+    },
+    "materials": {
+      "value": "Welded aluminum frame",
+      "source": "https://gladlyfamily.com/products/anthem4%E2%84%A2-deluxe-4-seater-all-terrain-wagon-stroller-in-neonindigo"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://gladlyfamily.com/products/anthem4%E2%84%A2-deluxe-4-seater-all-terrain-wagon-stroller-in-neonindigo"
+    }
+  },
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Anthem Duo Adapter",
+      "price": 49.99,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem-duo-adapter",
+      "asOf": "2026-12-31",
+      "neededFor": "To use an infant car seat"
+    }
+  ]
+}

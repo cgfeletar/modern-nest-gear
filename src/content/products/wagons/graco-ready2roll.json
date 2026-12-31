@@ -1,0 +1,96 @@
+{
+  "name": "Graco Ready2Roll Stroller Wagon",
+  "brand": "Graco",
+  "model": "Ready2Roll",
+  "category": "wagons",
+  "subtype": "2-seat",
+  "summary": "Bring your Graco infant car seat: the adapters for most of them come with it. Two kids up to 50 lb each, two canopies, and a storage basket that comes off.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html",
+  "retailers": [
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/17565571601"
+    },
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/graco-baby-stroller-wagon-black/-/A-94415109"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 32.85,
+      "source": "https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html"
+    },
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://www.walmart.com/ip/17565571601",
+      "note": "Walmart's price; Graco's page doesn't show one",
+      "asOf": "2026-12-31"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html"
+    },
+    "totalLimitLb": {
+      "value": 100,
+      "source": "https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html"
+    },
+    "wheels": {
+      "value": "All-terrain, never flat",
+      "source": "https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html"
+    },
+    "suspension": {
+      "value": "Rear wheels",
+      "source": "https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html"
+    },
+    "brakes": {
+      "value": "One-tap foot brake",
+      "source": "https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html"
+    },
+    "canopyIncluded": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html"
+    },
+    "canopy": {
+      "value": "Two adjustable canopies, UV 50",
+      "source": "https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html"
+    },
+    "basketIncluded": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html",
+      "note": "Detachable"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html",
+      "note": "On the child tray"
+    },
+    "snackTray": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html",
+      "note": "Adapters included"
+    },
+    "carSeatCompat": {
+      "value": "Most Graco infant car seats, with the included adapters",
+      "source": "https://www.gracobaby.com/shop/strollers/stroller-wagon/graco-ready2roll-stroller-wagon/SP_4891089.html"
+    },
+    "warranty": {
+      "value": "1 year, limited",
+      "source": "https://www.walmart.com/ip/17565571601"
+    }
+  },
+  "conflicts": []
+}

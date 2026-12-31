@@ -1,0 +1,82 @@
+{
+  "name": "Graco Simple Sway",
+  "brand": "Graco",
+  "model": "Simple Sway Baby Swing",
+  "category": "bouncers-and-swings",
+  "subtype": "Swing",
+  "summary": "Side to side, six speeds, 15 songs and sounds. It holds babies up to 30 lb and runs on a plug or batteries, for when the good outlet is taken.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/simple-sway-baby-swing/SAP_2231531.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/graco-simple-sway-baby-swing-blythe/-/A-94810096"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 30,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/simple-sway-baby-swing/SAP_2231531.html"
+    },
+    "useLimit": {
+      "value": "Baby reaches the weight limit or tries to climb out",
+      "source": "https://www.gracobaby.com/baby-swing-guide.html",
+      "note": "Graco's swing guide, for its swings in general. Check the manual for yours"
+    },
+    "dimsIn": {
+      "value": [
+        31,
+        30,
+        38
+      ],
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/simple-sway-baby-swing/SAP_2231531.html"
+    },
+    "weightLb": {
+      "value": 14.42,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/simple-sway-baby-swing/SAP_2231531.html"
+    },
+    "powered": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/simple-sway-baby-swing/SAP_2231531.html"
+    },
+    "motion": {
+      "value": "Side to side",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/simple-sway-baby-swing/SAP_2231531.html"
+    },
+    "motions": {
+      "value": 1,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html"
+    },
+    "speeds": {
+      "value": 6,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/simple-sway-baby-swing/SAP_2231531.html"
+    },
+    "vibration": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/simple-sway-baby-swing/SAP_2231531.html",
+      "note": "2 settings"
+    },
+    "power": {
+      "value": "Plug-in or batteries",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/simple-sway-baby-swing/SAP_2231531.html"
+    },
+    "sounds": {
+      "value": "15 songs and nature sounds",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/simple-sway-baby-swing/SAP_2231531.html"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/simple-sway-baby-swing/SAP_2231531.html"
+    },
+    "priceUsd": {
+      "value": 139.99,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/simple-sway-baby-swing/SAP_2231531.html",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

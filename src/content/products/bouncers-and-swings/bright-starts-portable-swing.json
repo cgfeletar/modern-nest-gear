@@ -1,0 +1,90 @@
+{
+  "name": "Bright Starts Portable Swing",
+  "brand": "Bright Starts",
+  "model": "Portable Swing",
+  "category": "bouncers-and-swings",
+  "subtype": "Swing",
+  "summary": "Under 7 lb and battery powered, with six speeds and ten melodies. Stock up on C batteries: it takes four.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/bright-starts-portable-swing/-/A-94977021"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.target.com/p/-/A-94977021"
+    },
+    "useLimit": {
+      "value": "Baby starts trying to sit up or has reached 20 lb, whichever comes first",
+      "source": "https://www.target.com/p/-/A-94977021",
+      "note": "From an answer on the Target page"
+    },
+    "ageRange": {
+      "value": "0 to 9 months",
+      "source": "https://www.target.com/p/-/A-94977021"
+    },
+    "dimsIn": {
+      "value": [
+        29.13,
+        22.83,
+        26.77
+      ],
+      "source": "https://www.target.com/p/-/A-94977021"
+    },
+    "weightLb": {
+      "value": 6.95,
+      "source": "https://www.target.com/p/-/A-94977021"
+    },
+    "powered": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-94977021"
+    },
+    "speeds": {
+      "value": 6,
+      "source": "https://www.target.com/p/-/A-94977021"
+    },
+    "power": {
+      "value": "4 C batteries, not included",
+      "source": "https://www.target.com/p/-/A-94977021"
+    },
+    "sounds": {
+      "value": "10 melodies",
+      "source": "https://www.target.com/p/-/A-94977021"
+    },
+    "reclinePositions": {
+      "value": 2,
+      "source": "https://www.target.com/p/-/A-94977021"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.target.com/p/-/A-94977021"
+    },
+    "toyBar": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-94977021"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-94977021",
+      "note": "From an answer on the Target page. The care line says spot or wipe clean"
+    },
+    "warranty": {
+      "value": "90 days limited",
+      "source": "https://www.target.com/p/-/A-94977021"
+    },
+    "priceUsd": {
+      "value": 69.99,
+      "source": "https://www.target.com/p/-/A-94977021",
+      "note": "Target's price. We could not find one from the brand",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

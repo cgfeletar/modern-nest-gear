@@ -1,0 +1,82 @@
+{
+  "name": "Motorola VM75",
+  "brand": "Motorola Nursery",
+  "model": "VM75",
+  "category": "baby-monitors",
+  "subtype": "No-Wi-Fi video",
+  "summary": "A 5 in screen and a camera that pans, tilts and zooms, with no app to download. Motorola's pitch is basically: plug it in and carry on.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://shop.motorolanursery.com/products/vm75",
+  "retailers": [
+    {
+      "name": "Motorola Nursery",
+      "url": "https://shop.motorolanursery.com/products/vm75"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "phoneApp": {
+      "value": false,
+      "source": "https://shop.motorolanursery.com/products/vm75",
+      "note": "Motorola says no Wi-Fi, no app"
+    },
+    "rangeFt": {
+      "value": 1000,
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "encryption": {
+      "value": "FHSS wireless, private direct connection",
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "batteryHours": {
+      "value": 17,
+      "source": "https://shop.motorolanursery.com/products/vm75",
+      "note": "The maker doesn't say if this is with the screen on"
+    },
+    "screenIn": {
+      "value": 5,
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "panTilt": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "zoom": {
+      "value": "Remote zoom, amount not given",
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "nightVision": {
+      "value": "Yes, type not given",
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "sounds": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "priceUsd": {
+      "value": 69.99,
+      "source": "https://shop.motorolanursery.com/products/vm75",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

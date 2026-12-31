@@ -1,0 +1,110 @@
+{
+  "name": "Graco Soothe My Way Swing with Removable Rocker",
+  "brand": "Graco",
+  "model": "Soothe My Way Swing with Removable Rocker",
+  "category": "bouncers-and-swings",
+  "subtype": "Swing and bouncer",
+  "summary": "Eight motions in two directions at six speeds, for babies with opinions. The seat lifts off as a rocker for up to 18 lb.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/soothe-my-way-swing-with-removable-rocker/SAP_2137842.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/graco-soothe-my-way-baby-swing-with-removable-rocker-madden/-/A-82136118"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 25,
+      "source": "https://www.gracobaby.com/baby-swing-guide.html",
+      "note": "As a swing"
+    },
+    "minWeightLb": {
+      "value": 5.5,
+      "source": "https://www.gracobaby.com/baby-swing-guide.html"
+    },
+    "bouncerLimitLb": {
+      "value": 18,
+      "source": "https://www.gracobaby.com/baby-swing-guide.html",
+      "note": "Graco calls the lift-off seat a rocker"
+    },
+    "useLimit": {
+      "value": "Baby reaches the weight limit or tries to climb out",
+      "source": "https://www.gracobaby.com/baby-swing-guide.html",
+      "note": "Graco's swing guide, for its swings in general. Check the manual for yours"
+    },
+    "dimsIn": {
+      "value": [
+        25.5,
+        28,
+        35
+      ],
+      "source": "https://www.target.com/p/-/A-82136118"
+    },
+    "weightLb": {
+      "value": 22.53,
+      "source": "https://www.target.com/p/-/A-82136118"
+    },
+    "powered": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-82136118"
+    },
+    "motion": {
+      "value": "8 motions in 2 directions",
+      "source": "https://www.target.com/p/-/A-82136118"
+    },
+    "motions": {
+      "value": 8,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html"
+    },
+    "speeds": {
+      "value": 6,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html"
+    },
+    "vibration": {
+      "value": true,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html",
+      "note": "2 speeds"
+    },
+    "power": {
+      "value": "Plug-in, or 1 D battery (not included)",
+      "source": "https://www.target.com/p/-/A-82136118"
+    },
+    "sounds": {
+      "value": "10 melodies and 5 nature sounds",
+      "source": "https://www.target.com/p/-/A-82136118"
+    },
+    "reclinePositions": {
+      "value": 3,
+      "source": "https://www.target.com/p/-/A-82136118"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.target.com/p/-/A-82136118"
+    },
+    "toyBar": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-82136118",
+      "note": "Adjustable, with 2 soft toys"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-82136118",
+      "note": "Seat pad. The care line says spot or wipe clean"
+    },
+    "includes": {
+      "value": "AC adapter",
+      "source": "https://www.target.com/p/-/A-82136118"
+    },
+    "priceUsd": {
+      "value": 239.99,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,89 @@
+{
+  "name": "Owlet Cam 2",
+  "brand": "Owlet",
+  "model": "Cam 2",
+  "category": "baby-monitors",
+  "subtype": "Wi-Fi video",
+  "summary": "A 1080p camera on a magnetic base, with cry, sound and motion alerts in Owlet's free app. One catch: you can't change the angle from the app.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://owletcare.com/products/cam",
+  "retailers": [
+    {
+      "name": "Owlet",
+      "url": "https://owletcare.com/products/cam"
+    }
+  ],
+  "specs": {
+    "phoneApp": {
+      "value": true,
+      "source": "https://owletcare.com/products/cam"
+    },
+    "parentUnit": {
+      "value": false,
+      "source": "https://owletcare.com/products/cam",
+      "note": "You watch in the app; Owlet's box list has no parent unit"
+    },
+    "cameraRes": {
+      "value": "1080p",
+      "source": "https://owletcare.com/products/cam"
+    },
+    "panTilt": {
+      "value": false,
+      "source": "https://owletcare.com/products/cam",
+      "note": "Owlet says the angle can't be adjusted in the app"
+    },
+    "zoom": {
+      "value": "4x",
+      "source": "https://owletcare.com/products/cam"
+    },
+    "nightVision": {
+      "value": "Yes, adjusts automatically",
+      "source": "https://owletcare.com/products/cam"
+    },
+    "mount": {
+      "value": "Magnetic base or wall kit",
+      "source": "https://owletcare.com/products/cam"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://owletcare.com/products/cam"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://owletcare.com/products/cam",
+      "note": "Cry, sound and motion"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://owletcare.com/products/cam",
+      "note": "Humidity too"
+    },
+    "tracks": {
+      "value": "Sound, motion, humidity",
+      "source": "https://owletcare.com/products/cam"
+    },
+    "hasPlan": {
+      "value": true,
+      "source": "https://owletcare.com/pages/owlet360"
+    },
+    "withoutPlan": {
+      "value": "Live HD video and audio in the free app",
+      "source": "https://owletcare.com/products/cam",
+      "note": "Owlet360 is listed only by the month, at $9.99"
+    },
+    "includes": {
+      "value": "Cam 2, magnetic base, wall mounting kit, cable and cable guards",
+      "source": "https://owletcare.com/products/cam"
+    },
+    "priceUsd": {
+      "value": 159,
+      "source": "https://owletcare.com/products/cam",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

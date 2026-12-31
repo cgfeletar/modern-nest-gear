@@ -1,0 +1,114 @@
+{
+  "name": "Graco Pack 'n Play On the Go Playard",
+  "brand": "Graco",
+  "model": "Pack 'n Play On the Go Playard",
+  "category": "travel-cribs",
+  "subtype": "Standard",
+  "summary": "A basic pack and play with a full-size bassinet that folds up with it, plus a toy bar for the audience below.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-87095661"
+    },
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/527096355"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 21.21,
+      "source": "https://www.walmart.com/ip/527096355",
+      "note": "The listing doesn't say what this counts"
+    },
+    "foldedIn": {
+      "value": [
+        9,
+        8.5,
+        25.25
+      ],
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "dimsIn": {
+      "value": [
+        39.5,
+        28.25,
+        29
+      ],
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "hasWeightLimit": {
+      "value": true,
+      "source": "https://www.walmart.com/ip/527096355"
+    },
+    "weightLimitLb": {
+      "value": 30,
+      "source": "https://www.walmart.com/ip/527096355"
+    },
+    "bassinetLimitLb": {
+      "value": 15,
+      "source": "https://www.target.com/p/-/A-87095661",
+      "note": "From a Graco answer on Target"
+    },
+    "ageRange": {
+      "value": "0 to 2 years",
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "bassinetIncluded": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-87095661",
+      "note": "Full size, folds with the playard"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "carryBag": {
+      "value": "Included",
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "foldType": {
+      "value": "Push-button fold; feet and wheels fold in",
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "sheetIncluded": {
+      "value": false,
+      "source": "https://www.target.com/p/-/A-87095661",
+      "note": "Target says sheets are sold separately"
+    },
+    "includes": {
+      "value": "Playard, mattress, full-size bassinet, toy bar, carry bag",
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "soldSeparately": {
+      "value": "Sheets",
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "jpma": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "priceUsd": {
+      "value": 79.99,
+      "source": "https://www.walmart.com/ip/527096355",
+      "note": "Walmart's price; Graco's page couldn't be opened",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": [
+    {
+      "spec": "weightLb",
+      "otherValue": 18.96,
+      "source": "https://www.target.com/p/-/A-87095661"
+    }
+  ]
+}

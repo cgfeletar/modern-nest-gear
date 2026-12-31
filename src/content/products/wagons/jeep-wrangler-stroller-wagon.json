@@ -1,0 +1,104 @@
+{
+  "name": "Jeep Wrangler Stroller Wagon",
+  "brand": "Jeep",
+  "model": "Wrangler Stroller Wagon by Delta Children (60001)",
+  "category": "wagons",
+  "subtype": "2-seat",
+  "summary": "The Jeep that doesn't need gas. The infant car seat adapter comes in the box, which most wagons here charge extra for. It's 45.5 lb, so it's no lightweight.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-76429219"
+    },
+    {
+      "name": "Delta Children",
+      "url": "https://www.deltachildren.com/collections/wagons/products/jeep-wrangler-stroller-wagon"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 45.5,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon"
+    },
+    "priceUsd": {
+      "value": 319.99,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        38,
+        29,
+        22
+      ],
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon",
+      "note": "Listed as 29 W x 38 H x 22 D"
+    },
+    "unfoldedIn": {
+      "value": [
+        45,
+        29,
+        46
+      ],
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon",
+      "note": "With canopy; 35 in tall without it"
+    },
+    "seatLimitLb": {
+      "value": 55,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon"
+    },
+    "totalLimitLb": {
+      "value": 110,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon"
+    },
+    "ageRange": {
+      "value": "6 months+, or birth with the included adapter",
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon"
+    },
+    "wheels": {
+      "value": "Airless, all-terrain",
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon"
+    },
+    "suspension": {
+      "value": "Rear wheels",
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon"
+    },
+    "brakes": {
+      "value": "One-step parking brake",
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon"
+    },
+    "canopyIncluded": {
+      "value": true,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon"
+    },
+    "canopy": {
+      "value": "Removable, UV-blocking, with pull-down shades",
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon",
+      "note": "Adapter included"
+    },
+    "carSeatCompat": {
+      "value": "Adapter included. Graco SnugRide Click Connect 30, 35 and 40; Evenflo Nurture and Embrace; Britax B-Safe 35; Chicco KeyFit 30",
+      "source": "https://deltachildren.com/products/jeep-wrangler-stroller-wagon"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/60001-Jeep-Wrangler-Stroller-Wagon-IM-V18_11292022.pdf?v=1685998758"
+}

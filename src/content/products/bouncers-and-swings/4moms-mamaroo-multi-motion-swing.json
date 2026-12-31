@@ -1,0 +1,89 @@
+{
+  "name": "4moms MamaRoo Multi-Motion Baby Swing",
+  "brand": "4moms",
+  "model": "MamaRoo Multi-Motion Baby Swing",
+  "category": "bouncers-and-swings",
+  "subtype": "Swing",
+  "summary": "Five motions, five speeds, four sounds and an app. It plugs into the wall, so you can stop being the one who sways.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31",
+    "url": "https://www.cpsc.gov/Recalls/2022/4moms-Recalls-More-than-2-Million-MamaRoo-and-RockaRoo-Infant-Swings-and-Rockers-Due-to-Entanglement-and-Strangulation-Hazards-One-Death-Reported",
+    "note": "The August 2022 recall covers older MamaRoo versions 1.0 to 4.0 with a 3-point harness (models 4M-005, 1026 and 1037) and the RockaRoo (4M-012). CPSC says MamaRoo models with a 5-point harness are not included."
+  },
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 25,
+      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+    },
+    "useLimit": {
+      "value": "Baby reaches 25 lb or attempts to climb out (approximately 9 months), whichever comes first",
+      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+    },
+    "dimsIn": {
+      "value": [
+        20.97,
+        26.23,
+        33.59
+      ],
+      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+    },
+    "weightLb": {
+      "value": 15,
+      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+    },
+    "powered": {
+      "value": true,
+      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+    },
+    "motions": {
+      "value": 5,
+      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+    },
+    "speeds": {
+      "value": 5,
+      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+    },
+    "power": {
+      "value": "AC adapter, no batteries needed",
+      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+    },
+    "sounds": {
+      "value": "4 built-in sounds",
+      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+    },
+    "appControl": {
+      "value": true,
+      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743",
+      "note": "4moms app"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743",
+      "note": "Converts to 3-point"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743",
+      "note": "Target lists machine washable fabric, but its care line says spot or wipe clean"
+    },
+    "warranty": {
+      "value": "1 year limited",
+      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+    },
+    "priceUsd": {
+      "value": 269.99,
+      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743",
+      "note": "Target's list price. 4moms' own page would not load",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

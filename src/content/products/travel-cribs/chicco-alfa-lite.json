@@ -1,0 +1,114 @@
+{
+  "name": "Chicco Alfa Lite Travel Playard",
+  "brand": "Chicco",
+  "model": "Alfa Lite Lightweight Travel Playard",
+  "category": "travel-cribs",
+  "subtype": "Standard",
+  "summary": "A 12.5 lb pack and play that keeps it simple. The fabric comes off for the washing machine, and a fitted sheet is in the box.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.chiccousa.com/shop-our-products/playards/alfa-lite-lightweight-travel-playard/79656.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-94266882"
+    },
+    {
+      "name": "Chicco",
+      "url": "https://www.chiccousa.com/shop-our-products/playards/alfa-lite-lightweight-travel-playard/79656.html"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 12.5,
+      "source": "https://www.chiccousa.com/shop-our-products/playards/alfa-lite-lightweight-travel-playard/79656.html",
+      "note": "Chicco's assembled weight; the page also says 13 lb"
+    },
+    "foldedIn": {
+      "value": [
+        24,
+        9.5,
+        21
+      ],
+      "source": "https://www.target.com/p/-/A-94266882"
+    },
+    "dimsIn": {
+      "value": [
+        43,
+        29,
+        25
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/playards/alfa-lite-lightweight-travel-playard/79656.html"
+    },
+    "mattressIn": {
+      "value": [
+        38,
+        23.5
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/playards/alfa-lite-lightweight-travel-playard/79656.html"
+    },
+    "hasWeightLimit": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-94266882"
+    },
+    "weightLimitLb": {
+      "value": 30,
+      "source": "https://www.target.com/p/-/A-94266882"
+    },
+    "childHeightMaxIn": {
+      "value": 35,
+      "source": "https://www.chiccousa.com/shop-our-products/playards/alfa-lite-lightweight-travel-playard/79656.html"
+    },
+    "useLimit": {
+      "value": "Child is over 30 lb, reaches 35 in or can climb out",
+      "source": "https://www.target.com/p/-/A-94266882"
+    },
+    "bassinetIncluded": {
+      "value": false,
+      "source": "https://www.chiccousa.com/shop-our-products/playards/alfa-lite-lightweight-travel-playard/79656.html",
+      "note": "Not in Chicco's description; the Alfa Lite Nest is the one with a bassinet"
+    },
+    "carryBag": {
+      "value": "Zippered bag included",
+      "source": "https://www.chiccousa.com/shop-our-products/playards/alfa-lite-lightweight-travel-playard/79656.html"
+    },
+    "sheetIncluded": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/playards/alfa-lite-lightweight-travel-playard/79656.html"
+    },
+    "includes": {
+      "value": "Playard, waterproof mattress, fitted sheet, carry bag",
+      "source": "https://www.chiccousa.com/shop-our-products/playards/alfa-lite-lightweight-travel-playard/79656.html"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/playards/alfa-lite-lightweight-travel-playard/79656.html",
+      "note": "Playard fabric and sheet"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/playards/alfa-lite-lightweight-travel-playard/79656.html"
+    },
+    "jpma": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-94266882"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://www.target.com/p/-/A-94266882"
+    },
+    "priceUsd": {
+      "value": 149.99,
+      "source": "https://www.chiccousa.com/shop-our-products/playards/alfa-lite-lightweight-travel-playard/79656.html",
+      "asOf": "2026-12-31"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.chiccousa.com/shop-our-products/playards/alfa-lite-lightweight-travel-playard/79656.html"
+    }
+  },
+  "conflicts": []
+}
