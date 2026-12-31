@@ -310,3 +310,7 @@ for _p in PRODUCTS.values():
     _s = next(k for k, u in _p['sources'].items() if u == _p['productUrl'])
     for _f in ('pushAndPull', 'seatsRecline', 'seatsRemovable', 'oneHandFold', 'selfStanding', 'takesCarSeat', 'takesBassinet', 'basketIncluded', 'cupHolder', 'snackTray', 'rainCover'):
         _p['specs'].setdefault(_f, (False, _s, "Not mentioned on the maker's page, so we're assuming no"))
+
+# Gladly doesn't say, but buyers on its own page describe pushing and pulling, so no assumed no here.
+for _k in ('gladly-family-anthem2', 'gladly-family-anthem4'):
+    PRODUCTS[_k]['specs'].pop('pushAndPull')
