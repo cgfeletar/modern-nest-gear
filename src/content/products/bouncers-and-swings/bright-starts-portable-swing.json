@@ -82,7 +82,7 @@
     "priceUsd": {
       "value": 69.99,
       "source": "https://www.target.com/p/-/A-94977021",
-      "note": "Target's price. We could not find one from the brand",
+      "note": "Target's price",
       "asOf": "2026-12-31"
     }
   },

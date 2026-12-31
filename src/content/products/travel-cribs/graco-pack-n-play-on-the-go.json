@@ -100,7 +100,7 @@
     "priceUsd": {
       "value": 79.99,
       "source": "https://www.walmart.com/ip/527096355",
-      "note": "Walmart's price; Graco's page couldn't be opened",
+      "note": "Walmart's price",
       "asOf": "2026-12-31"
     }
   },

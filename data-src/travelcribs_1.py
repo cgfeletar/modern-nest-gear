@@ -13,7 +13,7 @@ PRODUCTS = {
    bassinetIncluded=(False,'w',"The store's list of what's included has only the playard and carry bag"),
    wheels=(True,'t','Locking'), carryBag=('Included','t'), foldType=('Push-button fold; feet and wheels fold in','t'),
    sheetIncluded=(False,'t','Target says sheets are not included'), includes=('Playard, carry bag','w'),
-   jpma=(True,'t'), warranty=('1 year','t'), priceUsd=(64.99,'w',"Walmart's price; Graco's page couldn't be opened",D)),
+   jpma=(True,'t'), warranty=('1 year','t'), priceUsd=(64.99,'w',"Walmart's price",D)),
   conflicts=[('weightLb',20.28,'w')]),
  'graco-pack-n-play-on-the-go': dict(
   name="Graco Pack 'n Play On the Go Playard", brand='Graco', model="Pack 'n Play On the Go Playard", subtype='Standard',
@@ -26,7 +26,7 @@ PRODUCTS = {
    bassinetIncluded=(True,'t','Full size, folds with the playard'), wheels=(True,'t'), carryBag=('Included','t'),
    foldType=('Push-button fold; feet and wheels fold in','t'), sheetIncluded=(False,'t','Target says sheets are sold separately'),
    includes=('Playard, mattress, full-size bassinet, toy bar, carry bag','t'), soldSeparately=('Sheets','t'),
-   jpma=(True,'t'), warranty=('1 year','t'), priceUsd=(79.99,'w',"Walmart's price; Graco's page couldn't be opened",D)),
+   jpma=(True,'t'), warranty=('1 year','t'), priceUsd=(79.99,'w',"Walmart's price",D)),
   conflicts=[('weightLb',18.96,'t')]),
  'graco-pack-n-play-travel-dome-lx': dict(
   name="Graco Pack 'n Play Travel Dome LX Playard", brand='Graco', model="Pack 'n Play Travel Dome LX Playard", subtype='Standard',
@@ -55,7 +55,7 @@ PRODUCTS = {
    ageRange=('0 to 2 years','t'), bassinetIncluded=(True,'t','Full-size bassinet and a portable one'), changerIncluded=(True,'t'),
    carryBag=('One for the playard, one for the portable bassinet','t'), sheetIncluded=(False,'t','Target says sheets are sold separately'),
    includes=('Playard, portable bassinet, changing table, storage organizer, two carry bags','t'), soldSeparately=('Sheets','t'),
-   warranty=('1 year','t'), priceUsd=(289.99,'t',"Target's price; Graco's page wasn't found",D))),
+   warranty=('1 year','t'), priceUsd=(289.99,'t',"Target's price",D))),
  'chicco-alfa-lite': dict(
   name='Chicco Alfa Lite Travel Playard', brand='Chicco', model='Alfa Lite Lightweight Travel Playard', subtype='Standard',
   summary="A 12.5 lb pack and play that keeps it simple. The fabric comes off for the washing machine, and a fitted sheet is in the box.",

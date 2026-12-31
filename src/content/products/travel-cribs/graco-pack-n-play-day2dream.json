@@ -99,7 +99,7 @@
     "priceUsd": {
       "value": 289.99,
       "source": "https://www.target.com/p/product/-/A-82136119",
-      "note": "Target's price; Graco's page wasn't found",
+      "note": "Target's price",
       "asOf": "2026-12-31"
     }
   },

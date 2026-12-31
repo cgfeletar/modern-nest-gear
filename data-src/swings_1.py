@@ -122,7 +122,7 @@ PRODUCTS = {
    dimsIn=([20.97,26.23,33.59],'tm'), weightLb=(15,'tm'), powered=(True,'tm'), motions=(5,'tm'), speeds=(5,'tm'), power=('AC adapter, no batteries needed','tm'),
    sounds=('4 built-in sounds','tm'), appControl=(True,'tm','4moms app'), harnessPoints=(5,'tm','Converts to 3-point'),
    machineWashable=(True,'tm','Target lists machine washable fabric, but its care line says spot or wipe clean'), warranty=('1 year limited','tm'),
-   priceUsd=(269.99,'tm',"Target's list price. 4moms' own page would not load",D))),
+   priceUsd=(269.99,'tm',"Target's list price",D))),
  'graco-simple-sway': dict(
   name='Graco Simple Sway', brand='Graco', model='Simple Sway Baby Swing', subtype='Swing',
   lastChecked=D, recallChecked=D,
@@ -224,7 +224,7 @@ PRODUCTS = {
   specs=dict(weightLimitLb=(20,'tb'), useLimit=('Baby starts trying to sit up or has reached 20 lb, whichever comes first','tb','From an answer on the Target page'), ageRange=('0 to 9 months','tb'),
    dimsIn=([29.13,22.83,26.77],'tb'), weightLb=(6.95,'tb'), powered=(True,'tb'), speeds=(6,'tb'), power=('4 C batteries, not included','tb'), sounds=('10 melodies','tb'),
    reclinePositions=(2,'tb'), harnessPoints=(5,'tb'), toyBar=(True,'tb'), machineWashable=(True,'tb','From an answer on the Target page. The care line says spot or wipe clean'),
-   warranty=('90 days limited','tb'), priceUsd=(69.99,'tb',"Target's price. We could not find one from the brand",D))),
+   warranty=('90 days limited','tb'), priceUsd=(69.99,'tb',"Target's price",D))),
  # ---------- Swing and bouncer ----------
  'graco-duetconnect-lx': dict(
   name='Graco DuetConnect LX Swing and Bouncer', brand='Graco', model='DuetConnect LX Swing and Bouncer', subtype='Swing and bouncer',
