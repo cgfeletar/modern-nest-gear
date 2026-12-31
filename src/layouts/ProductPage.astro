@@ -11,7 +11,7 @@ import SaveButton from '../components/SaveButton.astro';
 import CategoryIcon from '../components/CategoryIcon.astro';
 import JsonLd from '../components/JsonLd.astro';
 import { categoryBySlug, PRICE_GROUP, typeIcons } from '../lib/categories';
-import { getProducts, getPublishedLists, getVersionPair, productHref, bestHref, formatValue, formatWithUnit, fullDate, fieldOf, usd, type Product } from '../lib/catalog';
+import { getProducts, getPublishedLists, getVersionPair, inView, productHref, bestHref, formatValue, formatWithUnit, fullDate, fieldOf, usd, type Product } from '../lib/catalog';
 import { compareHref, getComparisons } from '../lib/compare';
 import { compatibleHref, getCompatible } from '../lib/compatible';
 
@@ -38,12 +38,35 @@ const statText = (f: (typeof stats)[number]) => {
   return BRIEF.has(f.key) ? text.replace(/\s*\([^)]*\)/g, '').trim() : text;
 };
 const views = (cat.views ?? []).filter((v) => v.includes(p));
+// Where each number sits among the products it's listed with: a double is measured against doubles, an infant seat against infant seats.
+const inCategory = await getProducts(p.category);
+const peers = views[0] ? inView(inCategory, views[0]) : inCategory;
+const peerName = views[0] ? views[0].name.toLowerCase() : cat.plural;
+const scaleOf = (f: (typeof stats)[number]) => {
+  if (f.type === 'text' || f.type === 'bool') return undefined;
+  // Sizes compare by the room they take: floor space for furniture, volume for something folded.
+  const ends = (v: unknown): [number, number] | undefined => {
+    if (typeof v === 'number') return [v, v];
+    if (!Array.isArray(v)) return undefined;
+    if (f.type === 'range') return [v[0], v[1]];
+    const room = (f.key === 'footprintIn' ? v.slice(0, 2) : v).reduce((a: number, b: number) => a * b, 1);
+    return [room, room];
+  };
+  const all = peers.map((x) => ends(x.data.specs[f.key]?.value)).filter((x) => x !== undefined);
+  const own = ends(p.specs[f.key].value)!;
+  const min = Math.min(...all.map((x) => x[0])), max = Math.max(...all.map((x) => x[1]));
+  if (all.length < 5 || min === max) return undefined;
+  const at = (n: number) => Math.round(((n - min) / (max - min)) * 1000) / 10;
+  const size = f.type === 'dims';
+  return { from: at(own[0]), to: at(own[1]), low: size ? 'Smallest' : formatValue({ ...f, type: 'number' }, min), high: size ? 'Largest' : formatValue({ ...f, type: 'number' }, max) };
+};
+const hasScale = stats.some((f) => scaleOf(f));
 const lists = (await getPublishedLists(p.category)).filter(({ products }) => products.some((x) => x.id === product.id));
 const comparisons = await getComparisons({ product });
 const fits = await getCompatible(product);
 const pair = await getVersionPair(product);
 const newer = pair && pair.newer.id !== product.id ? pair.newer : undefined;
-const siblings = (await getProducts(p.category)).filter((x) => x.id !== product.id && x.id !== pair?.newer.id && x.id !== pair?.older.id);
+const siblings = inCategory.filter((x) => x.id !== product.id && x.id !== pair?.newer.id && x.id !== pair?.older.id);
 const similar = [...siblings.filter((x) => x.data.subtype === p.subtype), ...siblings.filter((x) => x.data.subtype !== p.subtype)].slice(0, 3);
 const tableFields = cat.fields.filter((f) => f.table && f.type !== 'bool').slice(0, 3);
 const price = p.specs.priceUsd;
@@ -95,9 +118,10 @@ const productLd = {
       </div>
       {stats.length > 0 && (
         <div class="stats">
-          {stats.map((f) => <Stat label={f.short ?? f.label} value={statText(f)} unit={f.unit === 'years' ? 'years' : f.unit} words={f.type === 'text'} />)}
+          {stats.map((f) => <Stat label={f.short ?? f.label} value={statText(f)} unit={f.unit === 'years' ? 'years' : f.unit} words={f.type === 'text'} scale={scaleOf(f)} />)}
         </div>
       )}
+      {hasScale && <p class="small muted scale-note">Each bar runs from the lowest to the highest of the {peers.length} {peerName} we list.</p>}
       {p.recall.status !== 'open' && (
         <Fragment>
           {price && (
@@ -211,6 +235,7 @@ const productLd = {
     .stats { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
     .stats > :global(:last-child:nth-child(odd)) { grid-column: auto; }
   }
+  .scale-note { margin: -0.5rem 0 0; }
   .newer, .gone { margin: 0.75rem 0 0; }
   .gone { color: var(--color-muted); display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
   .gone p { margin: 0; }

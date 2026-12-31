@@ -5,6 +5,7 @@ import Base from '../layouts/Base.astro';
 import CategoryIcon from '../components/CategoryIcon.astro';
 import { categories } from '../lib/categories';
 import { getProducts, getPublishedLists, bestHref, productHref } from '../lib/catalog';
+import { compareHref, getComparisons } from '../lib/compare';
 import site from '../data/site.json';
 import home from '../data/home.json';
 
@@ -62,6 +63,7 @@ const standouts = (home.standouts as Standout[]).flatMap((s): Shown[] => {
   return best ? [{ label: s.label, value: best.value, unit: s.unit, text: best.product.data.name, href: productHref(best.product) }] : [];
 });
 
+const comparisons = await getComparisons();
 const specCount = all.reduce((t, p) => t + Object.keys(p.data.specs).length, 0);
 // Rows hold 2 wide tiles or 3 narrow ones; pick how many lead wide so no row is left half empty.
 const wideCount = [0, 4, 2][cats.length % 3];
@@ -162,6 +164,32 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
     </section>
   )}
 
+  <section class="wrap section" aria-labelledby="start-h">
+    <div class="section-head">
+      <h2 id="start-h">{home.startHeading}</h2>
+      <p class="muted">{home.startLede}</p>
+    </div>
+    <div class="start">
+      <a class="card registry" href="/registry">
+        <span class="registry-art" aria-hidden="true">
+          {cats.flatMap(({ img }) => (img ? [<Image src={img} alt="" widths={[160, 320]} sizes="10rem" />] : []))}
+        </span>
+        <span class="list-title">{home.registryTitle}</span>
+        <span class="muted">{home.registryText}</span>
+        <span class="small count">Open the checklist <span aria-hidden="true">→</span></span>
+      </a>
+      {comparisons.length > 0 && (
+        <div class="card versus">
+          <h3>{home.compareTitle}</h3>
+          <p class="muted">{home.compareText}</p>
+          <ul role="list">
+            {comparisons.map(({ compare: x }) => <li><a class="chip" href={compareHref(x)}>{x.data.a.short} vs. {x.data.b.short}</a></li>)}
+          </ul>
+        </div>
+      )}
+    </div>
+  </section>
+
   <section class="wrap section pin-wrap">
     <div class="pin card">
       <div>
@@ -212,7 +240,7 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
   .tile-art :global(img:not(.category-icon)) { width: 100%; height: 100%; object-fit: cover; }
   .tile-art :global(img) { transition: transform 300ms var(--ease); }
   .tile:hover .tile-art :global(img) { transform: translateY(-4px); }
-  .tile-label { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.25rem 1rem; padding: 1rem 1.25rem 1.125rem; border-top: 1px solid var(--color-line); }
+  .tile-label { display: flex; flex-direction: column; gap: 0.25rem; padding: 1rem 1.25rem 1.125rem; border-top: 1px solid var(--color-line); }
   .tile-name { font-family: var(--font-display); font-size: 1.5rem; }
   .tile-meta { color: var(--color-muted); }
   .tint-sage { background: #E4E8DF; }
@@ -237,6 +265,14 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
   .list-title { font-family: var(--font-display); font-size: 1.5rem; line-height: 1.2; }
   .count { color: var(--color-primary); font-weight: 500; margin-top: auto; padding-top: 0.5rem; }
 
+  .start { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+  .registry, .versus { padding: 1.5rem; display: flex; flex-direction: column; gap: 0.5rem; }
+  .registry-art { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; margin-bottom: 0.75rem; }
+  .registry-art :global(img) { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--radius); }
+  .versus h3 { margin: 0; font-size: 1.5rem; line-height: 1.2; letter-spacing: 0; }
+  .versus p { margin: 0 0 0.75rem; }
+  .versus ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.625rem; }
+
   .pin-wrap { padding-bottom: clamp(3.5rem, 2rem + 4vw, 6rem); }
   .pin { display: flex; flex-wrap: wrap; gap: 1rem 3rem; align-items: center; justify-content: space-between; padding: 1.75rem 2rem; background: var(--color-surface-soft); }
   .pin-h { font-size: 1.625rem; margin: 0 0 0.25rem; }
@@ -249,7 +285,7 @@ const tints = ['tint-sage', 'tint-match', 'tint-soft', 'tint-match', 'tint-sage'
     .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .tile, .tile-wide { grid-column: span 1; }
     .tile-wide { grid-column: span 2; }
-    .band-grid { grid-template-columns: 1fr; }
+    .band-grid, .start { grid-template-columns: minmax(0, 1fr); }
   }
   /* Below this the picture is shorter than the hero, so its top branches would sit behind the headline: fade them out. */
   @media (max-width: 66rem) {

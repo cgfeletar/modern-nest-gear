@@ -1,7 +1,7 @@
 ---
 // The latest version next to the one before it: only the specs that differ. Shown on both product pages.
 import { categoryBySlug } from '../lib/categories';
-import { formatWithUnit, getVersionPair, productHref, type Product } from '../lib/catalog';
+import { dimsLabel, formatWithUnit, getVersionPair, productHref, type Product } from '../lib/catalog';
 interface Props { product: Product }
 const { product } = Astro.props;
 const pair = await getVersionPair(product);
@@ -33,7 +33,7 @@ const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
         <tbody>
           {differ.map((f) => (
             <tr>
-              <th scope="row">{f.short ?? f.label}{f.dims && <span class="dims">{f.dims}</span>}</th>
+              <th scope="row">{f.short ?? f.label}{f.dims && <span class="dims">{dimsLabel(f)}</span>}</th>
               {[pair.newer, pair.older].map((v) => (
                 <td class="num">{text(f, v)}<a class="src" href={v.data.specs[f.key].source} rel="nofollow noopener" target="_blank" title={`Source: ${host(v.data.specs[f.key].source)}`}><span class="visually-hidden">Source for {v.data.name} {f.label.toLowerCase()}</span></a>{v.data.specs[f.key].note && <span class="note">{v.data.specs[f.key].note}</span>}</td>
               ))}

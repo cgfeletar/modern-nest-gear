@@ -73,7 +73,7 @@
       { "id": "cribs", "name": "Crib", "href": "/best/cribs-for-small-spaces", "linkText": "All cribs 41 in or shorter", "note": "Length × width. Minis take a mini mattress." },
       { "id": "bassinets", "name": "Bassinet", "href": "/bassinets", "linkText": "All bassinet sizes", "note": "Length × width, on its stand or legs." },
       { "id": "high-chairs", "name": "High chair", "href": "/best/narrow-high-chairs", "linkText": "All high chairs 24 in or narrower", "note": "Width × depth, for chairs that stand on the floor. Makers don't always count the tray. Hook-ons and boosters take no floor at all." },
-      { "id": "strollers", "name": "Stroller, folded", "href": "/strollers/single", "linkText": "All folded sizes", "note": "Length × width × height, ranked by total folded size. Some travel strollers start at 6 months without an add-on, so check the age range." }
+      { "id": "strollers", "name": "Stroller, folded", "href": "/strollers/single", "linkText": "All folded sizes", "note": "Longest side first, ranked by total folded size. Some travel strollers start at 6 months without an add-on, so check the age range." }
     ]
   },
   "timeline": {

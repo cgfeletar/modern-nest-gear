@@ -5,9 +5,10 @@ Read project rules A to D in `CLAUDE.md` first. The short version: every value h
 1. **Find the sources.** Manufacturer spec page or manual first. A major retailer listing only for values the manufacturer doesn't publish. If a source lists metric only, store the value converted to inches or pounds to one decimal and add `"note": "Listed as 88 cm"` so the original stays traceable.
 2. **Check recalls.** Search cpsc.gov/Recalls for the brand and model. Record the date in `recall.checkedAt`. An open recall needs `recall.url`.
 3. **Create the file** at `src/content/products/<category>/<brand-model>.json` (lowercase, dashes). Copy `src/content/products/strollers/thule-urban-glide-3.json` as a template. Spec keys must match the category's fields in `src/lib/categories.ts`; the build fails on an unknown key, a wrong type, or a missing source.
-4. **Leave out anything you can't source.** A missing spec shows as a dash. Never fill a gap from memory or a review site.
+4. **Leave out anything you can't source.** A missing spec shows as a dash in the tables and in the "Not found yet" line on the product page. Never fill a gap from memory or a review site.
 5. **Disagreements.** The brand wins. If the brand states the value, use it and record no conflict, whatever retailers say (the build fails otherwise). Only when the brand says nothing and retailers disagree, keep the clearest-labeled value and add the other to `conflicts` with its source. Anything you couldn't settle goes in `docs/check-these.md`.
    For limits (weight, height, age, basket), open the brand's manual PDF and link it with `manualUrl`. Manuals rarely give the product's own weight or size; the brand's product or support page usually does. `weightLb` never includes accessories (project rule L).
+   For a stroller's `ageRange`, also add the wording to `src/data/short-ages.json` with a short starting age ("3 months+, birth with add-on"). Without it the table shows the full text.
 6. **Summary.** One or two sentences in the brief's voice, from the specs only: no claims about how it rides, feels or holds up.
 7. **Retailers.** The first retailer is the main store button ("See at Target"). Once Amazon Associates is approved, use tagged links.
 8. **Run** `npm run verify` and look at the product page screenshot.

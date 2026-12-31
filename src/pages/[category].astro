@@ -2,7 +2,6 @@
 import Base from '../layouts/Base.astro';
 import CategoryListing from '../layouts/CategoryListing.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import Stat from '../components/Stat.astro';
 import JsonLd from '../components/JsonLd.astro';
 import CategoryIcon from '../components/CategoryIcon.astro';
 import { categories, categoryBySlug } from '../lib/categories';
@@ -57,10 +56,7 @@ const itemList = {
         <div class="intro">
           <h1>{cat.name}, compared by the numbers</h1>
           <p class="lede">{products.length} {cat.plural}. {cat.intro}</p>
-        </div>
-        <div class="stats">
-          <Stat label={`${cat.name} listed`} value={String(products.length)} />
-          <Stat label="Specs last checked" value={monthYear(lastChecked)} />
+          <p class="small muted checked">Specs last checked {monthYear(lastChecked)}.</p>
         </div>
       </section>
 
@@ -137,7 +133,7 @@ const itemList = {
   .hero { display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-end; justify-content: space-between; }
   .intro { flex: 1 1 32rem; max-width: 40rem; }
   .intro p { margin: 0; }
-  .stats { flex: 0 1 28rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+  .intro .checked { margin-top: 0.5rem; }
   .views { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 1.25rem; }
   .view-card { display: flex; flex-direction: column; gap: 0.75rem; padding: 2rem; color: var(--color-ink); text-decoration: none; transition: border-color var(--dur) var(--ease), background-color var(--dur) var(--ease); }
   .view-card:hover { border-color: var(--color-sage); background: #FFFEFB; }

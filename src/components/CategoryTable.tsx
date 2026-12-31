@@ -1,75 +1,95 @@
-import { useMemo, useState, useSyncExternalStore, type CSSProperties } from 'react';
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type CSSProperties } from 'react';
 import { getSaved, noneSaved, subscribe, toggleSaved } from '../lib/saved';
 import './CategoryTable.css';
 
 // The sortable, filterable spec table on each category page. Rendered on the
 // server first (so every row is in the HTML), then made interactive.
-// Every column has a filter: ranges for numbers, max L/W/H for sizes,
+// Every column has a filter: ranges for numbers, a space to fit in for sizes,
 // yes/no for features, and a word search for text specs.
 
 type Kind = 'number' | 'range' | 'dims' | 'bool' | 'text';
 type Raw = number | boolean | string | number[];
+type Answer = 'yes' | 'no' | 'unknown';
 
-export interface Column { key: string; label: string; unit?: string; kind: Kind; dims?: string }
+export interface Column {
+  key: string; label: string; unit?: string; kind: Kind; dims?: string;
+  /** The sides come longest first, and the filter tries the size every way round. */
+  anyWay?: boolean;
+  /** Blank for most products here, so it starts hidden. */
+  sparse?: boolean;
+  /** A limit from the maker: never cut short. */
+  limit?: boolean;
+  /** Holds long sentences, so it gets a wider column. */
+  wide?: boolean;
+}
 export interface Row {
   href: string;
   name: string;
   subtype: string;
   recall: boolean;
   cells: Record<string, { text: string; sort?: number | string; raw: Raw }>;
-  matches: Record<string, boolean>;
+  matches: Record<string, Answer>;
+  /** Columns that don't apply to this kind of product, so a blank there is a no, not an unknown. */
+  na: string[];
   buy?: { name: string; url: string };
   /** Set when there's a newer version or it's discontinued. */
   old?: string;
 }
 /** `specs` are the columns to tint while the filter is on. */
 export interface FilterDef { id: string; label: string; specs: string[] }
+export interface SortDef { spec: string; dir: 'asc' | 'desc'; label: string }
 interface Props {
   noun: string;
   columns: Column[];
-  /** Columns kept on the phone cards, in order. The rest only show there while filtered on. */
+  /** Columns kept on the phone cards, in order. The rest only show there while filtered or sorted on. */
   cardSpecs: string[];
   /** Already in the order the table opens in. */
   rows: Row[];
   filters: FilterDef[];
+  /** The phone "Sort by" menu. */
+  sorts: SortDef[];
 }
 
 // One value per filter field. Empty string means "not set".
 type FieldState = Record<string, string>;
 
-const num = (s: string) => (s.trim() === '' ? undefined : Number(s));
-const words = (s: string) => s.toLowerCase().split(/\s+/).filter(Boolean);
+/** Filters shown before "More filters". */
+const TOP_FILTERS = 8;
 
-function passes(col: Column, raw: Raw | undefined, f: FieldState): boolean {
-  const set = Object.entries(f).filter(([, v]) => v !== '');
-  if (set.length === 0) return true;
-  if (raw === undefined) return false; // a filter is on and we have no sourced value
+const num = (s: string) => (s.trim() === '' || Number.isNaN(Number(s)) ? undefined : Number(s));
+const words = (s: string) => s.toLowerCase().split(/\s+/).filter(Boolean);
+const dimNames = (c: Column) => (c.dims ?? 'L × W × H').split('×').map((s) => s.trim());
+
+function passes(col: Column, row: Row, f: FieldState): Answer {
+  if (Object.values(f).every((v) => v === '')) return 'yes';
+  const raw = row.cells[col.key]?.raw;
+  if (raw === undefined) return row.na.includes(col.key) ? 'no' : 'unknown';
+  const yes = (ok: boolean): Answer => (ok ? 'yes' : 'no');
   switch (col.kind) {
     case 'number':
     case 'range': {
       const v = Array.isArray(raw) ? raw : [raw as number, raw as number];
       const min = num(f.min ?? ''), max = num(f.max ?? '');
-      if (min !== undefined && !Number.isNaN(min) && v[1] < min) return false;
-      if (max !== undefined && !Number.isNaN(max) && v[0] > max) return false;
-      return true;
+      return yes((min === undefined || v[1] >= min) && (max === undefined || v[0] <= max));
     }
     case 'dims': {
       const v = raw as number[];
-      return v.every((x, i) => {
-        const max = num(f[`d${i}`] ?? '');
-        return max === undefined || Number.isNaN(max) || x <= max;
-      });
+      const space = v.map((_, i) => num(f[`d${i}`] ?? '') ?? Infinity);
+      // Longest side against longest side, and so on: that's the same as trying it every way round.
+      if (col.anyWay) space.sort((a, b) => (a === b ? 0 : b - a));
+      return yes(v.every((x, i) => x <= space[i]));
     }
     case 'bool':
-      return f.is === '' || String(raw) === f.is;
+      return yes(!f.is || String(raw) === f.is);
     case 'text': {
       const hay = String(raw).toLowerCase();
-      return words(f.q ?? '').every((w) => hay.includes(w));
+      return yes(words(f.q ?? '').every((w) => hay.includes(w)));
     }
   }
 }
 
-export default function CategoryTable({ noun, columns, cardSpecs, rows, filters }: Props) {
+export default function CategoryTable({ noun, columns, cardSpecs, rows, filters, sorts }: Props) {
+  const one = noun.replace(/s$/, '');
   const cardOrder = (key: string) => { const i = cardSpecs.indexOf(key); return i < 0 ? cardSpecs.length : i; };
   const saved = useSyncExternalStore(subscribe, getSaved, noneSaved);
   const [active, setActive] = useState<string[]>([]);
@@ -77,6 +97,9 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters 
   const [nameQ, setNameQ] = useState('');
   const [types, setTypes] = useState<string[]>([]);
   const [open, setOpen] = useState(false);
+  const [moreFilters, setMoreFilters] = useState(false);
+  const [showUnknown, setShowUnknown] = useState(false);
+  const [allCols, setAllCols] = useState(false);
   const [sort, setSort] = useState<{ key: string; dir: 'asc' | 'desc' } | null>(null);
 
   const subtypes = useMemo(() => [...new Set(rows.map((r) => r.subtype))].sort(), [rows]);
@@ -85,25 +108,31 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters 
   const anyActive = active.length > 0 || panelCount > 0;
 
   const tinted = new Set([...filters.filter((f) => active.includes(f.id)).flatMap((f) => f.specs), ...columns.filter((c) => isSet(c.key)).map((c) => c.key)]);
+  // Columns being filtered on sit right after the name, so nobody has to scroll to see why a row is there.
+  const cols = [...columns.filter((c) => tinted.has(c.key)), ...columns.filter((c) => !tinted.has(c.key))];
+  const isHidden = (c: Column) => !allCols && !!c.sparse && !tinted.has(c.key) && sort?.key !== c.key;
+  const sparseCount = columns.filter((c) => c.sparse).length;
 
-  const shown = useMemo(() => {
-    const list = rows.filter(
-      (r) =>
-        active.every((id) => r.matches[id]) &&
-        (types.length === 0 || types.includes(r.subtype)) &&
-        words(nameQ).every((w) => r.name.toLowerCase().includes(w)) &&
-        columns.every((c) => passes(c, r.cells[c.key]?.raw, fields[c.key] ?? {})),
-    );
-    if (!sort) return list;
-    return list.sort((a, b) => {
+  const { matched, unknown } = useMemo(() => {
+    const matched: Row[] = [], unknown: Row[] = [];
+    for (const r of rows) {
+      if (types.length > 0 && !types.includes(r.subtype)) continue;
+      if (!words(nameQ).every((w) => r.name.toLowerCase().includes(w))) continue;
+      const answers = [...active.map((id) => r.matches[id]), ...columns.map((c) => passes(c, r, fields[c.key] ?? {}))];
+      if (answers.includes('no')) continue;
+      (answers.includes('unknown') ? unknown : matched).push(r);
+    }
+    if (!sort) return { matched, unknown };
+    const by = (a: Row, b: Row) => {
       const av = sort.key === 'name' ? a.name : a.cells[sort.key]?.sort;
       const bv = sort.key === 'name' ? b.name : b.cells[sort.key]?.sort;
-      if (av === undefined) return 1;
-      if (bv === undefined) return -1;
+      if (av === undefined || bv === undefined) return Number(av === undefined) - Number(bv === undefined);
       const c = typeof av === 'number' && typeof bv === 'number' ? av - bv : String(av).localeCompare(String(bv));
       return sort.dir === 'asc' ? c : -c;
-    });
+    };
+    return { matched: matched.sort(by), unknown: unknown.sort(by) };
   }, [rows, columns, active, fields, nameQ, types, sort]);
+  const shown = showUnknown ? [...matched, ...unknown] : matched;
 
   // The data's own range, shown as placeholder text so people know what's sensible.
   const extent = useMemo(() => {
@@ -111,7 +140,7 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters 
     for (const c of columns) {
       if (c.kind !== 'number' && c.kind !== 'range' && c.kind !== 'dims') continue;
       const vals = rows.map((r) => r.cells[c.key]?.raw).filter((v) => v !== undefined) as (number | number[])[];
-      const width = c.kind === 'dims' ? (c.dims?.split('×').length ?? 3) : 1;
+      const width = c.kind === 'dims' ? dimNames(c).length : 1;
       out[c.key] = Array.from({ length: width }, (_, i) => {
         const xs = vals.flatMap((v) => (Array.isArray(v) ? (c.kind === 'dims' ? [v[i]] : v) : [v]));
         return xs.length ? [Math.min(...xs), Math.max(...xs)] : [];
@@ -120,30 +149,90 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters 
     return out;
   }, [rows, columns]);
 
+  // The column labels stay at the top of the screen while the table scrolls under them. The table scrolls
+  // sideways in its own box, where position: sticky can't reach the page, so this is a copy of the header row
+  // that follows the real one's widths and sideways scroll.
+  const wrap = useRef<HTMLDivElement>(null);
+  const scroller = useRef<HTMLDivElement>(null);
+  const pin = useRef<HTMLDivElement>(null);
+  const [stuck, setStuck] = useState(false);
+  const [widths, setWidths] = useState<{ box: number; table: number; cols: number[] }>();
+  useEffect(() => {
+    const box = scroller.current!;
+    const table = box.querySelector('table')!;
+    const measure = () => setWidths({
+      box: box.clientWidth,
+      table: table.getBoundingClientRect().width,
+      cols: [...table.querySelectorAll<HTMLElement>('thead th')].map((th) => th.getBoundingClientRect().width),
+    });
+    const onScroll = () => setStuck(wrap.current!.getBoundingClientRect().top < 0);
+    const watch = new ResizeObserver(measure);
+    watch.observe(box);
+    watch.observe(table);
+    table.querySelectorAll('thead th').forEach((th) => watch.observe(th));
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    return () => { watch.disconnect(); window.removeEventListener('scroll', onScroll); };
+  }, []);
+  const syncPin = () => { if (pin.current && scroller.current) pin.current.scrollLeft = scroller.current.scrollLeft; };
+  useEffect(syncPin, [widths, stuck]);
+  // Start from the left again when a filter moves its column to the front.
+  const lead = [...tinted].join();
+  useEffect(() => { if (lead) scroller.current?.scrollTo({ left: 0 }); }, [lead]);
+
   const toggle = (id: string) => setActive((a) => (a.includes(id) ? a.filter((x) => x !== id) : [...a, id]));
   const toggleType = (t: string) => setTypes((a) => (a.includes(t) ? a.filter((x) => x !== t) : [...a, t]));
   const setField = (key: string, part: string, value: string) => setFields((f) => ({ ...f, [key]: { ...(f[key] ?? {}), [part]: value } }));
-  const clearAll = () => { setActive([]); setFields({}); setNameQ(''); setTypes([]); };
+  const clearAll = () => { setActive([]); setFields({}); setNameQ(''); setTypes([]); setShowUnknown(false); };
   const sortBy = (key: string) => setSort((s) => (s?.key === key ? { key, dir: s.dir === 'asc' ? 'desc' : 'asc' } : { key, dir: 'asc' }));
   const fmt = (n: number | undefined) => (n === undefined ? '' : String(Math.round(n * 100) / 100));
-  const dimNames = (c: Column) => (c.dims ?? 'L × W × H').split('×').map((s) => s.trim());
   const dimWord: Record<string, string> = { L: 'length', W: 'width', H: 'height', D: 'depth' };
+
+  // The panel opens with the filters most people want: name, type, price and the specs on the phone cards.
+  const top = ['priceUsd', ...cardSpecs].slice(0, TOP_FILTERS - (subtypes.length > 1 ? 2 : 1));
+  const topCols = top.map((k) => columns.find((c) => c.key === k)).filter((c) => c !== undefined);
+  const restCols = columns.filter((c) => !topCols.includes(c));
+  const panelCols = [...topCols, ...restCols.filter((c) => moreFilters || isSet(c.key))];
+
+  const sortValue = sort ? `${sort.key}:${sort.dir}` : '';
+  const headRow = (copy: boolean) => (
+    <tr>
+      {[{ key: 'name', label: 'Name' } as Column, ...cols].map((c) => (
+        <th
+          key={c.key}
+          scope={copy ? undefined : 'col'}
+          className={[c.kind === 'text' ? 'ct-text' : '', c.wide ? 'ct-wide' : '', c.key !== 'name' && isHidden(c) ? 'ct-off' : ''].filter(Boolean).join(' ') || undefined}
+          aria-sort={copy ? undefined : sort?.key === c.key ? (sort.dir === 'asc' ? 'ascending' : 'descending') : 'none'}
+        >
+          <button type="button" tabIndex={copy ? -1 : undefined} onClick={() => sortBy(c.key)}>{c.label}{sort?.key === c.key && <Arrow dir={sort.dir} />}</button>
+        </th>
+      ))}
+      <th scope={copy ? undefined : 'col'}>{!copy && <span className="visually-hidden">Where to buy</span>}</th>
+    </tr>
+  );
 
   return (
     <div className="ct">
       <div className="ct-filters" role="group" aria-label={`Filter ${noun}`}>
-        <span className="ct-filter-label">Quick filters</span>
-        {filters.map((f) => (
-          <button key={f.id} type="button" className="chip" aria-pressed={active.includes(f.id)} onClick={() => toggle(f.id)}>
-            {active.includes(f.id) && <span aria-hidden="true">✓</span>}
-            {f.label}
-          </button>
-        ))}
+        <div className="ct-quick">
+          <span className="ct-filter-label">Quick filters</span>
+          {filters.map((f) => (
+            <button key={f.id} type="button" className="chip" aria-pressed={active.includes(f.id)} onClick={() => toggle(f.id)}>
+              {active.includes(f.id) && <span aria-hidden="true">✓</span>}
+              {f.label}
+            </button>
+          ))}
+        </div>
+        <select className="ct-sort" aria-label={`Sort ${noun}`} value={sorts.some((s) => `${s.spec}:${s.dir}` === sortValue) ? sortValue : ''} onChange={(e) => {
+          const [key, dir] = e.target.value.split(':');
+          setSort(key ? { key, dir: dir as 'asc' | 'desc' } : null);
+        }}>
+          <option value="">Sort by</option>
+          {sorts.map((s) => <option key={`${s.spec}:${s.dir}`} value={`${s.spec}:${s.dir}`}>{s.label}</option>)}
+        </select>
         <button type="button" className="chip ct-more" aria-expanded={open} aria-controls="ct-panel" onClick={() => setOpen((o) => !o)}>
           {open ? 'Hide filters' : 'All filters'}{panelCount > 0 && <span className="ct-badge">{panelCount}</span>}
         </button>
-        {anyActive && <button type="button" className="ct-clear" onClick={clearAll}>Clear all</button>}
-        <span className="ct-count" aria-live="polite">{shown.length} of {rows.length} {noun}</span>
       </div>
 
       {open && (
@@ -162,7 +251,7 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters 
               </div>
             </fieldset>
           )}
-          {columns.map((c) => {
+          {panelCols.map((c) => {
             const f = fields[c.key] ?? {};
             const id = `ct-${c.key}`;
             if (c.kind === 'bool') {
@@ -189,15 +278,16 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters 
               const names = dimNames(c);
               return (
                 <fieldset className="ct-field ct-field-wide" key={c.key}>
-                  <legend className="ct-field-label">{c.label}, at most{c.unit && ` (${c.unit})`}</legend>
+                  <legend className="ct-field-label">{c.anyWay ? `${c.label}, fits in a space of` : `${c.label}, at most`}{c.unit && ` (${c.unit})`}</legend>
                   <div className="ct-pair">
                     {names.map((n, i) => (
                       <label key={n} className="ct-sub">
                         <span>{n}</span>
-                        <input className="ct-input" type="number" inputMode="decimal" min="0" step="any" aria-label={`Max ${c.label.toLowerCase()} ${dimWord[n] ?? n}`} placeholder={fmt(extent[c.key]?.[i]?.[1])} value={f[`d${i}`] ?? ''} onChange={(e) => setField(c.key, `d${i}`, e.target.value)} />
+                        <input className="ct-input" type="number" inputMode="decimal" min="0" step="any" aria-label={c.anyWay ? `Space ${dimWord[n] ?? n}` : `Max ${c.label.toLowerCase()} ${dimWord[n] ?? n}`} placeholder={fmt(extent[c.key]?.[i]?.[1])} value={f[`d${i}`] ?? ''} onChange={(e) => setField(c.key, `d${i}`, e.target.value)} />
                       </label>
                     ))}
                   </div>
+                  {c.anyWay && <span className="ct-help">Measure your trunk or closet. We check it lying down and standing up.</span>}
                 </fieldset>
               );
             }
@@ -214,73 +304,90 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters 
             );
           })}
           <div className="ct-panel-foot">
-            <p className="small muted">A {noun.replace(/s$/, '')} with no sourced value for a spec is hidden while that spec's filter is on.</p>
-            <button type="button" className="btn btn-outline" onClick={() => { setOpen(false); document.getElementById('ct-results')?.scrollIntoView({ block: 'start' }); }}>
+            {restCols.length > 0 && (
+              <button type="button" className="btn btn-outline" aria-expanded={moreFilters} onClick={() => setMoreFilters((m) => !m)}>
+                {moreFilters ? 'Fewer filters' : `${restCols.length} more filters`}
+              </button>
+            )}
+            <button type="button" className="btn btn-outline ct-show" onClick={() => { setOpen(false); document.getElementById('ct-results')?.scrollIntoView({ block: 'start' }); }}>
               Show {shown.length} {noun}
             </button>
           </div>
         </div>
       )}
 
-      <p className="small muted ct-scroll-hint">{columns.length} specs per {noun.replace(/s$/, '')}. Scroll the table sideways to see them all; the names stay put.</p>
-      <div className="card ct-scroll" id="ct-results">
-        <table className="ct-table">
-          <caption className="visually-hidden">All {noun}, sortable by each column</caption>
-          <thead>
-            <tr>
-              <th scope="col" aria-sort={sort?.key === 'name' ? (sort.dir === 'asc' ? 'ascending' : 'descending') : 'none'}>
-                <button type="button" onClick={() => sortBy('name')}>Name{sort?.key === 'name' && <Arrow dir={sort.dir} />}</button>
-              </th>
-              {columns.map((c) => (
-                <th key={c.key} scope="col" className={c.kind === 'text' ? 'ct-text' : undefined} aria-sort={sort?.key === c.key ? (sort.dir === 'asc' ? 'ascending' : 'descending') : 'none'}>
-                  <button type="button" onClick={() => sortBy(c.key)}>{c.label}{sort?.key === c.key && <Arrow dir={sort.dir} />}</button>
-                </th>
-              ))}
-              <th scope="col"><span className="visually-hidden">Where to buy</span></th>
-            </tr>
-          </thead>
-          <tbody>
-            {shown.map((r) => (
-              <tr key={r.href}>
-                <th scope="row" className="ct-name">
-                  <div className="ct-name-in">
-                    <Heart id={r.href.slice(1)} name={r.name} on={saved.includes(r.href.slice(1))} />
-                    <div>
-                      <a href={r.href}>{r.name}</a>
-                      <span className="ct-sub-type">{r.subtype}{r.old && <span className="badge">{r.old}</span>}{r.recall && <span className="badge badge-alert">Recall</span>}</span>
+      <div className="ct-status">
+        <div className="ct-count">
+          <span aria-live="polite">{anyActive ? `${matched.length} of ${rows.length} match${unknown.length > 0 ? `, ${unknown.length} unknown` : ''}` : `${rows.length} ${noun}`}</span>
+          {anyActive && unknown.length > 0 && (
+            <button type="button" className="ct-clear" onClick={() => setShowUnknown((s) => !s)}>{showUnknown ? 'Hide unknowns' : 'Show unknowns'}</button>
+          )}
+          {anyActive && <button type="button" className="ct-clear" onClick={clearAll}>Clear</button>}
+        </div>
+        <p className="small muted ct-stats-note">{allCols || sparseCount === 0 ? `All ${columns.length} stats.` : `${cols.filter((c) => !isHidden(c)).length} of ${columns.length} stats. The rest are blank for most ${noun}.`} Scroll sideways to see more; the names stay put.</p>
+        {sparseCount > 0 && <button type="button" className="chip ct-all-stats" onClick={() => setAllCols((a) => !a)}>{allCols ? 'Hide mostly blank stats' : `Show all ${columns.length} stats`}</button>}
+      </div>
+      <div className="ct-wrap" ref={wrap} id="ct-results">
+        {/* Clicks here sort too, but the real header row is the one for keyboards and screen readers. */}
+        <div className="ct-pin" aria-hidden="true" data-stuck={stuck || undefined}>
+          <div className="ct-pin-in" ref={pin} style={{ width: widths?.box }}>
+            <table className="ct-table" style={{ width: widths?.table, tableLayout: 'fixed' }}>
+              <colgroup>{widths?.cols.map((w, i) => (w > 0 ? <col key={i} style={{ width: w }} /> : null))}</colgroup>
+              <thead>{headRow(true)}</thead>
+            </table>
+          </div>
+        </div>
+        <div className="card ct-scroll" ref={scroller} onScroll={syncPin}>
+          <table className="ct-table">
+            <caption className="visually-hidden">All {noun}, sortable by each column</caption>
+            <thead>{headRow(false)}</thead>
+            <tbody>
+              {shown.map((r) => (
+                <tr key={r.href}>
+                  <th scope="row" className="ct-name">
+                    <div className="ct-name-in">
+                      <Heart id={r.href.slice(1)} name={r.name} on={saved.includes(r.href.slice(1))} />
+                      <div>
+                        <a href={r.href}>{r.name}</a>
+                        <span className="ct-sub-type">{r.subtype}{r.old && <span className="badge">{r.old}</span>}{r.recall && <span className="badge badge-alert">Recall</span>}</span>
+                      </div>
                     </div>
-                  </div>
-                </th>
-                {columns.map((c) => (
-                  <td key={c.key} data-label={c.label} style={{ '--card-order': cardOrder(c.key) } as CSSProperties} className={[cardSpecs.includes(c.key) || tinted.has(c.key) ? '' : 'ct-extra', c.kind === 'text' ? 'ct-text' : '', tinted.has(c.key) && r.cells[c.key] ? 'ct-match' : '', c.key === 'priceUsd' && r.cells[c.key] ? 'ct-price' : ''].filter(Boolean).join(' ') || undefined}>
-                    {r.cells[c.key] ? (
-                      <span>
-                        {r.cells[c.key].text}
-                        {c.unit && c.kind !== 'bool' && <span className="unit">{c.unit}</span>}
-                      </span>
+                  </th>
+                  {cols.map((c) => {
+                    const cell = r.cells[c.key];
+                    const onCard = cardSpecs.includes(c.key) || tinted.has(c.key) || sort?.key === c.key;
+                    return (
+                      <td key={c.key} data-label={c.label} style={{ '--card-order': cardOrder(c.key) } as CSSProperties} className={[onCard ? '' : 'ct-extra', isHidden(c) ? 'ct-off' : '', c.kind === 'text' ? 'ct-text' : '', c.wide ? 'ct-wide' : '', tinted.has(c.key) && cell ? 'ct-match' : '', c.key === 'priceUsd' && cell ? 'ct-price' : ''].filter(Boolean).join(' ') || undefined}>
+                        {cell ? (
+                          <span className={c.kind === 'text' && !c.limit ? 'ct-clamp' : undefined} title={c.kind === 'text' && !c.limit && cell.text.length > 40 ? cell.text : undefined}>
+                            {cell.text}
+                            {c.unit && c.kind !== 'bool' && <span className="unit">{c.unit}</span>}
+                          </span>
+                        ) : (
+                          <span className="muted">–</span>
+                        )}
+                      </td>
+                    );
+                  })}
+                  <td className="ct-buy">
+                    {r.recall ? (
+                      <a className="btn btn-outline" href={r.href}>See recall</a>
+                    ) : !r.buy ? (
+                      <a className="btn btn-outline" href={r.href}>See specs</a>
                     ) : (
-                      <span className="muted">–</span>
+                      <><a className="btn btn-outline ct-all" href={r.href} aria-label={`All specs for ${r.name}`}>All specs</a><a className="btn" href={r.buy.url} rel="sponsored noopener" target="_blank" data-track="check_price" aria-label={`See ${r.name} at ${r.buy.name}`}>See at {r.buy.name}</a></>
                     )}
                   </td>
-                ))}
-                <td className="ct-buy">
-                  {r.recall ? (
-                    <a className="btn btn-outline" href={r.href}>See recall</a>
-                  ) : !r.buy ? (
-                    <a className="btn btn-outline" href={r.href}>See specs</a>
-                  ) : (
-                    <><a className="btn btn-outline ct-all" href={r.href} aria-label={`All specs for ${r.name}`}>All specs</a><a className="btn" href={r.buy.url} rel="sponsored noopener" target="_blank" data-track="check_price" aria-label={`See ${r.name} at ${r.buy.name}`}>See at {r.buy.name}</a></>
-                  )}
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-        {shown.length === 0 && (
-          <p className="ct-empty">Nothing matches all of those at once. Try loosening a filter.</p>
-        )}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          {shown.length === 0 && (
+            <p className="ct-empty">{unknown.length > 0 ? `Nothing we have numbers for matches. ${unknown.length} more might; we haven't found that spec for them yet.` : 'Nothing matches all of those at once. Try loosening a filter.'}</p>
+          )}
+        </div>
       </div>
-      {anyActive && <p className="small muted ct-note">Tinted cells meet your filters.</p>}
+      {anyActive && <p className="small muted ct-note">Tinted cells are the ones you filtered on.{unknown.length > 0 && ` Unknown means we haven't found that spec for ${unknown.length === 1 ? `that ${one}` : `those ${noun}`} yet, not that the answer is no.`}</p>}
     </div>
   );
 }

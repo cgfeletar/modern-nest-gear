@@ -1,13 +1,24 @@
 ---
 import { categoryBySlug, PRICE_GROUP } from '../lib/categories';
-import { applies, formatWithUnit, fullDate, getProducts, metric, type Product } from '../lib/catalog';
+import { applies, dimsLabel, sides, formatWithUnit, fullDate, getProducts, metric, type Product } from '../lib/catalog';
 interface Props { product: Product }
 const { product } = Astro.props;
 const p = product.data;
 const cat = categoryBySlug[p.category];
-// Empty rows only for specs that apply to this product and that we have for at least one other in the category.
+// Specs we haven't found go in one line at the end, not a row of dashes each. Only the ones that
+// apply to this product and that we have for at least one other in the category.
 const siblings = await getProducts(p.category);
-const fields = cat.fields.filter((f) => p.specs[f.key] || (f.group !== PRICE_GROUP && applies(f, product) && siblings.some((s) => s.data.specs[f.key])));
+const fields = cat.fields.filter((f) => p.specs[f.key]);
+const missing = cat.fields.filter((f) => !p.specs[f.key] && (f.group !== PRICE_GROUP && applies(f, product) && siblings.some((s) => s.data.specs[f.key])));
+// "One-hand fold" reads as "one-hand fold" mid-list, but LATCH and GREENGUARD stay as they are.
+const lower = (s: string) => (/^[A-Z][a-z]/.test(s) ? s[0].toLowerCase() + s.slice(1) : s);
+// Where a folded size shows longest side first, say how the maker lists it.
+const asListed = (f: (typeof fields)[number]) => {
+  const v = p.specs[f.key].value;
+  if (!f.anyWay || !Array.isArray(v) || sides(f, v).every((x, i) => x === v[i])) return undefined;
+  const names = f.dims!.split('×').map((x) => x.trim());
+  return v.map((x, i) => `${Math.round(x * 100) / 100} ${names[i]}`).join(' × ');
+};
 const groups = [...new Set(fields.map((f) => f.group))]
   .sort((a, b) => Number(b === PRICE_GROUP) - Number(a === PRICE_GROUP))
   .map((g) => ({ name: g, fields: fields.filter((f) => f.group === g) }));
@@ -24,18 +35,15 @@ let host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
           const m = metric(f, s?.value);
           return (
             <div class="row">
-              <dt>{f.label}{f.dims && <span class="muted small"> ({f.dims})</span>}</dt>
+              <dt>{f.label}{f.dims && <span class="muted small"> ({dimsLabel(f)})</span>}</dt>
               <dd class="num">
-                {s ? (
-                  <Fragment>
-                    {formatWithUnit(f, s.value)}
-                    {m && <span class="metric"> ({m})</span>}
-                    {conflicted.has(f.key) && <span class="badge badge-disagree">sources disagree</span>}
-                    <a class="src" href={s.source} rel="nofollow noopener" target="_blank" title={`Source: ${host(s.source)}`}><span class="visually-hidden">Source for {f.label.toLowerCase()}: {host(s.source)}</span></a>
-                    {s.note && <span class="note">{s.note}</span>}
-                    {s.asOf && <span class="note">On {fullDate(s.asOf)}</span>}
-                  </Fragment>
-                ) : <span class="muted" title="We haven't found this yet">–</span>}
+                {formatWithUnit(f, s.value)}
+                {m && <span class="metric"> ({m})</span>}
+                {conflicted.has(f.key) && <span class="badge badge-disagree">sources disagree</span>}
+                <a class="src" href={s.source} rel="nofollow noopener" target="_blank" title={`Source: ${host(s.source)}`}><span class="visually-hidden">Source for {f.label.toLowerCase()}: {host(s.source)}</span></a>
+                {asListed(f) && <span class="note">Listed by {host(s.source)} as {asListed(f)}</span>}
+                {s.note && <span class="note">{s.note}</span>}
+                {s.asOf && <span class="note">On {fullDate(s.asOf)}</span>}
               </dd>
             </div>
           );
@@ -44,10 +52,15 @@ let host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
     </section>
   ))}
 </div>
+{missing.length > 0 && (
+  <p class="missing small muted"><strong>Not found yet:</strong> {missing.map((f) => lower(/[,(]/.test(f.label) ? f.short ?? f.label : f.label)).join(', ')}. That's not a no. We leave a spec out until we have a source for it.</p>
+)}
 <style>
   .sheet { overflow: hidden; columns: 3 20rem; column-gap: 0; column-rule: 1px solid var(--color-line); }
   .group { break-inside: avoid; }
   .group-name { margin: 0; padding: 0.625rem 1.25rem; background: var(--color-surface-soft); font-family: var(--font-body); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-primary); }
+  .missing { margin: 0; max-width: 60rem; line-height: 1.6; }
+  .missing strong { font-weight: 500; color: var(--color-ink); }
   dl { margin: 0; }
   .row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 0.75rem 1.25rem; border-bottom: 1px solid #EEEBE3; }
   .row:last-child { border-bottom: 0; }

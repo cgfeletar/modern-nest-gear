@@ -43,12 +43,17 @@ const metricOf: Record<string, (n: number) => string> = {
 /** $1,099 for whole dollars, $999.95 otherwise. */
 export const usd = (n: number) => `$${n.toLocaleString('en-US', { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 })}`;
 
+/** A size's sides in the order we show them: longest first when it can go in any way round, otherwise as the maker lists them. */
+export const sides = (field: SpecField, v: number[]) => (field.anyWay ? [...v].sort((a, b) => b - a) : v);
+/** What the numbers in a size are, for the small label next to it. */
+export const dimsLabel = (field: SpecField) => (field.anyWay ? 'longest side first' : field.dims);
+
 /** The value as text, without its unit. */
 export function formatValue(field: SpecField, v: Value | undefined): string {
   if (v === undefined) return '–';
   if (field.type === 'bool') return v ? 'Yes' : 'No';
   if (field.type === 'range' && Array.isArray(v)) return `${num(v[0])} to ${num(v[1])}`;
-  if (field.type === 'dims' && Array.isArray(v)) return v.map(num).join(' × ');
+  if (field.type === 'dims' && Array.isArray(v)) return sides(field, v).map(num).join(' × ');
   if (typeof v === 'number') return field.unit === 'usd' ? usd(v) : num(v);
   return String(v);
 }
@@ -104,6 +109,12 @@ export function passesFilter(p: Product, f: Filter): boolean {
   if (f.subtype) return p.data.subtype === f.subtype;
   if (f.any) return f.any.some((r) => meets(p, r));
   return meets(p, f as Rule);
+}
+
+/** Can't tell whether it passes: it didn't, but only because a spec that applies to it is blank. */
+export function unknownFor(p: Product, f: Filter): boolean {
+  if (f.subtype || passesFilter(p, f)) return false;
+  return (f.any ?? [f as Rule]).some((r) => !p.data.specs[r.spec] && applies(fieldOf(p.data.category, r.spec)!, p));
 }
 
 export function meets(p: Product, rule: Rule): boolean {

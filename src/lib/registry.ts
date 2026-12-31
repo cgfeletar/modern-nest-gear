@@ -47,9 +47,8 @@ export async function getSmallest() {
     strollers: (p) => pickDims(p, ['foldedIn']),
   };
   return Promise.all(data.small.groups.map(async (group) => {
-    const sides = group.id === 'strollers' ? 3 : 2;
     const ranked = (await getProducts(group.id)).filter(current)
-      .flatMap((p) => { const s = size[group.id](p); return s ? [{ name: p.data.name, href: productHref(p), dims: s.dims.slice(0, sides), source: p.data.specs[s.key].source }] : []; })
+      .flatMap((p) => { const s = size[group.id](p); return s ? [{ name: p.data.name, href: productHref(p), dims: group.id === 'strollers' ? [...s.dims].sort((a, b) => b - a) : s.dims.slice(0, 2), floor: s.dims.slice(0, 2), source: p.data.specs[s.key].source }] : []; })
       .sort((a, b) => product(a.dims) - product(b.dims))
       .slice(0, 3);
     if (ranked.length < 3) throw new Error(`registry: fewer than 3 sizes in ${group.id}`);
