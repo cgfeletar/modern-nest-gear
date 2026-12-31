@@ -45,7 +45,7 @@ J. **Prices are dated list prices.** (Changed by Caitlyn, Dec 2026.) `priceUsd` 
 
 K. **"No" needs a reason.** A yes/no spec is `false` only when a source says so, or when the maker's own list (carry positions, bed conversions) leaves it out, and then the note says that. Otherwise leave it blank. One exception (Caitlyn, Dec 30, 2026): a bassinet whose maker never mentions folding is `foldsForTravel: false`, and the note says it's assumed.
 
-L. **Weight is the base product.** (Caitlyn, Dec 29, 2026.) `weightLb` on a stroller is the stroller with its main seat, never with accessories like a bassinet or cup holder. `weightDoubleLb` is the weight with two seats on a single-to-double, and the double strollers page shows that instead. Only fill it when the brand or a store states the two-seat weight, or the brand states both the stroller and the second seat (then the note says so). Never add up store numbers; leave it blank.
+L. **Weight is the base product.** (Caitlyn, Dec 29, 2026.) `weightLb` on a stroller is the stroller with its main seat, never with accessories like a bassinet or cup holder. `weightDoubleLb` is the weight with two seats on a single-to-double, and the double strollers page shows that instead. Only fill it when the brand or a store states the two-seat weight, or the brand states both the stroller and the second seat (then the note says so). Never add up store numbers; leave it blank. An infant car seat's weight is the seat without the base, since nobody carries the base (Caitlyn, Dec 31, 2026): read a maker's plain "weight" that way, with no note, unless it says the base is included.
 
 ## House rules
 

@@ -1,0 +1,12 @@
+{
+  "category": "strollers",
+  "title": "Carry-on size strollers",
+  "short": "Carry-on size",
+  "search": "travel stroller airplane plane flying cabin overhead bin compact fold",
+  "intro": "For anyone who has stood at the gate wondering if the stroller will come back in one piece. Each of these folds to carry-on size according to its maker or a store that sells it. Airlines set their own limits, so check the folded size against yours before you fly.",
+  "rules": [{ "spec": "carryOn", "op": "eq", "value": true }],
+  "ruleText": "Folds to carry-on size, per the maker or a store",
+  "sort": { "spec": "weightLb", "dir": "asc" },
+  "highlight": ["carryOn"],
+  "related": ["lightweight-strollers"]
+}

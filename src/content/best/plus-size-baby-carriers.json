@@ -1,0 +1,12 @@
+{
+  "category": "carriers",
+  "title": "Baby carriers for plus-size parents",
+  "short": "Plus size",
+  "search": "plus size friendly large waist belt long waistband xxl 2xl 3xl 4xl",
+  "intro": "\"One size fits most\" is not a measurement. These carriers have a waist belt that reaches 48 in or more, and the exact range is right there in the list. Makers measure belts a little differently, so check the note on the spec sheet.",
+  "rules": [{ "spec": "waistIn", "op": "gte", "value": 48 }],
+  "ruleText": "Waist belt reaches 48 in or more",
+  "sort": { "spec": "waistIn", "dir": "desc" },
+  "highlight": ["waistIn"],
+  "related": ["newborn-carriers-no-insert", "carriers-for-toddlers"]
+}

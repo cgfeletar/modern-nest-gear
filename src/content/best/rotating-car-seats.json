@@ -1,0 +1,12 @@
+{
+  "category": "car-seats",
+  "title": "Car seats that rotate",
+  "short": "Rotates",
+  "search": "rotating swivel spin turn 360 degree easy loading",
+  "intro": "Turn the seat toward the door, buckle the kid, turn it back. Your lower back will notice. Not all of these spin the same way: some go all the way around, some only turn in rear-facing mode, and each spec sheet says which.",
+  "rules": [{ "spec": "rotating", "op": "eq", "value": true }],
+  "ruleText": "Rotates for loading, per the maker",
+  "sort": { "spec": "widthIn", "dir": "asc" },
+  "highlight": ["rotating"],
+  "related": ["rear-facing-car-seats-50-lb"]
+}

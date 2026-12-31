@@ -1,0 +1,12 @@
+{
+  "category": "carriers",
+  "title": "Newborn carriers with no insert needed",
+  "short": "No newborn insert",
+  "search": "newborn infant insert from birth 7 lb baby carrier",
+  "intro": "One less thing to buy, wash and lose under the couch. The maker of each carrier here says it works from the newborn stage without a separate insert. Every one still has a minimum weight, and some have rules for certain positions, so check the spec sheet and manual.",
+  "rules": [{ "spec": "newbornNoInsert", "op": "eq", "value": true }],
+  "ruleText": "Fits newborns without an insert, per the maker",
+  "sort": { "spec": "childWeightLb", "dir": "desc" },
+  "highlight": ["newbornNoInsert", "childWeightLb"],
+  "related": ["carriers-for-toddlers"]
+}

@@ -1,0 +1,12 @@
+{
+  "category": "bassinets",
+  "title": "Bassinets that fold for travel",
+  "short": "Folds for travel",
+  "search": "travel bassinet portable foldable collapsible folding grandparents trip",
+  "intro": "For trips to the grandparents, who kept your baby photos but not your bassinet. Each of these folds up, according to its maker. Some shrink to a backpack and some just go flat, so check the folded size on the spec sheet before you pack the trunk.",
+  "rules": [{ "spec": "foldsForTravel", "op": "eq", "value": true }],
+  "ruleText": "Folds for travel, per the maker",
+  "sort": { "spec": "weightLb", "dir": "asc" },
+  "highlight": ["foldsForTravel"],
+  "related": []
+}
