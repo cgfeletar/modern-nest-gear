@@ -106,6 +106,7 @@ These win over any installed skill. Third-party skills are written for general u
 - Search: the box in the header (`SiteSearch.astro`) and `/search`. The index is `src/pages/search.json.ts`, built from the same data as the pages, so new products, lists, comparisons and fit pages show up by themselves; a new kind of page needs a few lines there. Ranking is in `src/lib/search.ts` and runs in the browser. The header has no category links.
 - The footer and the empty search box only link categories that have products, and a "best for" list only builds with 5+ non-recalled matches.
 - Fonts: Solway (500 only, no italic) and DM Sans from `@fontsource` packages, registered with Astro's local font provider in `astro.config.mjs`. No font CDN.
+- Google titles (Caitlyn, Dec 31, 2026): they use the words people search, so they differ from the page headings. Products: `src/lib/titles.ts`, which only names specs the page has. Categories, views and "best for" lists: `searchTitle`, 41 characters at most.
 - URLs have no trailing slash and pages build as `page.html`. Link to `/strollers`, never `/strollers/`.
 - Product suggestions: `src/components/SuggestProduct.astro` under every category table, a Netlify form named `add-product` that lands on `/thanks`. The page promises 48 hours. Form detection and the notification email are set in the Netlify dashboard.
 - Analytics: Plausible, on when `PUBLIC_PLAUSIBLE_DOMAIN` is set in Netlify. Store button clicks are tracked as `check_price`.

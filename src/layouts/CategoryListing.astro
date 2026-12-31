@@ -93,7 +93,7 @@ const card = cardSpecs(view?.card ?? cat.card, tableFields, products);
 
 const heading = view ? view.name : cat.name;
 const long = `${heading} compared by the numbers`;
-const title = long.length <= 42 ? long : `${heading} compared`;
+const title = (view ?? cat).searchTitle ?? (long.length <= 42 ? long : `${heading} compared`);
 const description = `${products.length} ${noun} side by side: ${tableFields.slice(0, 3).map((f) => (f.short ?? f.label).toLowerCase()).join(', ')} and more, with a source for every spec.`;
 const itemList = {
   '@context': 'https://schema.org',

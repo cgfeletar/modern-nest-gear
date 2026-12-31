@@ -54,7 +54,7 @@ for (const file of pages) {
   const page = file.replace(dist, '') || '/';
   const html = readFileSync(file, 'utf8');
   const noindex = /<meta name="robots" content="[^"]*noindex/.test(html);
-  const title = html.match(/<title>([^<]*)<\/title>/)?.[1]?.trim();
+  const title = html.match(/<title>([^<]*)<\/title>/)?.[1]?.replace(/&(?:amp|#38|#39);/g, '&').trim();
   const desc = html.match(/<meta name="description" content="([^"]*)"/)?.[1]?.trim();
 
   // SEO basics

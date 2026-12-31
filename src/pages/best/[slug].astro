@@ -37,7 +37,7 @@ const itemList = {
   itemListElement: products.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(productHref(p), Astro.site).toString(), name: p.data.name })),
 };
 ---
-<Base title={l.title} description={description}>
+<Base title={l.searchTitle ?? l.title} description={description}>
   <JsonLd slot="head" data={itemList} />
   <div class="wrap stack page">
     <Breadcrumbs items={[{ label: cat.name, href: `/${cat.slug}` }, { label: l.short }]} />

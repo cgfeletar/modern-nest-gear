@@ -50,6 +50,8 @@ export interface SortOption { spec: string; dir: 'asc' | 'desc'; label: string }
 /** A slice of a category with its own page, like single or double strollers.
  *  A product can sit in more than one view. */
 export interface View {
+  /** The browser tab and Google title, in words people search. 41 characters at most. The page heading stays as is. */
+  searchTitle?: string;
   slug: string;
   name: string;
   /** Short label for cards and breadcrumbs. */
@@ -83,6 +85,8 @@ export const typeIcons: Record<string, Record<string, { icon: string; name: stri
 };
 
 export interface Category {
+  /** The browser tab and Google title, in words people search. 41 characters at most. The page heading stays as is. */
+  searchTitle?: string;
   slug: string;
   name: string;
   singular: string;
@@ -120,6 +124,7 @@ const common: SpecField[] = [
 const base: Category[] = [
   {
     slug: 'strollers',
+    searchTitle: 'Stroller Comparison: Size, Weight & Price',
     name: 'Strollers',
     singular: 'stroller',
     plural: 'strollers',
@@ -182,14 +187,14 @@ const base: Category[] = [
     viewsHeading: 'One kid or two?',
     views: [
       {
-        slug: 'single',
+        slug: 'single', searchTitle: 'Single Stroller Size & Weight Comparison',
         name: 'Single strollers',
         short: 'Single',
         intro: 'Every stroller that carries one kid, including the ones that can grow into a double later.',
         includes: (p) => p.subtype !== 'Double',
       },
       {
-        slug: 'double',
+        slug: 'double', searchTitle: 'Double Stroller Size & Weight Comparison',
         name: 'Double strollers',
         short: 'Double',
         intro: 'Strollers that carry two kids now, or can once you add a second seat. Single-to-doubles show up here and on the single page. Weights here are with two seats on.',
@@ -208,6 +213,7 @@ const base: Category[] = [
   },
   {
     slug: 'car-seats',
+    searchTitle: 'Car Seat Comparison: Size, Weight & Price',
     name: 'Car seats',
     singular: 'car seat',
     plural: 'car seats',
@@ -268,9 +274,9 @@ const base: Category[] = [
     recallAgency: 'NHTSA',
     viewsHeading: 'Pick a stage',
     views: [
-      { slug: 'infant', name: 'Infant car seats', short: 'Infant', intro: 'Rear-facing seats with a carry handle, most with a base that stays in the car and a stroller click.', includes: (p) => p.subtype === 'Infant', card: ['widthIn', 'carrierWeightLb', 'rearFacingLb', 'rearFacingMaxHeightIn', 'faaApproved', 'priceUsd'], lead: ['carrierWeightLb', 'rearFacingLb', 'rearFacingMaxHeightIn'] },
-      { slug: 'convertible', name: 'Convertible car seats', short: 'Convertible', intro: 'Seats that go rear-facing, then forward-facing. All-in-ones are here too, and on the booster page.', includes: (p) => p.subtype === 'Convertible' || p.subtype === 'All-in-one' },
-      { slug: 'booster', name: 'Booster seats', short: 'Booster', intro: 'Boosters for big kids, plus the all-in-ones that turn into one.', includes: (p) => p.subtype === 'Booster' || p.subtype === 'All-in-one', card: ['widthIn', 'weightLb', 'boosterLb', 'expirationYears', 'latch', 'priceUsd'], lead: ['boosterLb', 'boosterMaxHeightIn', 'latch'] },
+      { slug: 'infant', searchTitle: 'Infant Car Seat Size & Weight Comparison', name: 'Infant car seats', short: 'Infant', intro: 'Rear-facing seats with a carry handle, most with a base that stays in the car and a stroller click.', includes: (p) => p.subtype === 'Infant', card: ['widthIn', 'carrierWeightLb', 'rearFacingLb', 'rearFacingMaxHeightIn', 'faaApproved', 'priceUsd'], lead: ['carrierWeightLb', 'rearFacingLb', 'rearFacingMaxHeightIn'] },
+      { slug: 'convertible', searchTitle: 'Convertible Car Seat Width Comparison', name: 'Convertible car seats', short: 'Convertible', intro: 'Seats that go rear-facing, then forward-facing. All-in-ones are here too, and on the booster page.', includes: (p) => p.subtype === 'Convertible' || p.subtype === 'All-in-one' },
+      { slug: 'booster', searchTitle: 'Booster Seat Width & Weight Comparison', name: 'Booster seats', short: 'Booster', intro: 'Boosters for big kids, plus the all-in-ones that turn into one.', includes: (p) => p.subtype === 'Booster' || p.subtype === 'All-in-one', card: ['widthIn', 'weightLb', 'boosterLb', 'expirationYears', 'latch', 'priceUsd'], lead: ['boosterLb', 'boosterMaxHeightIn', 'latch'] },
     ],
     glossary: [
       { term: 'Width', text: 'The widest point of the seat, as the manufacturer lists it. Cup holders and side-impact pods can add to it.' },
@@ -283,6 +289,7 @@ const base: Category[] = [
   },
   {
     slug: 'carriers',
+    searchTitle: 'Baby Carrier Comparison: Weight Limits',
     name: 'Carriers',
     singular: 'carrier',
     plural: 'carriers',
@@ -339,6 +346,7 @@ const base: Category[] = [
   },
   {
     slug: 'bassinets',
+    searchTitle: 'Bassinet Size & Weight Limit Comparison',
     name: 'Bassinets',
     singular: 'bassinet',
     plural: 'bassinets',
@@ -394,6 +402,7 @@ const base: Category[] = [
   },
   {
     slug: 'cribs',
+    searchTitle: 'Crib Dimensions Comparison Chart',
     name: 'Cribs',
     singular: 'crib',
     plural: 'cribs',
@@ -438,6 +447,7 @@ const base: Category[] = [
   },
   {
     slug: 'high-chairs',
+    searchTitle: 'High Chair Size & Weight Comparison',
     name: 'High chairs',
     singular: 'high chair',
     plural: 'high chairs',
