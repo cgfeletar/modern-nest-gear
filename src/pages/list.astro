@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Disclosure from '../components/Disclosure.astro';
+import GearList from '../components/GearList';
+import { getLiveCategories } from '../lib/catalog';
+const categories = (await getLiveCategories()).map((c) => ({ href: `/${c.slug}`, name: c.name }));
+---
+<Base title="My baby gear list" description="The baby gear you've saved, with list prices and key specs side by side. Share it, email it, or save it as a PDF." noindex>
+  <div class="wrap stack page">
+    <Breadcrumbs items={[{ label: 'My list' }]} />
+    <h1>My baby gear list</h1>
+    <Disclosure />
+    <GearList client:load categories={categories} />
+    <noscript><p>Your list needs JavaScript, since it's kept in your own browser.</p></noscript>
+  </div>
+</Base>
+<style is:global>
+  @page { margin: 0.5in; }
+  @media print { .site-header, .site-footer, .skip-link, .breadcrumbs, .disclosure, main nav[aria-label='Breadcrumb'] { display: none !important; } }
+</style>
+<style>
+  .page { padding-top: 0.5rem; gap: 1.25rem; }
+  h1 { margin: 0; }
+  @media print { .page { display: block; width: 100%; padding: 0; } h1 { font-size: 1.625rem; } }
+</style>

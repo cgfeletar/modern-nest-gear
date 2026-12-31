@@ -1,4 +1,5 @@
-import { useMemo, useState, type CSSProperties } from 'react';
+import { useMemo, useState, useSyncExternalStore, type CSSProperties } from 'react';
+import { getSaved, noneSaved, subscribe, toggleSaved } from '../lib/saved';
 import './CategoryTable.css';
 
 // The sortable, filterable spec table on each category page. Rendered on the
@@ -70,6 +71,7 @@ function passes(col: Column, raw: Raw | undefined, f: FieldState): boolean {
 
 export default function CategoryTable({ noun, columns, cardSpecs, rows, filters }: Props) {
   const cardOrder = (key: string) => { const i = cardSpecs.indexOf(key); return i < 0 ? cardSpecs.length : i; };
+  const saved = useSyncExternalStore(subscribe, getSaved, noneSaved);
   const [active, setActive] = useState<string[]>([]);
   const [fields, setFields] = useState<Record<string, FieldState>>({});
   const [nameQ, setNameQ] = useState('');
@@ -241,8 +243,13 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters 
             {shown.map((r) => (
               <tr key={r.href}>
                 <th scope="row" className="ct-name">
-                  <a href={r.href}>{r.name}</a>
-                  <span className="ct-sub-type">{r.subtype}{r.old && <span className="badge">{r.old}</span>}{r.recall && <span className="badge badge-alert">Recall</span>}</span>
+                  <div className="ct-name-in">
+                    <Heart id={r.href.slice(1)} name={r.name} on={saved.includes(r.href.slice(1))} />
+                    <div>
+                      <a href={r.href}>{r.name}</a>
+                      <span className="ct-sub-type">{r.subtype}{r.old && <span className="badge">{r.old}</span>}{r.recall && <span className="badge badge-alert">Recall</span>}</span>
+                    </div>
+                  </div>
                 </th>
                 {columns.map((c) => (
                   <td key={c.key} data-label={c.label} style={{ '--card-order': cardOrder(c.key) } as CSSProperties} className={[cardSpecs.includes(c.key) || tinted.has(c.key) ? '' : 'ct-extra', c.kind === 'text' ? 'ct-text' : '', tinted.has(c.key) && r.cells[c.key] ? 'ct-match' : '', c.key === 'priceUsd' && r.cells[c.key] ? 'ct-price' : ''].filter(Boolean).join(' ') || undefined}>
@@ -275,6 +282,14 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters 
       </div>
       {anyActive && <p className="small muted ct-note">Tinted cells meet your filters.</p>}
     </div>
+  );
+}
+
+function Heart({ id, name, on }: { id: string; name: string; on: boolean }) {
+  return (
+    <button type="button" className="save" aria-pressed={on} aria-label={`Save ${name} to my list`} onClick={() => toggleSaved(id, name)}>
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><use href="#heart" /></svg>
+    </button>
   );
 }
 

@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Disclosure from '../../components/Disclosure.astro';
 import BuyButtons from '../../components/BuyButtons.astro';
+import SaveButton from '../../components/SaveButton.astro';
 import JsonLd from '../../components/JsonLd.astro';
 import { categoryBySlug } from '../../lib/categories';
 import { bestHref, fieldOf, fullDate, getPublishedLists, productHref, usd } from '../../lib/catalog';
@@ -68,7 +69,7 @@ const itemList = {
                   : <span class="badge badge-ok">No open {agency} recalls as of {fullDate(p.recall.checkedAt)}</span>}
                 {p.recall.investigation && <a class="badge badge-disagree" href={p.recall.investigation.url}>Under {agency} investigation, not recalled</a>}
               </p>
-              <BuyButtons retailers={p.retailers.slice(0, 2)} label={p.name} />
+              <div class="act"><BuyButtons retailers={p.retailers.slice(0, 2)} label={p.name} /><SaveButton product={product} text /></div>
             </div>
           );
         })}
@@ -188,7 +189,7 @@ const itemList = {
   .price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.75rem; }
   .price-n { font-family: var(--font-display); font-size: 2.25rem; line-height: 1.2; }
   .badges { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-  .who :global(.buy) { margin-top: auto; padding-top: 0.25rem; }
+  .act { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: auto; padding-top: 0.25rem; }
 
   .diffs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
   .diff { padding: 1.25rem 1.5rem 1.375rem; display: flex; flex-direction: column; gap: 0.875rem; }

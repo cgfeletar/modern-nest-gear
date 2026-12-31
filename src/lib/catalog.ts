@@ -75,6 +75,13 @@ export function sortValue(field: SpecField | undefined, v: Value | undefined): n
   return v;
 }
 
+/** The six specs on a product's card: the category's or view's own picks, then the short columns the most products fill. The price is shown apart. */
+export function cardSpecs(picks: string[], fields: SpecField[], products: Product[]): string[] {
+  const known = (key: string) => products.filter((p) => p.data.specs[key]).length;
+  const spare = fields.filter((f) => f.type !== 'text').map((f) => f.key).sort((a, b) => known(b) - known(a));
+  return [...new Set([...picks, ...spare])].filter((k) => k !== 'priceUsd' && known(k) > 0 && fields.some((f) => f.key === k)).slice(0, 6);
+}
+
 /** Worth an empty row? No when the spec doesn't apply to this kind of product. */
 export function applies(field: SpecField, p: Product): boolean {
   if (field.only && !field.only.includes(p.data.subtype)) return false;

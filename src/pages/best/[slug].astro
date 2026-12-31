@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Disclosure from '../../components/Disclosure.astro';
 import BuyButtons from '../../components/BuyButtons.astro';
+import SaveButton from '../../components/SaveButton.astro';
 import JsonLd from '../../components/JsonLd.astro';
 import { categoryBySlug } from '../../lib/categories';
 import { getPublishedLists, productHref, bestHref, formatValue, type BestList, type Product } from '../../lib/catalog';
@@ -71,6 +72,7 @@ const itemList = {
               <a href={productHref(p)}>{p.data.name}</a>
               <span class="small muted">{p.data.subtype}</span>
             </div>
+            <SaveButton product={p} />
             <dl class="vals num">
               {cols.map((f) => (
                 <div class={highlight.has(f.key) ? 'hl' : undefined}>
@@ -112,7 +114,7 @@ const itemList = {
   .section-head { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: baseline; justify-content: space-between; }
   .section-head h2 { margin: 0; }
   .list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.75rem; }
-  .item { display: grid; grid-template-columns: 2.5rem minmax(12rem, 1.4fr) minmax(0, 3fr) auto; align-items: center; gap: 1rem 1.5rem; padding: 1rem 1.5rem; }
+  .item { display: grid; grid-template-columns: 2.5rem minmax(12rem, 1.4fr) auto minmax(0, 3fr) auto; align-items: center; gap: 1rem 1.5rem; padding: 1rem 1.5rem; }
   .rank { font-family: var(--font-display); font-size: 1.5rem; color: var(--color-primary); }
   .name { display: flex; flex-direction: column; }
   .name a { color: var(--color-ink); font-weight: 500; text-decoration: none; }
@@ -124,7 +126,7 @@ const itemList = {
   .hl { background: var(--color-match); }
   .chips { display: flex; flex-wrap: wrap; gap: 0.625rem; }
   @media (max-width: 52rem) {
-    .item { grid-template-columns: 2rem 1fr; }
+    .item { grid-template-columns: 2rem 1fr auto; }
     .vals, .item :global(.buy) { grid-column: 1 / -1; }
   }
 </style>

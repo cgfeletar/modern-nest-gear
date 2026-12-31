@@ -7,7 +7,7 @@ import JsonLd from '../components/JsonLd.astro';
 import CategoryTable from '../components/CategoryTable';
 import SuggestProduct from '../components/SuggestProduct.astro';
 import type { Category, View } from '../lib/categories';
-import { getProducts, inView, startOrder, getPublishedLists, productHref, bestHref, formatValue, sortValue, passesFilter, monthYear } from '../lib/catalog';
+import { cardSpecs, getProducts, inView, startOrder, getPublishedLists, productHref, bestHref, formatValue, sortValue, passesFilter, monthYear } from '../lib/catalog';
 import { compareHref, getComparisons } from '../lib/compare';
 import { compatibleHref, getCompatible } from '../lib/compatible';
 
@@ -63,11 +63,7 @@ const rows = products.map((p) => ({
 const columns = tableFields.map((f) => ({ key: f.key, label: view?.swap?.find((s) => s.spec === f.key)?.short ?? f.short ?? f.label, unit: f.unit === 'years' ? 'yr' : f.unit === 'usd' ? undefined : f.unit, kind: f.type, dims: f.dims }));
 
 // Phone cards show the price by the name, then six specs. The short column the most products have fills in when the category's own picks run short.
-const known = (key: string) => products.filter((p) => p.data.specs[key]).length;
-const spare = columns.filter((c) => c.kind !== 'text').map((c) => c.key).sort((a, b) => known(b) - known(a));
-const cardSpecs = [...new Set([...(view?.card ?? cat.card), ...spare])]
-  .filter((k) => k !== 'priceUsd' && columns.some((c) => c.key === k))
-  .slice(0, 6);
+const card = cardSpecs(view?.card ?? cat.card, tableFields, products);
 
 const heading = view ? view.name : cat.name;
 const long = `${heading} compared by the numbers`;
@@ -103,7 +99,7 @@ const itemList = {
         <h2 id="table-h">Every {cat.singular}, side by side</h2>
         <Disclosure />
       </div>
-      <CategoryTable client:visible noun={noun} columns={columns} cardSpecs={cardSpecs} rows={rows} filters={quick.map((f) => ({ id: f.id, label: f.label, specs: f.any ? f.any.map((x) => x.spec) : f.spec ? [f.spec] : [] }))} />
+      <CategoryTable client:visible noun={noun} columns={columns} cardSpecs={card} rows={rows} filters={quick.map((f) => ({ id: f.id, label: f.label, specs: f.any ? f.any.map((x) => x.spec) : f.spec ? [f.spec] : [] }))} />
       <p class="small muted">Open any {cat.singular} for every spec and a link to where each number came from. A dash means we haven't found it yet, not that the answer is no.</p>
     </section>
 

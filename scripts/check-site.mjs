@@ -151,6 +151,10 @@ for (const p of pinData.pins) {
 if (!existsSync(join(dist, 'search.json'))) fail('/search.json', 'no search index');
 else for (const { href } of JSON.parse(readFileSync(join(dist, 'search.json'), 'utf8')).items) if (!resolves(href)) fail('/search.json', `result opens a missing page: ${href}`);
 
+// The saved list and the registry printout read this file, and every item links to its product page.
+if (!existsSync(join(dist, 'gear.json'))) fail('/gear.json', 'no product data for the saved list');
+else for (const id of Object.keys(JSON.parse(readFileSync(join(dist, 'gear.json'), 'utf8')).items)) if (!resolves(`/${id}`)) fail('/gear.json', `saved item opens a missing page: /${id}`);
+
 if (!existsSync(join(dist, '404.html'))) fail('/', 'no 404 page');
 if (!existsSync(join(dist, 'robots.txt'))) fail('/', 'no robots.txt');
 if (!existsSync(join(dist, 'sitemap-index.xml'))) fail('/', 'no sitemap');

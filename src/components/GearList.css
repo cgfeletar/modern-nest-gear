@@ -1,0 +1,81 @@
+.gl { display: flex; flex-direction: column; gap: 1.25rem; }
+.gl p { margin: 0; }
+.gl h2 { font-size: 1.375rem; margin: 0 0 0.625rem; }
+.gl-print { display: none; }
+.gl-chips { display: flex; flex-wrap: wrap; gap: 0.625rem; }
+.gl-bar { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; padding: 1rem 1.25rem; background: var(--color-surface-soft); border-radius: var(--radius-card); }
+.gl-send { margin-left: auto; }
+.gl-select { min-height: 44px; padding: 0 0.75rem; border: 1px solid #7C8B82; border-radius: 10px; background: var(--color-surface); color: var(--color-ink); font: inherit; font-size: 0.9375rem; cursor: pointer; }
+.gl-primary { background: var(--color-primary); color: var(--color-bg); }
+.gl-primary:hover { background: #3A5046; color: var(--color-bg); }
+.gl-shared { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.5rem; padding: 1rem 1.25rem; border: 1px solid var(--color-sage); border-radius: var(--radius-card); }
+.gl-empty { padding: 2rem; display: flex; flex-direction: column; gap: 1rem; }
+.gl-empty p { margin: 0; }
+.gl-link { min-height: 44px; padding: 0; border: 0; background: none; color: var(--color-primary); font: inherit; font-size: 0.875rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.gl-foot { max-width: 48rem; }
+
+.gl-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); gap: 1rem; }
+.gl-card { display: flex; flex-direction: column; gap: 1rem; padding: 1.25rem 1.375rem; }
+.gl-top { display: flex; align-items: flex-start; gap: 0.75rem; }
+.gl-top img { flex: none; }
+.gl-name { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.gl-name a:first-child, .gl th[scope='row'] > a { color: var(--color-ink); font-weight: 500; line-height: 1.35; text-decoration: none; }
+.gl-name a:first-child:hover, .gl th[scope='row'] > a:hover { color: var(--color-primary); text-decoration: underline; }
+.gl-price { display: flex; flex-direction: column; white-space: nowrap; }
+.gl-price b { font-size: 1.125rem; font-weight: 500; line-height: 1.35; }
+.gl-price span { font-size: 0.75rem; color: var(--color-muted); }
+.gl-top .gl-price { align-items: flex-end; }
+.gl-card dl { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0.625rem 1rem; }
+.gl-card dt { font-size: 0.75rem; color: var(--color-muted); }
+.gl-card dd { margin: 0; font-size: 0.9375rem; line-height: 1.4; }
+.gl-act { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: auto; }
+
+.gl-scroll { overflow-x: auto; }
+.gl table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+.gl th, .gl td { padding: 0.75rem 0.875rem; text-align: left; vertical-align: top; font-weight: 400; border-bottom: 1px solid var(--color-line); }
+.gl tbody tr:last-child > * { border-bottom: 0; }
+.gl thead th { font-size: 0.8125rem; font-weight: 500; color: var(--color-muted); vertical-align: bottom; }
+.gl td { min-width: 5.5rem; }
+.gl th:first-child { position: sticky; left: 0; background: var(--color-surface); box-shadow: 1px 0 0 var(--color-line); min-width: 11rem; }
+.gl th[scope='row'] > span { display: block; }
+.gl-remove { display: block; }
+.gl td .btn { padding-inline: 0.875rem; }
+
+@media (max-width: 40rem) {
+  .gl-bar { padding: 0.875rem; gap: 0.75rem 0.5rem; }
+  .gl-select { flex: 1 1 0; min-width: 0; }
+  .gl-bar > .gl-chips:not(.gl-send) { gap: 0.375rem; }
+  .gl-bar .chip { padding-inline: 0.875rem; }
+  .gl-send { margin-left: 0; width: 100%; }
+  .gl-send .btn { flex: 1 1 auto; }
+  .gl th:first-child { min-width: 8.5rem; max-width: 8.5rem; }
+}
+
+/* Paper and PDFs: six cards to a page, or a table of twelve. No store buttons, since Amazon doesn't allow its links in documents. */
+@media print {
+  body { background: #fff; }
+  .gl { display: block; margin-top: 0.12in; }
+  .gl .gl-screen { display: none !important; }
+  .gl-print { display: inline; }
+  .gl-foot { margin-top: 0.125in !important; font-size: 7.5pt; line-height: 1.4; max-width: none; }
+  .gl-cards { grid-template-columns: 1fr 1fr; gap: 0.12in; }
+  .gl-card { break-inside: avoid; min-height: 2.5in; gap: 0.12in; padding: 0.15in 0.17in; border-color: #bbb; border-radius: 8px; }
+  .gl-name a:first-child { font-size: 11pt; line-height: 1.25; }
+  .gl-card dl { gap: 0.09in 0.15in; }
+  .gl-card dd { font-size: 10pt; }
+  .gl-card dt, .gl-price span { font-size: 8pt; }
+  .gl section { break-inside: avoid; margin-bottom: 0.2in; }
+  .gl h2 { font-size: 13pt; margin-bottom: 0.06in; }
+  .gl-scroll { overflow: visible; border-color: #bbb; border-radius: 6px; }
+  .gl table { font-size: 8.5pt; line-height: 1.35; }
+  .gl th, .gl td { padding: 0.06in 0.07in; }
+  .gl td { min-width: 0; }
+  .gl thead th { font-size: 7.5pt; }
+  .gl th:first-child { position: static; box-shadow: none; min-width: 1.45in; max-width: none; background: none; }
+  .gl tr { break-inside: avoid; }
+  .gl .small { font-size: 7.5pt; }
+  .gl .gl-foot { font-size: 7.5pt; }
+  .gl table .gl-price b { font-size: 9.5pt; }
+  .gl table .gl-price span { font-size: 6.5pt; }
+  .gl .badge { font-size: 7pt; padding: 0 0.08in; print-color-adjust: exact; }
+}
