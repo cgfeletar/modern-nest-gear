@@ -1,0 +1,182 @@
+{
+  "name": "Veer All-Terrain Cruiser",
+  "brand": "Veer",
+  "model": "All-Terrain Cruiser",
+  "category": "wagons",
+  "subtype": "2-seat",
+  "summary": "The narrow one: the body is 20 in wide, and it weighs 32.6 lb with the wheels on. It folds to 14 in tall, or 9 in if you pop the wheels off. Canopy not included.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.goveer.com/cruisers",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/veer-all-terrain-cruiser/16064/53959"
+    },
+    {
+      "name": "Veer",
+      "url": "https://www.goveer.com/cruisers"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 32.6,
+      "source": "https://www.goveer.com/cruisers",
+      "note": "24.6 lb with the wheels off"
+    },
+    "weightIncludes": {
+      "value": "With wheels",
+      "source": "https://www.goveer.com/cruisers"
+    },
+    "priceUsd": {
+      "value": 699,
+      "source": "https://www.goveer.com/cruisers",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        37,
+        20,
+        14
+      ],
+      "source": "https://www.goveer.com/cruisers",
+      "note": "9 in tall with the wheels off"
+    },
+    "unfoldedIn": {
+      "value": [
+        37,
+        20,
+        23
+      ],
+      "source": "https://www.goveer.com/cruisers",
+      "note": "Body only"
+    },
+    "seatLimitLb": {
+      "value": 55,
+      "source": "https://www.goveer.com/cruisers"
+    },
+    "totalLimitLb": {
+      "value": 110,
+      "source": "https://goveer.com/cdn/shop/files/Cruiser_EN-FR_Web_D00012301.pdf",
+      "note": "For the two children"
+    },
+    "ageRange": {
+      "value": "6 months+; younger with the car seat adapter or Nap System",
+      "source": "https://goveer.com/cdn/shop/files/Cruiser_EN-FR_Web_D00012301.pdf"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "https://www.goveer.com/cruisers"
+    },
+    "brakes": {
+      "value": "One-touch foot brake",
+      "source": "https://www.goveer.com/cruisers"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-city"
+    },
+    "warranty": {
+      "value": "2 years",
+      "source": "https://www.goveer.com/cruisers"
+    },
+    "canopyIncluded": {
+      "value": false,
+      "source": "https://www.goveer.com/cruisers",
+      "note": "Veer's box contents leave it out"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://www.goveer.com/cruisers",
+      "note": "2 cup holders"
+    },
+    "snackTray": {
+      "value": true,
+      "source": "https://www.goveer.com/cruisers"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://www.goveer.com/cruisers",
+      "note": "Adapter sold separately"
+    },
+    "carSeatCompat": {
+      "value": "Graco, Britax, UPPAbaby, Chicco, Cybex, Maxi-Cosi, Nuna, Clek and Peg Perego seats, one at a time, with the adapter for your brand (sold separately)",
+      "source": "https://goveer.com/products/infant-car-seat-adapter"
+    },
+    "takesBassinet": {
+      "value": true,
+      "source": "https://www.goveer.com/cruisers",
+      "note": "Nap System sold separately"
+    },
+    "bassinet": {
+      "value": "Nap System for 2-seat Cruisers (34 x 20 x 1 in), sold separately: from birth until 20 lb or baby can push up on hands and knees",
+      "source": "https://goveer.com/products/cruiser-nap-system"
+    },
+    "includes": {
+      "value": "2 cup holders, 1 drink and snack tray",
+      "source": "https://www.goveer.com/cruisers"
+    },
+    "soldSeparately": {
+      "value": "Infant car seat adapter, Nap System, travel bag, beach wheels",
+      "source": "https://www.goveer.com/cruisers"
+    },
+    "pushAndPull": {
+      "value": true,
+      "source": "https://www.goveer.com/cruisers"
+    },
+    "suspension": {
+      "value": "Yes",
+      "source": "https://www.goveer.com/cruisers"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://www.goveer.com/cruisers"
+    },
+    "strollerStandard": {
+      "value": true,
+      "source": "https://www.goveer.com/cruisers",
+      "note": "Veer says it meets or exceeds ASTM safety standards"
+    },
+    "basketIncluded": {
+      "value": false,
+      "source": "https://www.goveer.com/cruisers",
+      "note": "Sold separately"
+    },
+    "seatsRecline": {
+      "value": false,
+      "source": "https://www.goveer.com/cruisers",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRemovable": {
+      "value": false,
+      "source": "https://www.goveer.com/cruisers",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://www.goveer.com/cruisers",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://goveer.com/cdn/shop/files/Cruiser_EN-FR_Web_D00012301.pdf",
+  "addOns": [
+    {
+      "name": "Infant Car Seat Adapter",
+      "price": 79,
+      "source": "https://goveer.com/products/infant-car-seat-adapter",
+      "asOf": "2026-12-31",
+      "neededFor": "To use an infant car seat"
+    },
+    {
+      "name": "Nap System",
+      "price": 109,
+      "source": "https://goveer.com/products/cruiser-nap-system",
+      "asOf": "2026-12-31",
+      "neededFor": "For a baby who can't push up on hands and knees yet"
+    }
+  ]
+}

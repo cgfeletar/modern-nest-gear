@@ -1,0 +1,156 @@
+{
+  "name": "Radio Flyer Voya 4-Seat Stroller Wagon",
+  "brand": "Radio Flyer",
+  "model": "Voya 4-Seat (3979Z)",
+  "category": "wagons",
+  "subtype": "4-seat",
+  "summary": "Room for four with a 250 lb total limit, and the wagon itself is 40.1 lb. The canopy, snack tray and storage bag come in the box.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+  "retailers": [
+    {
+      "name": "Radio Flyer",
+      "url": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    {
+      "name": "Zola",
+      "url": "https://www.zola.com/shop/product/radioflyer_voya_2.0_4seat_stroller_wagon"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 40.1,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "45.5 lb with accessories"
+    },
+    "weightIncludes": {
+      "value": "Wagon without accessories",
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    "priceUsd": {
+      "value": 489,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "asOf": "2026-12-31"
+    },
+    "unfoldedIn": {
+      "value": [
+        40.5,
+        29,
+        42
+      ],
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    "totalLimitLb": {
+      "value": 250,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    "ageRange": {
+      "value": "6 months+, or birth with the car seat adapter",
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    "wheels": {
+      "value": "All-terrain",
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    "brakes": {
+      "value": "Rear parking brake",
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    "canopyIncluded": {
+      "value": true,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    "canopy": {
+      "value": "Removable, UPF 50",
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    "basketIncluded": {
+      "value": true,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "Rear storage bag"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    "snackTray": {
+      "value": true,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "Adapter sold separately"
+    },
+    "carSeatCompat": {
+      "value": "Some Graco, Nuna, Britax and Cybex seats, with the Voya adapter (sold separately). Radio Flyer has a guide by model",
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    "includes": {
+      "value": "Snack tray, rear storage bag, cup holders, canopy, front storage pockets",
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    "pushAndPull": {
+      "value": true,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon"
+    },
+    "foldsWithSeats": {
+      "value": true,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "Folds with everything still attached"
+    },
+    "warranty": {
+      "value": "1 year, limited",
+      "source": "https://parts.radioflyer.com/warranty-policy",
+      "note": "2 years when bought from radioflyer.com"
+    },
+    "seatsRecline": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRemovable": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "oneHandFold": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "selfStanding": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "takesBassinet": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    }
+  },
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Voya Car Seat Adapter",
+      "price": 69.99,
+      "source": "https://www.radioflyer.com/products/voya-4-seat-stroller-wagon",
+      "asOf": "2026-12-31",
+      "neededFor": "To use an infant car seat"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "name": "Graco Pack 'n Play On the Go Playard",
+  "brand": "Graco",
+  "model": "Pack 'n Play On the Go Playard",
+  "category": "travel-cribs",
+  "subtype": "Standard",
+  "summary": "A basic pack and play with a full-size bassinet that folds up with it, plus a toy bar for the audience below.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.gracobaby.com/shop/home-and-gear/pack-n-play-playards/pack-n-play-on-the-go-playard/SAP_2164119.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-87095661"
+    },
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/527096355"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 21.43,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/pack-n-play-playards/pack-n-play-on-the-go-playard/SAP_2164119.html",
+      "note": "Graco doesn't say if this counts the bassinet"
+    },
+    "foldedIn": {
+      "value": [
+        9,
+        8.5,
+        25.25
+      ],
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "dimsIn": {
+      "value": [
+        41,
+        28.25,
+        29.25
+      ],
+      "source": "https://www.gracobaby.com/shop/home-and-gear/pack-n-play-playards/pack-n-play-on-the-go-playard/SAP_2164119.html"
+    },
+    "hasWeightLimit": {
+      "value": true,
+      "source": "https://www.walmart.com/ip/527096355"
+    },
+    "weightLimitLb": {
+      "value": 30,
+      "source": "https://www.walmart.com/ip/527096355"
+    },
+    "childHeightMaxIn": {
+      "value": 35,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/pack-n-play-playards/pack-n-play-on-the-go-playard/SAP_2164119.html"
+    },
+    "bassinetLimitLb": {
+      "value": 15,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/pack-n-play-playards/pack-n-play-on-the-go-playard/SAP_2164119.html"
+    },
+    "useLimit": {
+      "value": "Playard: child reaches 35 in, is over 30 lb or can climb out. Bassinet: baby is over 15 lb",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/pack-n-play-playards/pack-n-play-on-the-go-playard/SAP_2164119.html",
+      "note": "The 30 lb limit is on Walmart's page"
+    },
+    "ageRange": {
+      "value": "0 to 2 years",
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "bassinetIncluded": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-87095661",
+      "note": "Full size, folds with the playard"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "carryBag": {
+      "value": "Included",
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "foldType": {
+      "value": "Push-button fold; feet and wheels fold in",
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "sheetIncluded": {
+      "value": false,
+      "source": "https://www.target.com/p/-/A-87095661",
+      "note": "Target says sheets are sold separately"
+    },
+    "includes": {
+      "value": "Playard, mattress, full-size bassinet, toy bar, carry bag",
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "soldSeparately": {
+      "value": "Sheets",
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "jpma": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://www.target.com/p/-/A-87095661"
+    },
+    "priceUsd": {
+      "value": 79.99,
+      "source": "https://www.gracobaby.com/playard-comparision-chart.html",
+      "asOf": "2026-12-31"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.gracobaby.com/playard-comparision-chart.html"
+    }
+  },
+  "conflicts": []
+}

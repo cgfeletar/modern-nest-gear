@@ -1,0 +1,94 @@
+{
+  "name": "Joie Miso 2-in-1 Swing and Rocker",
+  "brand": "Joie",
+  "model": "Miso 2-in-1 Swing and Rocker",
+  "category": "bouncers-and-swings",
+  "subtype": "Swing and bouncer",
+  "summary": "Six swing speeds, ten songs and sounds, and a seat that lifts off as a rocker. The swing goes to 25 lb and the rocker to 20, so go by the one you're using.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://joiebaby.com/us/home-and-gear/miso-swing-and-rocker",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/joie-baby-miso-2-in-1-swing-rocker/55115/2057863"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 25,
+      "source": "https://joiebaby.com/us/home-and-gear/miso-swing-and-rocker",
+      "note": "As a swing, or up to 30 in tall"
+    },
+    "bouncerLimitLb": {
+      "value": 20,
+      "source": "https://joiebaby.com/us/home-and-gear/miso-swing-and-rocker",
+      "note": "As a rocker, or up to 27 in tall"
+    },
+    "useLimit": {
+      "value": "Swing: child reaches 25 lb or 30 in, or tries to climb out (about 9 months). Rocker: child begins trying to sit up, or reaches 20 lb or 27 in. Whichever comes first",
+      "source": "https://dl.joiebaby.com/Instruction_Manual/US/Miso/Joie-in-home-miso-instruction-manual.pdf"
+    },
+    "dimsIn": {
+      "value": [
+        28.7,
+        36,
+        32
+      ],
+      "source": "https://joiebaby.com/us/home-and-gear/miso-swing-and-rocker"
+    },
+    "weightLb": {
+      "value": 24.3,
+      "source": "https://joiebaby.com/us/home-and-gear/miso-swing-and-rocker",
+      "note": "The rocker alone is about 7.8 lb"
+    },
+    "powered": {
+      "value": true,
+      "source": "https://joiebaby.com/us/home-and-gear/miso-swing-and-rocker"
+    },
+    "speeds": {
+      "value": 6,
+      "source": "https://joiebaby.com/us/home-and-gear/miso-swing-and-rocker"
+    },
+    "vibration": {
+      "value": true,
+      "source": "https://joiebaby.com/us/home-and-gear/miso-swing-and-rocker",
+      "note": "2 settings"
+    },
+    "power": {
+      "value": "AC adapter or 4 D batteries, plus 1 D battery for vibration. Batteries not included",
+      "source": "https://dl.joiebaby.com/Instruction_Manual/US/Miso/Joie-in-home-miso-instruction-manual.pdf"
+    },
+    "sounds": {
+      "value": "5 songs and 5 nature sounds",
+      "source": "https://joiebaby.com/us/home-and-gear/miso-swing-and-rocker"
+    },
+    "reclinePositions": {
+      "value": 3,
+      "source": "https://joiebaby.com/us/home-and-gear/miso-swing-and-rocker"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://joiebaby.com/us/home-and-gear/miso-swing-and-rocker"
+    },
+    "toyBar": {
+      "value": true,
+      "source": "https://joiebaby.com/us/home-and-gear/miso-swing-and-rocker",
+      "note": "2 soft toys"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://www.babylist.com/gp/joie-baby-miso-2-in-1-swing-rocker/55115/2057863.md"
+    },
+    "priceUsd": {
+      "value": 199.99,
+      "source": "https://joiebaby.com/us/home-and-gear/miso-swing-and-rocker",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://dl.joiebaby.com/Instruction_Manual/US/Miso/Joie-in-home-miso-instruction-manual.pdf"
+}

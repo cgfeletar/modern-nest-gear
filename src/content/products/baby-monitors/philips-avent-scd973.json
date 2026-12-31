@@ -1,0 +1,135 @@
+{
+  "name": "Philips Avent Premium Connected Baby Monitor",
+  "brand": "Philips Avent",
+  "model": "SCD973/37",
+  "category": "baby-monitors",
+  "subtype": "Hybrid video",
+  "summary": "A 5 in parent unit that works without Wi-Fi, plus an app. One camera per screen, so it's a one-nursery kind of monitor.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.usa.philips.com/c-p/SCD973_37/premium-connected-baby-monitor-connected",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/philips-avent-premium-connected-baby-monitor-with-wall-mount/84338/3200883"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://www.usa.philips.com/c-p/SCD973_37/premium-connected-baby-monitor-connected"
+    },
+    "phoneApp": {
+      "value": true,
+      "source": "https://www.usa.philips.com/c-p/SCD973_37/premium-connected-baby-monitor-connected"
+    },
+    "rangeFt": {
+      "value": 1312,
+      "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf",
+      "note": "Outdoors; up to 164 ft indoors"
+    },
+    "maxCameras": {
+      "value": 1,
+      "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf",
+      "note": "Pairs only with the camera in the same box"
+    },
+    "encryption": {
+      "value": "Multiple encrypted links between camera, parent unit and app",
+      "source": "https://www.usa.philips.com/c-p/SCD973_37/premium-connected-baby-monitor-connected"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://www.usa.philips.com/c-p/SCD973_37/premium-connected-baby-monitor-connected"
+    },
+    "batteryEcoHours": {
+      "value": 12,
+      "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf",
+      "note": "Eco mode"
+    },
+    "screenIn": {
+      "value": 5,
+      "source": "https://www.usa.philips.com/c-p/SCD973_37/premium-connected-baby-monitor-connected"
+    },
+    "screenRes": {
+      "value": "HD",
+      "source": "https://www.usa.philips.com/c-p/SCD973_37/premium-connected-baby-monitor-connected",
+      "note": "No pixel count given"
+    },
+    "soundActivated": {
+      "value": true,
+      "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf",
+      "note": "In Eco mode"
+    },
+    "nightVision": {
+      "value": "Yes, type not given",
+      "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf"
+    },
+    "cameraRes": {
+      "value": "Full HD",
+      "source": "https://www.usa.philips.com/c-p/SCD973_37/premium-connected-baby-monitor-connected"
+    },
+    "panTilt": {
+      "value": false,
+      "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf",
+      "note": "The manual says to tilt the camera by hand"
+    },
+    "zoom": {
+      "value": "2x",
+      "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf"
+    },
+    "mount": {
+      "value": "Wall bracket, crib and wall mount, and clamp included",
+      "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://www.usa.philips.com/c-p/SCD973_37/premium-connected-baby-monitor-connected",
+      "note": "Cry detection"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf"
+    },
+    "sounds": {
+      "value": true,
+      "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf"
+    },
+    "nightLight": {
+      "value": true,
+      "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf",
+      "note": "3 brightness levels and a timer"
+    },
+    "tracks": {
+      "value": "Sleep status and breathing rate",
+      "source": "https://www.usa.philips.com/c-p/SCD973_37/premium-connected-baby-monitor-connected"
+    },
+    "hasPlan": {
+      "value": true,
+      "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf",
+      "note": "Cry Translation by Zoundream, after a 90-day free trial"
+    },
+    "includes": {
+      "value": "Parent unit, baby unit, 2 power adapters, clamp, wall bracket, 2-in-1 crib and wall mount, screws and anchors",
+      "source": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf"
+    },
+    "warranty": {
+      "value": "2 years",
+      "source": "https://www.usa.philips.com/c-p/SCD973_37/premium-connected-baby-monitor-connected"
+    },
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://www.babylist.com/gp/philips-avent-premium-connected-baby-monitor-with-wall-mount/84338/3200883",
+      "note": "Babylist's regular price; Philips shows none",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://www.documents.philips.com/assets/20241008/025293946ab34bb6b105b20300454e3d.pdf"
+}

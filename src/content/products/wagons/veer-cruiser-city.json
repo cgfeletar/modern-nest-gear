@@ -1,0 +1,189 @@
+{
+  "name": "Veer Cruiser City",
+  "brand": "Veer",
+  "model": "Cruiser City",
+  "category": "wagons",
+  "subtype": "2-seat",
+  "summary": "Same size and price as the All-Terrain Cruiser, but the swivel wheels sit farthest from the handle, which Veer says makes it push like a regular stroller. Two seats, 32.6 lb.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://goveer.com/products/cruiser-city",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/veer-cruiser-city/47021/1883286"
+    },
+    {
+      "name": "Veer",
+      "url": "https://goveer.com/products/cruiser-city"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 32.6,
+      "source": "https://goveer.com/products/cruiser-city",
+      "note": "24.6 lb with the wheels off"
+    },
+    "weightIncludes": {
+      "value": "With wheels",
+      "source": "https://goveer.com/products/cruiser-city"
+    },
+    "priceUsd": {
+      "value": 699,
+      "source": "https://goveer.com/products/cruiser-city",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        37,
+        20,
+        14
+      ],
+      "source": "https://goveer.com/products/cruiser-city",
+      "note": "9 in tall with the wheels off"
+    },
+    "unfoldedIn": {
+      "value": [
+        37,
+        20,
+        23
+      ],
+      "source": "https://goveer.com/products/cruiser-city",
+      "note": "Body only"
+    },
+    "seatLimitLb": {
+      "value": 55,
+      "source": "https://goveer.com/products/cruiser-city"
+    },
+    "totalLimitLb": {
+      "value": 110,
+      "source": "https://goveer.com/cdn/shop/files/Cruiser_City_EN-FR_Web_D00412303.pdf",
+      "note": "For the two children. The manual gives 220 lb as the cargo limit with no children aboard"
+    },
+    "childHeightMaxIn": {
+      "value": 45,
+      "source": "https://support.goveer.com/en-US/cruiser-city-459856"
+    },
+    "ageRange": {
+      "value": "6 months+; younger with the car seat adapter or Nap System",
+      "source": "https://goveer.com/cdn/shop/files/Cruiser_City_EN-FR_Web_D00412303.pdf"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "https://goveer.com/products/cruiser-city"
+    },
+    "wheels": {
+      "value": "Knobby foam",
+      "source": "https://goveer.com/products/cruiser-city"
+    },
+    "brakes": {
+      "value": "One-touch foot brake",
+      "source": "https://goveer.com/products/cruiser-city"
+    },
+    "suspension": {
+      "value": "Front",
+      "source": "https://goveer.com/products/cruiser-city"
+    },
+    "oneHandFold": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-city"
+    },
+    "strollerStandard": {
+      "value": true,
+      "source": "https://goveer.com/cdn/shop/files/Cruiser_City_EN-FR_Web_D00412303.pdf"
+    },
+    "warranty": {
+      "value": "2 years",
+      "source": "https://support.goveer.com/en-US/cruiser-city-459856"
+    },
+    "canopyIncluded": {
+      "value": false,
+      "source": "https://goveer.com/products/cruiser-city",
+      "note": "Veer's box contents leave it out"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-city",
+      "note": "2 cup holders"
+    },
+    "snackTray": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-city"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-city",
+      "note": "Adapter sold separately"
+    },
+    "carSeatCompat": {
+      "value": "Graco, Britax, UPPAbaby, Chicco, Cybex, Maxi-Cosi, Nuna, Clek and Peg Perego seats, one at a time, with the adapter for your brand (sold separately)",
+      "source": "https://goveer.com/products/infant-car-seat-adapter"
+    },
+    "takesBassinet": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-city",
+      "note": "Nap System sold separately"
+    },
+    "bassinet": {
+      "value": "Nap System for 2-seat Cruisers (34 x 20 x 1 in), sold separately: from birth until 20 lb or baby can push up on hands and knees",
+      "source": "https://goveer.com/products/cruiser-nap-system"
+    },
+    "includes": {
+      "value": "2 cup holders, 1 drink and snack tray",
+      "source": "https://goveer.com/products/cruiser-city"
+    },
+    "soldSeparately": {
+      "value": "Infant car seat adapter, Nap System, travel bag, beach wheels",
+      "source": "https://goveer.com/products/cruiser-city"
+    },
+    "pushAndPull": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-city"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://goveer.com/products/cruiser-city"
+    },
+    "basketIncluded": {
+      "value": false,
+      "source": "https://goveer.com/products/cruiser-city",
+      "note": "Sold separately"
+    },
+    "seatsRecline": {
+      "value": false,
+      "source": "https://goveer.com/products/cruiser-city",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRemovable": {
+      "value": false,
+      "source": "https://goveer.com/products/cruiser-city",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://goveer.com/products/cruiser-city",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://goveer.com/cdn/shop/files/Cruiser_City_EN-FR_Web_D00412303.pdf",
+  "addOns": [
+    {
+      "name": "Infant Car Seat Adapter",
+      "price": 79,
+      "source": "https://goveer.com/products/infant-car-seat-adapter",
+      "asOf": "2026-12-31",
+      "neededFor": "To use an infant car seat"
+    },
+    {
+      "name": "Nap System",
+      "price": 109,
+      "source": "https://goveer.com/products/cruiser-nap-system",
+      "asOf": "2026-12-31",
+      "neededFor": "For a baby who can't push up on hands and knees yet"
+    }
+  ]
+}

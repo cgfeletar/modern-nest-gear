@@ -1,0 +1,112 @@
+{
+  "name": "Graco Pack 'n Play Travel Dome LX Playard",
+  "brand": "Graco",
+  "model": "Pack 'n Play Travel Dome LX Playard",
+  "category": "travel-cribs",
+  "subtype": "Standard",
+  "summary": "A pack and play with two bassinets: a full-size one inside and a domed one that lifts off and packs into its own bag. There's a changer too.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.gracobaby.com/shop/home-and-gear/pack-n-play-playards/pack-n-play-travel-dome-lx-playard/SAP_2136799.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-88374306"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 33.07,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/pack-n-play-playards/pack-n-play-travel-dome-lx-playard/SAP_2136799.html",
+      "note": "Graco doesn't say if this counts the bassinet and changer"
+    },
+    "foldedIn": {
+      "value": [
+        10,
+        10,
+        25.75
+      ],
+      "source": "https://www.target.com/p/-/A-88374306"
+    },
+    "dimsIn": {
+      "value": [
+        40.25,
+        28,
+        29.25
+      ],
+      "source": "https://www.gracobaby.com/playard-comparision-chart.html",
+      "note": "From Graco's comparison chart; its product page lists 27 in wide, 28.5 in deep and 37 in high"
+    },
+    "hasWeightLimit": {
+      "value": true,
+      "source": "https://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0000975865J-IS-9AC00"
+    },
+    "weightLimitLb": {
+      "value": 30,
+      "source": "https://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0000975865J-IS-9AC00"
+    },
+    "childHeightMaxIn": {
+      "value": 35,
+      "source": "https://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0000975865J-IS-9AC00"
+    },
+    "bassinetLimitLb": {
+      "value": 15,
+      "source": "https://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0000975865J-IS-9AC00",
+      "note": "Both bassinets"
+    },
+    "useLimit": {
+      "value": "Playard: child reaches 35 in, is over 30 lb or can climb out. Full-size bassinet: baby is over 15 lb or begins to push up on hands and knees. Portable bassinet: baby is over 15 lb (about 3 months)",
+      "source": "https://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0000975865J-IS-9AC00"
+    },
+    "ageRange": {
+      "value": "0 to 2 years",
+      "source": "https://www.target.com/p/-/A-88374306"
+    },
+    "bassinetIncluded": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/pack-n-play-playards/pack-n-play-travel-dome-lx-playard/SAP_2136799.html",
+      "note": "Full-size bassinet and a portable dome bassinet"
+    },
+    "changerIncluded": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/pack-n-play-playards/pack-n-play-travel-dome-lx-playard/SAP_2136799.html",
+      "note": "Removable; up to 25 lb"
+    },
+    "carryBag": {
+      "value": "One for the playard, one for the dome bassinet",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/pack-n-play-playards/pack-n-play-travel-dome-lx-playard/SAP_2136799.html"
+    },
+    "sheetIncluded": {
+      "value": false,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/pack-n-play-playards/pack-n-play-travel-dome-lx-playard/SAP_2136799.html",
+      "note": "Graco says sheets are sold separately"
+    },
+    "includes": {
+      "value": "Playard, full-size bassinet, portable dome bassinet with canopy, changer, storage organizer, two carry bags",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/pack-n-play-playards/pack-n-play-travel-dome-lx-playard/SAP_2136799.html",
+      "note": "The canopy is on Target's page"
+    },
+    "soldSeparately": {
+      "value": "Sheets",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/pack-n-play-playards/pack-n-play-travel-dome-lx-playard/SAP_2136799.html"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://www.target.com/p/-/A-88374306"
+    },
+    "priceUsd": {
+      "value": 219.99,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/pack-n-play-playards/pack-n-play-travel-dome-lx-playard/SAP_2136799.html",
+      "asOf": "2026-12-31"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/pack-n-play-playards/pack-n-play-travel-dome-lx-playard/SAP_2136799.html"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0000975865J-IS-9AC00"
+}

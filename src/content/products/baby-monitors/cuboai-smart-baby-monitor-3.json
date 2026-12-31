@@ -1,0 +1,97 @@
+{
+  "name": "CuboAi Smart Baby Monitor 3",
+  "brand": "CuboAi",
+  "model": "Smart Baby Monitor 3",
+  "category": "baby-monitors",
+  "subtype": "Wi-Fi video",
+  "summary": "An app-only camera with alerts for crying, coughing, face covering and rollovers. The first year of the Premium plan is in the price.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://us.getcubo.com/products/cuboai-smart-baby-monitor",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/cuboai-smart-baby-movement-monitor-with-wall-mount/-/A-94338161"
+    },
+    {
+      "name": "CuboAi",
+      "url": "https://us.getcubo.com/products/cuboai-smart-baby-monitor"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": false,
+      "source": "https://us.getcubo.com/products/cuboai-smart-baby-monitor",
+      "note": "CuboAi says it needs your home Wi-Fi for the app and cloud features"
+    },
+    "phoneApp": {
+      "value": true,
+      "source": "https://us.getcubo.com/products/cuboai-smart-baby-monitor"
+    },
+    "cameraRes": {
+      "value": "2.5K QHD",
+      "source": "https://us.getcubo.com/products/cuboai-smart-baby-monitor"
+    },
+    "zoom": {
+      "value": "Digital, amount not given",
+      "source": "https://www.target.com/p/cuboai-smart-baby-movement-monitor-with-wall-mount/-/A-94338161"
+    },
+    "nightVision": {
+      "value": "HD night vision",
+      "source": "https://help.getcubo.com/hc/en-us/articles/900001969346-What-functions-features-are-available-to-me-once-my-CuboAi-Care-subscription-expires-Can-I-still-use-my-baby-monitor-without-subscribing-to-CuboAi-Care"
+    },
+    "mount": {
+      "value": "Wall mount or floor stand set; both include a mobile stand",
+      "source": "https://us.getcubo.com/products/cuboai-smart-baby-monitor"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://help.getcubo.com/hc/en-us/articles/900001969346-What-functions-features-are-available-to-me-once-my-CuboAi-Care-subscription-expires-Can-I-still-use-my-baby-monitor-without-subscribing-to-CuboAi-Care"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://help.getcubo.com/hc/en-us/articles/900001969346-What-functions-features-are-available-to-me-once-my-CuboAi-Care-subscription-expires-Can-I-still-use-my-baby-monitor-without-subscribing-to-CuboAi-Care",
+      "note": "Cry and cough detection"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://help.getcubo.com/hc/en-us/articles/900001969346-What-functions-features-are-available-to-me-once-my-CuboAi-Care-subscription-expires-Can-I-still-use-my-baby-monitor-without-subscribing-to-CuboAi-Care",
+      "note": "Humidity too"
+    },
+    "sounds": {
+      "value": true,
+      "source": "https://help.getcubo.com/hc/en-us/articles/900001969346-What-functions-features-are-available-to-me-once-my-CuboAi-Care-subscription-expires-Can-I-still-use-my-baby-monitor-without-subscribing-to-CuboAi-Care"
+    },
+    "nightLight": {
+      "value": true,
+      "source": "https://help.getcubo.com/hc/en-us/articles/900001969346-What-functions-features-are-available-to-me-once-my-CuboAi-Care-subscription-expires-Can-I-still-use-my-baby-monitor-without-subscribing-to-CuboAi-Care"
+    },
+    "tracks": {
+      "value": "Face covering, rollovers, coughs and sleep patterns",
+      "source": "https://us.getcubo.com/products/cuboai-smart-baby-monitor"
+    },
+    "hasPlan": {
+      "value": true,
+      "source": "https://us.getcubo.com/pages/cuboai-care"
+    },
+    "withoutPlan": {
+      "value": "Cry and cough alerts, temperature and humidity alerts, night vision, video playback, two-way audio, night light, lullabies",
+      "source": "https://help.getcubo.com/hc/en-us/articles/900001969346-What-functions-features-are-available-to-me-once-my-CuboAi-Care-subscription-expires-Can-I-still-use-my-baby-monitor-without-subscribing-to-CuboAi-Care",
+      "note": "First year of Premium is included. After that, plans start at $4.17 a month, billed yearly"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://us.getcubo.com/products/cuboai-smart-baby-monitor"
+    },
+    "priceUsd": {
+      "value": 239,
+      "source": "https://us.getcubo.com/products/cuboai-smart-baby-monitor",
+      "note": "Wall mount set; the floor stand set is $359",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

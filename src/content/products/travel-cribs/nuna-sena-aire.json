@@ -1,0 +1,128 @@
+{
+  "name": "Nuna SENA aire with Zip-Off Bassinet",
+  "brand": "Nuna",
+  "model": "SENA aire Play Yard with Zip-Off Bassinet",
+  "category": "travel-cribs",
+  "subtype": "Standard",
+  "summary": "A pack and play with a bassinet that zips off when your baby outgrows it. The organic cotton sheet comes in the box; the changer doesn't.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://nunababy.com/usa/sena-aire-play-yard-zip-off-bassinet",
+  "retailers": [
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://potterybarnkids.com/products/nuna-sena-aire-playard"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 22,
+      "source": "https://nunababy.com/usa/sena-aire-play-yard-zip-off-bassinet",
+      "note": "Without the bassinet, which adds about 1 lb"
+    },
+    "weightIncludes": {
+      "value": "Play yard without the bassinet",
+      "source": "https://nunababy.com/usa/sena-aire-play-yard-zip-off-bassinet"
+    },
+    "foldedIn": {
+      "value": [
+        11,
+        13,
+        31.5
+      ],
+      "source": "https://nunababy.com/usa/sena-aire-play-yard-zip-off-bassinet"
+    },
+    "dimsIn": {
+      "value": [
+        41.3,
+        30,
+        29
+      ],
+      "source": "https://nunababy.com/usa/sena-aire-play-yard-zip-off-bassinet"
+    },
+    "hasWeightLimit": {
+      "value": true,
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/SENA-aire/Nuna_SENAaire_UserManual_US.pdf"
+    },
+    "weightLimitLb": {
+      "value": 30,
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/SENA-aire/Nuna_SENAaire_UserManual_US.pdf"
+    },
+    "childHeightMaxIn": {
+      "value": 35,
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/SENA-aire/Nuna_SENAaire_UserManual_US.pdf"
+    },
+    "bassinetLimitLb": {
+      "value": 15,
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/SENA-aire/Nuna_SENAaire_UserManual_US.pdf"
+    },
+    "useLimit": {
+      "value": "Play yard: child is over 30 lb, reaches 35 in or can climb out. Bassinet: baby reaches 15 lb or can push up on hands and knees",
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/SENA-aire/Nuna_SENAaire_UserManual_US.pdf"
+    },
+    "bassinetIncluded": {
+      "value": true,
+      "source": "https://nunababy.com/usa/sena-aire-play-yard-zip-off-bassinet",
+      "note": "Zips off"
+    },
+    "changerIncluded": {
+      "value": false,
+      "source": "https://nunababy.com/usa/sena-aire-play-yard-zip-off-bassinet",
+      "note": "Nuna sells it separately"
+    },
+    "carryBag": {
+      "value": "Included",
+      "source": "https://nunababy.com/usa/sena-aire-play-yard-zip-off-bassinet"
+    },
+    "sheetIncluded": {
+      "value": true,
+      "source": "https://nunababy.com/usa/sena-aire-play-yard-zip-off-bassinet",
+      "note": "Organic cotton"
+    },
+    "includes": {
+      "value": "Play yard, mattress, zip-off bassinet, organic cotton sheet, travel bag",
+      "source": "https://nunababy.com/usa/sena-aire-play-yard-zip-off-bassinet"
+    },
+    "soldSeparately": {
+      "value": "Changer",
+      "source": "https://nunababy.com/usa/sena-aire-play-yard-zip-off-bassinet"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://nunababy.com/usa/sena-aire-play-yard-zip-off-bassinet",
+      "note": "Mattress cover; the manual says to spot clean the rest"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://nunababy.com/usa/sena-aire-play-yard-zip-off-bassinet"
+    },
+    "materials": {
+      "value": "Aluminum frame; GOTS organic cotton sheet",
+      "source": "https://nunababy.com/usa/sena-aire-play-yard-zip-off-bassinet",
+      "note": "The frame is on Nuna's page for the SENA aire"
+    },
+    "priceUsd": {
+      "value": 400,
+      "source": "https://nunababy.com/usa/travel-in-home-gear/travel-cribs-playards",
+      "note": "Listed as from $400",
+      "asOf": "2026-12-31"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://nunababy.com/usa/travel-in-home-gear/travel-cribs-playards"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://dl.nunababy.eu/Instruction_Manual/US/SENA-aire/Nuna_SENAaire_UserManual_US.pdf",
+  "addOns": [
+    {
+      "name": "Extra SENA sheet",
+      "price": 40,
+      "source": "https://nunababy.com/usa/travel-in-home-gear/travel-cribs-playards",
+      "asOf": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "name": "eufy Baby Monitor E21",
+  "brand": "eufy",
+  "model": "E21",
+  "category": "baby-monitors",
+  "subtype": "Hybrid video",
+  "summary": "Watch on the 5 in screen or your phone, with no monthly fee. The 4K camera has its own battery, so it can follow you to grandma's.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.eufy.com/products/e8354121",
+  "retailers": [
+    {
+      "name": "Best Buy",
+      "url": "https://www.bestbuy.com/product/eufy-e21-baby-monitor-with-4k-camera-and-charging-base-white/JJ858RPCKY"
+    },
+    {
+      "name": "eufy",
+      "url": "https://www.eufy.com/products/e8354121"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://www.eufy.com/products/e8354121",
+      "note": "Camera and monitor connect directly"
+    },
+    "phoneApp": {
+      "value": true,
+      "source": "https://www.eufy.com/products/e8354121"
+    },
+    "rangeFt": {
+      "value": 1000,
+      "source": "https://www.eufy.com/products/e8354121",
+      "note": "In open space"
+    },
+    "maxCameras": {
+      "value": 2,
+      "source": "https://www.eufy.com/products/e8354121"
+    },
+    "splitScreen": {
+      "value": true,
+      "source": "https://www.eufy.com/products/e8354121"
+    },
+    "encryption": {
+      "value": "RSA-1024 and AES-128",
+      "source": "https://www.eufy.com/products/e8354121"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://www.eufy.com/products/e8354121"
+    },
+    "batteryHours": {
+      "value": 12,
+      "source": "https://service.eufy.com/article-description/How-long-does-the-Baby-Monitor-E20-E21-monitor-battery-last",
+      "note": "Showing live video the whole time"
+    },
+    "screenIn": {
+      "value": 5,
+      "source": "https://www.eufy.com/products/e8354121"
+    },
+    "screenRes": {
+      "value": "720p",
+      "source": "https://www.eufy.com/products/e8354121"
+    },
+    "soundActivated": {
+      "value": true,
+      "source": "https://www.eufy.com/products/e8354121"
+    },
+    "cameraRes": {
+      "value": "4K UHD",
+      "source": "https://www.eufy.com/products/e8354121"
+    },
+    "panTilt": {
+      "value": true,
+      "source": "https://www.eufy.com/products/e8354121",
+      "note": "330° pan, 60° tilt"
+    },
+    "zoom": {
+      "value": "Up to 8x",
+      "source": "https://www.eufy.com/products/e8354121"
+    },
+    "nightVision": {
+      "value": "Infrared",
+      "source": "https://www.eufy.com/products/e8354121"
+    },
+    "cameraBattery": {
+      "value": true,
+      "source": "https://www.eufy.com/products/e8354121",
+      "note": "About 9 hours by day, 5.5 with night vision on"
+    },
+    "mount": {
+      "value": "Shelf, wall plate or crib mount, all included",
+      "source": "https://www.eufy.com/products/e8354121"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://www.eufy.com/products/e8354121"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://www.eufy.com/products/e8354121",
+      "note": "5 sensitivity levels"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://www.eufy.com/products/e8354121",
+      "note": "With alerts"
+    },
+    "sounds": {
+      "value": true,
+      "source": "https://www.eufy.com/products/e8354121",
+      "note": "White noise"
+    },
+    "hasPlan": {
+      "value": false,
+      "source": "https://www.eufy.com/products/e8354121",
+      "note": "eufy says no monthly fee"
+    },
+    "localRecording": {
+      "value": true,
+      "source": "https://www.eufy.com/products/e8354121",
+      "note": "Card not included; up to 128 GB"
+    },
+    "soldSeparately": {
+      "value": "microSD card",
+      "source": "https://www.eufy.com/products/e8354121"
+    },
+    "warranty": {
+      "value": "12 months",
+      "source": "https://www.eufy.com/products/e8354121"
+    },
+    "priceUsd": {
+      "value": 259.99,
+      "source": "https://www.eufy.com/products/e8354121",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

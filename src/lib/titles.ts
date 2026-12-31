@@ -8,6 +8,9 @@ const SIZE: Record<string, string[]> = {
   bassinets: ['dimsIn', 'footprintIn'],
   cribs: ['footprintIn'],
   'high-chairs': ['footprintIn'],
+  'travel-cribs': ['dimsIn', 'foldedIn'],
+  'bouncers-and-swings': ['dimsIn'],
+  wagons: ['foldedIn', 'unfoldedIn'],
 };
 const MAX = 60;
 

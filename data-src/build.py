@@ -6,7 +6,11 @@ REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'src', 'co
 TODAY = '2026-12-06'
 RECALL_CHECKED = '2026-12-05'
 
+# Pack and plays that used to be listed as bassinets (Caitlyn, Dec 31, 2026). Their data is in travelcribs_1.py now.
+MOVED = {('bassinets', x) for x in ('uppababy-remi', 'uppababy-remi-v2', 'bugaboo-stardust', 'guava-lotus-bassinet-crib-bundle')}
+
 def write(slug, cat, d):
+    if (cat, slug) in MOVED: return
     src = d['sources']
     specs = {}
     for k, v in d['specs'].items():
@@ -19,7 +23,7 @@ def write(slug, cat, d):
     out = {
         'name': d['name'], 'brand': d['brand'], 'model': d['model'], 'category': cat, 'subtype': d['subtype'],
         'summary': d['summary'], 'lastChecked': d.get('lastChecked', TODAY),
-        'recall': {'status': d.get('recall', 'none'), 'checkedAt': d.get('recallChecked', RECALL_CHECKED), **({'url': d['recallUrl']} if d.get('recallUrl') else {}), **({'note': d['recallNote']} if d.get('recallNote') else {}), **({'investigation': d['investigation']} if d.get('investigation') else {})},
+        'recall': {'status': d.get('recall', 'none'), 'checkedAt': d.get('recallChecked', RECALL_CHECKED), **({'url': d['recallUrl']} if d.get('recallUrl') else {}), **({'note': d['recallNote']} if d.get('recallNote') else {}), **({'investigation': d['investigation']} if d.get('investigation') else {}), **({'abroad': d['recallAbroad']} if d.get('recallAbroad') else {})},
         # Left out when the brand has no page for it anymore.
         **({'productUrl': d['productUrl']} if d.get('productUrl') else {}),
         'retailers': d['retailers'],

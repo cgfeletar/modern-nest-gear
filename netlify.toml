@@ -16,6 +16,27 @@
   status = 301
   force = true
 
+# Pack and plays moved out of Bassinets into their own category.
+[[redirects]]
+  from = "/bassinets/uppababy-remi"
+  to = "/travel-cribs/uppababy-remi"
+  status = 301
+
+[[redirects]]
+  from = "/bassinets/uppababy-remi-v2"
+  to = "/travel-cribs/uppababy-remi-v2"
+  status = 301
+
+[[redirects]]
+  from = "/bassinets/bugaboo-stardust"
+  to = "/travel-cribs/bugaboo-stardust"
+  status = 301
+
+[[redirects]]
+  from = "/bassinets/guava-lotus-bassinet-crib-bundle"
+  to = "/travel-cribs/guava-lotus-bassinet-crib-bundle"
+  status = 301
+
 # Security headers on every page.
 [[headers]]
   for = "/*"

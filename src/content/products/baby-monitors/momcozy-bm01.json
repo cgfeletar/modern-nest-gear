@@ -1,0 +1,105 @@
+{
+  "name": "Momcozy BM01",
+  "brand": "Momcozy",
+  "model": "BM01",
+  "category": "baby-monitors",
+  "subtype": "No-Wi-Fi video",
+  "summary": "A 1080p camera and a 5 in screen, no Wi-Fi involved. Momcozy says 11.5 hours with the screen and sound on, or 22 with just the sound.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://momcozy.com/products/momcozy-video-baby-monitor",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/momcozy-video-baby-monitor-bm01/-/A-91251235"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/momcozy-5-1080p-non-wifi-video-baby-monitor-bm01/38622/1525463"
+    },
+    {
+      "name": "Momcozy",
+      "url": "https://momcozy.com/products/momcozy-video-baby-monitor"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://momcozy.com/products/momcozy-video-baby-monitor"
+    },
+    "rangeFt": {
+      "value": 960,
+      "source": "https://www.target.com/p/momcozy-video-baby-monitor-bm01/-/A-91251235",
+      "note": "Line of sight, from the brand's answer on Target"
+    },
+    "maxCameras": {
+      "value": 4,
+      "source": "https://momcozy.com/blogs/babycare/momcozy-baby-monitor-comparison"
+    },
+    "splitScreen": {
+      "value": true,
+      "source": "https://momcozy.com/products/momcozy-video-baby-monitor",
+      "note": "Only with compatible multi-camera sets"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://momcozy.com/products/momcozy-video-baby-monitor"
+    },
+    "batteryHours": {
+      "value": 11.5,
+      "source": "https://momcozy.com/products/momcozy-video-baby-monitor",
+      "note": "Display and voice on"
+    },
+    "batteryEcoHours": {
+      "value": 22,
+      "source": "https://momcozy.com/products/momcozy-video-baby-monitor",
+      "note": "Display off, voice on"
+    },
+    "screenIn": {
+      "value": 5,
+      "source": "https://momcozy.com/products/momcozy-video-baby-monitor"
+    },
+    "soundActivated": {
+      "value": true,
+      "source": "https://momcozy.com/products/momcozy-video-baby-monitor"
+    },
+    "cameraRes": {
+      "value": "1080p",
+      "source": "https://momcozy.com/products/momcozy-video-baby-monitor"
+    },
+    "zoom": {
+      "value": "2x and 4x",
+      "source": "https://momcozy.com/blogs/babycare/momcozy-baby-monitor-comparison"
+    },
+    "nightVision": {
+      "value": "Infrared",
+      "source": "https://momcozy.com/products/momcozy-video-baby-monitor"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://momcozy.com/products/momcozy-video-baby-monitor"
+    },
+    "includes": {
+      "value": "Parent unit, camera, 2 power cables, 2 adapters, wall mount bracket, screw and anchors, user guide",
+      "source": "https://www.babylist.com/gp/momcozy-5-1080p-non-wifi-video-baby-monitor-bm01/38622/1525463"
+    },
+    "mount": {
+      "value": "Wall bracket in the box",
+      "source": "https://www.babylist.com/gp/momcozy-5-1080p-non-wifi-video-baby-monitor-bm01/38622/1525463"
+    },
+    "warranty": {
+      "value": "24 months",
+      "source": "https://momcozy.com/products/momcozy-video-baby-monitor"
+    },
+    "priceUsd": {
+      "value": 139.99,
+      "source": "https://momcozy.com/products/momcozy-video-baby-monitor",
+      "note": "One camera",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

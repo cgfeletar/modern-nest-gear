@@ -1,0 +1,102 @@
+{
+  "name": "Motorola VM75",
+  "brand": "Motorola Nursery",
+  "model": "VM75",
+  "category": "baby-monitors",
+  "subtype": "No-Wi-Fi video",
+  "summary": "A 5 in screen and a camera that pans, tilts and zooms, with no app to download. Motorola's pitch is basically: plug it in and carry on.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://shop.motorolanursery.com/products/vm75",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/motorola-vm75-5-pan-tilt-non-wifi-video-baby-monitor/22486/862940"
+    },
+    {
+      "name": "Motorola Nursery",
+      "url": "https://shop.motorolanursery.com/products/vm75"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "phoneApp": {
+      "value": false,
+      "source": "https://shop.motorolanursery.com/products/vm75",
+      "note": "Motorola says no Wi-Fi, no app"
+    },
+    "rangeFt": {
+      "value": 1000,
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "encryption": {
+      "value": "FHSS wireless, private direct connection",
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "screenIn": {
+      "value": 5,
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "panTilt": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "zoom": {
+      "value": "2x",
+      "source": "https://motorolanursery.com/media/bnxl434d/vm75_ug_en_v11.pdf"
+    },
+    "nightVision": {
+      "value": "Infrared",
+      "source": "https://motorolanursery.com/media/bnxl434d/vm75_ug_en_v11.pdf"
+    },
+    "cameraRes": {
+      "value": "0.3 megapixel sensor",
+      "source": "https://motorolanursery.com/media/bnxl434d/vm75_ug_en_v11.pdf"
+    },
+    "maxCameras": {
+      "value": 4,
+      "source": "https://motorolanursery.com/media/bnxl434d/vm75_ug_en_v11.pdf"
+    },
+    "splitScreen": {
+      "value": true,
+      "source": "https://motorolanursery.com/media/bnxl434d/vm75_ug_en_v11.pdf"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "sounds": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/vm75"
+    },
+    "includes": {
+      "value": "Parent unit, camera, 2 power adapters",
+      "source": "https://motorolanursery.com/media/bnxl434d/vm75_ug_en_v11.pdf"
+    },
+    "warranty": {
+      "value": "2 years",
+      "source": "https://motorolanursery.com/media/eggfrdsw/vm75-qsg-en_es_fr-us-v8.pdf",
+      "note": "90 days on accessories"
+    },
+    "priceUsd": {
+      "value": 69.99,
+      "source": "https://shop.motorolanursery.com/products/vm75",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

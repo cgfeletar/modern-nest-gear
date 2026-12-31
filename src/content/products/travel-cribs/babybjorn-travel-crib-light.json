@@ -1,0 +1,130 @@
+{
+  "name": "BabyBjörn Travel Crib Light",
+  "brand": "BabyBjörn",
+  "model": "Travel Crib Light",
+  "category": "travel-cribs",
+  "subtype": "Travel",
+  "summary": "A 13 lb travel crib that folds down to 5.5 in thick, bag included. No weight limit: it's done when your kid learns to climb out.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-16114551"
+    },
+    {
+      "name": "Pottery Barn Kids",
+      "url": "https://potterybarnkids.com/products/baby-bjorn-travel-crib-light"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 13,
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/",
+      "note": "Including the carry bag"
+    },
+    "weightIncludes": {
+      "value": "Crib and carry bag",
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/"
+    },
+    "foldedIn": {
+      "value": [
+        23.5,
+        19,
+        5.5
+      ],
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/",
+      "note": "In the carry bag"
+    },
+    "dimsIn": {
+      "value": [
+        44,
+        32,
+        24
+      ],
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/"
+    },
+    "mattressIn": {
+      "value": [
+        41,
+        23.5
+      ],
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/"
+    },
+    "mattressThickIn": {
+      "value": 1.2,
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/"
+    },
+    "hasWeightLimit": {
+      "value": false,
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/",
+      "note": "BabyBjörn says there is no upper weight limit"
+    },
+    "useLimit": {
+      "value": "Child can climb out",
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/"
+    },
+    "ageRange": {
+      "value": "0 to 3 years",
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/"
+    },
+    "bassinetIncluded": {
+      "value": false,
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/",
+      "note": "Not in BabyBjörn's list of what's included"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://potterybarnkids.com/products/baby-bjorn-travel-crib-light"
+    },
+    "carryBag": {
+      "value": "Included",
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/"
+    },
+    "sheetIncluded": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/",
+      "note": "In the bundle BabyBjörn sells; some stores sell the crib without it"
+    },
+    "includes": {
+      "value": "Crib, mattress, organic cotton fitted sheet, carry bag",
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/",
+      "note": "Crib fabric and mattress cover"
+    },
+    "materials": {
+      "value": "Polyester crib fabric; polyether foam mattress; painted steel frame; OEKO-TEX Standard 100, Class 1",
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/"
+    },
+    "warranty": {
+      "value": "10 years",
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/"
+    },
+    "priceUsd": {
+      "value": 229.99,
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/silver-mesh",
+      "note": "Bundle with fitted sheet",
+      "asOf": "2026-12-31"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/"
+    }
+  },
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Extra fitted sheet",
+      "price": 29.99,
+      "source": "https://www.babybjorn.com/products/baby-cradle-and-travel-crib/travel-crib-light/silver-mesh",
+      "asOf": "2026-12-31"
+    }
+  ]
+}

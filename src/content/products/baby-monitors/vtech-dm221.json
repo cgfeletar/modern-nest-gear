@@ -1,0 +1,80 @@
+{
+  "name": "VTech DM221",
+  "brand": "VTech",
+  "model": "DM221",
+  "category": "baby-monitors",
+  "subtype": "Audio",
+  "summary": "Sound only, and happy about it. The parent unit clips to your belt, shows the sound level, and vibrates when there's noise in the nursery.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.vtechbabycare.com/products/Digital-Audio-Baby-Monitor-with-up-to-1-000-ft-of-Range-Vibrating-Sound-Alert-Talk-Back-Intercom--Night-Light-Loop/1704",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/vtech-safe-sound-digital-audio-baby-monitor/-/A-92030963"
+    },
+    {
+      "name": "Best Buy",
+      "url": "https://www.bestbuy.com/product/vtech-audio-baby-monitor-white/JXZP4VWYVX"
+    },
+    {
+      "name": "VTech",
+      "url": "https://www.vtechbabycare.com/products/Digital-Audio-Baby-Monitor-with-up-to-1-000-ft-of-Range-Vibrating-Sound-Alert-Talk-Back-Intercom--Night-Light-Loop/1704"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://www.vtechbabycare.com/products/Digital-Audio-Baby-Monitor-with-up-to-1-000-ft-of-Range-Vibrating-Sound-Alert-Talk-Back-Intercom--Night-Light-Loop/1704",
+      "note": "Uses DECT 6.0, not Wi-Fi"
+    },
+    "rangeFt": {
+      "value": 1000,
+      "source": "https://www.vtechbabycare.com/products/Digital-Audio-Baby-Monitor-with-up-to-1-000-ft-of-Range-Vibrating-Sound-Alert-Talk-Back-Intercom--Night-Light-Loop/1704"
+    },
+    "encryption": {
+      "value": "DECT 6.0",
+      "source": "https://www.vtechbabycare.com/products/Digital-Audio-Baby-Monitor-with-up-to-1-000-ft-of-Range-Vibrating-Sound-Alert-Talk-Back-Intercom--Night-Light-Loop/1704"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://www.vtechbabycare.com/products/Digital-Audio-Baby-Monitor-with-up-to-1-000-ft-of-Range-Vibrating-Sound-Alert-Talk-Back-Intercom--Night-Light-Loop/1704"
+    },
+    "batteryHours": {
+      "value": 8,
+      "source": "https://www.vtechbabycare.com/products/Digital-Audio-Baby-Monitor-with-up-to-1-000-ft-of-Range-Vibrating-Sound-Alert-Talk-Back-Intercom--Night-Light-Loop/1704",
+      "note": "VTech doesn't say which mode"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://www.vtechbabycare.com/products/Digital-Audio-Baby-Monitor-with-up-to-1-000-ft-of-Range-Vibrating-Sound-Alert-Talk-Back-Intercom--Night-Light-Loop/1704"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://www.vtechbabycare.com/products/Digital-Audio-Baby-Monitor-with-up-to-1-000-ft-of-Range-Vibrating-Sound-Alert-Talk-Back-Intercom--Night-Light-Loop/1704",
+      "note": "Vibrating alert and 5-level sound indicator"
+    },
+    "nightLight": {
+      "value": true,
+      "source": "https://www.vtechbabycare.com/products/Digital-Audio-Baby-Monitor-with-up-to-1-000-ft-of-Range-Vibrating-Sound-Alert-Talk-Back-Intercom--Night-Light-Loop/1704"
+    },
+    "warranty": {
+      "value": "1 year limited",
+      "source": "https://www.target.com/p/vtech-safe-sound-digital-audio-baby-monitor/-/A-92030963"
+    },
+    "includes": {
+      "value": "Parent unit, baby unit, 2 AC adapters, battery, user manual",
+      "source": "https://www.vtechbabycare.com/products/Digital-Audio-Baby-Monitor-with-up-to-1-000-ft-of-Range-Vibrating-Sound-Alert-Talk-Back-Intercom--Night-Light-Loop/1704"
+    },
+    "priceUsd": {
+      "value": 36.95,
+      "source": "https://www.vtechbabycare.com/products/Digital-Audio-Baby-Monitor-with-up-to-1-000-ft-of-Range-Vibrating-Sound-Alert-Talk-Back-Intercom--Night-Light-Loop/1704",
+      "note": "Shown as the current price, with no higher price beside it",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

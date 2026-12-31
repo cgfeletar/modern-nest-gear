@@ -1,0 +1,84 @@
+{
+  "name": "Chicco Float Baby Seat",
+  "brand": "Chicco",
+  "model": "Float Baby Seat",
+  "category": "bouncers-and-swings",
+  "subtype": "Bouncer",
+  "summary": "No batteries: your baby creates the action. It has a wood-look base, a toy bar that comes off and a seat pad you can throw in the wash.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.chiccousa.com/shop-our-products/baby-carriers-and-activity/float-baby-seat/87132.html",
+  "retailers": [
+    {
+      "name": "Chicco",
+      "url": "https://www.chiccousa.com/shop-our-products/baby-carriers-and-activity/float-baby-seat/87132.html"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/chicco-float-baby-bouncer-seat/56824/2123410"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.chiccousa.com/shop-our-products/baby-carriers-and-activity/float-baby-seat/87132.html"
+    },
+    "useLimit": {
+      "value": "Baby starts trying to sit up, tries to climb out (about 9 months) or reaches 20 lb, whichever comes first",
+      "source": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dw6b5f519c/images/products/Manuals/float-baby-seat/Chicco-Float-Baby-Seat-Product-Manual.pdf"
+    },
+    "ageRange": {
+      "value": "6 months and younger",
+      "source": "https://www.chiccousa.com/shop-our-products/baby-carriers-and-activity/float-baby-seat/87132.html"
+    },
+    "dimsIn": {
+      "value": [
+        16.5,
+        19,
+        29
+      ],
+      "source": "https://www.chiccousa.com/shop-our-products/baby-carriers-and-activity/float-baby-seat/87132.html"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/baby-carriers-and-activity/float-baby-seat/87132.html"
+    },
+    "weightLb": {
+      "value": 7.3,
+      "source": "https://www.chiccousa.com/shop-our-products/baby-carriers-and-activity/float-baby-seat/87132.html"
+    },
+    "powered": {
+      "value": false,
+      "source": "https://www.chiccousa.com/shop-our-products/baby-carriers-and-activity/float-baby-seat/87132.html",
+      "note": "Chicco says baby creates the action"
+    },
+    "motion": {
+      "value": "Moves when your baby does",
+      "source": "https://www.chiccousa.com/shop-our-products/baby-carriers-and-activity/float-baby-seat/87132.html"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.chiccousa.com/shop-our-products/baby-carriers-and-activity/float-baby-seat/87132.html"
+    },
+    "toyBar": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/baby-carriers-and-activity/float-baby-seat/87132.html",
+      "note": "Comes off"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.chiccousa.com/shop-our-products/baby-carriers-and-activity/float-baby-seat/87132.html",
+      "note": "Seat pad. Cold, delicate cycle, hang dry"
+    },
+    "priceUsd": {
+      "value": 169.99,
+      "source": "https://www.chiccousa.com/shop-our-products/baby-carriers-and-activity/float-baby-seat/87132.html",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://www.chiccousa.com/on/demandware.static/-/Sites-chicco_catalog/default/dw6b5f519c/images/products/Manuals/float-baby-seat/Chicco-Float-Baby-Seat-Product-Manual.pdf"
+}

@@ -1,0 +1,56 @@
+# Bouncers and swings: things to check (December 2026 batch)
+
+Added 2026-12-31. 22 products. Recalls were checked in CPSC's own recall database by product type (swing, bouncer, rocker) and by brand (Graco, Kids II and Kids2, Bright Starts, Ingenuity, Baby Trend, Munchkin, Dorel, Maxi-Cosi, Nuna, Ergobaby, Joie, Chicco). No recall found covers a model in this batch.
+
+## Decide first
+- [x] **4moms MamaRoo and the 2022 recall.** The [recall](https://www.cpsc.gov/Recalls/2022/4moms-Recalls-More-than-2-Million-MamaRoo-and-RockaRoo-Infant-Swings-and-Rockers-Due-to-Entanglement-and-Strangulation-Hazards-One-Death-Reported) covers MamaRoo versions 1.0 to 4.0 with a 3-point harness (models 4M-005, 1026, 1037) and the RockaRoo (4M-012), sold January 2010 to August 2022. CPSC says models with a 5-point harness are not included. [Target](https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743) says the current one has a 5-point harness that converts to 3-point, so its status is none, with a note. Please confirm with 4moms. **Settled:** outside the recall. CPSC says it includes only 3-point models and that the 5-point model is not included. The [multi-motion manual](https://www.manualslib.com/manual/2638494/4moms-Mamaroo.html) shows the harness sets up as 5-point or 3-point. Status stays none, with the note.
+- [x] **Fisher-Price is left out.** No current US listing with stock, price and size turned up. The Infant-to-Toddler Rocker was [no longer available new at Best Buy](https://www.bestbuy.com/product/fisher-price-infant-to-toddler-rocker-multi/J3Z9C8YYZX) and [out of stock at Walmart](https://www.walmart.com/ip/174978015). It also has a [2022 CPSC warning](https://www.cpsc.gov/Newsroom/News-Releases/2022/CPSC-and-Fisher-Price-Warn-Consumers-About-13-Deaths-in-Fisher-Price-Infant-to-Toddler-and-Newborn-to-Toddler-Rockers-Advise-Rockers-Should-Never-Be-Used-for-Sleep) (not a recall) about 13 deaths. All Snuga Swings are under an [October 2024 recall](https://www.cpsc.gov/Recalls/2025/Fisher-Price-Recalls-More-than-2-Million-Snuga-Infant-Swings-Due-to-Suffocation-Hazard-After-5-Deaths-Reported). Add the rocker or not? **Settled:** stays off the site (Caitlyn, Dec 31, 2026).
+- [x] **Ingenuity Keep Cozy and the Kids2 warning.** A [2022 CPSC and Kids2 warning](https://www.cpsc.gov/Newsroom/News-Releases/2022/CPSC-and-Kids2-Warn-Consumers-About-Death-in-a-Kids2-Rocker-Advise-Rockers-Should-Never-Be-Used-for-Sleep) is about Bright Starts and Baby Einstein rockers. Ingenuity is also a Kids2 brand and this seat has a rocker mode, but the warning does not name it. Say something on the page? **Still open:** **Decide** (Caitlyn). **Settled (Caitlyn, Dec 31): no note, since the warning does not name it.**
+
+## 4moms MamaRoo (`4moms-mamaroo-multi-motion-swing`)
+- [x] The 4moms product page would not load, so every number is Target's, including the $269.99 list price. **Still open:** **Ask** 4moms for size, weight and list price. The weight limit and stop-using rule now come from its manual. **Done in Chrome, Dec 31.**
+- [x] Target says both "machine washable fabric" and "spot or wipe clean". Stored as washable, with a note. **Settled:** washable. The manual says cold, gentle cycle, tumble dry low.
+
+## Nuna LEAF Grow (`nuna-leaf-grow`)
+- [x] [Nuna](https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker) gives no weight limit for the baby stage, only the stop-using rule and 130 lb for the older stage. Weight limit is blank. Check the manual. **Settled:** 20 lb, or when the child starts trying to sit up, from the [US manual](https://dl.nunababy.eu/Instruction_Manual/US/LEAF-grow/Nuna_LEAFgrow_UserManual_US.pdf). The product page's earlier age (around 5 months) is in the note.
+- [ ] No price could be read on Nuna's page. [Albee Baby](https://www.albeebaby.com/products/nuna-leaf-grow-baby-seat-rocker-cloud) shows $380, but its text says a toy bar is included and Nuna sells this version without one, so price is blank. **Still open:** still blank. **Ask** Nuna for the list price. Nuna's page shows it out of stock. The Bloomingdale's link was removed because it is unavailable there.
+
+## Ingenuity (`ingenuity-convertme-swing-2-seat`, `ingenuity-keep-cozy-3-in-1`)
+- [x] ConvertMe: [Kids2](https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn) lists the height as both 26.38 and 23.23 in on one page. The line marked "assembled dimensions" (26.38 in high) is used. [Target](https://www.target.com/p/-/A-89298662) says 23.23. **Settled:** keep the line Kids2 marks as assembled.
+- [x] Keep Cozy: Kids2's page says only 40 lb. The 20 lb baby limit is from the manual, read on [a manual library site](https://manualslib.mx/manual/703200/Ingenuity-Keep-Cozy-3-In-1-Grow-With-Me-Bounce-And-Rock-Seat-Weaver.html?page=2), not on kids2.com. **Settled:** 20 lb and 40 lb both confirmed in [Kids2's manual for model 12428](https://images.salsify.com/image/upload/q_100,fl_attachment/ikgcggsg5j3oiqxxqoij.pdf), now the source.
+
+## Graco
+- [ ] "Stop using when" on all five Graco products comes from Graco's [general swing guide](https://www.gracobaby.com/baby-swing-guide.html), not each manual. The note says so. **Still open:** four of the five now quote their own manual. Simple Sway quotes a 2014 printing. **Ask** Graco or read the [current manual](https://s7d1.scene7.com/is/content/NewellBrands/simple-sway_1ab_pd283831m_uscapdf-1) and confirm 30 lb or climbing out.
+- [ ] Graco's site showed the [Simple Sway](https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/simple-sway-baby-swing/SAP_2231531.html), [Slim Spaces](https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/slim-spaces-compact-baby-swing/SAP_2156182.html) and [DuetConnect LX](https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/duetconnect-lx-swing-and-bouncer/SAP_2216139.html) colors we opened as out of stock. Target has listings for them. **Still open:** all five Graco pages say out of stock, but the pages are live. Target listings were not rechecked in the second pass. **Ask** someone to open them.
+- [x] SmartSense: [Target](https://www.target.com/p/-/A-92331707) gives 31.85 x 15.2 x 21.54 in, which looks like the box, so size is blank. Its 20.4 lb weight is from the same list. **Settled:** [Graco](https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/smartsense-soothing-baby-swing/SAP_2184836.html) says 28 x 31 x 33.5 in and 17.3 lb. Both are used.
+- [x] Soothe My Way: size and weight (22.53 lb) are from [Target](https://www.target.com/p/-/A-82136118). Graco's page would not load. The lift-off seat is called a rocker, but it is filed under "Swing and bouncer". **Settled:** size (26 x 28 x 35 in), weight (22.5 lb) and limits now come from [Graco](https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/soothe-my-way-swing-with-removable-rocker/SAP_2137842.html).
+
+## Maxi-Cosi
+- [ ] Kori: weight (10 lb) and size are from [Target](https://www.target.com/p/-/A-90748860). 10 lb looks high for a seat [Maxi-Cosi](https://www.maxicosi.com/us-en/kori-2-in-1-rocker-bn108-mc-us-en.html) calls ultra-lightweight. Maxi-Cosi does not say how it rocks, so "Moves by itself" is blank. **Still open:** no batteries, so it does not move by itself. [Babylist](https://www.babylist.com/gp/maxi-cosi-kori-2-in-1-rocker-1771629400/20004/1550991.md) says 9 lb and 17.5 x 30 x 20 in, logged as store disagreements. **Ask** Maxi-Cosi for weight and size.
+- [x] Cassia: size and age are from [Babylist](https://www.babylist.com/gp/maxi-cosi-cassia-swing/24646/1550996.md). Its spec list says no batteries, but an answer there says it takes 4 AA. **Settled:** the [user guide](https://images.salsify.com/image/upload/s--2dZVJSyv--/o5pvfbr3v3bg7l1onrnv) says it runs on the adapter or 4 AA batteries, and to stop at 20 lb or when baby tries to climb out (about 9 months). Babylist's 6 months was dropped because the maker's rule wins. Size is still Babylist's.
+
+## Baby Trend
+- [x] Sit N' Sway: [Baby Trend](https://babytrend.com/products/sit-n-sway-portable-swing) lists 22 x 23 x 27 in without labels, so size is blank. The only store link is Baby Trend's own. **Settled:** Target labels 27 in as the height, so 22 x 23 x 27 in is used with a note.
+- [x] Nu-Motion Infinity: also unlabeled (28.5 x 27.5 x 33.5 in). Stored in that order because [Target](https://www.target.com/p/-/A-94626605) labels 33.5 in as the height. **Settled:** kept, with the note. The manual says to wipe the seat pad, so machine washable is no.
+
+## Bright Starts
+- [ ] Playful Paradise bouncer: the only store link is [Kids2's own shop](https://shop.kids2.com/products/playful-paradise-vibrating-bouncer). $34.99 comes from the page's price tag data, so check it is not a sale price. No stop-using rule on the page. **Still open:** $34.99 is the only price shown, with no sale. The stop-using rule comes from the [manual](https://www.berceaumagique.com/support/pdf/9148/[bright-starts]-notice-transat-vibrant-animaux-playful-paradise.pdf) for a non-US version of this bouncer (13070-MEES). Kids2's shop shows it sold out, and that is the only store link. **Decide** (Caitlyn): keep it or pull it?
+- [ ] Portable Swing: everything is from [Target](https://www.target.com/p/-/A-94977021), which gives slightly different sizes in two places. The assembled one is used. The stop-using rule is from an answer there that calls it a bouncer. **Still open:** **Ask** Kids2 for the manual. No maker page found.
+
+## BabyBjörn and Ergobaby
+- [ ] Bouncer Begin and Evolve: neither the brand nor the stores we read give size or weight. **Still open:** Begin is settled from its [manual](https://a.storyblok.com/f/187315/x/50cebe7f7e/1545d-om-bouncer-begin-na.pdf): 15.5 x 31 x 22 in, 5 lb. **Ask** Ergobaby for the Evolve size and weight.
+- [x] Pottery Barn Kids sells the Evolve for $219. Ergobaby's own price is $199, so $199 is used. **Settled:** $199 confirmed on Ergobaby's page.
+
+## Added in the second pass
+- [x] Joie Miso (`joie-miso-2-in-1-swing-and-rocker`) and Chicco Float (`chicco-float-baby-seat`), from the makers' pages and manuals. No Joie recall in CPSC's database, and no Chicco recall that covers a bouncer.
+- [x] Target pages, and the two Kids2 product pages, still need a person to open them and confirm they are live with the same prices. The $269.99 (4moms) and $69.99 (Bright Starts Portable Swing) prices come only from Target. **Done in Chrome, Dec 31.**
+
+## Live check, Dec 31
+- [x] MamaRoo: Target's page is gone, so the store link, size, weight and price now come from Babylist ($299.99). Warranty is blank.
+- [x] Bright Starts Portable Swing: live at Target, $69.99.
+- [x] The other 10 Target links haven't been opened live. Two of the first five opened across all categories were dead, so do these before launch. **Done in Chrome, Dec 31.**
+
+## Checked live in Chrome, Dec 31
+- [x] The MamaRoo is now sold as the UPPAbaby Mamaroo, so the 4moms listing was replaced, with specs from UPPAbaby's page and manual.
+- [x] BabyBjörn says the Balance Soft is now the Bliss (same bouncer, new name), so the Balance Soft listing was removed.
+- [x] ConvertMe: the Wynn color is gone from Target and Kids2. The listing now uses Kids2's Raylan page, $89.99.

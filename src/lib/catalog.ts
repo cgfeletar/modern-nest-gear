@@ -13,8 +13,21 @@ export const productSlug = (p: Product) => p.id.split('/').pop()!;
 export const productHref = (p: Product) => `/${p.data.category}/${productSlug(p)}`;
 export const bestHref = (b: BestList) => `/best/${b.id}`;
 
-export async function getProducts(category?: string) {
+/** A category stays off the site until it has this many products (Caitlyn, Dec 31, 2026). */
+export const MIN_CATEGORY_SIZE = 15;
+
+/** Products in categories big enough to show. Everything that lists products goes through here, so a small
+ *  category has no page, search result or link. Layout fixtures (MNG_FIXTURES=1) show every category. */
+async function liveProducts() {
   const all = await getCollection('products');
+  if (process.env.MNG_FIXTURES === '1') return all;
+  const count = (slug: string) => all.filter((p) => p.data.category === slug).length;
+  const big = new Set(categories.filter((c) => count(c.slug) >= MIN_CATEGORY_SIZE).map((c) => c.slug));
+  return all.filter((p) => big.has(p.data.category));
+}
+
+export async function getProducts(category?: string) {
+  const all = await liveProducts();
   return all
     .filter((p) => !category || p.data.category === category)
     .sort((a, b) => a.data.name.localeCompare(b.data.name));
@@ -38,6 +51,7 @@ const num = (n: number) => String(Math.round(n * 100) / 100);
 const metricOf: Record<string, (n: number) => string> = {
   in: (n) => `${Math.round(n * 2.54)} cm`,
   lb: (n) => `${(n * 0.4536).toFixed(1)} kg`,
+  ft: (n) => `${Math.round(n * 0.3048)} m`,
 };
 
 /** $1,099 for whole dollars, $999.95 otherwise. */
@@ -191,8 +205,8 @@ export async function getPublishedLists(category?: string) {
 export const monthYear = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 export const fullDate = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 
-/** Categories that have at least one product, so navigation never links to a missing page. */
+/** Categories with enough products to show, so navigation never links to a missing page. */
 export async function getLiveCategories() {
-  const all = await getCollection('products');
+  const all = await liveProducts();
   return categories.filter((c) => all.some((p) => p.data.category === c.slug));
 }

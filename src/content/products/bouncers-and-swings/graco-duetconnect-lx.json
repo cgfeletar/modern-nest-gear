@@ -1,0 +1,109 @@
+{
+  "name": "Graco DuetConnect LX Swing and Bouncer",
+  "brand": "Graco",
+  "model": "DuetConnect LX Swing and Bouncer",
+  "category": "bouncers-and-swings",
+  "subtype": "Swing and bouncer",
+  "summary": "Swing in one room, lift the seat off, bouncer in the next. The swing goes to 30 lb, but the bouncer stops at 18, so watch the smaller number.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/duetconnect-lx-swing-and-bouncer/SAP_2216139.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-94810110"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/graco-duetconnect-lx-swing-and-bouncer/56850/2127331"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 30,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/duetconnect-lx-swing-and-bouncer/SAP_2216139.html",
+      "note": "As a swing"
+    },
+    "minWeightLb": {
+      "value": 5.5,
+      "source": "https://www.target.com/p/-/A-94810110"
+    },
+    "bouncerLimitLb": {
+      "value": 18,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/duetconnect-lx-swing-and-bouncer/SAP_2216139.html"
+    },
+    "useLimit": {
+      "value": "Swing: baby tries to climb out (approximately 9 months) or reaches 30 lb. Bouncer: baby starts trying to sit up or reaches 18 lb, whichever comes first",
+      "source": "http://newellbrands.scene7.com/is/content/NewellRubbermaid/PD349098L%201W49"
+    },
+    "ageRange": {
+      "value": "0 to 9 months",
+      "source": "https://www.target.com/p/-/A-94810110"
+    },
+    "dimsIn": {
+      "value": [
+        34,
+        33,
+        43
+      ],
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/duetconnect-lx-swing-and-bouncer/SAP_2216139.html"
+    },
+    "weightLb": {
+      "value": 21.8,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/duetconnect-lx-swing-and-bouncer/SAP_2216139.html"
+    },
+    "powered": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/duetconnect-lx-swing-and-bouncer/SAP_2216139.html"
+    },
+    "motions": {
+      "value": 1,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html"
+    },
+    "speeds": {
+      "value": 6,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/duetconnect-lx-swing-and-bouncer/SAP_2216139.html"
+    },
+    "vibration": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/duetconnect-lx-swing-and-bouncer/SAP_2216139.html",
+      "note": "2 speeds"
+    },
+    "power": {
+      "value": "Plug-in or 4 D batteries (not included)",
+      "source": "https://www.target.com/p/-/A-94810110",
+      "note": "The bouncer needs batteries for vibration"
+    },
+    "autoShutoff": {
+      "value": "Music stops 60 minutes after the last button press or speed change",
+      "source": "https://www.target.com/p/-/A-94810110"
+    },
+    "sounds": {
+      "value": "10 melodies and 5 soothing sounds",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/duetconnect-lx-swing-and-bouncer/SAP_2216139.html"
+    },
+    "reclinePositions": {
+      "value": 2,
+      "source": "https://www.target.com/p/-/A-94810110"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/duetconnect-lx-swing-and-bouncer/SAP_2216139.html"
+    },
+    "toyBar": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/duetconnect-lx-swing-and-bouncer/SAP_2216139.html",
+      "note": "Mobile with 3 soft toys"
+    },
+    "priceUsd": {
+      "value": 199.99,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/duetconnect-lx-swing-and-bouncer/SAP_2216139.html",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "http://newellbrands.scene7.com/is/content/NewellRubbermaid/PD349098L%201W49"
+}

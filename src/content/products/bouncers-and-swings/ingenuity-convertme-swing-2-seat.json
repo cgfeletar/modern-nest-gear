@@ -1,0 +1,90 @@
+{
+  "name": "Ingenuity ConvertMe Swing-2-Seat",
+  "brand": "Ingenuity",
+  "model": "ConvertMe Swing-2-Seat",
+  "category": "bouncers-and-swings",
+  "subtype": "Swing",
+  "summary": "A compact swing that also works as a still baby seat, with five speeds, vibration and 16 melodies and sounds. The USB cord is included.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan",
+  "retailers": [
+    {
+      "name": "Kids2",
+      "url": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
+    },
+    "useLimit": {
+      "value": "Baby reaches 9 months or 20 lb",
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
+    },
+    "ageRange": {
+      "value": "0 to 9 months",
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
+    },
+    "dimsIn": {
+      "value": [
+        21.5,
+        31.1,
+        25.6
+      ],
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan",
+      "note": "Lies flat"
+    },
+    "powered": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
+    },
+    "speeds": {
+      "value": 5,
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
+    },
+    "vibration": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
+    },
+    "power": {
+      "value": "USB cord for the swing and music. 1 C battery for vibration, not included",
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
+    },
+    "sounds": {
+      "value": "12 melodies and 4 nature sounds",
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
+    },
+    "toyBar": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan",
+      "note": "Seat pad. Cold, gentle cycle"
+    },
+    "materials": {
+      "value": "60% metal, 32% plastic, 8% fabric",
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
+    },
+    "priceUsd": {
+      "value": 89.99,
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

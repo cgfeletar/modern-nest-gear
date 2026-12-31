@@ -1,0 +1,173 @@
+{
+  "name": "Radio Flyer Voya 2.0 2-Seat Stroller Wagon",
+  "brand": "Radio Flyer",
+  "model": "Voya 2.0 2-Seat (3994Z)",
+  "category": "wagons",
+  "subtype": "2-seat",
+  "summary": "The little red wagon company's take on a stroller wagon, with 5-point harnesses. It's 30 lb bare, or 34.1 lb once the canopy, tray and bags go on.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon",
+  "retailers": [
+    {
+      "name": "Radio Flyer",
+      "url": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon"
+    },
+    {
+      "name": "Abt",
+      "url": "https://www.abt.com/Radio-Flyer-Voya-2.0-2-Seat-Stroller-Wagon-in-Black-3994Z/p/243715.html"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 30,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon",
+      "note": "34.1 lb with accessories"
+    },
+    "weightIncludes": {
+      "value": "Wagon without accessories",
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon"
+    },
+    "priceUsd": {
+      "value": 389,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        32,
+        21.5,
+        16.25
+      ],
+      "source": "https://www.abt.com/Radio-Flyer-Voya-2.0-2-Seat-Stroller-Wagon-in-Black-3994Z/p/243715.html",
+      "note": "Abt lists this as the folded chassis: 32 H x 16.25 W x 21.5 D"
+    },
+    "unfoldedIn": {
+      "value": [
+        39,
+        21.5,
+        42
+      ],
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon"
+    },
+    "totalLimitLb": {
+      "value": 120,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon"
+    },
+    "ageRange": {
+      "value": "6 months+, or birth with the car seat adapter",
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon"
+    },
+    "frontWheelIn": {
+      "value": 8,
+      "source": "https://www.abt.com/Radio-Flyer-Voya-2.0-2-Seat-Stroller-Wagon-in-Black-3994Z/p/243715.html"
+    },
+    "rearWheelIn": {
+      "value": 10,
+      "source": "https://www.abt.com/Radio-Flyer-Voya-2.0-2-Seat-Stroller-Wagon-in-Black-3994Z/p/243715.html"
+    },
+    "wheels": {
+      "value": "All-terrain",
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon"
+    },
+    "canopyIncluded": {
+      "value": true,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon"
+    },
+    "canopy": {
+      "value": "Removable, UV protection",
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon"
+    },
+    "basketIncluded": {
+      "value": true,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon",
+      "note": "Rear storage bag"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon"
+    },
+    "snackTray": {
+      "value": true,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon",
+      "note": "Adapter sold separately"
+    },
+    "carSeatCompat": {
+      "value": "Some Graco, Nuna, Britax and Cybex seats, with the Voya adapter (sold separately). Radio Flyer has a guide by model",
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon"
+    },
+    "includes": {
+      "value": "Snack tray, rear storage bag, cup holders, canopy, front storage pockets",
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon"
+    },
+    "warranty": {
+      "value": "1 year limited, 2 years if registered",
+      "source": "https://www.abt.com/Radio-Flyer-Voya-2.0-2-Seat-Stroller-Wagon-in-Black-3994Z/p/243715.html"
+    },
+    "brakes": {
+      "value": "Rear parking brake",
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon"
+    },
+    "foldsWithSeats": {
+      "value": true,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon",
+      "note": "Folds with everything still attached"
+    },
+    "pushAndPull": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRecline": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRemovable": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "oneHandFold": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "selfStanding": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "takesBassinet": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    }
+  },
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Voya Car Seat Adapter",
+      "price": 59.99,
+      "source": "https://www.radioflyer.com/products/voya-2-seat-stroller-wagon",
+      "asOf": "2026-12-31",
+      "neededFor": "To use an infant car seat"
+    }
+  ]
+}

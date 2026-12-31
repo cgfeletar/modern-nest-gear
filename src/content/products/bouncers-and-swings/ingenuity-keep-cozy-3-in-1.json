@@ -1,0 +1,94 @@
+{
+  "name": "Ingenuity Keep Cozy 3-in-1 Grow with Me",
+  "brand": "Ingenuity",
+  "model": "Keep Cozy 3-in-1 Grow with Me Bounce & Rock Seat",
+  "category": "bouncers-and-swings",
+  "subtype": "Bouncer",
+  "summary": "A bouncer, a rocker and a toddler seat for $59.99, with vibration and a plush elephant. As a baby seat it stops at 20 lb. As a rocker for bigger kids it goes to 40 lb.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.kids2.com/products/12428-000-ingenuity-keep-cozy-3in1-grow-with-me-bounce-rock-seat-weaver",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/ingenuity-ingenuity-keep-cozy-3-in-1-grow-with-me-baby-bouncer-rocker-toddler-seat-1784756078/41488/2561265"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://images.salsify.com/image/upload/q_100,fl_attachment/ikgcggsg5j3oiqxxqoij.pdf",
+      "note": "Bouncer mode, and the reclined position in rocker mode"
+    },
+    "toddlerLimitLb": {
+      "value": 40,
+      "source": "https://images.salsify.com/image/upload/q_100,fl_attachment/ikgcggsg5j3oiqxxqoij.pdf",
+      "note": "Rocker mode, sitting upright"
+    },
+    "useLimit": {
+      "value": "Bouncer mode: baby starts trying to sit up, or reaches 20 lb, whichever comes first. Rocker mode: baby reaches 40 lb",
+      "source": "https://images.salsify.com/image/upload/q_100,fl_attachment/ikgcggsg5j3oiqxxqoij.pdf",
+      "note": "In rocker mode, stop using the reclined position when baby starts trying to sit up"
+    },
+    "ageRange": {
+      "value": "0 to 30 months",
+      "source": "https://www.kids2.com/products/12428-000-ingenuity-keep-cozy-3in1-grow-with-me-bounce-rock-seat-weaver"
+    },
+    "dimsIn": {
+      "value": [
+        19.49,
+        26.38,
+        24.41
+      ],
+      "source": "https://www.kids2.com/products/12428-000-ingenuity-keep-cozy-3in1-grow-with-me-bounce-rock-seat-weaver"
+    },
+    "powered": {
+      "value": false,
+      "source": "https://www.kids2.com/products/12428-000-ingenuity-keep-cozy-3in1-grow-with-me-bounce-rock-seat-weaver",
+      "note": "The only battery runs the vibration"
+    },
+    "vibration": {
+      "value": true,
+      "source": "https://www.kids2.com/products/12428-000-ingenuity-keep-cozy-3in1-grow-with-me-bounce-rock-seat-weaver"
+    },
+    "power": {
+      "value": "1 C battery for vibration, not included",
+      "source": "https://www.kids2.com/products/12428-000-ingenuity-keep-cozy-3in1-grow-with-me-bounce-rock-seat-weaver"
+    },
+    "reclinePositions": {
+      "value": 2,
+      "source": "https://www.kids2.com/products/12428-000-ingenuity-keep-cozy-3in1-grow-with-me-bounce-rock-seat-weaver"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.kids2.com/products/12428-000-ingenuity-keep-cozy-3in1-grow-with-me-bounce-rock-seat-weaver"
+    },
+    "toyBar": {
+      "value": true,
+      "source": "https://www.kids2.com/products/12428-000-ingenuity-keep-cozy-3in1-grow-with-me-bounce-rock-seat-weaver"
+    },
+    "toddlerSeat": {
+      "value": true,
+      "source": "https://www.kids2.com/products/12428-000-ingenuity-keep-cozy-3in1-grow-with-me-bounce-rock-seat-weaver"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.kids2.com/products/12428-000-ingenuity-keep-cozy-3in1-grow-with-me-bounce-rock-seat-weaver",
+      "note": "Cold, gentle cycle. Tumble dry low"
+    },
+    "includes": {
+      "value": "Toy bar, detachable plush elephant",
+      "source": "https://www.kids2.com/products/12428-000-ingenuity-keep-cozy-3in1-grow-with-me-bounce-rock-seat-weaver"
+    },
+    "priceUsd": {
+      "value": 59.99,
+      "source": "https://www.kids2.com/products/12428-000-ingenuity-keep-cozy-3in1-grow-with-me-bounce-rock-seat-weaver",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://images.salsify.com/image/upload/q_100,fl_attachment/ikgcggsg5j3oiqxxqoij.pdf"
+}

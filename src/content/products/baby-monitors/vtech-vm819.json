@@ -1,0 +1,106 @@
+{
+  "name": "VTech VM819",
+  "brand": "VTech",
+  "model": "VM819",
+  "category": "baby-monitors",
+  "subtype": "No-Wi-Fi video",
+  "summary": "The simple one: a small 2.8 in screen, a camera that stays where you point it, and up to 19 hours of video on a charge.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/vtech-vm819-2-8-non-wifi-video-baby-monitor/25235/1166600"
+    },
+    {
+      "name": "VTech",
+      "url": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523"
+    },
+    "rangeFt": {
+      "value": 1000,
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523"
+    },
+    "batteryHours": {
+      "value": 19,
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523",
+      "note": "Video streaming"
+    },
+    "batteryEcoHours": {
+      "value": 31,
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523",
+      "note": "Audio only"
+    },
+    "screenIn": {
+      "value": 2.8,
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523"
+    },
+    "screenRes": {
+      "value": "270p",
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523"
+    },
+    "soundActivated": {
+      "value": true,
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523",
+      "note": "VTech calls it Sound Activation Mode"
+    },
+    "panTilt": {
+      "value": false,
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523",
+      "note": "VTech lists it as fixed position"
+    },
+    "zoom": {
+      "value": "2x digital",
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523"
+    },
+    "nightVision": {
+      "value": "Automatic infrared",
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523",
+      "note": "3-level sound indicator"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523"
+    },
+    "sounds": {
+      "value": true,
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://www.babylist.com/gp/vtech-vm819-2-8-non-wifi-video-baby-monitor/25235/1166600"
+    },
+    "includes": {
+      "value": "Camera, viewer, 2 AC adapters, quick start guide",
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523"
+    },
+    "priceUsd": {
+      "value": 46.95,
+      "source": "https://www.vtechbabycare.com/products/2-8-Digital-Video-Baby-Monitor-with-Automatic-Night-Vision-1000ft-Range-Lullabies-Soothing-Sounds-Temperature-Sensor/4523",
+      "note": "Shown as the current price, with no higher price beside it",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

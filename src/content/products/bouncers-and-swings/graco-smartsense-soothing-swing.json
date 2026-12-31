@@ -1,0 +1,99 @@
+{
+  "name": "Graco SmartSense Soothing Swing",
+  "brand": "Graco",
+  "model": "SmartSense Soothing Swing",
+  "category": "bouncers-and-swings",
+  "subtype": "Swing",
+  "summary": "Graco's priciest swing listens for crying. Four motions, three speeds, 15 songs and vibration, for babies up to 25 lb.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/smartsense-soothing-baby-swing/SAP_2184836.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/graco-smart-sense-soothing-baby-swing-rori/-/A-92331707"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 25,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html"
+    },
+    "minWeightLb": {
+      "value": 4,
+      "source": "https://www.target.com/p/-/A-92331707"
+    },
+    "useLimit": {
+      "value": "Baby tries to climb out (approximately 9 months) or reaches 25 lb",
+      "source": "http://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0001466711B%20-%20IS%20-%201AU-r04"
+    },
+    "dimsIn": {
+      "value": [
+        28,
+        31,
+        33.5
+      ],
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/smartsense-soothing-baby-swing/SAP_2184836.html"
+    },
+    "weightLb": {
+      "value": 17.3,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/smartsense-soothing-baby-swing/SAP_2184836.html"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/smartsense-soothing-baby-swing/SAP_2184836.html",
+      "note": "Cover"
+    },
+    "powered": {
+      "value": true,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html",
+      "note": "Has cry detection"
+    },
+    "motion": {
+      "value": "Swing, rock, cradle or glide",
+      "source": "https://www.target.com/p/-/A-92331707"
+    },
+    "motions": {
+      "value": 4,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html"
+    },
+    "speeds": {
+      "value": 3,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html"
+    },
+    "vibration": {
+      "value": true,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html"
+    },
+    "power": {
+      "value": "Plug-in, no batteries",
+      "source": "https://www.target.com/p/-/A-92331707"
+    },
+    "sounds": {
+      "value": "15 songs",
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html"
+    },
+    "reclinePositions": {
+      "value": 3,
+      "source": "https://www.target.com/p/-/A-92331707"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.target.com/p/-/A-92331707"
+    },
+    "toyBar": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-92331707"
+    },
+    "priceUsd": {
+      "value": 349.99,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/smartsense-soothing-baby-swing/SAP_2184836.html",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "http://newellbrands.scene7.com/is/content/NewellRubbermaid/NWL0001466711B%20-%20IS%20-%201AU-r04"
+}

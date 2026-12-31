@@ -1,0 +1,120 @@
+{
+  "name": "Graco Pack 'n Play Portable Playard",
+  "brand": "Graco",
+  "model": "Pack 'n Play Portable Playard",
+  "category": "travel-cribs",
+  "subtype": "Standard",
+  "summary": "The plain pack and play: a crib level, a mattress, wheels and a bag. No bassinet or changer, and a price to match.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.gracobaby.com/home-and-gear/pack-n-play-playards/classic-pack-n-play-playards/pack-n-play-portable-playard/SAP_2156183.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/product/-/A-75455352"
+    },
+    {
+      "name": "Walmart",
+      "url": "https://www.walmart.com/ip/126682656"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 18.96,
+      "source": "https://www.gracobaby.com/home-and-gear/pack-n-play-playards/classic-pack-n-play-playards/pack-n-play-portable-playard/SAP_2156183.html",
+      "note": "Graco doesn't say what this counts"
+    },
+    "foldedIn": {
+      "value": [
+        10.31,
+        10.31,
+        27.99
+      ],
+      "source": "https://www.target.com/p/product/-/A-75455352"
+    },
+    "dimsIn": {
+      "value": [
+        39.5,
+        28.25,
+        29
+      ],
+      "source": "https://www.gracobaby.com/home-and-gear/pack-n-play-playards/classic-pack-n-play-playards/pack-n-play-portable-playard/SAP_2156183.html"
+    },
+    "mattressIn": {
+      "value": [
+        39,
+        27
+      ],
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/portable-playard_9g07_nwl0001717345b_is_us-v2pdf"
+    },
+    "hasWeightLimit": {
+      "value": true,
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/portable-playard_9g07_nwl0001717345b_is_us-v2pdf"
+    },
+    "weightLimitLb": {
+      "value": 30,
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/portable-playard_9g07_nwl0001717345b_is_us-v2pdf"
+    },
+    "childHeightMaxIn": {
+      "value": 35,
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/portable-playard_9g07_nwl0001717345b_is_us-v2pdf"
+    },
+    "useLimit": {
+      "value": "Child reaches 35 in, is over 30 lb or can climb out",
+      "source": "https://s7d1.scene7.com/is/content/NewellBrands/portable-playard_9g07_nwl0001717345b_is_us-v2pdf"
+    },
+    "ageRange": {
+      "value": "0 to 2 years",
+      "source": "https://www.target.com/p/product/-/A-75455352"
+    },
+    "bassinetIncluded": {
+      "value": false,
+      "source": "https://www.walmart.com/ip/126682656",
+      "note": "The store's list of what's included has only the playard and carry bag"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://www.target.com/p/product/-/A-75455352",
+      "note": "Locking"
+    },
+    "carryBag": {
+      "value": "Included",
+      "source": "https://www.target.com/p/product/-/A-75455352"
+    },
+    "foldType": {
+      "value": "Push-button fold; feet and wheels fold in",
+      "source": "https://www.target.com/p/product/-/A-75455352"
+    },
+    "sheetIncluded": {
+      "value": false,
+      "source": "https://www.target.com/p/product/-/A-75455352",
+      "note": "Target says sheets are not included"
+    },
+    "includes": {
+      "value": "Playard, carry bag",
+      "source": "https://www.walmart.com/ip/126682656"
+    },
+    "jpma": {
+      "value": true,
+      "source": "https://www.target.com/p/product/-/A-75455352"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://www.target.com/p/product/-/A-75455352"
+    },
+    "priceUsd": {
+      "value": 64.99,
+      "source": "https://www.gracobaby.com/home-and-gear/pack-n-play-playards/classic-pack-n-play-playards/pack-n-play-portable-playard/SAP_2156183.html",
+      "asOf": "2026-12-31"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.gracobaby.com/home-and-gear/pack-n-play-playards/classic-pack-n-play-playards/pack-n-play-portable-playard/SAP_2156183.html"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://s7d1.scene7.com/is/content/NewellBrands/portable-playard_9g07_nwl0001717345b_is_us-v2pdf"
+}

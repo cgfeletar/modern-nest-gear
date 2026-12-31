@@ -1,0 +1,117 @@
+{
+  "name": "BabyBjörn Bouncer Bliss",
+  "brand": "BabyBjörn",
+  "model": "Bouncer Bliss",
+  "category": "bouncers-and-swings",
+  "subtype": "Bouncer",
+  "summary": "No batteries, no motor: your baby waves an arm, it rocks. It folds to 4.5 in thick, and later the seat flips into a chair for toddlers up to 29 lb. The Balance Soft is the same bouncer, now sold as the Bliss.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.babybjorn.com/products/baby-bouncers/bouncer-bliss/",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/babybjorn-bouncer-bliss/13784/2382732"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-bliss/",
+      "note": "15.5 lb in the lowest position, per the manual"
+    },
+    "minWeightLb": {
+      "value": 8,
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-bliss/"
+    },
+    "toddlerLimitLb": {
+      "value": 29,
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-bliss/"
+    },
+    "useLimit": {
+      "value": "Child starts trying to sit up, or reaches 20 lb, whichever comes first",
+      "source": "https://cdn.shopify.com/s/files/1/0651/9848/9846/files/BabyBjorn_Bouncer_Bliss_Mesh_user_manual.pdf"
+    },
+    "ageRange": {
+      "value": "From birth to approx. two years",
+      "source": "https://www.babybjorn.com/landscape-print"
+    },
+    "dimsIn": {
+      "value": [
+        15.5,
+        31,
+        22
+      ],
+      "source": "https://www.babybjorn.com/landscape-print",
+      "note": "Highest position"
+    },
+    "foldedIn": {
+      "value": [
+        15.5,
+        35,
+        4.5
+      ],
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-bliss/"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-bliss/"
+    },
+    "weightLb": {
+      "value": 4.6,
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-bliss/"
+    },
+    "powered": {
+      "value": false,
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-bliss/",
+      "note": "BabyBjörn says it rocks from the baby's own movements"
+    },
+    "motion": {
+      "value": "Rocks when your baby waves their arms and legs",
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-bliss/"
+    },
+    "reclinePositions": {
+      "value": 3,
+      "source": "https://www.babybjorn.com/landscape-print",
+      "note": "Plus a flat transport position"
+    },
+    "toddlerSeat": {
+      "value": true,
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-bliss/"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.babybjorn.com/landscape-print",
+      "note": "Warm, 104°F. No tumble dryer"
+    },
+    "materials": {
+      "value": "Mesh version: 100% polyester",
+      "source": "https://www.babybjorn.com/landscape-print"
+    },
+    "warranty": {
+      "value": "10-year guarantee",
+      "source": "https://www.babybjorn.com/landscape-print"
+    },
+    "soldSeparately": {
+      "value": "Transport bag",
+      "source": "https://www.babybjorn.com/landscape-print"
+    },
+    "priceUsd": {
+      "value": 249.99,
+      "source": "https://www.babybjorn.com/products/baby-bouncers/bouncer-bliss/",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Transport bag",
+      "price": 44.99,
+      "source": "https://www.babybjorn.com/landscape-print",
+      "asOf": "2026-12-31"
+    }
+  ]
+}

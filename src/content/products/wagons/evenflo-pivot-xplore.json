@@ -1,0 +1,148 @@
+{
+  "name": "Evenflo Pivot Xplore All-Terrain Stroller Wagon",
+  "brand": "Evenflo",
+  "model": "Pivot Xplore All-Terrain Stroller Wagon",
+  "category": "wagons",
+  "subtype": "2-seat",
+  "summary": "A two-kid wagon that you push like a stroller or pull like a wagon. It weighs 34.7 lb and folds to 16 in deep, so measure the trunk before you promise anyone the zoo.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/evenflo-pivot-xplore-all-terrain-stroller-wagon/15595/495146"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 34.7,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html"
+    },
+    "priceUsd": {
+      "value": 399.99,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        39,
+        27.5,
+        16
+      ],
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "Listed as 27.5 W x 16 D x 39 H. Evenflo's support page repeats the unfolded size by mistake"
+    },
+    "unfoldedIn": {
+      "value": [
+        45,
+        27.5,
+        39
+      ],
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html"
+    },
+    "seatLimitLb": {
+      "value": 55,
+      "source": "http://images.salsify.com/image/upload/s--PgE44LBp--/nocnxqnzqnb4oxkfrqhz.pdf"
+    },
+    "totalLimitLb": {
+      "value": 110,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html"
+    },
+    "childHeightMaxIn": {
+      "value": 39,
+      "source": "http://images.salsify.com/image/upload/s--PgE44LBp--/nocnxqnzqnb4oxkfrqhz.pdf"
+    },
+    "ageRange": {
+      "value": "6 months to 5 years",
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "The manual adds that the child must sit up unassisted with good neck control"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "http://images.salsify.com/image/upload/s--PgE44LBp--/nocnxqnzqnb4oxkfrqhz.pdf"
+    },
+    "pushAndPull": {
+      "value": true,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html"
+    },
+    "wheels": {
+      "value": "All-terrain",
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html"
+    },
+    "canopyIncluded": {
+      "value": true,
+      "source": "https://evenflo.com/products/pivot-xplore-all-terrain-stroller-wagon-support"
+    },
+    "canopy": {
+      "value": "UPF 50+",
+      "source": "https://evenflo.com/products/pivot-xplore-all-terrain-stroller-wagon-support"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://evenflo.com/products/pivot-xplore-all-terrain-stroller-wagon-support"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://evenflo.com/products/pivot-xplore-all-terrain-stroller-wagon-support",
+      "note": "2 cup holders"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://evenflo.com/products/pivot-xplore-all-terrain-stroller-wagon-support",
+      "note": "Adapter sold separately"
+    },
+    "carSeatCompat": {
+      "value": "With the toddler seat and car seat adapter, both sold separately. Evenflo doesn't list which car seats fit",
+      "source": "https://evenflo.com/products/pivot-xplore-all-terrain-stroller-wagon-support"
+    },
+    "warranty": {
+      "value": "90 days, limited",
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html"
+    },
+    "suspension": {
+      "value": "Yes",
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html"
+    },
+    "seatsRecline": {
+      "value": false,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRemovable": {
+      "value": false,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "oneHandFold": {
+      "value": false,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "takesBassinet": {
+      "value": false,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "basketIncluded": {
+      "value": false,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "snackTray": {
+      "value": false,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://evenflo.com/s/evenflo/wagon/pivot-xplore.html",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "http://images.salsify.com/image/upload/s--PgE44LBp--/nocnxqnzqnb4oxkfrqhz.pdf"
+}

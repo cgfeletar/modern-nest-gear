@@ -1,0 +1,86 @@
+{
+  "name": "Motorola PIP11",
+  "brand": "Motorola Nursery",
+  "model": "PIP11",
+  "category": "baby-monitors",
+  "subtype": "Audio",
+  "summary": "An audio monitor with extras: talk back, lullabies, a night light, and the room temperature on a little screen.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://shop.motorolanursery.com/products/pip11",
+  "retailers": [
+    {
+      "name": "Motorola Nursery",
+      "url": "https://shop.motorolanursery.com/products/pip11"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip11"
+    },
+    "rangeFt": {
+      "value": 1000,
+      "source": "https://shop.motorolanursery.com/products/pip11",
+      "note": "Outdoors; up to 160 ft indoors"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip11"
+    },
+    "batteryHours": {
+      "value": 10,
+      "source": "https://motorolanursery.com/media/ugjdn2ua/pip11-en_eu_na_v5.pdf",
+      "note": "In use"
+    },
+    "batteryEcoHours": {
+      "value": 15,
+      "source": "https://motorolanursery.com/media/ugjdn2ua/pip11-en_eu_na_v5.pdf",
+      "note": "Standby"
+    },
+    "soundActivated": {
+      "value": true,
+      "source": "https://motorolanursery.com/media/ugjdn2ua/pip11-en_eu_na_v5.pdf"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip11"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip11",
+      "note": "Sound level indicators"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip11"
+    },
+    "sounds": {
+      "value": true,
+      "source": "https://motorolanursery.com/media/ugjdn2ua/pip11-en_eu_na_v5.pdf",
+      "note": "5 lullabies"
+    },
+    "nightLight": {
+      "value": true,
+      "source": "https://shop.motorolanursery.com/products/pip11"
+    },
+    "includes": {
+      "value": "Parent unit, baby unit, rechargeable batteries, 2 power adapters",
+      "source": "https://motorolanursery.com/media/ugjdn2ua/pip11-en_eu_na_v5.pdf"
+    },
+    "warranty": {
+      "value": "2 years",
+      "source": "https://motorolanursery.com/media/ugjdn2ua/pip11-en_eu_na_v5.pdf",
+      "note": "90 days on accessories"
+    },
+    "priceUsd": {
+      "value": 39.99,
+      "source": "https://shop.motorolanursery.com/products/pip11",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

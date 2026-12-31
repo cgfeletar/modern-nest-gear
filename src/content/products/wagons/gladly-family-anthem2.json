@@ -1,0 +1,148 @@
+{
+  "name": "Gladly Family Anthem2 Stroller Wagon",
+  "brand": "Gladly Family",
+  "model": "Anthem2 Deluxe 5-Point",
+  "category": "wagons",
+  "subtype": "2-seat",
+  "summary": "Two kids, 5-point harnesses, two big canopies. The frame barely shrinks end to end when folded (41 in either way), but it drops to 16 in tall.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+  "retailers": [
+    {
+      "name": "Gladly Family",
+      "url": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 40,
+      "source": "https://www.walmart.com/ip/seort/2244620847",
+      "note": "From Walmart's Anthem2 listing; Gladly doesn't list it"
+    },
+    "priceUsd": {
+      "value": 549.99,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+      "asOf": "2026-12-31"
+    },
+    "foldedIn": {
+      "value": [
+        41,
+        25,
+        16
+      ],
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver"
+    },
+    "unfoldedIn": {
+      "value": [
+        41,
+        25.5,
+        21.5
+      ],
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver"
+    },
+    "seatLimitLb": {
+      "value": 50,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver"
+    },
+    "totalLimitLb": {
+      "value": 150,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver"
+    },
+    "handlebarMaxIn": {
+      "value": 42.5,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver"
+    },
+    "wheels": {
+      "value": "All-terrain, never flat",
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver"
+    },
+    "canopyIncluded": {
+      "value": true,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver"
+    },
+    "canopy": {
+      "value": "2 XL canopies",
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver"
+    },
+    "basketIncluded": {
+      "value": true,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+      "note": "Removable"
+    },
+    "cupHolder": {
+      "value": true,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver"
+    },
+    "takesCarSeat": {
+      "value": true,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+      "note": "Adapter sold separately"
+    },
+    "carSeatCompat": {
+      "value": "With the Anthem Duo Adapter (sold separately, holds 2): Graco SnugLock 30 and 35, Nuna Pipa and Pipa Lite, UPPAbaby Mesa, Clek Liing, Chicco KeyFit 30 and 35, Chicco Fit2 and others",
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem-duo-adapter"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver"
+    },
+    "selfStanding": {
+      "value": true,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver"
+    },
+    "snackTray": {
+      "value": true,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+      "note": "Child's tray with two cup holders"
+    },
+    "seatsRecline": {
+      "value": false,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "seatsRemovable": {
+      "value": false,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "oneHandFold": {
+      "value": false,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "takesBassinet": {
+      "value": false,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    },
+    "rainCover": {
+      "value": false,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem2%E2%84%A2-deluxe-5-point-stroller-wagon-in-electricsilver",
+      "note": "Not mentioned on the maker's page, so we're assuming no"
+    }
+  },
+  "conflicts": [
+    {
+      "spec": "weightLb",
+      "otherValue": 37,
+      "source": "https://www.albeebaby.com/collections/gladly-family/products/gladly-family-anthem2-all-terrain-2-seater-stroller-wagon-neon-indigo"
+    }
+  ],
+  "addOns": [
+    {
+      "name": "Anthem Duo Adapter",
+      "price": 49.99,
+      "source": "https://gladlyfamily.com/collections/award-winning-stroller-wagons/products/anthem-duo-adapter",
+      "asOf": "2026-12-31",
+      "neededFor": "To use an infant car seat"
+    }
+  ]
+}

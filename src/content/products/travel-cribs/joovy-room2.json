@@ -1,0 +1,92 @@
+{
+  "name": "Joovy Room² Playard",
+  "brand": "Joovy",
+  "model": "Room² Playard",
+  "category": "travel-cribs",
+  "subtype": "Standard",
+  "summary": "A big square pack and play: 39.75 in on each side, with nearly 10 square feet of floor. It weighs 29.6 lb, so it's more of a stay-put than a carry-on.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://joovy.com/products/room-largest-playard-portable-playpen-black",
+  "retailers": [
+    {
+      "name": "Joovy",
+      "url": "https://joovy.com/products/room-largest-playard-portable-playpen-black"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 29.6,
+      "source": "https://joovy.com/products/room-largest-playard-portable-playpen-black",
+      "note": "Joovy doesn't say what this counts"
+    },
+    "foldedIn": {
+      "value": [
+        37,
+        10,
+        9.5
+      ],
+      "source": "https://joovy.com/products/room-largest-playard-portable-playpen-black"
+    },
+    "dimsIn": {
+      "value": [
+        39.75,
+        39.75,
+        31
+      ],
+      "source": "https://joovy.com/products/room-largest-playard-portable-playpen-black"
+    },
+    "childHeightMaxIn": {
+      "value": 35,
+      "source": "https://joovy.com/products/room-largest-playard-portable-playpen-black"
+    },
+    "useLimit": {
+      "value": "Child reaches 35 in or can climb out",
+      "source": "https://www.joovy.com/products/room-largest-playard-portable-playpen-black"
+    },
+    "ageRange": {
+      "value": "From birth",
+      "source": "https://www.joovy.com/products/room-largest-playard-portable-playpen-black"
+    },
+    "bassinetIncluded": {
+      "value": false,
+      "source": "https://joovy.com/new-room-playard-2",
+      "note": "Not in Joovy's list of what's included"
+    },
+    "wheels": {
+      "value": true,
+      "source": "https://joovy.com/new-room-playard-2",
+      "note": "Two"
+    },
+    "carryBag": {
+      "value": "Travel bag included",
+      "source": "https://joovy.com/new-room-playard-2"
+    },
+    "sheetIncluded": {
+      "value": true,
+      "source": "https://joovy.com/new-room-playard-2",
+      "note": "Waterproof fitted sheet"
+    },
+    "includes": {
+      "value": "Playard, mattress, waterproof fitted sheet, travel bag",
+      "source": "https://joovy.com/new-room-playard-2"
+    },
+    "warranty": {
+      "value": "90 days",
+      "source": "https://joovy.com/products/room-largest-playard-portable-playpen-black"
+    },
+    "priceUsd": {
+      "value": 199.99,
+      "source": "https://joovy.com/products/room-largest-playard-portable-playpen-black",
+      "asOf": "2026-12-31"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://joovy.com/products/room-largest-playard-portable-playpen-black"
+    }
+  },
+  "conflicts": []
+}

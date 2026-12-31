@@ -4,6 +4,8 @@
   "lede": "Every size and weight limit we can find, side by side, with a link to where it came from. Close a few of those 14 tabs.",
   "heroAlt": "Illustration of parents walking past shop fronts with their babies, one pushing a stroller and one carrying an infant car seat.",
   "question": "What are you shopping for?",
+  "heroCategories": ["strollers", "car-seats", "bassinets", "baby-monitors", "cribs"],
+  "heroAll": "See all",
   "tileHeading": "Start with the big stuff",
   "tileLede": "Each category is one big table you can sort and filter. Strollers by folded size, car seats by width, cribs by how much floor they take.",
   "bandHeading": "Every number comes with a receipt.",
@@ -26,6 +28,9 @@
     { "list": "high-chairs-that-grow-with-your-child", "label": "High chairs that grow", "text": "convert to a toddler or kid chair" }
   ],
   "tileStats": {
+    "travel-cribs": {"spec": "weightLb", "text": "weights {min} to {max} lb"},
+    "bouncers-and-swings": {"spec": "weightLimitLb", "text": "weight limits {min} to {max} lb"},
+    "wagons": {"spec": "weightLb", "text": "weights {min} to {max} lb"},
     "strollers": {
       "spec": "weightLb",
       "text": "weights {min} to {max} lb"

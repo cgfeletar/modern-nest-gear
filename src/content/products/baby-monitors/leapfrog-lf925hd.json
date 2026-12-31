@@ -1,0 +1,116 @@
+{
+  "name": "LeapFrog LF925HD",
+  "brand": "LeapFrog",
+  "model": "LF925HD",
+  "category": "baby-monitors",
+  "subtype": "Hybrid video",
+  "summary": "Yes, that LeapFrog. A 5 in screen that connects straight to the camera, plus an app with no monthly fees and a night light in several colors.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/leapfrog-smart-video-baby-monitor-with-5-34-hd-parent-viewer/-/A-89001404"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://t7.leapfrog.com/images/l/LF925_CA_V3_20210929_parent-guide.pdf",
+      "note": "Direct mode links the camera and screen out of the box"
+    },
+    "phoneApp": {
+      "value": true,
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520"
+    },
+    "rangeFt": {
+      "value": 1000,
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520"
+    },
+    "batteryHours": {
+      "value": 12,
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520",
+      "note": "Portable streaming"
+    },
+    "screenIn": {
+      "value": 5,
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520"
+    },
+    "screenRes": {
+      "value": "720p",
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520"
+    },
+    "cameraRes": {
+      "value": "1080p",
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520",
+      "note": "In the app; 720p on the parent unit"
+    },
+    "panTilt": {
+      "value": true,
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520",
+      "note": "360° pan, 133° tilt"
+    },
+    "zoom": {
+      "value": "Up to 8x digital",
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520"
+    },
+    "nightVision": {
+      "value": "Color in low light, then infrared",
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520"
+    },
+    "mount": {
+      "value": "Wall or tabletop",
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520",
+      "note": "Motion and sound"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520",
+      "note": "Humidity too"
+    },
+    "sounds": {
+      "value": true,
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520",
+      "note": "5 lullabies, 5 soothing sounds"
+    },
+    "nightLight": {
+      "value": true,
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520",
+      "note": "Several colors"
+    },
+    "tracks": {
+      "value": "Motion, sound, humidity",
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520"
+    },
+    "hasPlan": {
+      "value": false,
+      "source": "https://store.leapfrog.com/en-us/store/p/baby-monitor-lf925hd/_/A-prod80-2520",
+      "note": "LeapFrog says no fees or monthly subscriptions"
+    },
+    "includes": {
+      "value": "Camera base, camera, instruction manual, AC adapters",
+      "source": "https://www.target.com/p/leapfrog-smart-video-baby-monitor-with-5-34-hd-parent-viewer/-/A-89001404"
+    },
+    "warranty": {
+      "value": "1 year limited",
+      "source": "https://www.target.com/p/leapfrog-smart-video-baby-monitor-with-5-34-hd-parent-viewer/-/A-89001404"
+    }
+  },
+  "conflicts": []
+}

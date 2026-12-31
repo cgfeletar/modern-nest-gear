@@ -1,0 +1,83 @@
+{
+  "name": "Bright Starts Playful Paradise Vibrating Bouncer",
+  "brand": "Bright Starts",
+  "model": "Playful Paradise Vibrating Bouncer",
+  "category": "bouncers-and-swings",
+  "subtype": "Bouncer",
+  "summary": "The simple one: a small vibrating bouncer with three spinning toys, for babies up to 20 lb. One C battery and it's ready to buzz.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://shop.kids2.com/products/playful-paradise-vibrating-bouncer",
+  "retailers": [
+    {
+      "name": "Kids2",
+      "url": "https://shop.kids2.com/products/playful-paradise-vibrating-bouncer"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://shop.kids2.com/products/playful-paradise-vibrating-bouncer"
+    },
+    "useLimit": {
+      "value": "Baby starts trying to sit up, or reaches 20 lb, whichever comes first",
+      "source": "https://www.berceaumagique.com/support/pdf/9148/[bright-starts]-notice-transat-vibrant-animaux-playful-paradise.pdf"
+    },
+    "ageRange": {
+      "value": "0 to 6 months or up to 20 lbs",
+      "source": "https://shop.kids2.com/products/playful-paradise-vibrating-bouncer"
+    },
+    "dimsIn": {
+      "value": [
+        17.13,
+        22.6,
+        20.47
+      ],
+      "source": "https://shop.kids2.com/products/playful-paradise-vibrating-bouncer"
+    },
+    "powered": {
+      "value": false,
+      "source": "https://shop.kids2.com/products/playful-paradise-vibrating-bouncer",
+      "note": "The only battery runs the vibration"
+    },
+    "vibration": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/playful-paradise-vibrating-bouncer"
+    },
+    "power": {
+      "value": "1 C battery for vibration, not included",
+      "source": "https://shop.kids2.com/products/playful-paradise-vibrating-bouncer"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "https://shop.kids2.com/products/playful-paradise-vibrating-bouncer"
+    },
+    "toyBar": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/playful-paradise-vibrating-bouncer",
+      "note": "Lifts off with one hand"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://shop.kids2.com/products/playful-paradise-vibrating-bouncer",
+      "note": "Cold, gentle cycle. Tumble dry low"
+    },
+    "materials": {
+      "value": "59% metal, 28.5% plastic, 12.5% fabric",
+      "source": "https://shop.kids2.com/products/playful-paradise-vibrating-bouncer"
+    },
+    "includes": {
+      "value": "Toy bar with 3 spinning toys",
+      "source": "https://shop.kids2.com/products/playful-paradise-vibrating-bouncer"
+    },
+    "priceUsd": {
+      "value": 34.99,
+      "source": "https://shop.kids2.com/products/playful-paradise-vibrating-bouncer",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

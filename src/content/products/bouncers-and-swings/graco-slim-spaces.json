@@ -1,0 +1,91 @@
+{
+  "name": "Graco Slim Spaces Compact Baby Swing",
+  "brand": "Graco",
+  "model": "Slim Spaces Compact Baby Swing",
+  "category": "bouncers-and-swings",
+  "subtype": "Swing",
+  "summary": "Battery powered, 12.7 lb, and it folds. No songs, no vibration. Just the swinging part.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/slim-spaces-compact-baby-swing/SAP_2156182.html",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/graco-slim-spaces-compact-baby-swing-tate/-/A-94810105"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 25,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/slim-spaces-compact-baby-swing/SAP_2156182.html"
+    },
+    "minWeightLb": {
+      "value": 5.5,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/slim-spaces-compact-baby-swing/SAP_2156182.html"
+    },
+    "useLimit": {
+      "value": "Baby tries to climb out (approximately 9 months) or reaches 25 lb",
+      "source": "http://newellbrands.scene7.com/is/content/NewellRubbermaid/SLIM%20SPACES_1AM_PD349399M_USCA"
+    },
+    "dimsIn": {
+      "value": [
+        23.25,
+        32.5,
+        28.75
+      ],
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/slim-spaces-compact-baby-swing/SAP_2156182.html"
+    },
+    "folds": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/slim-spaces-compact-baby-swing/SAP_2156182.html"
+    },
+    "weightLb": {
+      "value": 12.7,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/slim-spaces-compact-baby-swing/SAP_2156182.html"
+    },
+    "powered": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/slim-spaces-compact-baby-swing/SAP_2156182.html"
+    },
+    "motions": {
+      "value": 1,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html"
+    },
+    "vibration": {
+      "value": false,
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html",
+      "note": "Graco's comparison chart says no"
+    },
+    "power": {
+      "value": "4 D batteries",
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/slim-spaces-compact-baby-swing/SAP_2156182.html"
+    },
+    "sounds": {
+      "value": "No songs",
+      "source": "https://www.gracobaby.com/swings-comparision-chart.html"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/slim-spaces-compact-baby-swing/SAP_2156182.html"
+    },
+    "toyBar": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/slim-spaces-compact-baby-swing/SAP_2156182.html"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/slim-spaces-compact-baby-swing/SAP_2156182.html",
+      "note": "Gentle cycle, no bleach"
+    },
+    "priceUsd": {
+      "value": 109.99,
+      "source": "https://www.gracobaby.com/shop/home-and-gear/swings-and-jumpers/swings/slim-spaces-compact-baby-swing/SAP_2156182.html",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "http://newellbrands.scene7.com/is/content/NewellRubbermaid/SLIM%20SPACES_1AM_PD349399M_USCA"
+}

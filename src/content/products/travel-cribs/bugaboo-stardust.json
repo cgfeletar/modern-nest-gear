@@ -1,0 +1,120 @@
+{
+  "name": "Bugaboo Stardust",
+  "brand": "Bugaboo",
+  "model": "Stardust",
+  "category": "travel-cribs",
+  "subtype": "Standard",
+  "summary": "A 16.7 lb pack and play that folds to 5.5 in thick. It comes with a zip-in bassinet for the first months.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31",
+    "abroad": {
+      "country": "Canada",
+      "url": "https://recalls-rappels.canada.ca/en/alert-recall/bugaboo-stardust-play-yard-s-bassinet-inlay-recalled-due-potential-suffocation-hazard",
+      "about": "On June 17, 2022, Health Canada recalled the bassinet inlay on models 951000ZW01, 951000GM01 and 951000ST01, sold there from July 2020 to June 2022, for a possible suffocation hazard. The notice says not to use the inlay without its mattress support board, and to contact Bugaboo for a free kit that keeps the board in place: 1-800-460-2922 or service.us@bugaboo.com."
+    }
+  },
+  "productUrl": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html",
+  "retailers": [
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/bugaboo-stardust-playard/20385/1890601"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 16.7,
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html",
+      "note": "Bugaboo doesn't say if this counts the bassinet"
+    },
+    "foldedIn": {
+      "value": [
+        25,
+        5.5,
+        33.8
+      ],
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
+    },
+    "dimsIn": {
+      "value": [
+        38.8,
+        25,
+        33.8
+      ],
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
+    },
+    "hasWeightLimit": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
+    },
+    "weightLimitLb": {
+      "value": 33,
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
+    },
+    "childHeightMaxIn": {
+      "value": 35,
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
+    },
+    "bassinetLimitLb": {
+      "value": 19.8,
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
+    },
+    "useLimit": {
+      "value": "Bassinet: baby reaches 19.8 lb or 35 in, whichever comes first. Play yard: 33 lb",
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
+    },
+    "ageRange": {
+      "value": "0 months to 2 years",
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
+    },
+    "bassinetIncluded": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html",
+      "note": "Zips in"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
+    },
+    "carryBag": {
+      "value": "Included",
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
+    },
+    "sheetIncluded": {
+      "value": false,
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html",
+      "note": "Bugaboo says the fitted sheet is not included"
+    },
+    "includes": {
+      "value": "Play yard frame, built-in mattress, zip-in bassinet, carry bag",
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
+    },
+    "soldSeparately": {
+      "value": "Fitted cotton sheet",
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
+    },
+    "materials": {
+      "value": "Polyester fabric and mesh; polyurethane foam mattress",
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
+    },
+    "warranty": {
+      "value": "2 years",
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
+    },
+    "priceUsd": {
+      "value": 349,
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html",
+      "asOf": "2026-12-31"
+    },
+    "greenguardGold": {
+      "value": true,
+      "source": "https://www.babylist.com/gp/bugaboo-stardust-playard/20385/1890601"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://www.bugaboo.com/us-en/play-yard/bugaboo-stardust--900005MI.html"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,97 @@
+{
+  "name": "Nuna LEAF Grow",
+  "brand": "Nuna",
+  "model": "LEAF Grow Baby Seat & Rocker",
+  "category": "bouncers-and-swings",
+  "subtype": "Rocker",
+  "summary": "Give it one push and it sways side to side for up to 2 minutes, no plug needed. Once your child can walk, it becomes a seat for kids up to 130 lb. As a baby seat it stops at 20.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker",
+  "retailers": [
+    {
+      "name": "Albee Baby",
+      "url": "https://www.albeebaby.com/products/nuna-leaf-grow-baby-seat-rocker-cloud"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 20,
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/LEAF-grow/Nuna_LEAFgrow_UserManual_US.pdf",
+      "note": "Stage one, with the harness"
+    },
+    "toddlerLimitLb": {
+      "value": 130,
+      "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker",
+      "note": "Stage two, once the child can walk"
+    },
+    "useLimit": {
+      "value": "Stage one: child starts trying to sit up, or reaches 20 lb (about 6 months), whichever comes first. Stage two: child reaches 130 lb",
+      "source": "https://dl.nunababy.eu/Instruction_Manual/US/LEAF-grow/Nuna_LEAFgrow_UserManual_US.pdf",
+      "note": "Nuna's product page says around 5 months, or when baby can sit upright, push up on hands and knees or climb out"
+    },
+    "ageRange": {
+      "value": "Stage one: from birth until the child can sit upright or can climb out unassisted. Stage two: once the child can walk",
+      "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker"
+    },
+    "dimsIn": {
+      "value": [
+        28,
+        28.7,
+        17.7
+      ],
+      "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker"
+    },
+    "weightLb": {
+      "value": 15.2,
+      "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker"
+    },
+    "powered": {
+      "value": false,
+      "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker",
+      "note": "Nuna says it moves with a gentle push"
+    },
+    "motion": {
+      "value": "Side to side for up to 2 minutes after a gentle push",
+      "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker"
+    },
+    "reclinePositions": {
+      "value": 3,
+      "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker"
+    },
+    "harnessPoints": {
+      "value": 3,
+      "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker"
+    },
+    "newbornInsert": {
+      "value": "Removable organic cotton insert",
+      "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker"
+    },
+    "toyBar": {
+      "value": false,
+      "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker",
+      "note": "Nuna says the toy bar is not included"
+    },
+    "toddlerSeat": {
+      "value": true,
+      "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker"
+    },
+    "materials": {
+      "value": "Infant insert: 100% GOTS organic cotton",
+      "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker"
+    },
+    "soldSeparately": {
+      "value": "Toy bar",
+      "source": "https://nunababy.com/usa/leaf-grow-baby-seat-and-rocker"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://dl.nunababy.eu/Instruction_Manual/US/LEAF-grow/Nuna_LEAFgrow_UserManual_US.pdf"
+}

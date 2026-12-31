@@ -1,0 +1,107 @@
+{
+  "name": "Baby Trend Nu-Motion Infinity Swing",
+  "brand": "Baby Trend",
+  "model": "Nu-Motion Infinity Swing",
+  "category": "bouncers-and-swings",
+  "subtype": "Swing",
+  "summary": "Five motion modes, a touchscreen and a remote, so you can change the song from the couch. For babies up to 25 lb.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://babytrend.com/products/numotion-infinity-swing",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/baby-trend-numotion-infinity-swing/-/A-94626605"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 25,
+      "source": "https://babytrend.com/products/numotion-infinity-swing"
+    },
+    "useLimit": {
+      "value": "Infant attempts to climb out (approximately 9 months) or has reached 25 lb, whichever comes first",
+      "source": "https://babytrend.com/products/numotion-infinity-swing"
+    },
+    "ageRange": {
+      "value": "Newborn to 9 months or 25 lb",
+      "source": "https://babytrend.com/products/numotion-infinity-swing"
+    },
+    "dimsIn": {
+      "value": [
+        28.5,
+        27.5,
+        33.5
+      ],
+      "source": "https://babytrend.com/products/numotion-infinity-swing",
+      "note": "Baby Trend does not label the sides. Target says 33.5 in is the height"
+    },
+    "weightLb": {
+      "value": 15.5,
+      "source": "https://babytrend.com/products/numotion-infinity-swing"
+    },
+    "powered": {
+      "value": true,
+      "source": "https://babytrend.com/products/numotion-infinity-swing"
+    },
+    "motion": {
+      "value": "Includes holding, rocking, circling and wave motions",
+      "source": "https://babytrend.com/products/numotion-infinity-swing"
+    },
+    "motions": {
+      "value": 5,
+      "source": "https://babytrend.com/products/numotion-infinity-swing"
+    },
+    "power": {
+      "value": "USB-C adapter",
+      "source": "https://babytrend.com/products/numotion-infinity-swing"
+    },
+    "speeds": {
+      "value": 4,
+      "source": "https://babytrend.com/cdn/shop/files/SW03XXXA_071724.1_converted.pdf?v=18445930759417550734"
+    },
+    "autoShutoff": {
+      "value": "Timer: 5, 10, 20, 30 or 45 minutes",
+      "source": "https://babytrend.com/cdn/shop/files/SW03XXXA_071724.1_converted.pdf?v=18445930759417550734"
+    },
+    "machineWashable": {
+      "value": false,
+      "source": "https://babytrend.com/cdn/shop/files/SW03XXXA_071724.1_converted.pdf?v=18445930759417550734",
+      "note": "The manual says to wipe the seat pad and not put it in water"
+    },
+    "sounds": {
+      "value": "Melodies and nature sounds",
+      "source": "https://babytrend.com/products/numotion-infinity-swing"
+    },
+    "harnessPoints": {
+      "value": 5,
+      "source": "https://babytrend.com/products/numotion-infinity-swing"
+    },
+    "newbornInsert": {
+      "value": "Removable headrest",
+      "source": "https://babytrend.com/products/numotion-infinity-swing"
+    },
+    "toyBar": {
+      "value": true,
+      "source": "https://babytrend.com/products/numotion-infinity-swing"
+    },
+    "warranty": {
+      "value": "180 days limited",
+      "source": "https://www.target.com/p/-/A-94626605"
+    },
+    "includes": {
+      "value": "Remote, USB-C adapter, 2 hanging toys",
+      "source": "https://babytrend.com/products/numotion-infinity-swing"
+    },
+    "priceUsd": {
+      "value": 199.99,
+      "source": "https://babytrend.com/products/numotion-infinity-swing",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://babytrend.com/cdn/shop/files/SW03XXXA_071724.1_converted.pdf?v=18445930759417550734"
+}

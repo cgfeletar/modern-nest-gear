@@ -1,0 +1,139 @@
+{
+  "name": "Maxi-Cosi See Pro 360°",
+  "brand": "Maxi-Cosi",
+  "model": "See Pro 360° (MO183)",
+  "category": "baby-monitors",
+  "subtype": "Hybrid video",
+  "summary": "A 2K camera with its own 5 in display and an app. Its CryAssist feature tries to tell you what the crying means, which is more than most of us can do at 3 a.m.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/maxi-cosi-see-pro-360-baby-monitor-with-parent-display/-/A-90603570"
+    },
+    {
+      "name": "Maxi-Cosi",
+      "url": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    }
+  ],
+  "specs": {
+    "worksWithoutWifi": {
+      "value": true,
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183",
+      "note": "CryAssist needs Wi-Fi"
+    },
+    "phoneApp": {
+      "value": true,
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    },
+    "rangeFt": {
+      "value": 600,
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    },
+    "maxCameras": {
+      "value": 2,
+      "source": "https://images.salsify.com/image/upload/s--HSQ3ivhh--/c2mlwzllc5pjp4vaprg1",
+      "note": "Second camera sold separately"
+    },
+    "splitScreen": {
+      "value": true,
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    },
+    "encryption": {
+      "value": "900 MHz FHSS to the display; HTTPS to the cloud",
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    },
+    "parentUnit": {
+      "value": true,
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    },
+    "batteryHours": {
+      "value": 10,
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183",
+      "note": "The maker doesn't say if this is with the screen on"
+    },
+    "screenIn": {
+      "value": 5,
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    },
+    "screenRes": {
+      "value": "720p",
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    },
+    "cameraRes": {
+      "value": "2K Ultra HD",
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    },
+    "panTilt": {
+      "value": true,
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    },
+    "zoom": {
+      "value": "2x and 4x",
+      "source": "https://images.salsify.com/image/upload/s--HSQ3ivhh--/c2mlwzllc5pjp4vaprg1"
+    },
+    "nightVision": {
+      "value": "Yes, type not given",
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    },
+    "mount": {
+      "value": "Wall or tabletop",
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    },
+    "twoWayTalk": {
+      "value": true,
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    },
+    "cryAlert": {
+      "value": true,
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183",
+      "note": "Noise and motion detection"
+    },
+    "roomTemp": {
+      "value": true,
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183",
+      "note": "Humidity too"
+    },
+    "sounds": {
+      "value": true,
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    },
+    "tracks": {
+      "value": "Motion, noise, humidity and the type of cry (CryAssist)",
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    },
+    "hasPlan": {
+      "value": true,
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183",
+      "note": "Connected Cloud video storage, after a 30-day free trial"
+    },
+    "localRecording": {
+      "value": true,
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183",
+      "note": "Card not included; up to 256 GB"
+    },
+    "includes": {
+      "value": "Camera, parent display, 2 USB adapters and cables",
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    },
+    "soldSeparately": {
+      "value": "microSD card",
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183"
+    },
+    "warranty": {
+      "value": "1 year limited",
+      "source": "https://www.target.com/p/maxi-cosi-see-pro-360-baby-monitor-with-parent-display/-/A-90603570"
+    },
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://maxicosi.com/products/see-pro-360-baby-monitor-mo183",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": []
+}

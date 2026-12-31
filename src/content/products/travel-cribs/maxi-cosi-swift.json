@@ -1,0 +1,135 @@
+{
+  "name": "Maxi-Cosi Swift Play Yard",
+  "brand": "Maxi-Cosi",
+  "model": "Swift 3-in-1 Play Yard",
+  "category": "travel-cribs",
+  "subtype": "Standard",
+  "summary": "A pack and play with a two-stage mattress: half of it unzips and comes out to switch from bassinet to play yard. The fabric used to be plastic bottles.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://maxicosi.com/products/swift-play-yard-py430",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-90748856"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/maxi-cosi-swift-play-yard/24546/2903637"
+    }
+  ],
+  "specs": {
+    "weightLb": {
+      "value": 18,
+      "source": "https://maxicosi.com/products/swift-play-yard-py430",
+      "note": "Listed as about 18 lb"
+    },
+    "foldedIn": {
+      "value": [
+        11.25,
+        11.25,
+        33.5
+      ],
+      "source": "https://www.babylist.com/gp/maxi-cosi-swift-play-yard/24546/2903637"
+    },
+    "dimsIn": {
+      "value": [
+        41.5,
+        33.5,
+        31
+      ],
+      "source": "https://www.babylist.com/gp/maxi-cosi-swift-play-yard/24546/2903637"
+    },
+    "mattressIn": {
+      "value": [
+        39,
+        31
+      ],
+      "source": "https://www.target.com/p/-/A-90748856",
+      "note": "From Maxi-Cosi's own answer on Target"
+    },
+    "mattressThickIn": {
+      "value": 1,
+      "source": "https://www.target.com/p/-/A-90748856",
+      "note": "About 1 in"
+    },
+    "hasWeightLimit": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-90748856"
+    },
+    "weightLimitLb": {
+      "value": 35,
+      "source": "https://www.target.com/p/-/A-90748856",
+      "note": "Target's number; the Maxi-Cosi manual only gives the height and climbing limits"
+    },
+    "childHeightMaxIn": {
+      "value": 35,
+      "source": "https://images.salsify.com/image/upload/s--nH_Cy_od--/zjciiq3dy16art0pt3db"
+    },
+    "bassinetLimitLb": {
+      "value": 15,
+      "source": "https://images.salsify.com/image/upload/s--nH_Cy_od--/zjciiq3dy16art0pt3db"
+    },
+    "useLimit": {
+      "value": "Play yard: child reaches 35 in or can climb out. Bassinet: baby reaches 15 lb or begins to push up on hands and knees",
+      "source": "https://images.salsify.com/image/upload/s--nH_Cy_od--/zjciiq3dy16art0pt3db"
+    },
+    "ageRange": {
+      "value": "Newborn to toddler",
+      "source": "https://maxicosi.com/products/swift-play-yard-py430"
+    },
+    "bassinetIncluded": {
+      "value": true,
+      "source": "https://maxicosi.com/products/swift-play-yard-py430",
+      "note": "Built in; part of the mattress unzips"
+    },
+    "meshSides": {
+      "value": true,
+      "source": "https://maxicosi.com/products/swift-play-yard-py430"
+    },
+    "carryBag": {
+      "value": "Included",
+      "source": "https://maxicosi.com/products/swift-play-yard-py430"
+    },
+    "foldType": {
+      "value": "One step, one hand",
+      "source": "https://www.target.com/p/-/A-90748856"
+    },
+    "includes": {
+      "value": "Play yard, two-stage mattress, carry bag",
+      "source": "https://maxicosi.com/products/swift-play-yard-py430"
+    },
+    "coverWashable": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-90748856",
+      "note": "Maxi-Cosi says to spot clean the mattress"
+    },
+    "jpma": {
+      "value": true,
+      "source": "https://www.target.com/p/-/A-90748856"
+    },
+    "materials": {
+      "value": "Fabric made from recycled plastic bottles; aluminum frame",
+      "source": "https://maxicosi.com/products/swift-play-yard-py430",
+      "note": "The frame is on Target's page"
+    },
+    "warranty": {
+      "value": "1 year",
+      "source": "https://www.babylist.com/gp/maxi-cosi-swift-play-yard/24546/2903637"
+    },
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://maxicosi.com/products/swift-play-yard-py430",
+      "asOf": "2026-12-31"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://maxicosi.com/products/swift-play-yard-py430"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://images.salsify.com/image/upload/s--nH_Cy_od--/zjciiq3dy16art0pt3db"
+}
