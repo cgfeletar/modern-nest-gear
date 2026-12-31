@@ -38,6 +38,7 @@ const num = (n: number) => String(Math.round(n * 100) / 100);
 const metricOf: Record<string, (n: number) => string> = {
   in: (n) => `${Math.round(n * 2.54)} cm`,
   lb: (n) => `${(n * 0.4536).toFixed(1)} kg`,
+  ft: (n) => `${Math.round(n * 0.3048)} m`,
 };
 
 /** $1,099 for whole dollars, $999.95 otherwise. */
