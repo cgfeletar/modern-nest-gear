@@ -13,24 +13,11 @@
   "productUrl": "https://owletcare.com/products/cam",
   "retailers": [
     {
-      "name": "Target",
-      "url": "https://www.target.com/p/owlet-cam-2-smart-baby-video-monitor/-/A-89880566"
-    },
-    {
       "name": "Owlet",
       "url": "https://owletcare.com/products/cam"
     }
   ],
   "specs": {
-    "worksWithoutWifi": {
-      "value": false,
-      "source": "https://www.target.com/p/owlet-cam-2-smart-baby-video-monitor/-/A-89880566",
-      "note": "It needs Wi-Fi to stream the video"
-    },
-    "encryption": {
-      "value": "AES 128-bit",
-      "source": "https://www.target.com/p/owlet-cam-2-smart-baby-video-monitor/-/A-89880566"
-    },
     "phoneApp": {
       "value": true,
       "source": "https://owletcare.com/products/cam"

@@ -22,6 +22,12 @@
     }
   ],
   "specs": {
+    "priceUsd": {
+      "value": 165.99,
+      "source": "https://www.target.com/p/infant-optics-video-baby-monitor-dxr-8/-/A-52918573",
+      "note": "Target's price",
+      "asOf": "2026-12-31"
+    },
     "worksWithoutWifi": {
       "value": true,
       "source": "https://www.infantoptics.com/product/dxr-8"

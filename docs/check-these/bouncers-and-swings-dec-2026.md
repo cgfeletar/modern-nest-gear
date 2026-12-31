@@ -8,7 +8,7 @@ Added 2026-12-31. 22 products. Recalls were checked in CPSC's own recall databas
 - [x] **Ingenuity Keep Cozy and the Kids2 warning.** A [2022 CPSC and Kids2 warning](https://www.cpsc.gov/Newsroom/News-Releases/2022/CPSC-and-Kids2-Warn-Consumers-About-Death-in-a-Kids2-Rocker-Advise-Rockers-Should-Never-Be-Used-for-Sleep) is about Bright Starts and Baby Einstein rockers. Ingenuity is also a Kids2 brand and this seat has a rocker mode, but the warning does not name it. Say something on the page? **Still open:** **Decide** (Caitlyn). **Settled (Caitlyn, Dec 31): no note, since the warning does not name it.**
 
 ## 4moms MamaRoo (`4moms-mamaroo-multi-motion-swing`)
-- [ ] The 4moms product page would not load, so every number is Target's, including the $269.99 list price. **Still open:** **Ask** 4moms for size, weight and list price. The weight limit and stop-using rule now come from its manual.
+- [x] The 4moms product page would not load, so every number is Target's, including the $269.99 list price. **Still open:** **Ask** 4moms for size, weight and list price. The weight limit and stop-using rule now come from its manual. **Done in Chrome, Dec 31.**
 - [x] Target says both "machine washable fabric" and "spot or wipe clean". Stored as washable, with a note. **Settled:** washable. The manual says cold, gentle cycle, tumble dry low.
 
 ## Nuna LEAF Grow (`nuna-leaf-grow`)
@@ -43,9 +43,14 @@ Added 2026-12-31. 22 products. Recalls were checked in CPSC's own recall databas
 
 ## Added in the second pass
 - [x] Joie Miso (`joie-miso-2-in-1-swing-and-rocker`) and Chicco Float (`chicco-float-baby-seat`), from the makers' pages and manuals. No Joie recall in CPSC's database, and no Chicco recall that covers a bouncer.
-- [ ] Target pages, and the two Kids2 product pages, still need a person to open them and confirm they are live with the same prices. The $269.99 (4moms) and $69.99 (Bright Starts Portable Swing) prices come only from Target.
+- [x] Target pages, and the two Kids2 product pages, still need a person to open them and confirm they are live with the same prices. The $269.99 (4moms) and $69.99 (Bright Starts Portable Swing) prices come only from Target. **Done in Chrome, Dec 31.**
 
 ## Live check, Dec 31
 - [x] MamaRoo: Target's page is gone, so the store link, size, weight and price now come from Babylist ($299.99). Warranty is blank.
 - [x] Bright Starts Portable Swing: live at Target, $69.99.
-- [ ] The other 10 Target links haven't been opened live. Two of the first five opened across all categories were dead, so do these before launch.
+- [x] The other 10 Target links haven't been opened live. Two of the first five opened across all categories were dead, so do these before launch. **Done in Chrome, Dec 31.**
+
+## Checked live in Chrome, Dec 31
+- [x] The MamaRoo is now sold as the UPPAbaby Mamaroo, so the 4moms listing was replaced, with specs from UPPAbaby's page and manual.
+- [x] BabyBjörn says the Balance Soft is now the Bliss (same bouncer, new name), so the Balance Soft listing was removed.
+- [x] ConvertMe: the Wynn color is gone from Target and Kids2. The listing now uses Kids2's Raylan page, $89.99.

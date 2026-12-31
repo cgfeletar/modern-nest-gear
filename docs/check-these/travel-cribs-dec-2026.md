@@ -35,3 +35,6 @@ Added 2026-12-31. 19 products (Joovy Room² added back).
 ## Pulled on Dec 31
 - [x] **4moms Breeze Plus**: stays off. Albee Baby marks it discontinued, and Pottery Barn Kids and Babylist no longer sell it. [Albee Baby](https://albeebaby.com/4moms-breeze-plus-playard-v2.html)
 - [x] **Joovy Room²**: added back (`joovy-room2`). Joovy sells it for $199.99. [Joovy](https://joovy.com/products/room-largest-playard-portable-playpen-black)
+
+## Checked live in Chrome, Dec 31
+- [x] Every Target and unconfirmed Babylist link opened. Dream On Me Nest moved to Target's current listing.

@@ -58,4 +58,7 @@ Added 2026-12-31, second pass the same day. Searches of the CPSC recall database
 
 ## Links
 - [x] Fixed: the 2-seat Veer links at Babylist opened the XL versions; the Cruiser XL's REI link was a discontinued bundle (now Veer); Babylist no longer sells the Expedition (now Baby Trend).
-- [ ] Click through before launch, because only older or undated copies of these pages could be read: all six Target links (Evenflo, Expedition, Jeep, Anthem2, Anthem4, Larktale) plus Target's Graco page; Babylist for the Pivot Xplore, W4 Elite Pro and Cruiser City; REI for the City XL.
+- [x] Click through before launch, because only older or undated copies of these pages could be read: all six Target links (Evenflo, Expedition, Jeep, Anthem2, Anthem4, Larktale) plus Target's Graco page; Babylist for the Pivot Xplore, W4 Elite Pro and Cruiser City; REI for the City XL. **Done in Chrome, Dec 31.**
+
+## Checked live in Chrome, Dec 31
+- [x] Dead and removed: Target for Evenflo Pivot Xplore, Anthem2 and Anthem4. Each still has a live store.

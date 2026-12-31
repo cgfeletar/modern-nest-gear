@@ -1,0 +1,110 @@
+{
+  "name": "UPPAbaby Mamaroo Smart Swing",
+  "brand": "UPPAbaby",
+  "model": "Mamaroo Smart Swing",
+  "category": "bouncers-and-swings",
+  "subtype": "Swing",
+  "summary": "The MamaRoo you know from 4moms, now sold under UPPAbaby's name. Five motions, five speeds, four sounds and an app. It plugs into the wall, so you can stop being the one who sways.",
+  "lastChecked": "2026-12-31",
+  "recall": {
+    "status": "none",
+    "checkedAt": "2026-12-31"
+  },
+  "productUrl": "https://uppababy.com/detail/0198097d9e427168a1619f9b2b1fb5c1/",
+  "retailers": [
+    {
+      "name": "Target",
+      "url": "https://www.target.com/p/-/A-95053957"
+    },
+    {
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/4moms-mamaroo-multi-motion-baby-swing/25645/1191593"
+    }
+  ],
+  "specs": {
+    "weightLimitLb": {
+      "value": 25,
+      "source": "https://back.uppababy.com/media/49/53/4b/1758035479/2001-MRO-NA_MamarooManual_250605.pdf"
+    },
+    "useLimit": {
+      "value": "Baby reaches 25 lb or attempts to climb out (approximately 9 months), whichever comes first",
+      "source": "https://back.uppababy.com/media/49/53/4b/1758035479/2001-MRO-NA_MamarooManual_250605.pdf"
+    },
+    "ageRange": {
+      "value": "0 to 9 months",
+      "source": "https://uppababy.com/detail/0198097d9e427168a1619f9b2b1fb5c1/"
+    },
+    "dimsIn": {
+      "value": [
+        21,
+        24,
+        27.13
+      ],
+      "source": "https://uppababy.com/detail/0198097d9e427168a1619f9b2b1fb5c1/",
+      "note": "Listed as 27 1/8 in high"
+    },
+    "weightLb": {
+      "value": 15,
+      "source": "https://uppababy.com/detail/0198097d9e427168a1619f9b2b1fb5c1/"
+    },
+    "powered": {
+      "value": true,
+      "source": "https://uppababy.com/detail/0198097d9e427168a1619f9b2b1fb5c1/"
+    },
+    "motions": {
+      "value": 5,
+      "source": "https://uppababy.com/detail/0198097d9e427168a1619f9b2b1fb5c1/"
+    },
+    "speeds": {
+      "value": 5,
+      "source": "https://uppababy.com/detail/0198097d9e427168a1619f9b2b1fb5c1/"
+    },
+    "power": {
+      "value": "AC adapter, no batteries needed",
+      "source": "https://uppababy.com/detail/0198097d9e427168a1619f9b2b1fb5c1/"
+    },
+    "sounds": {
+      "value": "4 built-in sounds",
+      "source": "https://uppababy.com/detail/0198097d9e427168a1619f9b2b1fb5c1/"
+    },
+    "appControl": {
+      "value": true,
+      "source": "https://uppababy.com/detail/0198097d9e427168a1619f9b2b1fb5c1/",
+      "note": "UPPAbaby app, Alexa and Google Home"
+    },
+    "newbornInsert": {
+      "value": "Included. For use up to about 4 months",
+      "source": "https://back.uppababy.com/media/49/53/4b/1758035479/2001-MRO-NA_MamarooManual_250605.pdf"
+    },
+    "toyBar": {
+      "value": true,
+      "source": "https://uppababy.com/detail/0198097d9e427168a1619f9b2b1fb5c1/",
+      "note": "Toy mobile"
+    },
+    "machineWashable": {
+      "value": true,
+      "source": "https://back.uppababy.com/media/49/53/4b/1758035479/2001-MRO-NA_MamarooManual_250605.pdf",
+      "note": "Cold, mild detergent"
+    },
+    "warranty": {
+      "value": "3 years",
+      "source": "https://uppababy.com/detail/0198097d9e427168a1619f9b2b1fb5c1/"
+    },
+    "includes": {
+      "value": "Swing, AC adapter, toy mobile, newborn insert",
+      "source": "https://uppababy.com/detail/0198097d9e427168a1619f9b2b1fb5c1/"
+    },
+    "status": {
+      "value": "Current",
+      "source": "https://uppababy.com/detail/0198097d9e427168a1619f9b2b1fb5c1/"
+    },
+    "priceUsd": {
+      "value": 299.99,
+      "source": "https://www.target.com/p/-/A-95053957",
+      "note": "Target's price",
+      "asOf": "2026-12-31"
+    }
+  },
+  "conflicts": [],
+  "manualUrl": "https://back.uppababy.com/media/49/53/4b/1758035479/2001-MRO-NA_MamarooManual_250605.pdf"
+}

@@ -4,109 +4,85 @@
   "model": "ConvertMe Swing-2-Seat",
   "category": "bouncers-and-swings",
   "subtype": "Swing",
-  "summary": "A compact swing that also works as a still baby seat, with five speeds, vibration and 16 melodies and sounds. The cord is included. The wall plug is on you.",
+  "summary": "A compact swing that also works as a still baby seat, with five speeds, vibration and 16 melodies and sounds. The USB cord is included.",
   "lastChecked": "2026-12-31",
   "recall": {
     "status": "none",
     "checkedAt": "2026-12-31"
   },
-  "productUrl": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn",
+  "productUrl": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan",
   "retailers": [
     {
-      "name": "Target",
-      "url": "https://www.target.com/p/ingenuity-convert-me-baby-swing-wynn/-/A-89298662"
+      "name": "Kids2",
+      "url": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
     }
   ],
   "specs": {
     "weightLimitLb": {
       "value": 20,
-      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
-    },
-    "minWeightLb": {
-      "value": 6,
-      "source": "https://www.target.com/p/-/A-89298662"
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
     },
     "useLimit": {
-      "value": "Baby reaches 9 months or 20 lb, whichever comes first, or can sit up unassisted",
-      "source": "https://www.target.com/p/-/A-89298662"
+      "value": "Baby reaches 9 months or 20 lb",
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
     },
     "ageRange": {
       "value": "0 to 9 months",
-      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
     },
     "dimsIn": {
       "value": [
+        21.5,
         31.1,
-        23.23,
-        26.38
+        25.6
       ],
-      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn",
-      "note": "Ingenuity also lists it with the depth and height swapped"
-    },
-    "weightLb": {
-      "value": 10.87,
-      "source": "https://www.target.com/p/-/A-89298662"
-    },
-    "foldedIn": {
-      "value": [
-        23.23,
-        9,
-        28
-      ],
-      "source": "https://www.target.com/p/-/A-89298662"
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
     },
     "folds": {
       "value": true,
-      "source": "https://www.target.com/p/-/A-89298662"
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan",
+      "note": "Lies flat"
     },
     "powered": {
       "value": true,
-      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
     },
     "speeds": {
       "value": 5,
-      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
     },
     "vibration": {
       "value": true,
-      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
     },
     "power": {
-      "value": "USB cord (wall adapter not included). 1 C battery for vibration, not included",
-      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+      "value": "USB cord for the swing and music. 1 C battery for vibration, not included",
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
     },
     "sounds": {
       "value": "12 melodies and 4 nature sounds",
-      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
     },
     "harnessPoints": {
       "value": 5,
-      "source": "https://www.target.com/p/-/A-89298662"
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
     },
     "toyBar": {
       "value": true,
-      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
     },
     "machineWashable": {
       "value": true,
-      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn",
-      "note": "Seat pad and headrest. Cold, gentle cycle"
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan",
+      "note": "Seat pad. Cold, gentle cycle"
     },
     "materials": {
-      "value": "60% metal, 34% plastic, 6% fabric",
-      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
-    },
-    "warranty": {
-      "value": "90 days limited",
-      "source": "https://www.target.com/p/-/A-89298662"
-    },
-    "includes": {
-      "value": "Toy bar with 2 toys, USB cord",
-      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn"
+      "value": "60% metal, 32% plastic, 8% fabric",
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan"
     },
     "priceUsd": {
-      "value": 109.99,
-      "source": "https://www.kids2.com/products/16697-000-ingenuity-convertme-swing-2-seat-wynn",
+      "value": 89.99,
+      "source": "https://shop.kids2.com/products/ingenuity-convertme-swing-2-seat-portable-swing-raylan",
       "asOf": "2026-12-31"
     }
   },

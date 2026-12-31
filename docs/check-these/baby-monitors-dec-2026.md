@@ -14,11 +14,11 @@ Added 2026-12-31. 20 products. CPSC's recall data lists every recall with "monit
 - [x] **CuboAi 3 price.** Wall mount set: $239 regular, $199 now. Floor stand set: $359 regular, $299 now. The page uses $239.
 - [ ] Ask: **CuboAi plan price per year.** The page only says "$4.17/month", billed yearly ([plans](https://us.getcubo.com/pages/cuboai-care)).
 - [x] **Infant Optics DXR-8 PRO price.** $199.99, and Target shows the same.
-- [ ] Ask: **Infant Optics DXR-8 price.** The brand page loads its price late and Target's copy showed none ([page](https://www.infantoptics.com/product/dxr-8), [Target](https://www.target.com/p/infant-optics-video-baby-monitor-dxr-8/-/A-52918573)). Best Buy no longer sells it new. Opening either page in a browser should settle it.
+- [x] Ask: **Infant Optics DXR-8 price.** The brand page loads its price late and Target's copy showed none ([page](https://www.infantoptics.com/product/dxr-8), [Target](https://www.target.com/p/infant-optics-video-baby-monitor-dxr-8/-/A-52918573)). Best Buy no longer sells it new. Opening either page in a browser should settle it. **Done in Chrome, Dec 31.**
 - [ ] Decide: **VTech VM819 ($46.95) and DM221 ($36.95).** Every price on VTech's home page says "Current price", with no regular price anywhere, so we can't tell if these are sales. Other stores list more: VM819 $49.95 at Babylist, DM221 $76.99 regular at Target ([VTech](https://www.vtechbabycare.com/), [Target](https://www.target.com/p/vtech-safe-sound-digital-audio-baby-monitor/-/A-92030963)). Keep VTech's price or leave it blank?
 - [x] **Philips Avent SCD973.** Babylist's page works: $299.99 regular, on sale for $262.44.
 - [x] **Babysense HD S2 price.** Now $129.99 regular on the brand's site and at Babylist. It was $169.99 in our data.
-- [ ] **Two prices to look at once more.** Owlet Cam 2 ($159 regular, [Owlet](https://owletcare.com/products/cam); Target shows $79) and LeapFrog LF925HD ($149.99, [Target](https://www.target.com/p/leapfrog-smart-video-baby-monitor-with-5-34-hd-parent-viewer/-/A-89001404)). The page copies we read had no date.
+- [x] **Two prices to look at once more.** Owlet Cam 2 ($159 regular, [Owlet](https://owletcare.com/products/cam); Target shows $79) and LeapFrog LF925HD ($149.99, [Target](https://www.target.com/p/leapfrog-smart-video-baby-monitor-with-5-34-hd-parent-viewer/-/A-89001404)). The page copies we read had no date. **Done in Chrome, Dec 31.**
 
 ## Specs
 
@@ -36,4 +36,8 @@ Added 2026-12-31. 20 products. CPSC's recall data lists every recall with "monit
 
 ## Live check, Dec 31
 - [x] LeapFrog LF925HD: live at Target, but now $108.99 (was $115.99), not $149.99. LeapFrog shows no price, so ours is blank.
-- [ ] The other Target links haven't been opened live. Do these before launch.
+- [x] The other Target links haven't been opened live. Do these before launch. **Done in Chrome, Dec 31.**
+
+## Checked live in Chrome, Dec 31
+- [x] Dead and removed: Target for PIP11, Owlet Cam 2 and Dream Sight; Best Buy for CuboAi. Each still has a live store.
+- [x] DXR-8: $165.99 at Target, out of stock.
