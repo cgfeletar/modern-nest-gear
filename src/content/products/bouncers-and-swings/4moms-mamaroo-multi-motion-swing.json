@@ -14,8 +14,8 @@
   },
   "retailers": [
     {
-      "name": "Target",
-      "url": "https://www.target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+      "name": "Babylist",
+      "url": "https://www.babylist.com/gp/4moms-mamaroo-multi-motion-baby-swing/25645/1191593"
     }
   ],
   "specs": {
@@ -29,39 +29,40 @@
     },
     "dimsIn": {
       "value": [
-        20.97,
-        26.23,
-        33.59
+        23.5,
+        26.25,
+        33.5
       ],
-      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+      "source": "https://www.babylist.com/gp/4moms-mamaroo-multi-motion-baby-swing/25645/1191593",
+      "note": "Listed as 26.25 L x 23.5 W x 33.5 H"
     },
     "weightLb": {
       "value": 15,
-      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+      "source": "https://www.babylist.com/gp/4moms-mamaroo-multi-motion-baby-swing/25645/1191593"
     },
     "powered": {
       "value": true,
-      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+      "source": "https://www.babylist.com/gp/4moms-mamaroo-multi-motion-baby-swing/25645/1191593"
     },
     "motions": {
       "value": 5,
-      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+      "source": "https://www.babylist.com/gp/4moms-mamaroo-multi-motion-baby-swing/25645/1191593"
     },
     "speeds": {
       "value": 5,
-      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+      "source": "https://www.babylist.com/gp/4moms-mamaroo-multi-motion-baby-swing/25645/1191593"
     },
     "power": {
       "value": "AC adapter, no batteries needed",
-      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+      "source": "https://www.babylist.com/gp/4moms-mamaroo-multi-motion-baby-swing/25645/1191593"
     },
     "sounds": {
       "value": "4 built-in sounds",
-      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
+      "source": "https://www.babylist.com/gp/4moms-mamaroo-multi-motion-baby-swing/25645/1191593"
     },
     "appControl": {
       "value": true,
-      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743",
+      "source": "https://www.babylist.com/gp/4moms-mamaroo-multi-motion-baby-swing/25645/1191593",
       "note": "4moms app"
     },
     "harnessPoints": {
@@ -74,14 +75,10 @@
       "source": "https://www.manualslib.com/manual/2638494/4moms-Mamaroo.html",
       "note": "Cold, gentle cycle. Tumble dry low"
     },
-    "warranty": {
-      "value": "1 year limited",
-      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743"
-    },
     "priceUsd": {
-      "value": 269.99,
-      "source": "https://target.com/p/4moms-mamaroo-multi-motion-baby-swing-rosewood/-/A-93750743",
-      "note": "Target's list price",
+      "value": 299.99,
+      "source": "https://www.babylist.com/gp/4moms-mamaroo-multi-motion-baby-swing/25645/1191593",
+      "note": "Babylist's price",
       "asOf": "2026-12-31"
     }
   },

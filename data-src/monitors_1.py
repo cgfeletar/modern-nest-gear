@@ -170,7 +170,7 @@ PRODUCTS = {
    screenIn=(5,'lf'), screenRes=('720p','lf'), cameraRes=('1080p','lf','In the app; 720p on the parent unit'), panTilt=(True,'lf','360° pan, 133° tilt'), zoom=('Up to 8x digital','lf'),
    nightVision=('Color in low light, then infrared','lf'), mount=('Wall or tabletop','lf'), twoWayTalk=(True,'lf'), cryAlert=(True,'lf','Motion and sound'), roomTemp=(True,'lf','Humidity too'),
    sounds=(True,'lf','5 lullabies, 5 soothing sounds'), nightLight=(True,'lf','Several colors'), tracks=('Motion, sound, humidity','lf'), hasPlan=(False,'lf','LeapFrog says no fees or monthly subscriptions'),
-   includes=('Camera base, camera, instruction manual, AC adapters','tg'), warranty=('1 year limited','tg'), priceUsd=(149.99,'tg',"Target's price; LeapFrog's page shows none",D))),
+   includes=('Camera base, camera, instruction manual, AC adapters','tg'), warranty=('1 year limited','tg'))),
  'maxi-cosi-see-pro-360': _p(
   name='Maxi-Cosi See Pro 360°', brand='Maxi-Cosi', model='See Pro 360° (MO183)', subtype='Hybrid video',
   summary="A 2K camera with its own 5 in display and an app. Its CryAssist feature tries to tell you what the crying means, which is more than most of us can do at 3 a.m.",

@@ -33,3 +33,7 @@ Added 2026-12-31. 20 products. CPSC's recall data lists every recall with "monit
 - [x] **Momcozy ranges.** BM04's 960 ft is Momcozy's own number, in its comparison article. BM01 is also 960 ft, from the brand's answer on Target.
 - [x] **LeapFrog LF925HD.** Confirmed: Direct mode streams with no Wi-Fi. The Canadian guide names the same model.
 - [ ] Ask: **Owlet Cam 2**: Owlet's product page doesn't mention Owlet360, and the Owlet360 page doesn't split features by device, so "what's free" is short ([Cam 2](https://owletcare.com/products/cam), [Owlet360](https://owletcare.com/pages/owlet360)).
+
+## Live check, Dec 31
+- [x] LeapFrog LF925HD: live at Target, but now $108.99 (was $115.99), not $149.99. LeapFrog shows no price, so ours is blank.
+- [ ] The other Target links haven't been opened live. Do these before launch.

@@ -44,3 +44,8 @@ Added 2026-12-31. 22 products. Recalls were checked in CPSC's own recall databas
 ## Added in the second pass
 - [x] Joie Miso (`joie-miso-2-in-1-swing-and-rocker`) and Chicco Float (`chicco-float-baby-seat`), from the makers' pages and manuals. No Joie recall in CPSC's database, and no Chicco recall that covers a bouncer.
 - [ ] Target pages, and the two Kids2 product pages, still need a person to open them and confirm they are live with the same prices. The $269.99 (4moms) and $69.99 (Bright Starts Portable Swing) prices come only from Target.
+
+## Live check, Dec 31
+- [x] MamaRoo: Target's page is gone, so the store link, size, weight and price now come from Babylist ($299.99). Warranty is blank.
+- [x] Bright Starts Portable Swing: live at Target, $69.99.
+- [ ] The other 10 Target links haven't been opened live. Two of the first five opened across all categories were dead, so do these before launch.

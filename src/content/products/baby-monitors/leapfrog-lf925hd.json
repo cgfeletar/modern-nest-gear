@@ -110,12 +110,6 @@
     "warranty": {
       "value": "1 year limited",
       "source": "https://www.target.com/p/leapfrog-smart-video-baby-monitor-with-5-34-hd-parent-viewer/-/A-89001404"
-    },
-    "priceUsd": {
-      "value": 149.99,
-      "source": "https://www.target.com/p/leapfrog-smart-video-baby-monitor-with-5-34-hd-parent-viewer/-/A-89001404",
-      "note": "Target's price; LeapFrog's page shows none",
-      "asOf": "2026-12-31"
     }
   },
   "conflicts": []
