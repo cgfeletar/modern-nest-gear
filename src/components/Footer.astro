@@ -30,7 +30,8 @@ const year = new Date().getFullYear();
   </div>
   <div class="wrap legal">
     {site.amazonAssociate && <p>As an Amazon Associate we earn from qualifying purchases.</p>}
-    <p>Specs come from manufacturers and retailers and can be wrong or out of date. Always check your product's label and manual. <a href="/terms">Terms of use</a>. &copy; {year} {site.name}</p>
+    <p>Specs come from manufacturers and retailers and can be wrong or out of date. Always check your product's label and manual. <a href="/terms">Terms of use</a>.</p>
+    <p>{site.name} is owned by {site.owner}. &copy; {year} {site.owner}</p>
   </div>
 </footer>
 <style>
