@@ -4,7 +4,7 @@
 <svg width="0" height="0" class="sprite" aria-hidden="true"><symbol id="heart" viewBox="0 0 24 24"><path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" /></symbol></svg>
 <div class="toast" role="status" id="toast"></div>
 <script>
-  import { getSaved, subscribe, toggleSaved } from '../lib/saved';
+  import { getSaved, subscribe, toggleSaved, type Message } from '../lib/saved';
 
   const show = () => {
     const saved = getSaved();
@@ -31,9 +31,15 @@
   const hide = () => toast.classList.remove('on');
   const wait = () => { clearTimeout(timer); timer = window.setTimeout(hide, 5000); };
   window.addEventListener('mng:say', (e) => {
-    const { text, link } = (e as CustomEvent<{ text: string; link: boolean }>).detail;
+    const { text, link, action } = (e as CustomEvent<Message>).detail;
     toast.textContent = text;
-    if (link && location.pathname !== '/list') {
+    if (action) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = action.label;
+      b.addEventListener('click', () => { hide(); action.run(); });
+      toast.append(' ', b);
+    } else if (link && location.pathname !== '/list') {
       const a = document.createElement('a');
       a.href = '/list';
       a.textContent = 'See my list';
@@ -52,6 +58,9 @@
   .sprite { position: absolute; }
   .toast { position: fixed; z-index: 50; left: 50%; bottom: 1.25rem; width: max-content; max-width: min(30rem, calc(100vw - 2rem)); padding: 0.75rem 1.25rem; border-radius: var(--radius); background: var(--color-ink); color: var(--color-bg); font-size: 0.9375rem; line-height: 1.4; transform: translateX(-50%); opacity: 0; visibility: hidden; transition: opacity var(--dur) var(--ease), visibility var(--dur); }
   .toast.on { opacity: 1; visibility: visible; }
-  .toast :global(a) { display: inline-block; padding: 0.25rem 0; color: var(--color-bg); font-weight: 500; }
+  .toast :global(a), .toast :global(button) { display: inline-block; padding: 0.25rem 0; border: 0; background: transparent; color: var(--color-bg); font: inherit; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .toast :global(button) { position: relative; margin-left: 0.25rem; }
+  .toast :global(button)::after { content: ''; position: absolute; inset: -0.5rem; }
+  .toast :global(button:focus-visible) { outline: 2px solid var(--color-bg); outline-offset: 2px; }
   @media print { .toast { display: none; } }
 </style>

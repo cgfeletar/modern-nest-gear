@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { dragScroll } from '../lib/dragScroll';
 import type { Gear, GearItem } from '../lib/gear';
-import { addSaved, getSaved, MAX_SAVED, noneSaved, readShared, removeSaved, say, shareHref, subscribe, type View } from '../lib/saved';
+import { addSaved, getSaved, MAX_SAVED, MAX_SHARE, noneSaved, readShared, removeSaved, say, shareHref, subscribe, takeOff, type View } from '../lib/saved';
 import './GearList.css';
 
 // The /list page: the visitor's own saved list, or one someone shared with them (after the # in the link).
@@ -81,6 +81,8 @@ export default function GearList({ categories, brand }: Props) {
     );
   }
 
+  // Long lists make links that apps cut off and PDFs nobody reads, so sending is for up to MAX_SHARE at a time.
+  const tooMany = items.length > MAX_SHARE;
   const url = new URL(shareHref(items.map((x) => x.id), view), location.origin).toString();
   const share = async () => {
     if (navigator.share && matchMedia('(pointer: coarse)').matches) {
@@ -122,11 +124,14 @@ export default function GearList({ categories, brand }: Props) {
         <div className="gl-chips" role="group" aria-label="Layout">
           {(['cards', 'table'] as const).map((v) => <button key={v} type="button" className="chip" aria-pressed={view === v} onClick={() => setPicked(v)}>{v === 'cards' ? 'Cards' : 'Table'}</button>)}
         </div>
-        <div className="gl-chips gl-send">
-          <button type="button" className="btn gl-primary" onClick={share} data-track="share_list">Share link</button>
-          <a className="btn btn-outline" href={mail} data-track="email_list">Email it</a>
-          <button type="button" className="btn btn-outline" onClick={() => window.print()} data-track="print_list">Print or save as PDF</button>
-        </div>
+        {!tooMany && (
+          <div className="gl-chips gl-send">
+            <button type="button" className="btn gl-primary" onClick={share} data-track="share_list">Share link</button>
+            <a className="btn btn-outline" href={mail} data-track="email_list">Email it</a>
+            <button type="button" className="btn btn-outline" onClick={() => window.print()} data-track="print_list">Print or save as PDF</button>
+          </div>
+        )}
+        {tooMany && <p className="small muted gl-many">You can share, email or print up to {MAX_SHARE} at a time, and {items.length} are showing. {cats.length > 1 && !cat ? 'Pick one kind of gear from the menu to send just that.' : `Take ${items.length - MAX_SHARE} off to send this list.`}</p>}
       </div>
 
       {toPages(view, groups).map((page, i, pages) => (
@@ -155,7 +160,7 @@ function Value({ x, k, gear }: { x: Entry; k: string; gear: Gear }) {
   return v === undefined ? <span className="muted">–</span> : <>{v}{unit && <span className="unit">{unit}</span>}</>;
 }
 function Remove({ x }: { x: Entry }) {
-  return <button type="button" className="gl-link gl-remove gl-screen" aria-label={`Remove ${x.name}`} onClick={() => { removeSaved([x.id]); say(`Took ${x.name} off your list.`); }}>Remove</button>;
+  return <button type="button" className="gl-link gl-remove gl-screen" aria-label={`Remove ${x.name}`} onClick={() => takeOff(x.id, x.name)}>Remove</button>;
 }
 function Buy({ x }: { x: Entry }) {
   return x.buy
