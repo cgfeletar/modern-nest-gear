@@ -50,7 +50,7 @@ const itemList = {
 
     <section class="intro">
       <h1>{c.a.data.name} vs. {c.b.data.name}</h1>
-      <p class="lede">{d.intro}</p>
+      <p class="lede">{fill(d.intro, c)}</p>
     </section>
 
     <section class="stack-sm" aria-label="The two products">
@@ -131,7 +131,7 @@ const itemList = {
             </tbody>
           </table>
         </div>
-        <p class="small muted">List prices, the oldest from {fullDate(new Date(Math.min(...dates)))}, before tax and sales. {d.setupNote}</p>
+        <p class="small muted">List prices, the oldest from {fullDate(new Date(Math.min(...dates)))}, before tax and sales. {d.setupNote && fill(d.setupNote, c)}</p>
       </section>
     )}
 

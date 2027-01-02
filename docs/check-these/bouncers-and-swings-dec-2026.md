@@ -38,7 +38,7 @@ Added 2026-12-31. 22 products. Recalls were checked in CPSC's own recall databas
 - [ ] Portable Swing: everything is from [Target](https://www.target.com/p/-/A-94977021), which gives slightly different sizes in two places. The assembled one is used. The stop-using rule is from an answer there that calls it a bouncer. **Still open:** **Ask** Kids2 for the manual. No maker page found.
 
 ## BabyBjörn and Ergobaby
-- [ ] Bouncer Begin and Evolve: neither the brand nor the stores we read give size or weight. **Still open:** Begin is settled from its [manual](https://a.storyblok.com/f/187315/x/50cebe7f7e/1545d-om-bouncer-begin-na.pdf): 15.5 x 31 x 22 in, 5 lb. **Ask** Ergobaby for the Evolve size and weight.
+- [ ] Bouncer Begin and Evolve: neither the brand nor the stores we read give size or weight. **Still open:** Begin is settled from its [manual](https://a.storyblok.com/f/187315/x/50cebe7f7e/1545d-om-bouncer-begin-na.pdf): 15.5 x 31 x 22 in, 5 lb. Evolve is settled too (Jan 1): 8.4 lb from Ergobaby's FAQ, 16.5 x 32 x 22 in from Pottery Barn Kids, which lists 8.5 lb. **Ask** Ergobaby for the folded size.
 - [x] Pottery Barn Kids sells the Evolve for $219. Ergobaby's own price is $199, so $199 is used. **Settled:** $199 confirmed on Ergobaby's page.
 
 ## Added in the second pass

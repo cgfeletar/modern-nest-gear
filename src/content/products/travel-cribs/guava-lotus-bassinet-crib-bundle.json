@@ -75,6 +75,11 @@
       "value": true,
       "source": "https://www.guavafamily.com/products/lotus-bassinet"
     },
+    "sideOpens": {
+      "value": true,
+      "source": "https://www.guavafamily.com/products/lotus-everywhere-travel-crib",
+      "note": "Side zipper door, as a crib"
+    },
     "mattressOnFloor": {
       "value": true,
       "source": "https://www.guavafamily.com/products/lotus-travel-crib",

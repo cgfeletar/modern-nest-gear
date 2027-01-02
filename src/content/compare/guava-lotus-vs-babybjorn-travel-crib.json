@@ -1,0 +1,75 @@
+{
+  "category": "travel-cribs",
+  "a": {
+    "product": "guava-lotus-travel-crib",
+    "short": "Guava Lotus"
+  },
+  "b": {
+    "product": "babybjorn-travel-crib-light",
+    "short": "BabyBjörn"
+  },
+  "title": "Guava Lotus vs. BabyBjörn Travel Crib",
+  "description": "Guava Lotus vs. BabyBjörn Travel Crib Light: weight, packed size, mattress, warranty and list price, with a source for each number.",
+  "intro": "Two light travel cribs with almost the same mattress size and the same stopping point. What separates them is how you carry them, what's in the box and the price.",
+  "setups": [],
+  "headline": [
+    {
+      "label": "Weight, packed",
+      "spec": "weightLb",
+      "text": "Both numbers count the bag. The BabyBjörn is {gap.weightLb} lighter."
+    },
+    {
+      "label": "Packed size, longest side first",
+      "spec": "foldedIn",
+      "text": "Almost the same length. The BabyBjörn packs flat and wide. The Lotus packs narrower and thicker."
+    },
+    {
+      "label": "List price",
+      "spec": "priceUsd",
+      "text": "The BabyBjörn is {gap.priceUsd} less, and that price includes a fitted sheet. Guava only adds a sheet in its larger sets."
+    },
+    {
+      "label": "Warranty",
+      "spec": "warranty",
+      "text": "The BabyBjörn is covered for longer. Read the terms before you count on either one."
+    }
+  ],
+  "same": "Neither one has a weight limit, and both makers say to stop when your child can climb out. Guava lists the Lotus from newborn to 3 years, and BabyBjörn lists its crib from 0 to 3 years. The mattresses measure {a.mattressIn} and {b.mattressIn}. Both come with a mattress and a bag, and neither includes a bassinet.",
+  "fit": {
+    "a": [
+      {
+        "text": "You'll be carrying it through an airport. It packs into a backpack, so your hands stay free."
+      },
+      {
+        "text": "You want a side that opens. The Lotus has a zipper door, so a toddler can crawl in and out at playtime.",
+        "source": "https://www.guavafamily.com/products/lotus-everywhere-travel-crib"
+      },
+      {
+        "text": "GREENGUARD Gold matters to you. The Lotus is certified. BabyBjörn lists a different one, OEKO-TEX Standard 100, Class 1."
+      }
+    ],
+    "b": [
+      {
+        "text": "You want the lighter one. It weighs {b.weightLb} with its bag, against {a.weightLb}.",
+        "check": {
+          "spec": "weightLb",
+          "is": "less"
+        }
+      },
+      {
+        "text": "You want to spend less. It lists at {b.priceUsd} with a sheet. The Lotus is {a.priceUsd} without one.",
+        "check": {
+          "spec": "priceUsd",
+          "is": "less"
+        }
+      },
+      {
+        "text": "You want to throw the whole thing in the wash. BabyBjörn says the crib fabric and the mattress cover are both machine washable."
+      }
+    ]
+  },
+  "differs": [
+    "warranty",
+    "carryBag"
+  ]
+}

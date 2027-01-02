@@ -73,6 +73,11 @@
       "source": "https://www.guavafamily.com/products/lotus-travel-crib",
       "note": "Not in Guava's list; it comes in the Lotus Bassinet bundle"
     },
+    "sideOpens": {
+      "value": true,
+      "source": "https://www.guavafamily.com/products/lotus-everywhere-travel-crib",
+      "note": "Side zipper door"
+    },
     "mattressOnFloor": {
       "value": true,
       "source": "https://www.guavafamily.com/products/lotus-travel-crib"

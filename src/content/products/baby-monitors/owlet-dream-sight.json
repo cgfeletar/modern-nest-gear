@@ -84,10 +84,15 @@
       "value": true,
       "source": "https://owletcare.com/products/dream-sight"
     },
+    "planUsd": {
+      "value": 99.99,
+      "source": "https://owletcare.com/products/owlet360-annual-plan",
+      "note": "Owlet360, regular price. Or $9.99 a month",
+      "asOf": "2027-01-01"
+    },
     "withoutPlan": {
       "value": "Live 2K video, temperature and humidity, motion and sound alerts, cry detection",
-      "source": "https://owletcare.com/products/dream-sight",
-      "note": "Owlet360 is listed only by the month, at $9.99"
+      "source": "https://owletcare.com/products/dream-sight"
     },
     "includes": {
       "value": "Camera, power adapter, wall mounting kit with cable guards, quick start guide",
@@ -107,5 +112,14 @@
       "asOf": "2026-12-31"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Owlet360 plan, one year",
+      "price": 99.99,
+      "source": "https://owletcare.com/products/owlet360-annual-plan",
+      "asOf": "2027-01-01",
+      "neededFor": "For 14-day video history and white noise"
+    }
+  ]
 }

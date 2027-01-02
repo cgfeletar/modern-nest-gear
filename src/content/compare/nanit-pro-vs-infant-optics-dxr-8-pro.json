@@ -1,0 +1,91 @@
+{
+  "category": "baby-monitors",
+  "a": {
+    "product": "nanit-pro",
+    "short": "Nanit Pro"
+  },
+  "b": {
+    "product": "infant-optics-dxr-8-pro",
+    "short": "DXR-8 PRO"
+  },
+  "title": "Nanit Pro vs. Infant Optics DXR-8 PRO",
+  "description": "Nanit Pro vs. Infant Optics DXR-8 PRO: Wi-Fi or no Wi-Fi, app or parent unit, plans and list price, with a source for each number.",
+  "intro": "This one is mostly a single question: do you want to watch on your phone, or on a screen that never touches the internet? Nearly everything else follows from that.",
+  "setups": [
+    {
+      "id": "camera",
+      "label": "The monitor",
+      "a": [],
+      "b": []
+    },
+    {
+      "id": "year",
+      "label": "With one year of the cheapest plan",
+      "note": "Optional",
+      "a": [
+        "Sleep Plan, one year"
+      ],
+      "b": []
+    }
+  ],
+  "setupNote": "Infant Optics doesn't publish how long the DXR-8 PRO's battery lasts, so you won't find that here.",
+  "headline": [
+    {
+      "label": "Works without Wi-Fi",
+      "spec": "worksWithoutWifi",
+      "text": "The DXR-8 PRO sends video straight to its own screen. Nanit runs through an app and your internet connection."
+    },
+    {
+      "label": "List price",
+      "setup": "camera",
+      "text": "The DXR-8 PRO is {gap.setup.camera} less, and its {b.screenIn} screen is in the box."
+    },
+    {
+      "label": "With one year of a plan",
+      "setup": "year",
+      "text": "Nanit's plan is optional. Infant Optics doesn't sell one."
+    },
+    {
+      "label": "Phone app",
+      "spec": "phoneApp",
+      "text": "Nanit shows video anywhere you have a connection. The DXR-8 PRO has to stay in range, up to {b.rangeFt} in the open and less through walls."
+    }
+  ],
+  "same": "Both show live video and have night vision, two-way talk, sound alerts and room temperature. Nanit has a 1-year warranty, and Infant Optics a 1-year limited one.",
+  "fit": {
+    "a": [
+      {
+        "text": "You want to check in from work or a date. Nanit's video comes to your phone. The DXR-8 PRO has no app."
+      },
+      {
+        "text": "You want white noise and a night light built into the camera. Nanit has both, no plan needed."
+      },
+      {
+        "text": "You want to look at two kids at once. Nanit has a split screen. The DXR-8 PRO shows one camera at a time, and Infant Optics sells a split-screen version."
+      }
+    ],
+    "b": [
+      {
+        "text": "You don't want the nursery on the internet. It has no Wi-Fi and no app."
+      },
+      {
+        "text": "You want to turn the camera from another room. It pans and tilts by remote, and a zoom lens comes in the box."
+      },
+      {
+        "text": "You don't want to think about plans. Infant Optics says there's no subscription and no monthly fee."
+      },
+      {
+        "text": "You want to spend less. It's {b.priceUsd}, against {a.priceUsd}.",
+        "check": {
+          "spec": "priceUsd",
+          "is": "less"
+        }
+      }
+    ]
+  },
+  "differs": [
+    "zoom",
+    "encryption",
+    "mount"
+  ]
+}

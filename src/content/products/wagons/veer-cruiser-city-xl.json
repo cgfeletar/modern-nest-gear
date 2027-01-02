@@ -197,6 +197,13 @@
       "source": "https://goveer.com/products/cruiser-nap-system",
       "asOf": "2026-12-31",
       "neededFor": "For a baby who can't push up on hands and knees yet"
+    },
+    {
+      "name": "Retractable Canopy XL",
+      "price": 69,
+      "source": "https://www.rei.com/product/244319/veer-retractable-canopy-xl",
+      "asOf": "2027-01-01",
+      "neededFor": "For shade over one bench"
     }
   ]
 }

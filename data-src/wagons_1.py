@@ -314,3 +314,8 @@ for _p in PRODUCTS.values():
 # Gladly doesn't say, but buyers on its own page describe pushing and pulling, so no assumed no here.
 for _k in ('gladly-family-anthem2', 'gladly-family-anthem4'):
     PRODUCTS[_k]['specs'].pop('pushAndPull')
+
+# The same clip-on canopy fits both 4-seat Cruisers. Two can go on, one over each bench (Jan 1, 2027).
+for _k in ('veer-cruiser-xl', 'veer-cruiser-city-xl'):
+    PRODUCTS[_k]['sources']['can'] = 'https://www.rei.com/product/244319/veer-retractable-canopy-xl'
+    PRODUCTS[_k]['addOns'] = PRODUCTS[_k].get('addOns', []) + [('Retractable Canopy XL', 69, 'can', '2027-01-01', 'For shade over one bench')]

@@ -1,0 +1,97 @@
+{
+  "category": "baby-monitors",
+  "a": {
+    "product": "nanit-pro",
+    "short": "Nanit Pro"
+  },
+  "b": {
+    "product": "owlet-dream-sight",
+    "short": "Owlet Dream Sight"
+  },
+  "title": "Nanit Pro vs. Owlet Dream Sight compared",
+  "description": "Nanit Pro vs. Owlet Dream Sight: video, mounting, what's free without a plan, yearly cost and list price, with a source for each number.",
+  "intro": "Two Wi-Fi cameras you watch on your phone, and both sell a yearly plan for about {a.planUsd}. The camera itself is where the price splits.",
+  "setups": [
+    {
+      "id": "camera",
+      "label": "The camera",
+      "a": [],
+      "b": []
+    },
+    {
+      "id": "year",
+      "label": "Camera and one year of the cheapest plan",
+      "note": "Plans are optional",
+      "a": [
+        "Sleep Plan, one year"
+      ],
+      "b": [
+        "Owlet360 plan, one year"
+      ]
+    },
+    {
+      "id": "band",
+      "label": "Camera and breathing motion tracking",
+      "note": "Nanit only, one band",
+      "a": [
+        "Breathing Band"
+      ],
+      "b": []
+    }
+  ],
+  "setupNote": "The Dream Sight doesn't track breathing motion, so the last row adds nothing to it. Plans renew every year until you cancel.",
+  "headline": [
+    {
+      "label": "Camera alone",
+      "setup": "camera",
+      "text": "The Dream Sight is {gap.setup.camera} less. The Nanit price is for the wall mount version."
+    },
+    {
+      "label": "Camera and one year of a plan",
+      "setup": "year",
+      "text": "The plans cost about the same, so the gap doesn't change much. You don't need a plan to watch live video on either one."
+    },
+    {
+      "label": "Camera resolution",
+      "spec": "cameraRes",
+      "text": "Owlet lists the higher resolution."
+    }
+  ],
+  "same": "Both need Wi-Fi and a phone app, and neither comes with a parent unit. Without a plan, both still give you live video, two-way talk, sound and motion alerts, and room temperature and humidity. Both makers list 256-bit encryption and a one-year warranty.",
+  "fit": {
+    "a": [
+      {
+        "text": "You want breathing motion tracking from the camera. Nanit reads the pattern on its Breathing Band, which is sold separately.",
+        "source": "https://www.nanit.com/products/breathing-band"
+      },
+      {
+        "text": "You want white noise and a night light without a plan. Nanit includes both for free. On the Dream Sight, white noise needs Owlet360."
+      },
+      {
+        "text": "You have two or three kids to watch. Nanit's app can show 2 at once, or 3 on Android."
+      }
+    ],
+    "b": [
+      {
+        "text": "You want to spend less up front. It's {b.priceUsd}, against {a.priceUsd}.",
+        "check": {
+          "spec": "priceUsd",
+          "is": "less"
+        }
+      },
+      {
+        "text": "You want to set it on a shelf or the wall. The wall kit is in the box. With Nanit, you choose a wall mount or a floor stand, and the price changes."
+      },
+      {
+        "text": "You want video history in the cheapest plan. Owlet360 keeps 14 days. Nanit's Sleep Plan, its cheapest, doesn't include video history.",
+        "source": "https://support.nanit.com/en_us/what-is-the-difference-between-the-different-nanit-insights-plans-SJylmn0Kgg"
+      }
+    ]
+  },
+  "differs": [
+    "cameraRes",
+    "tracks",
+    "mount",
+    "withoutPlan"
+  ]
+}
