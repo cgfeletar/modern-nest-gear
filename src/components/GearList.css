@@ -81,3 +81,4 @@
   .gl table .gl-price span { font-size: 6.5pt; }
   .gl .badge { font-size: 7pt; padding: 0 0.08in; print-color-adjust: exact; }
 }
+.gl-many { flex-basis: 100%; margin: 0; }

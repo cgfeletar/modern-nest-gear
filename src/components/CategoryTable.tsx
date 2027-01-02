@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type CSSProperties } from 'react';
 import { dragScroll } from '../lib/dragScroll';
-import { getSaved, noneSaved, subscribe, toggleSaved } from '../lib/saved';
+import { getSaved, noneSaved, subscribe, toggleSaved, type Action } from '../lib/saved';
 import './CategoryTable.css';
 
 // The sortable, filterable spec table on each category page. Rendered on the
@@ -101,6 +101,11 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters,
   const [moreFilters, setMoreFilters] = useState(false);
   const [showUnknown, setShowUnknown] = useState(false);
   const [allCols, setAllCols] = useState(false);
+  // "Just my hearts" shrinks the table to the products they've saved here, to compare a few side by side.
+  const [mine, setMine] = useState(false);
+  const heartsChip = useRef<HTMLButtonElement>(null);
+  const hearted = useMemo(() => rows.filter((r) => saved.includes(r.href.slice(1))), [rows, saved]);
+  const pool = mine ? hearted : rows;
   const [sort, setSort] = useState<{ key: string; dir: 'asc' | 'desc' } | null>(null);
 
   const subtypes = useMemo(() => [...new Set(rows.map((r) => r.subtype))].sort(), [rows]);
@@ -111,12 +116,14 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters,
   const tinted = new Set([...filters.filter((f) => active.includes(f.id)).flatMap((f) => f.specs), ...columns.filter((c) => isSet(c.key)).map((c) => c.key)]);
   // Columns being filtered on sit right after the name, so nobody has to scroll to see why a row is there.
   const cols = [...columns.filter((c) => tinted.has(c.key)), ...columns.filter((c) => !tinted.has(c.key))];
-  const isHidden = (c: Column) => !allCols && !!c.sparse && !tinted.has(c.key) && sort?.key !== c.key;
-  const sparseCount = columns.filter((c) => c.sparse).length;
+  // With only hearts showing, a column hides when it's blank for all of them, and shows if even one has it.
+  const isBlank = (c: Column) => (mine && hearted.length > 0 ? hearted.every((r) => !r.cells[c.key]) : !!c.sparse);
+  const isHidden = (c: Column) => !allCols && isBlank(c) && !tinted.has(c.key) && sort?.key !== c.key;
+  const sparseCount = columns.filter(isBlank).length;
 
   const { matched, unknown } = useMemo(() => {
     const matched: Row[] = [], unknown: Row[] = [];
-    for (const r of rows) {
+    for (const r of pool) {
       if (types.length > 0 && !types.includes(r.subtype)) continue;
       if (!words(nameQ).every((w) => r.name.toLowerCase().includes(w))) continue;
       const answers = [...active.map((id) => r.matches[id]), ...columns.map((c) => passes(c, r, fields[c.key] ?? {}))];
@@ -132,8 +139,10 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters,
       return sort.dir === 'asc' ? c : -c;
     };
     return { matched: matched.sort(by), unknown: unknown.sort(by) };
-  }, [rows, columns, active, fields, nameQ, types, sort]);
+  }, [pool, columns, active, fields, nameQ, types, sort]);
   const shown = showUnknown ? [...matched, ...unknown] : matched;
+  // Same rule as the head-to-head pages: numbers, sizes and yes/no. Brands rarely word written specs the same way.
+  const differs = new Set(mine ? columns.filter((c) => c.kind !== 'text' && new Set(shown.flatMap((r) => r.cells[c.key]?.text ?? [])).size > 1).map((c) => c.key) : []);
 
   // The data's own range, shown as placeholder text so people know what's sensible.
   const extent = useMemo(() => {
@@ -182,6 +191,24 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters,
   const lead = [...tinted].join();
   useEffect(() => { if (lead) scroller.current?.scrollTo({ left: 0 }); }, [lead]);
 
+  // Their filters step aside while only hearts show, so the count on the button is what they get, and come back after.
+  const filtersWere = useRef<() => void>(undefined);
+  const showMine = () => {
+    if (mine) return;
+    const was = { active, fields, nameQ, types, showUnknown };
+    filtersWere.current = () => { setActive(was.active); setFields(was.fields); setNameQ(was.nameQ); setTypes(was.types); setShowUnknown(was.showUnknown); };
+    clearAll(); setMine(true); setAllCols(false); setOpen(false);
+    scroller.current?.scrollTo({ left: 0 });
+  };
+  const showAll = () => { setMine(false); setAllCols(false); filtersWere.current?.(); heartsChip.current?.focus({ preventScroll: true }); };
+  // Taking off a heart removes its row, and the keyboard's place with it. Put that back on the button.
+  useEffect(() => { if (mine && document.activeElement === document.body) heartsChip.current?.focus({ preventScroll: true }); }, [mine, hearted.length]);
+  // The second heart is when there's something to compare.
+  const nudge = (r: Row): Action | undefined => (!mine && hearted.length === 1 && !saved.includes(r.href.slice(1))
+    ? { label: 'Compare your 2 hearts', run: () => { showMineNow.current(); document.getElementById('ct-results')?.scrollIntoView({ block: 'start' }); } } : undefined);
+  const showMineNow = useRef(showMine);
+  useEffect(() => { showMineNow.current = showMine; });
+
   const toggle = (id: string) => setActive((a) => (a.includes(id) ? a.filter((x) => x !== id) : [...a, id]));
   const toggleType = (t: string) => setTypes((a) => (a.includes(t) ? a.filter((x) => x !== t) : [...a, t]));
   const setField = (key: string, part: string, value: string) => setFields((f) => ({ ...f, [key]: { ...(f[key] ?? {}), [part]: value } }));
@@ -206,7 +233,7 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters,
           className={[c.kind === 'text' ? 'ct-text' : '', c.wide ? 'ct-wide' : '', c.key !== 'name' && isHidden(c) ? 'ct-off' : ''].filter(Boolean).join(' ') || undefined}
           aria-sort={copy ? undefined : sort?.key === c.key ? (sort.dir === 'asc' ? 'ascending' : 'descending') : 'none'}
         >
-          <button type="button" tabIndex={copy ? -1 : undefined} onClick={() => sortBy(c.key)}>{c.label}{sort?.key === c.key && <Arrow dir={sort.dir} />}</button>
+          <button type="button" tabIndex={copy ? -1 : undefined} onClick={() => sortBy(c.key)}>{c.label}{!copy && differs.has(c.key) && <span className="visually-hidden"> (differs)</span>}{sort?.key === c.key && <Arrow dir={sort.dir} />}</button>
         </th>
       ))}
       <th scope={copy ? undefined : 'col'}>{!copy && <span className="visually-hidden">Where to buy</span>}</th>
@@ -218,6 +245,12 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters,
       <div className="ct-filters" role="group" aria-label={`Filter ${noun}`}>
         <div className="ct-quick">
           <span className="ct-filter-label">Quick filters</span>
+          {(hearted.length > 0 || mine) && (
+            <button ref={heartsChip} type="button" className="chip ct-mine" aria-pressed={mine} data-track="just_my_hearts" onClick={mine ? showAll : showMine}>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#heart" /></svg>
+              Just my hearts ({hearted.length})
+            </button>
+          )}
           {filters.map((f) => (
             <button key={f.id} type="button" className="chip" aria-pressed={active.includes(f.id)} onClick={() => toggle(f.id)}>
               {active.includes(f.id) && <span aria-hidden="true">✓</span>}
@@ -320,14 +353,15 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters,
 
       <div className="ct-status">
         <div className="ct-count">
-          <span aria-live="polite">{anyActive ? `${matched.length} of ${rows.length} match${unknown.length > 0 ? `, ${unknown.length} unknown` : ''}` : `${rows.length} ${noun}`}</span>
+          <span aria-live="polite">{anyActive ? `${matched.length} of ${pool.length} match${unknown.length > 0 ? `, ${unknown.length} unknown` : ''}` : mine ? `Your ${hearted.length} ${hearted.length === 1 ? one : noun}` : `${rows.length} ${noun}`}</span>
           {anyActive && unknown.length > 0 && (
             <button type="button" className="ct-clear" onClick={() => setShowUnknown((s) => !s)}>{showUnknown ? 'Hide unknowns' : 'Show unknowns'}</button>
           )}
-          {anyActive && <button type="button" className="ct-clear" onClick={clearAll}>Clear</button>}
+          {anyActive && <button type="button" className="ct-clear" onClick={clearAll}>Clear{mine && ' filters'}</button>}
+          {mine && <button type="button" className="ct-clear" onClick={showAll}>Show all {rows.length} {noun}</button>}
         </div>
-        <p className="small muted ct-stats-note">{allCols || sparseCount === 0 ? `All ${columns.length} stats.` : `${cols.filter((c) => !isHidden(c)).length} of ${columns.length} stats. The rest are blank for most ${noun}.`} Drag or scroll sideways to see more; the names stay put.</p>
-        {sparseCount > 0 && <button type="button" className="chip ct-all-stats" onClick={() => setAllCols((a) => !a)}>{allCols ? 'Hide mostly blank stats' : `Show all ${columns.length} stats`}</button>}
+        <p className="small muted ct-stats-note">{allCols || sparseCount === 0 ? `All ${columns.length} stats.` : `${cols.filter((c) => !isHidden(c)).length} of ${columns.length} stats. The rest are blank for ${mine && hearted.length > 0 ? 'all of these' : `most ${noun}`}.`} Drag or scroll sideways to see more; the names stay put.</p>
+        {sparseCount > 0 && <button type="button" className="chip ct-all-stats" onClick={() => setAllCols((a) => !a)}>{allCols ? (mine ? 'Hide blank stats' : 'Hide mostly blank stats') : `Show all ${columns.length} stats`}</button>}
       </div>
       <div className="ct-wrap" ref={wrap} id="ct-results">
         {/* Clicks here sort too, but the real header row is the one for keyboards and screen readers. */}
@@ -348,7 +382,7 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters,
                 <tr key={r.href}>
                   <th scope="row" className="ct-name">
                     <div className="ct-name-in">
-                      <Heart id={r.href.slice(1)} name={r.name} on={saved.includes(r.href.slice(1))} />
+                      <Heart id={r.href.slice(1)} name={r.name} on={saved.includes(r.href.slice(1))} next={nudge(r)} />
                       <div>
                         <a href={r.href}>{r.name}</a>
                         <span className="ct-sub-type">{r.subtype}{r.old && <span className="badge">{r.old}</span>}{r.recall && <span className="badge badge-alert">Recall</span>}</span>
@@ -359,7 +393,7 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters,
                     const cell = r.cells[c.key];
                     const onCard = cardSpecs.includes(c.key) || tinted.has(c.key) || sort?.key === c.key;
                     return (
-                      <td key={c.key} data-label={c.label} style={{ '--card-order': cardOrder(c.key) } as CSSProperties} className={[onCard ? '' : 'ct-extra', isHidden(c) ? 'ct-off' : '', c.kind === 'text' ? 'ct-text' : '', c.wide ? 'ct-wide' : '', tinted.has(c.key) && cell ? 'ct-match' : '', c.key === 'priceUsd' && cell ? 'ct-price' : ''].filter(Boolean).join(' ') || undefined}>
+                      <td key={c.key} data-label={c.label} style={{ '--card-order': cardOrder(c.key) } as CSSProperties} className={[onCard ? '' : 'ct-extra', isHidden(c) ? 'ct-off' : '', c.kind === 'text' ? 'ct-text' : '', c.wide ? 'ct-wide' : '', (mine ? differs : tinted).has(c.key) && cell ? 'ct-match' : '', c.key === 'priceUsd' && cell ? 'ct-price' : ''].filter(Boolean).join(' ') || undefined}>
                         {cell ? (
                           <span className={c.kind === 'text' && !c.limit ? 'ct-clamp' : undefined} title={c.kind === 'text' && !c.limit && cell.text.length > 40 ? cell.text : undefined}>
                             {cell.text}
@@ -385,18 +419,20 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters,
             </tbody>
           </table>
           {shown.length === 0 && (
-            <p className="ct-empty">{unknown.length > 0 ? `Nothing we have numbers for matches. ${unknown.length} more might; we haven't found that spec for them yet.` : 'Nothing matches all of those at once. Try loosening a filter.'}</p>
+            <p className="ct-empty">{mine && hearted.length === 0 ? <>No {noun} on your list right now. <button type="button" className="ct-clear" onClick={showAll}>Show all {rows.length} {noun}</button></> : unknown.length > 0 ? `Nothing we have numbers for matches. ${unknown.length} more might; we haven't found that spec for them yet.` : 'Nothing matches all of those at once. Try loosening a filter.'}</p>
           )}
         </div>
       </div>
-      {anyActive && <p className="small muted ct-note">Tinted cells are the ones you filtered on.{unknown.length > 0 && ` Unknown means we haven't found that spec for ${unknown.length === 1 ? `that ${one}` : `those ${noun}`} yet, not that the answer is no.`}</p>}
+      {mine && !anyActive && differs.size > 0 && <p className="small muted ct-note">Tinted cells are where these differ. Written specs aren't tinted, because two brands rarely word things the same way.</p>}
+      {mine && hearted.length === 1 && <p className="small muted ct-note">Heart another one to compare them side by side.</p>}
+      {anyActive && <p className="small muted ct-note">{mine ? 'Tinted cells are where these differ.' : 'Tinted cells are the ones you filtered on.'}{unknown.length > 0 && ` Unknown means we haven't found that spec for ${unknown.length === 1 ? `that ${one}` : `those ${noun}`} yet, not that the answer is no.`}</p>}
     </div>
   );
 }
 
-function Heart({ id, name, on }: { id: string; name: string; on: boolean }) {
+function Heart({ id, name, on, next }: { id: string; name: string; on: boolean; next?: Action }) {
   return (
-    <button type="button" className="save" aria-pressed={on} aria-label={`Save ${name} to my list`} onClick={() => toggleSaved(id, name)}>
+    <button type="button" className="save" aria-pressed={on} aria-label={`Save ${name} to my list`} onClick={() => toggleSaved(id, name, next)}>
       <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><use href="#heart" /></svg>
     </button>
   );
