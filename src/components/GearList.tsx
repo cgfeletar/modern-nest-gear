@@ -1,4 +1,5 @@
-import { useEffect, useState, useSyncExternalStore } from 'react';
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
+import { dragScroll } from '../lib/dragScroll';
 import type { Gear, GearItem } from '../lib/gear';
 import { addSaved, getSaved, MAX_SAVED, noneSaved, readShared, removeSaved, say, shareHref, subscribe, type View } from '../lib/saved';
 import './GearList.css';
@@ -178,11 +179,13 @@ function Card({ x, gear, own }: { x: Entry; gear: Gear; own: boolean }) {
 
 function Table({ slug, items, gear, own }: { slug: string; items: Entry[]; gear: Gear; own: boolean }) {
   const { name, fields, sets } = gear.cats[slug];
+  const box = useRef<HTMLDivElement>(null);
+  useEffect(() => dragScroll(box.current!), []);
   const keys = sets[items.every((x) => x.set === items[0].set) ? items[0].set : 'default'];
   return (
     <section>
       <h2 id={`t-${slug}`}>{name}</h2>
-      <div className="card gl-scroll" role="region" aria-labelledby={`t-${slug}`} tabIndex={0}>
+      <div className="card gl-scroll" ref={box} role="region" aria-labelledby={`t-${slug}`} tabIndex={0}>
         <table className="num">
           <thead><tr><th scope="col">Name</th><th scope="col">List price</th>{keys.map((k) => <th key={k} scope="col">{fields[k].short}</th>)}<th scope="col" className="gl-screen"><span className="visually-hidden">Where to buy</span></th></tr></thead>
           <tbody>
