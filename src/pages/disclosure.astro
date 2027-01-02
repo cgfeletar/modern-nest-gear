@@ -8,7 +8,7 @@ import site from '../data/site.json';
     <Breadcrumbs items={[{ label: 'Affiliate disclosure' }]} />
     <article class="prose">
       <h1>Affiliate disclosure</h1>
-      <p class="lede">Some of our links to retailers are affiliate links. If you buy something through one, we may earn a commission. You pay the same price.</p>
+      <p class="lede">{site.name} is owned by {site.owner}. Some of our links to retailers are affiliate links. If you buy something through one, we may earn a commission. You pay the same price.</p>
       {site.amazonAssociate && <p><strong>As an Amazon Associate we earn from qualifying purchases.</strong></p>}
       <h2>What it changes</h2>
       <p>Nothing about the numbers. Specs come from manufacturers and retailers, and shortlists are built from measurable rules. A product doesn't get on a list, or a better spot on one, because of a commission.</p>
