@@ -85,6 +85,9 @@ a.card:hover { border-color: var(--color-sage); box-shadow: 0 1px 3px rgb(15 44 
 
 .skip-link { position: absolute; left: -9999px; }
 .skip-link:focus { left: var(--space-2); top: var(--space-2); z-index: 100; background: var(--color-bg); padding: var(--space-1) var(--space-2); }
+/* Wide tables a mouse can drag sideways (src/lib/dragScroll.ts). */
+[data-drag] { cursor: grab; }
+[data-dragging], [data-dragging] * { cursor: grabbing !important; user-select: none; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* Reduced motion: movement stops; colour changes still show state. */

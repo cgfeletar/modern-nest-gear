@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type CSSProperties } from 'react';
+import { dragScroll } from '../lib/dragScroll';
 import { getSaved, noneSaved, subscribe, toggleSaved } from '../lib/saved';
 import './CategoryTable.css';
 
@@ -176,6 +177,7 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters,
   }, []);
   const syncPin = () => { if (pin.current && scroller.current) pin.current.scrollLeft = scroller.current.scrollLeft; };
   useEffect(syncPin, [widths, stuck]);
+  useEffect(() => dragScroll(scroller.current!, pin.current), []);
   // Start from the left again when a filter moves its column to the front.
   const lead = [...tinted].join();
   useEffect(() => { if (lead) scroller.current?.scrollTo({ left: 0 }); }, [lead]);
@@ -324,7 +326,7 @@ export default function CategoryTable({ noun, columns, cardSpecs, rows, filters,
           )}
           {anyActive && <button type="button" className="ct-clear" onClick={clearAll}>Clear</button>}
         </div>
-        <p className="small muted ct-stats-note">{allCols || sparseCount === 0 ? `All ${columns.length} stats.` : `${cols.filter((c) => !isHidden(c)).length} of ${columns.length} stats. The rest are blank for most ${noun}.`} Scroll sideways to see more; the names stay put.</p>
+        <p className="small muted ct-stats-note">{allCols || sparseCount === 0 ? `All ${columns.length} stats.` : `${cols.filter((c) => !isHidden(c)).length} of ${columns.length} stats. The rest are blank for most ${noun}.`} Drag or scroll sideways to see more; the names stay put.</p>
         {sparseCount > 0 && <button type="button" className="chip ct-all-stats" onClick={() => setAllCols((a) => !a)}>{allCols ? 'Hide mostly blank stats' : `Show all ${columns.length} stats`}</button>}
       </div>
       <div className="ct-wrap" ref={wrap} id="ct-results">
