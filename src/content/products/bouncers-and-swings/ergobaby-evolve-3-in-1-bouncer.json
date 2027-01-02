@@ -42,6 +42,23 @@
       "value": "0 to 24 months",
       "source": "https://ergobaby.com/ergobaby-3-in-1-evolve-bouncer-cream"
     },
+    "weightLb": {
+      "value": 8.4,
+      "source": "https://ergobaby.com/faq/is-it-easy-to-take-my-evolve-bouncer-with-me"
+    },
+    "reclinePositions": {
+      "value": 3,
+      "source": "https://ergobaby.com/ergobaby-3-in-1-evolve-bouncer-cream",
+      "note": "Three heights"
+    },
+    "dimsIn": {
+      "value": [
+        16.5,
+        32,
+        22
+      ],
+      "source": "https://www.potterybarnkids.com/products/ergobaby-evolve-3-in-1-baby-bouncer/"
+    },
     "folds": {
       "value": true,
       "source": "https://www.babylist.com/gp/ergobaby-evolve-bouncer/26684/1277855.md",

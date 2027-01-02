@@ -115,5 +115,21 @@
       "asOf": "2026-12-31"
     }
   },
-  "conflicts": []
+  "conflicts": [],
+  "addOns": [
+    {
+      "name": "Sleep Plan, one year",
+      "price": 100,
+      "source": "https://www.nanit.com/blogs/parent-confidently/nanit-insights-plan-guide",
+      "asOf": "2026-12-31",
+      "neededFor": "For sleep tracking"
+    },
+    {
+      "name": "Breathing Band",
+      "price": 19.99,
+      "source": "https://www.nanit.com/products/breathing-band",
+      "asOf": "2027-01-01",
+      "neededFor": "For breathing motion monitoring"
+    }
+  ]
 }

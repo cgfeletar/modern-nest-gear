@@ -1,0 +1,70 @@
+{
+  "category": "bouncers-and-swings",
+  "a": {
+    "product": "uppababy-mamaroo",
+    "short": "Mamaroo"
+  },
+  "b": {
+    "product": "graco-smartsense-soothing-swing",
+    "short": "SmartSense"
+  },
+  "title": "Mamaroo vs. Graco SmartSense Swing",
+  "description": "UPPAbaby Mamaroo vs. Graco SmartSense Soothing Swing: motions, speeds, size, limits and list price, with a source for each number.",
+  "intro": "Two plug-in swings with the same upper limits. The Mamaroo is smaller and runs from your phone. The SmartSense listens for crying and responds.",
+  "setups": [],
+  "headline": [
+    {
+      "label": "List price",
+      "spec": "priceUsd",
+      "text": "The Mamaroo is {gap.priceUsd} less. That's Target's regular price."
+    },
+    {
+      "label": "Size, set up (W × D × H)",
+      "spec": "dimsIn",
+      "text": "The Mamaroo takes up less floor and is shorter."
+    },
+    {
+      "label": "Motion patterns",
+      "spec": "motions",
+      "text": "Graco names its four: swing, rock, cradle and glide."
+    },
+    {
+      "label": "Speeds",
+      "spec": "speeds",
+      "text": "The Mamaroo has {gap.speeds} more."
+    }
+  ],
+  "same": "Both stop at {a.weightLimitLb} or when your baby tries to climb out, which both makers put at about 9 months. Both plug into the wall and don't take batteries. Both come with toys overhead and a washable seat cover. Their weights are close too, {a.weightLb} and {b.weightLb}.",
+  "fit": {
+    "a": [
+      {
+        "text": "Floor space is tight. It measures {a.dimsIn}. The SmartSense is {b.dimsIn}."
+      },
+      {
+        "text": "You'd like to change the motion without getting up. It works with UPPAbaby's app, Alexa and Google Home."
+      },
+      {
+        "text": "You want to spend less. It's {a.priceUsd}, against {b.priceUsd}.",
+        "check": {
+          "spec": "priceUsd",
+          "is": "less"
+        }
+      }
+    ],
+    "b": [
+      {
+        "text": "You want a swing that reacts to crying. The SmartSense has cry detection. UPPAbaby doesn't mention it for the Mamaroo."
+      },
+      {
+        "text": "You want vibration too. Graco lists it. UPPAbaby doesn't."
+      },
+      {
+        "text": "You want a starting weight in writing. Graco says {b.minWeightLb}. We haven't found one for the Mamaroo."
+      }
+    ]
+  },
+  "differs": [
+    "sounds",
+    "motion"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "category": "wagons",
+  "a": {
+    "product": "wonderfold-w2-elite-pro",
+    "short": "WonderFold W2"
+  },
+  "b": {
+    "product": "wonderfold-w4-elite-pro",
+    "short": "WonderFold W4"
+  },
+  "title": "WonderFold W2 vs. W4 Elite Pro compared",
+  "description": "WonderFold W2 Elite Pro vs. W4 Elite Pro: seats, weight limits, width, folded size and list price, with a source for each number.",
+  "intro": "Same wagon, two sizes. The W2 has two seats and the W4 has four. What you pay for the extra room is {gap.priceUsd}, {gap.weightLb} and a wider wagon.",
+  "setups": [
+    {
+      "id": "wagon",
+      "label": "The wagon",
+      "a": [],
+      "b": []
+    },
+    {
+      "id": "seat",
+      "label": "Ready for an infant car seat",
+      "note": "The car seat itself is extra",
+      "a": [
+        "Car seat adapter"
+      ],
+      "b": [
+        "Car seat adapter"
+      ]
+    }
+  ],
+  "setupNote": "Pick the adapter for your wagon and your car seat brand.",
+  "headline": [
+    {
+      "label": "List price",
+      "spec": "priceUsd",
+      "text": "The W4 is {gap.priceUsd} more."
+    },
+    {
+      "label": "Total weight limit",
+      "spec": "totalLimitLb",
+      "text": "The W4 holds {gap.totalLimitLb} more. Each W2 seat has a {a.seatLimitLb} limit. Each W4 bench has a {b.benchLimitLb} limit for the two kids who share it."
+    },
+    {
+      "label": "Wagon weight",
+      "spec": "weightLb",
+      "text": "Only {gap.weightLb} apart, and both are heavy to lift into a trunk."
+    },
+    {
+      "label": "Folded size, longest side first",
+      "spec": "foldedIn",
+      "text": "The W4 is wider but a little shorter. Measure your trunk for both."
+    }
+  ],
+  "same": "Both take kids from 6 months up to {a.childHeightMaxIn} tall and have {a.harnessPoints}-point harnesses. On both, the seats recline and come out. Each comes with a canopy, a rear basket and a pull strap, stands up when folded and has a one-year warranty. Cup holders, a snack tray and a car seat adapter are extra on both.",
+  "fit": {
+    "a": [
+      {
+        "text": "You have one or two kids. The W2 seats two and lists at {a.priceUsd}.",
+        "check": {
+          "spec": "priceUsd",
+          "is": "less"
+        }
+      },
+      {
+        "text": "You need the narrower one. Unfolded, it's {a.unfoldedIn}. The W4 is {b.unfoldedIn}."
+      },
+      {
+        "text": "You want to choose which way each kid faces. W2 seats can face in or out."
+      }
+    ],
+    "b": [
+      {
+        "text": "You have three or four kids, or friends who always end up in the wagon. It seats four."
+      },
+      {
+        "text": "You haul a lot. The total limit is {b.totalLimitLb}, against {a.totalLimitLb}.",
+        "check": {
+          "spec": "totalLimitLb",
+          "is": "more"
+        }
+      }
+    ]
+  },
+  "differs": []
+}

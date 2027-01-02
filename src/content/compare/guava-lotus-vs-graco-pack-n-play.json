@@ -1,0 +1,77 @@
+{
+  "category": "travel-cribs",
+  "a": {
+    "product": "guava-lotus-travel-crib",
+    "short": "Guava Lotus"
+  },
+  "b": {
+    "product": "graco-pack-n-play-on-the-go",
+    "short": "Pack 'n Play"
+  },
+  "title": "Guava Lotus vs. Graco Pack 'n Play",
+  "description": "Guava Lotus vs. Graco Pack 'n Play On the Go: weight, limits, packed size, bassinet and list price, with a source for each number.",
+  "intro": "The backpack travel crib against the classic. We used Graco's On the Go model here, since it's the one made for travel. They're {gap.priceUsd} apart, and the limits are very different.",
+  "setups": [],
+  "headline": [
+    {
+      "label": "List price",
+      "spec": "priceUsd",
+      "text": "The Pack 'n Play is {gap.priceUsd} less, and a bassinet comes with it."
+    },
+    {
+      "label": "Weight",
+      "spec": "weightLb",
+      "text": "The Lotus is {gap.weightLb} lighter, counting its backpack. Graco doesn't say if its number counts the bassinet."
+    },
+    {
+      "label": "Has a weight limit",
+      "spec": "hasWeightLimit",
+      "text": "The Lotus mattress sits on the floor, and Guava gives no weight limit. The Pack 'n Play stops at {b.weightLimitLb} or {b.childHeightMaxIn}, whichever comes first."
+    },
+    {
+      "label": "Packed size, longest side first",
+      "spec": "foldedIn",
+      "text": "Closer than you'd think. The Lotus is a little shorter, and the Pack 'n Play is slimmer."
+    }
+  ],
+  "same": "Both come with a mattress and a bag, and neither comes with sheets. Set up, the Lotus measures {a.dimsIn} and the Pack 'n Play {b.dimsIn}. With both, you stop once your child can climb out.",
+  "fit": {
+    "a": [
+      {
+        "text": "You'll carry it far. It's {a.weightLb} in a backpack, against {b.weightLb} in a carry bag.",
+        "check": {
+          "spec": "weightLb",
+          "is": "less"
+        }
+      },
+      {
+        "text": "You want it to last past {b.weightLimitLb}. Guava lists the Lotus from newborn to 3 years with no weight limit. Graco lists 0 to 2 years."
+      },
+      {
+        "text": "You want a side that opens. The Lotus has a zipper door.",
+        "source": "https://www.guavafamily.com/products/lotus-everywhere-travel-crib"
+      }
+    ],
+    "b": [
+      {
+        "text": "You want to spend less. It's {b.priceUsd}. The Lotus is {a.priceUsd}.",
+        "check": {
+          "spec": "priceUsd",
+          "is": "less"
+        }
+      },
+      {
+        "text": "You want a bassinet in the box. This one has a full-size bassinet with a {b.bassinetLimitLb} limit. Guava sells its bassinet kit separately."
+      },
+      {
+        "text": "It'll mostly roll between rooms. The Pack 'n Play has wheels."
+      }
+    ]
+  },
+  "differs": [
+    "useLimit",
+    "ageRange",
+    "carryBag",
+    "warranty"
+  ]
+}

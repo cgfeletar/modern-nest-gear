@@ -1,0 +1,75 @@
+{
+  "category": "bouncers-and-swings",
+  "a": {
+    "product": "babybjorn-bouncer-bliss",
+    "short": "BabyBjörn Bliss"
+  },
+  "b": {
+    "product": "ergobaby-evolve-3-in-1-bouncer",
+    "short": "Ergobaby Evolve"
+  },
+  "title": "BabyBjörn Bliss vs. Ergobaby Evolve",
+  "description": "BabyBjörn Bouncer Bliss vs. Ergobaby Evolve: starting weight, limits, size, warranty and list price, with a source for each number.",
+  "intro": "Two bouncers with no motor, no batteries and the same upper limits. They differ on how small your baby can start, how heavy the bouncer is and the price.",
+  "setups": [],
+  "headline": [
+    {
+      "label": "Minimum weight",
+      "spec": "minWeightLb",
+      "text": "The Evolve starts {gap.minWeightLb} sooner. It comes with a newborn insert, good up to 12 lb."
+    },
+    {
+      "label": "Weight of the bouncer",
+      "spec": "weightLb",
+      "text": "The Bliss is {gap.weightLb} lighter, which you notice when you carry it from room to room."
+    },
+    {
+      "label": "List price",
+      "spec": "priceUsd",
+      "text": "The Evolve is {gap.priceUsd} less."
+    },
+    {
+      "label": "Size, set up (W × D × H)",
+      "spec": "dimsIn",
+      "text": "About an inch apart."
+    }
+  ],
+  "same": "As a baby seat, both stop at {a.weightLimitLb} or when your baby starts trying to sit up, whichever comes first. Both then turn into a toddler chair with a {a.toddlerLimitLb} limit. Both move when your baby does, have three positions, fold flat and have a seat you can machine wash. A toy bar isn't included with the Evolve, and BabyBjörn doesn't mention one for the Bliss.",
+  "fit": {
+    "a": [
+      {
+        "text": "You'll carry it around the house. It's {a.weightLb}, against {b.weightLb}.",
+        "check": {
+          "spec": "weightLb",
+          "is": "less"
+        }
+      },
+      {
+        "text": "You want to take it with you. BabyBjörn sells a transport bag and lists the folded size, {a.foldedIn}. We couldn't find a folded size for the Evolve."
+      }
+    ],
+    "b": [
+      {
+        "text": "Your baby might be small at first. The Evolve starts at {b.minWeightLb}. The Bliss starts at {a.minWeightLb}.",
+        "check": {
+          "spec": "minWeightLb",
+          "is": "less"
+        }
+      },
+      {
+        "text": "You want to spend less. It's {b.priceUsd}, against {a.priceUsd}.",
+        "check": {
+          "spec": "priceUsd",
+          "is": "less"
+        }
+      },
+      {
+        "text": "A long warranty matters to you. Ergobaby gives the Evolve its lifetime guarantee. BabyBjörn's is 10 years. Read the terms on both."
+      }
+    ]
+  },
+  "differs": [
+    "warranty",
+    "newbornInsert"
+  ]
+}

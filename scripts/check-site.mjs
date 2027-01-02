@@ -78,6 +78,8 @@ for (const file of pages) {
 
   // Unfinished content
   if (/\[NEED[:\]]/.test(html)) fail(page, 'placeholder content left: [NEED ...]');
+  const token = html.match(/\{(?:a|b|gap)\.[\w.]+\}/);
+  if (token) fail(page, `a number was never filled in: ${token[0]}`);
   if (/lorem ipsum/i.test(html)) fail(page, 'lorem ipsum left in');
   if (/example\.com/.test(html)) blocker(page, 'example.com still in the page (set `site` in astro.config.mjs)');
 

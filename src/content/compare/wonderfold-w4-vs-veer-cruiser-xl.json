@@ -1,0 +1,113 @@
+{
+  "category": "wagons",
+  "a": {
+    "product": "wonderfold-w4-elite-pro",
+    "short": "WonderFold W4"
+  },
+  "b": {
+    "product": "veer-cruiser-xl",
+    "short": "Veer Cruiser XL"
+  },
+  "title": "WonderFold W4 vs. Veer Cruiser XL",
+  "description": "WonderFold W4 Elite Pro vs. Veer Cruiser XL: weight, limits, folded size, what comes with it and list price, with a source for each number.",
+  "intro": "Two wagons that seat four. The W4 holds more and comes with more. The Cruiser XL is a lot lighter and packs down smaller, but shade and storage cost extra.",
+  "setups": [
+    {
+      "id": "wagon",
+      "label": "The wagon",
+      "a": [],
+      "b": []
+    },
+    {
+      "id": "shade",
+      "label": "With a canopy",
+      "note": "Veer's goes over one bench, so this counts two",
+      "a": [],
+      "b": [
+        "Retractable Canopy XL",
+        "Retractable Canopy XL"
+      ]
+    },
+    {
+      "id": "seat",
+      "label": "Ready for an infant car seat",
+      "note": "The car seat itself is extra",
+      "a": [
+        "Car seat adapter"
+      ],
+      "b": [
+        "Infant Car Seat Adapter"
+      ]
+    }
+  ],
+  "setupNote": "The W4 comes with its canopy and basket. Veer's basket is also extra and isn't counted here.",
+  "headline": [
+    {
+      "label": "Wagon weight",
+      "spec": "weightLb",
+      "text": "The Cruiser XL is {gap.weightLb} lighter. Take the wheels off and it drops to 28.7 lb."
+    },
+    {
+      "label": "Price with shade",
+      "setup": "shade",
+      "text": "The W4's canopy is in the box. Veer's clip-on canopy is extra and goes over one bench, so this counts two."
+    },
+    {
+      "label": "Total weight limit",
+      "spec": "totalLimitLb",
+      "text": "The W4 holds {gap.totalLimitLb} more. It's {a.benchLimitLb} for the two kids on a bench. The Cruiser XL is {b.seatLimitLb} a kid."
+    },
+    {
+      "label": "Folded size, longest side first",
+      "spec": "foldedIn",
+      "text": "The Cruiser XL is smaller on every side."
+    }
+  ],
+  "same": "Both seat four, start at 6 months, push and pull, stand up when folded and have a foot brake. Both take an infant car seat with an adapter sold separately.",
+  "fit": {
+    "a": [
+      {
+        "text": "You want it ready to go. The canopy and the rear basket are both included. Veer sells both separately."
+      },
+      {
+        "text": "You want 5-point harnesses. The W4 has them. The Cruiser XL has {b.harnessPoints}-point ones."
+      },
+      {
+        "text": "You want seats that recline and come out. WonderFold lists both. Veer doesn't mention either."
+      },
+      {
+        "text": "You want the lower list price. It's {a.priceUsd}, against {b.priceUsd}.",
+        "check": {
+          "spec": "priceUsd",
+          "is": "less"
+        }
+      }
+    ],
+    "b": [
+      {
+        "text": "You'll lift it into a car. It's {b.weightLb}, against {a.weightLb}.",
+        "check": {
+          "spec": "weightLb",
+          "is": "less"
+        }
+      },
+      {
+        "text": "Your kids are tall. The height limit is {b.childHeightMaxIn}, against {a.childHeightMaxIn}.",
+        "check": {
+          "spec": "childHeightMaxIn",
+          "is": "more"
+        }
+      },
+      {
+        "text": "You have a baby who can't sit up yet. Veer sells a Nap System, used from birth until 20 lb or until baby can push up on hands and knees. WonderFold doesn't mention a bassinet."
+      },
+      {
+        "text": "You want to fold it with one hand. Veer lists that. WonderFold doesn't mention it."
+      }
+    ]
+  },
+  "differs": [
+    "warranty",
+    "suspension"
+  ]
+}
